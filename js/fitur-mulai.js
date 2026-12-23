@@ -37,7 +37,7 @@ export function tampil(isi) {
       h('button', { class: 'pil', lang: bahasa() === 'id' ? 'en' : 'id', onclick: () => { setBahasa(bahasa() === 'id' ? 'en' : 'id'); location.reload(); } }, bahasa() === 'id' ? 'English' : 'Indonesia')),
     h('h1', {}, t('mulai.judul')),
     h('p', { class: 'redup' }, t('mulai.pengantar')),
-    sync.tersedia() && h('a', { class: 'tautan', href: '#/setelan' }, t('mulai.punyaAkun')),
+    h('a', { class: 'tautan', href: '#/setelan' }, t(sync.tersedia() ? 'mulai.punyaAkun' : 'mulai.punyaData')),
     h('form', { class: 'daftar', novalidate: true, onsubmit: async (e) => {
       e.preventDefault();
       if (!data.nama.trim() || !data.tes) { galat.textContent = t(data.tes ? 'mulai.isiNama' : 'mulai.isiTes'); return; }

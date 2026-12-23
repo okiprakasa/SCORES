@@ -141,7 +141,8 @@ Diperiksa 23 Desember 2026 dari dokumen resmi. Tautan sumbernya ada di `js/forma
 - Setelah Firebase dipasang pun aplikasi tetap bisa dipakai tanpa masuk. Masuk hanya untuk menyamakan data antarperangkat dan ikut kelompok.
 - Pertama kali masuk, empat isian: nama panggilan, tes, tanggal tes (boleh "belum ada"), target skor. Menit per hari (bawaan 30) dan hari panjang (bawaan Sabtu, 60 menit) sudah terisi dan bisa diubah.
 - Setiap akun hanya bisa membaca datanya sendiri. Satu-satunya pengecualian adalah hari beruntun di dalam kelompok (bagian 4.9).
-- Setelan memuat **Unduh data saya** (JSON) dan **Hapus akun dan semua data**.
+- Setelan memuat **Unduh data saya** (JSON), **Pulihkan dari berkas**, dan **Hapus akun dan semua data**. Pemulihan tidak menimpa data yang lebih baru di perangkat itu, dan rekaman suara tidak ikut.
+- Tanpa login pun progres tersimpan otomatis di perangkat. Kartu **Progres dan akun** menjelaskannya di bagian paling atas Setelan.
 
 ---
 
@@ -450,7 +451,7 @@ Setiap soal punya tombol **Laporkan soal ini** yang menyiapkan laporan untuk dis
 
 - Semua pasangan warna di atas sudah dihitung: kontras teks paling sedikit 4,5 : 1.
 - Warna bagian selalu ditemani ikon dan nama, tidak pernah sendirian.
-- Ikon aplikasi kuning, supaya mudah dibedakan dari SMARTS yang biru tua.
+- Ikon aplikasi kuning, supaya mudah dibedakan dari SMARTS yang biru tua. Ikon dan nama SCORES tampil di atas kelima menu utama (HP) atau di atas menu samping (laptop), dan tidak tampil saat mengerjakan soal.
 - Bacaan memakai huruf serif sistem 18 px dengan jarak baris 1,6 dan bisa diperbesar. Menu memakai huruf sistem. Tidak ada huruf yang diunduh.
 - Gerakan pendek (paling lama 250 ms) dan mati bila perangkat meminta pengurangan gerak.
 - Lencana untuk kebiasaan (tulisan pertama, 7 hari beruntun, 50 kata), bukan untuk skor.
@@ -558,6 +559,7 @@ Aturan Firestore:
 
 - CSP ketat seperti SMARTS: tanpa skrip sebaris, sumber hanya dari situs sendiri dan Firebase. Tambahkan `media-src 'self' blob:`.
 - Repo bersifat publik. Data pribadi, skor pengguna, dan kunci rahasia tidak boleh masuk ke kode, contoh, uji, atau riwayat Git.
+- Aplikasi tidak pernah mengirim apa pun ke layanan AI. Pengguna menyalin prompt sendiri dan memakai akun chatbotnya sendiri, jadi tidak ada biaya bagi pemilik aplikasi. Layar penilaian menyebutkannya.
 - Sebelum prompt pertama disalin, aplikasi mengingatkan bahwa isinya akan dibaca layanan AI pilihan pengguna, jadi jangan menulis data kantor atau data pribadi di latihan.
 - Tanpa analitik dan pelacak.
 

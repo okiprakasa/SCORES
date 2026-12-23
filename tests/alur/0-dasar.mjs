@@ -31,6 +31,37 @@ export default ({ uji, pastikan, siapkan }) => {
       }
     }
   }, { lebar });
+  for (const lebar of [360, 1366]) uji(`logo dan nama aplikasi tampil sekali di menu utama, ${lebar} px`, async ({ pg, alamat }) => {
+    await siapkan(pg, alamat);
+    for (const l of ['hari-ini', 'latihan', 'kata', 'kemajuan', 'setelan']) {
+      await bukaLayar(pg, alamat, l, 60);
+      pastikan(await pg.locator('.merek').filter({ visible: true }).count() === 1, `logo di ${l}`);
+    }
+    await bukaLayar(pg, alamat, 'soal/ielts-ac-r-001>.tombol.utama', 60);
+    pastikan(await pg.locator('.merek').filter({ visible: true }).count() === 0, 'logo tampil saat mengerjakan soal');
+  }, { lebar });
+  uji('data yang diunduh bisa dipulihkan di perangkat lain tanpa menimpa yang lebih baru', async ({ pg, alamat }) => {
+    await siapkan(pg, alamat, { tes: 'ielts-ac', ...contoh('ielts-ac') });
+    const baca = () => pg.evaluate(async () => { const { db } = await import('./js/db.js'); return JSON.stringify(await db.ekspor()); });
+    const berkas = await baca(), jumlah = (x) => Object.values(JSON.parse(x).data).flat().length;
+    pastikan(jumlah(berkas) > 0, 'contoh datanya kosong');
+    await pg.evaluate(async () => { const { db } = await import('./js/db.js'); await db.kosongkan(); });
+    await pg.goto(`${alamat}#/mulai`);
+    await pg.reload();
+    await pg.getByRole('link', { name: 'Pulihkan datanya' }).click();
+    const pilih = (nama, isi) => pg.getByLabel('Pulihkan dari berkas').setInputFiles({ name: nama, mimeType: 'application/json', buffer: Buffer.from(isi) });
+    await pilih('lain.json', '{"aplikasi":"smarts"}');
+    await pg.getByText('Ini bukan berkas data SCORES.').waitFor();
+    await pilih('scores.json', berkas);
+    await pg.getByRole('heading', { name: 'Halo, Oki' }).waitFor();
+    pastikan(jumlah(await baca()) === jumlah(berkas), 'sebagian data tidak kembali');
+    const tulisan = JSON.parse(berkas).data.tulisan[0].id;
+    await pg.evaluate(async (id) => { const { db } = await import('./js/db.js'); await db.simpan('tulisan', { ...(await db.ambil('tulisan', id)), isi: 'versi baru' }); }, tulisan);
+    await bukaLayar(pg, alamat, 'setelan', 60);
+    await pilih('scores.json', berkas);
+    await pg.getByText('Semua isi berkas itu sudah ada di perangkat ini.').waitFor();
+    pastikan(JSON.parse(await baca()).data.tulisan.find((x) => x.id === tulisan).isi === 'versi baru', 'data yang lebih baru tertimpa');
+  });
   uji('ganti bahasa dan tema bertahan', async ({ pg, alamat }) => {
     await siapkan(pg, alamat);
     await pg.goto(`${alamat}#/setelan`);

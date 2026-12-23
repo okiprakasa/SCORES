@@ -73,6 +73,18 @@ async function kartuAkun() {
   gambar();
   return kartu;
 }
+const milikKita = (x) => x?.aplikasi === 'scores' && x.versi === 1 && x.data && typeof x.data === 'object';
+/** Berkas dari "Unduh data saya", mis. dari HP lama. Setelan di berkas hanya dipakai bila perangkat ini belum punya. */
+async function pulihkan(berkas) {
+  let isi = null;
+  try { isi = JSON.parse(await berkas.text()); } catch { /* bukan JSON: pesannya sama dengan berkas lain */ }
+  if (!milikKita(isi)) { kabar(t('setelan.bukanData'), { lama: 6000 }); return; }
+  const n = await db.pulihkan(isi);
+  const { _u, ...lama } = isi.setelan || {};
+  if (!setelan().tes && KODE_TES.includes(lama.tes)) await ubahSetelan(lama);
+  kabar(t(n ? 'setelan.dipulihkan' : 'setelan.sudahAda', { n }), { lama: 6000 });
+  if (setelan().tes) buka('hari-ini'); else buka('mulai');
+}
 async function kartuData() {
   const pakai = await navigator.storage?.estimate?.().catch(() => null);
   const kartuAudio = h('div', { class: 'daftar' });
@@ -85,6 +97,7 @@ async function kartuData() {
     pakai && h('p', { class: 'redup kecil' }, t('setelan.pemakaian', { mb: (pakai.usage / 1048576).toFixed(1).replace('.', bahasa() === 'id' ? ',' : '.') })),
     kartuAudio,
     h('button', { class: 'tombol', onclick: async () => unduh(`scores-${tanggal()}.json`, new Blob([JSON.stringify(await db.ekspor(), null, 1)], { type: 'application/json' })) }, t('setelan.unduhData')),
+    h('div', { class: 'isian' }, h('label', { for: 'pulihkan' }, t('setelan.pulihkan')), h('input', { id: 'pulihkan', type: 'file', accept: '.json,application/json', onchange: (e) => { const f = e.target.files[0]; if (f) pulihkan(f).catch(() => kabar(t('tulis.gagalSimpan'))); } }), h('span', { class: 'kecil redup' }, t('setelan.pulihkanJelas'))),
     h('button', { class: 'tombol bahaya', onclick: async () => {
       const masuk = !!sync.akun();
       const akunTertinggal = !masuk && !!(await db.kv('pemilik'));
@@ -97,7 +110,7 @@ export async function tampil(isi) {
   isi.classList.add('dua');
   const v = RIWAYAT[0];
   tambah(isi, h('div', { class: 'kepala' }, h('h1', {}, t('menu.setelan'))));
-  tambah(isi, setelan().tes ? kartuTes() : '', h('div', { class: 'daftar' }, kartuTampilan(), await kartuAkun(), await kartuData(),
+  tambah(isi, h('div', { class: 'daftar' }, await kartuAkun(), setelan().tes && kartuTes()), h('div', { class: 'daftar' }, kartuTampilan(), await kartuData(),
     h('section', { class: 'kartu' }, h('h2', {}, t('setelan.info')), h('p', {}, `SCORES v${APP_VERSION}`),
       RIWAYAT.length > 0 && h('details', {}, h('summary', {}, t('setelan.riwayat', { tgl: tglPanjang(v.tgl, bahasa()) })), RIWAYAT.slice(0, 12).map((r) => h('div', {}, h('h3', {}, `v${r.v}`), h('ul', {}, r[bahasa()].map((p) => h('li', {}, p)))))),
       h('p', { class: 'kecil redup' }, t('setelan.merek')), h('a', { class: 'tautan', href: 'privasi.html' }, t('setelan.privasi')))));

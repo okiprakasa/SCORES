@@ -5,7 +5,7 @@ import { setBahasa, bahasa, t } from './teks.js';
 import { $, ganti, h, tambah } from './util.js';
 import * as sync from './sync.js';
 
-export const APP_VERSION = '1.1.0';
+export const APP_VERSION = '1.2.0';
 const MENU = [['hariIni', 'hari-ini'], ['latihan', 'latihan'], ['kata', 'kata'], ['kemajuan', 'kemajuan'], ['setelan', 'setelan']];
 /** Layar di luar menu bawah dan menu yang disorot saat layar itu terbuka. */
 const LAIN = { mulai: 'hari-ini', tulis: 'latihan', susun: 'latihan', bicara: 'latihan', soal: 'latihan', ulang: 'latihan', simulasi: 'latihan', nilai: 'latihan', kebiasaan: 'kemajuan' };
@@ -15,8 +15,10 @@ let urut = 0;
 export const buka = (jalur, { ganti: gantikan = false } = {}) => { if (gantikan) location.replace(`#/${jalur}`); else location.hash = `#/${jalur}`; };
 export const mundur = (cadangan) => (history.length > 1 && document.referrer === '' && urut > 1 ? history.back() : buka(cadangan));
 
+/** Logo dan nama aplikasi: di atas layar menu utama (HP) dan di atas menu samping (laptop). CSS memilih salah satu. */
+const merek = () => h('a', { class: 'merek', href: '#/hari-ini' }, h('img', { src: 'icons/ikon.svg', width: 30, height: 30, alt: '' }), h('strong', {}, 'SCORES'));
 function gambarMenu(aktif) {
-  return h('nav', { class: 'menu', 'aria-label': t('umum.menu') }, MENU.map(([kunci, jalur]) => h('a', { href: `#/${jalur}`, 'aria-current': jalur === aktif ? 'page' : null }, ikon(kunci), h('span', {}, t(`menu.${kunci}`)))));
+  return h('nav', { class: 'menu', 'aria-label': t('umum.menu') }, merek(), MENU.map(([kunci, jalur]) => h('a', { href: `#/${jalur}`, 'aria-current': jalur === aktif ? 'page' : null }, ikon(kunci), h('span', {}, t(`menu.${kunci}`)))));
 }
 async function tampil() {
   const ini = ++urut;
@@ -36,7 +38,7 @@ async function tampil() {
     if (ini !== urut) { hasil.bersih?.(); return; }
     bersih = hasil.bersih;
     document.body.classList.toggle('fokus', !!hasil.fokus || nama === 'mulai');
-    ganti($('#app'), isi, gambarMenu(LAIN[nama] || nama));
+    ganti($('#app'), !LAIN[nama] && !arg.length && h('header', { class: 'merek-atas' }, merek()), isi, gambarMenu(LAIN[nama] || nama));
     document.title = `${$('h1', isi)?.textContent || t('menu.hariIni')} · SCORES`;
     window.scrollTo(0, 0);
     hasil.sesudah?.();

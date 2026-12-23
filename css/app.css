@@ -59,6 +59,13 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .menu a .ikon { padding: 3px 14px; width: 52px; height: 28px; border-radius: 99px; transition: background .2s; }
 .menu a[aria-current] .ikon { background: var(--aksen); color: var(--di-aksen); }
 
+/* logo dan nama aplikasi */
+.merek { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; text-decoration: none; color: var(--teks); font: 700 17px/1 var(--huruf-judul); letter-spacing: .03em; }
+.merek img { border-radius: 8px; }
+.merek-atas { max-width: 720px; margin: 0 auto; padding: calc(8px + var(--atas)) 16px 0; }
+.merek-atas + .isi { padding-top: 4px; }
+body.fokus .merek-atas, .menu .merek { display: none; }
+
 /* bagian umum */
 .kartu { background: var(--kartu); border: 1px solid var(--garis); border-radius: var(--bulat); padding: 16px; display: grid; gap: 12px; align-content: start; }
 .kartu > * { min-width: 0; }

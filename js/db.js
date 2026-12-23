@@ -77,11 +77,27 @@ export const db = {
   setKv: (k, v) => tx('kv', 'readwrite', (x) => { if (v === undefined) x.delete(k); else x.put(v, k); }),
   kosongkan: () => tx([...STORE, 'kv'], 'readwrite', (t) => { for (const s of [...STORE, 'kv']) t.objectStore(s).clear(); }),
 
-  /** Data pengguna untuk diunduh. Rekaman suara tidak ikut. */
+  /** Data pengguna untuk diunduh. Rekaman suara tidak ikut. _u ikut, supaya saat dipulihkan yang lebih baru tidak tertimpa. */
   async ekspor() {
     const data = {};
-    for (const s of STORE_SINKRON) data[s] = (await db.semua(s)).map(({ _u, _k, ...r }) => r);
+    for (const s of STORE_SINKRON) data[s] = (await db.semua(s)).map(({ _k, ...r }) => r);
     return { aplikasi: 'scores', versi: 1, dibuat: new Date().toISOString(), setelan: await db.kv('setelan'), data };
+  },
+  /** Masukkan isi berkas unduhan ke perangkat ini. Baris yang lebih baru di sini tidak tertimpa. Hasil: banyaknya baris yang masuk. */
+  async pulihkan({ data = {} }) {
+    let n = 0;
+    for (const s of STORE_SINKRON) {
+      const baris = (Array.isArray(data[s]) ? data[s] : []).filter((r) => r && typeof r === 'object' && typeof r.id === 'string' && r.id && r.id.length <= 300 && !r._hapus);
+      if (!baris.length) continue;
+      await tx(s, 'readwrite', (x) => {
+        for (const { _k, ...r } of baris) {
+          const u = Number.isFinite(r._u) && r._u > 0 ? Math.min(r._u, Date.now()) : 1, q = x.get(r.id);
+          q.onsuccess = () => { if (q.result && q.result._u >= u) return; n++; x.put({ ...r, _u: u, _k: q.result?._k }); };
+        }
+      });
+      kait?.(s);
+    }
+    return n;
   },
 };
 
