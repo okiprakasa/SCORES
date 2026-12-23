@@ -13,10 +13,12 @@ export function h(tag, sifat = {}, ...anak) {
     else if (k in el && !svg && !['list', 'form', 'role'].includes(k) && typeof v !== 'string') el[k] = v;
     else el.setAttribute(k, v === true ? '' : v);
   }
-  el.append(...anak.flat(Infinity).filter((a) => a != null && a !== false));
-  return el;
+  return tambah(el, ...anak);
 }
-export const ganti = (el, ...anak) => { el.replaceChildren(...anak.flat(Infinity).filter((a) => a != null && a !== false)); return el; };
+// append dan replaceChildren bawaan menampilkan tulisan "false" dan "[object ...]", jadi hanya dipakai di sini
+const anakSah = (anak) => anak.flat(Infinity).filter((a) => a != null && a !== false);
+export const tambah = (el, ...anak) => { el.append(...anakSah(anak)); return el; };
+export const ganti = (el, ...anak) => { el.replaceChildren(...anakSah(anak)); return el; };
 
 // ---- tanggal: selalu YYYY-MM-DD menurut waktu perangkat
 export const tanggal = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;

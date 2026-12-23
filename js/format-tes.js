@@ -24,19 +24,21 @@ const ieltsWriting = (task1) => ({
 });
 const SKALA_IELTS = { min: 0, max: 9, langkah: 0.5 };
 
+// aksen: suara pembaca pertanyaan. desimal: angka di belakang koma saat skor ditampilkan. holistik: satu nilai per tugas, bukan per kriteria.
+// hanyaSuara: pertanyaan speaking diperdengarkan tanpa teks. skalaLama: ada padanan 0 sampai 120.
 export const TES = {
   'ielts-ac': {
-    nama: 'IELTS Academic', keluarga: 'ielts', hitung: 'band', skala: SKALA_IELTS, kriteria: { min: 0, max: 9, langkah: 0.5 },
+    nama: 'IELTS Academic', keluarga: 'ielts', aksen: 'en-GB', desimal: 1, hitung: 'band', skala: SKALA_IELTS, kriteria: { min: 0, max: 9, langkah: 0.5 },
     urutan: ['listening', 'reading', 'writing', 'speaking'],
     bagian: { listening: IELTS_LISTENING, reading: { tabel: 'reading-ac', soal: 40, menit: 60, teks: 3, kata: [2150, 2750] }, writing: ieltsWriting('task1'), speaking: IELTS_SPEAKING },
   },
   'ielts-gt': {
-    nama: 'IELTS General Training', keluarga: 'ielts', hitung: 'band', skala: SKALA_IELTS, kriteria: { min: 0, max: 9, langkah: 0.5 },
+    nama: 'IELTS General Training', keluarga: 'ielts', aksen: 'en-GB', desimal: 1, hitung: 'band', skala: SKALA_IELTS, kriteria: { min: 0, max: 9, langkah: 0.5 },
     urutan: ['listening', 'reading', 'writing', 'speaking'],
     bagian: { listening: IELTS_LISTENING, reading: { tabel: 'reading-gt', soal: 40, menit: 60, teks: [5, 6], kelompok: 3 }, writing: ieltsWriting('surat'), speaking: IELTS_SPEAKING },
   },
   ibt: {
-    nama: 'TOEFL iBT', keluarga: 'ibt', hitung: 'skala6', skala: { min: 1, max: 6, langkah: 0.5 }, kriteria: { min: 0, max: 5, langkah: 0.5 },
+    nama: 'TOEFL iBT', keluarga: 'ibt', aksen: 'en-US', desimal: 1, holistik: true, hanyaSuara: true, skalaLama: true, hitung: 'skala6', skala: { min: 1, max: 6, langkah: 0.5 }, kriteria: { min: 0, max: 5, langkah: 0.5 },
     urutan: ['reading', 'listening', 'writing', 'speaking'],
     bagian: {
       // dua tahap: tahap 1 lalu tahap 2 yang lebih mudah atau lebih sulit. Batasnya buatan SCORES, tidak tercantum di dokumen ETS
@@ -50,7 +52,7 @@ export const TES = {
     },
   },
   itp: {
-    nama: 'TOEFL ITP', keluarga: 'itp', hitung: 'jumlah', skala: { min: 310, max: 677, langkah: 1 },
+    nama: 'TOEFL ITP', keluarga: 'itp', aksen: 'en-US', desimal: 0, hitung: 'jumlah', skala: { min: 310, max: 677, langkah: 1 },
     urutan: ['listening', 'structure', 'reading'],
     bagian: {
       listening: { soal: 50, menit: 35, skala: [31, 68], sub: { A: 30, B: 8, C: 12 }, pasti: false },
@@ -66,6 +68,28 @@ export const keluarga = (tes) => TES[tes].keluarga;
 export const punyaBagian = (tes, bagian) => TES[tes].urutan.includes(bagian);
 /** Aturan satu jenis tugas writing atau speaking, mis. tugas('ibt', 'email'). */
 export const tugas = (tes, jenis) => Object.values(TES[tes].bagian).map((b) => b.tugas?.[jenis]).find(Boolean);
+
+/**
+ * Bentuk latihan harian per keluarga tes dan bagian, dengan perkiraan menit termasuk membahasnya.
+ * panjang: hanya di hari panjang. langkah: Task 2 dipecah untuk hari biasa. banyak: boleh lebih dari sekali sehari.
+ */
+export const BLOK_KECIL = 5;
+const LISTENING_READING = (menit) => [{ jenis: 'latihan', menit, banyak: 3 }];
+export const AKTIVITAS = {
+  ielts: {
+    writing: [{ jenis: 'task2', menit: 40, panjang: true }, { jenis: 'task2', langkah: 'kerangka', menit: 20 }, { jenis: 'task2', langkah: 'isi', menit: 20 }, { jenis: 'task1', menit: 20 }, { jenis: 'surat', menit: 20 }],
+    speaking: [{ jenis: 'set', menit: 20, banyak: 2 }],
+    reading: LISTENING_READING(20),
+    listening: LISTENING_READING(10),
+  },
+  ibt: {
+    writing: [{ jenis: 'susun', menit: 6, banyak: 2 }, { jenis: 'email', menit: 7, banyak: 2 }, { jenis: 'diskusi', menit: 10, banyak: 2 }],
+    speaking: [{ jenis: 'interview', menit: 8, banyak: 3 }, { jenis: 'ulang', menit: 5, banyak: 2 }],
+    reading: LISTENING_READING(20),
+    listening: LISTENING_READING(20),
+  },
+  itp: { listening: LISTENING_READING(12), structure: LISTENING_READING(12), reading: LISTENING_READING(12) },
+};
 
 /** Batas panjang teks per jenis, dipakai tests/cek-soal.mjs. Satu bacaan IELTS = sepertiga total resmi, dilonggarkan. */
 export const PANJANG = {

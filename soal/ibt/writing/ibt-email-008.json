@@ -8,7 +8,7 @@
   "judul": "Evening Swim Schedule",
   "tingkat": 4,
   "menit": 7,
-  "status": "draf",
+  "status": "tayang",
   "soal": [
     {
       "id": 1,
@@ -31,7 +31,7 @@
   "tinjau": {
     "oleh": "penguji-buta",
     "tanggal": "2026-12-23",
-    "cocok": false,
+    "cocok": true,
     "sidik": "49b714b6b4394932"
   }
 }

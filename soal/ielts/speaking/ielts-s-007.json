@@ -9,7 +9,7 @@
   "judul": "A New Habit",
   "tingkat": 3,
   "menit": 14,
-  "status": "draf",
+  "status": "tayang",
   "soal": [
     {
       "id": 1,
@@ -21,7 +21,7 @@
       "id": 2,
       "jenis": "part1",
       "tema": "Work or studies",
-      "tanya": "How do you usually get there?"
+      "tanya": "How do you usually travel to work or college?"
     },
     {
       "id": 3,
@@ -104,7 +104,7 @@
   "tinjau": {
     "oleh": "penguji-buta",
     "tanggal": "2026-12-23",
-    "cocok": false,
-    "sidik": "63b8a09ccc922717"
+    "cocok": true,
+    "sidik": "31063caabd112f7e"
   }
 }

@@ -21,6 +21,7 @@ const ATURAN = [
   [APLIKASI, /(?:\bfrom\s*|\bimport\s*\(?\s*|<script[^>]+src=|<link[^>]+rel=["']stylesheet["'][^>]+href=)["'`]https?:\/\/(?!www\.gstatic\.com\/firebasejs\/)/, 'pustaka luar hanya SDK Firebase dari gstatic.com'],
   [APLIKASI, /googletagmanager|google-analytics|\bgtag\(|firebase-analytics|sentry\.io|api\.openai\.com|api\.anthropic\.com|generativelanguage\.googleapis|cloudfunctions\.net|firebase-functions/, 'tanpa analitik, API AI, dan Cloud Functions'],
   [/^js\/(?!format-tes\.js)/, /[=!]==\s*(['"`])(?:ielts-ac|ielts-gt|ibt|itp)\1/, 'perbedaan antartes dibaca dari js/format-tes.js, bukan if yang tersebar'],
+  [/^js\/(?!util\.js)/, /\.(?:append|prepend|replaceChildren)\s*\(/, 'pakai tambah() atau ganti() dari js/util.js, karena append() menampilkan "false" dan "[object ...]"'],
   [LOGIKA, /\b(?:document|window|navigator|localStorage|sessionStorage|indexedDB)\s*\.|\bfetch\s*\(|\bDate\.now\s*\(|\bnew Date\s*\(\s*\)|\bMath\.random\s*\(/, 'logika murni tidak menyentuh DOM, jaringan, atau jam. Masukkan lewat parameter'],
   [/^js\/sync\.js$/, /(['"`])rekaman\1/, 'rekaman suara tidak boleh ikut sinkronisasi'],
   [/./, /-----BEGIN [A-Z ]*PRIVATE KEY-----|\bgh[pousr]_[A-Za-z0-9]{30,}|\bgithub_pat_\w{30,}|\bsk-ant-[\w-]{20,}|\bAKIA[0-9A-Z]{16}\b/, 'kunci rahasia tidak boleh masuk repo publik'],

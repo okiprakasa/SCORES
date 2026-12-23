@@ -5,7 +5,7 @@ import { mintaTetap } from './db.js';
 import { buka } from './app.js';
 import * as sync from './sync.js';
 import { bahasa, setBahasa, t } from './teks.js';
-import { ganti, h, tanggal } from './util.js';
+import { ganti, h, tambah, tanggal } from './util.js';
 
 const TARGET = { band: [5, 9, 0.5, 7], skala6: [3, 6, 0.5, 5], jumlah: [400, 670, 10, 550] };
 export function pilihanTarget(tes, kini) {
@@ -32,7 +32,7 @@ export function tampil(isi) {
         } }, t(`bagian.${b}`))))));
     rinci.hidden = false;
   };
-  isi.append(
+  tambah(isi,
     h('div', { class: 'baris' }, h('img', { src: 'icons/ikon.svg', width: 44, height: 44, alt: '' }), h('strong', { class: 'tumbuh' }, 'SCORES'),
       h('button', { class: 'pil', lang: bahasa() === 'id' ? 'en' : 'id', onclick: () => { setBahasa(bahasa() === 'id' ? 'en' : 'id'); location.reload(); } }, bahasa() === 'id' ? 'English' : 'Indonesia')),
     h('h1', {}, t('mulai.judul')),

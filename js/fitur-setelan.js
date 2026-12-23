@@ -7,7 +7,7 @@ import { RIWAYAT } from './riwayat.js';
 import { setelan, tesKini, ubahSetelan, ubahTes } from './setelan.js';
 import * as sync from './sync.js';
 import { bahasa, setBahasa, t } from './teks.js';
-import { dialog, ganti, h, kabar, tanggal, tglPanjang, unduh } from './util.js';
+import { dialog, ganti, h, kabar, tambah, tanggal, tglPanjang, unduh } from './util.js';
 
 const pilih = (id, label, nilai, isi, onchange) => h('div', { class: 'isian' }, h('label', { for: id }, label), h('select', { id, onchange: (e) => onchange(e.target.value) }, isi.map(([v, teks]) => h('option', { value: String(v), selected: String(v) === String(nilai) }, teks))));
 
@@ -39,9 +39,9 @@ function kartuTampilan() {
 }
 async function kartuAkun() {
   const kartu = h('section', { class: 'kartu' }, h('h2', {}, t('setelan.akun')));
-  if (!sync.tersedia()) { kartu.append(h('p', {}, t('setelan.tanpaAkun'))); return kartu; }
+  if (!sync.tersedia()) { tambah(kartu, h('p', {}, t('setelan.tanpaAkun'))); return kartu; }
   const isi = h('div', { class: 'daftar' });
-  kartu.append(isi);
+  tambah(kartu, isi);
   const gambar = () => {
     const u = sync.akun();
     if (u) {
@@ -65,7 +65,7 @@ async function kartuAkun() {
       }).catch((e) => kabar(t(sync.pesanGalat(e))));
     } }, t('setelan.masukGoogle'));
     ganti(isi, h('p', {}, t('setelan.masukJelas')), tombol);
-    sync.siapkan().then(() => { if (sync.akun()) gambar(); else tombol.disabled = false; }, () => { kartu.append(h('p', { class: 'kecil redup' }, t('galat.jaringan'))); });
+    sync.siapkan().then(() => { if (sync.akun()) gambar(); else tombol.disabled = false; }, () => { tambah(kartu, h('p', { class: 'kecil redup' }, t('galat.jaringan'))); });
   };
   gambar();
   return kartu;
@@ -86,8 +86,8 @@ async function kartuData() {
 export async function tampil(isi) {
   isi.classList.add('dua');
   const v = RIWAYAT[0];
-  isi.append(h('div', { class: 'kepala' }, h('h1', {}, t('menu.setelan'))));
-  isi.append(setelan().tes ? kartuTes() : '', h('div', { class: 'daftar' }, kartuTampilan(), await kartuAkun(), await kartuData(),
+  tambah(isi, h('div', { class: 'kepala' }, h('h1', {}, t('menu.setelan'))));
+  tambah(isi, setelan().tes ? kartuTes() : '', h('div', { class: 'daftar' }, kartuTampilan(), await kartuAkun(), await kartuData(),
     h('section', { class: 'kartu' }, h('h2', {}, t('setelan.info')), h('p', {}, `SCORES v${APP_VERSION}`),
       RIWAYAT.length > 0 && h('details', {}, h('summary', {}, t('setelan.riwayat', { tgl: tglPanjang(v.tgl, bahasa()) })), RIWAYAT.slice(0, 12).map((r) => h('div', {}, h('h3', {}, `v${r.v}`), h('ul', {}, r[bahasa()].map((p) => h('li', {}, p)))))),
       h('p', { class: 'kecil redup' }, t('setelan.merek')), h('a', { class: 'tautan', href: 'privasi.html' }, t('setelan.privasi')))));

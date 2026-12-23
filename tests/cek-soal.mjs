@@ -84,10 +84,13 @@ export function periksaPaket(jalur, p) {
   return g;
 }
 
+/** Jenis latihan satu paket, dipakai rencana.js: task1, email, susun, interview, set (Speaking IELTS), atau latihan. */
+export const jenisPaket = (p) => (['writing', 'speaking'].includes(p.bagian) ? { part1: 'set' }[p.soal[0].jenis] || p.soal[0].jenis : 'latihan');
 export function susunDaftar() {
   const paket = semuaPaket().map((jalur) => {
-    const { id, tes, bagian, judul, tingkat, menit, status } = JSON.parse(readFileSync(join(SOAL, jalur), 'utf8'));
-    return { id, tes, bagian, judul, tingkat, menit, status, jalur };
+    const p = JSON.parse(readFileSync(join(SOAL, jalur), 'utf8'));
+    const { id, tes, bagian, judul, tingkat, menit, status } = p;
+    return { id, tes, bagian, jenis: jenisPaket(p), judul, tingkat, menit, status, jalur };
   });
   return `{ "skema": 1, "paket": [\n${paket.map((x) => `  ${JSON.stringify(x)}`).join(',\n')}\n] }\n`;
 }
@@ -113,5 +116,5 @@ if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {
     if (!existsSync(daftar) || readFileSync(daftar, 'utf8') !== susunDaftar()) galat.push('soal/daftar.json tidak sesuai isi folder. Jalankan: node tests/cek-soal.mjs --daftar');
   }
   if (galat.length) { console.error(galat.map((x) => `✗ ${x}`).join('\n')); process.exit(1); }
-  console.log(`OK: ${id.size} paket (${hitung.tayang} tayang, ${hitung.draf} draf). Jumlah soal dan panjang bacaan belum diperiksa, menunggu js/format-tes.js`);
+  console.log(`OK: ${id.size} paket (${hitung.tayang} tayang, ${hitung.draf} draf).`);
 }

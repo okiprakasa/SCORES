@@ -8,7 +8,7 @@
   "judul": "Campus Conversations",
   "tingkat": 2,
   "menit": 6,
-  "status": "draf",
+  "status": "tayang",
   "soal": [
     {
       "id": 1,
@@ -216,7 +216,7 @@
   "tinjau": {
     "oleh": "penguji-buta",
     "tanggal": "2026-12-23",
-    "cocok": false,
-    "sidik": "69125d3deedffb97"
+    "cocok": true,
+    "sidik": "71c22825d8b141e2"
   }
 }

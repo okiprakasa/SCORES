@@ -1,3 +1,4 @@
+import { contoh } from '../contoh.mjs';
 import { LAYAR } from '../daftar-layar.mjs';
 
 export default ({ uji, pastikan, siapkan }) => {
@@ -19,13 +20,13 @@ export default ({ uji, pastikan, siapkan }) => {
   });
   for (const lebar of [360, 1366]) uji(`semua layar terbuka dalam dua bahasa, ${lebar} px`, async ({ pg, alamat }) => {
     for (const bahasa of ['id', 'en']) for (const [tes, layar] of Object.entries(LAYAR)) {
-      await siapkan(pg, alamat, { tes, bahasa });
+      await siapkan(pg, alamat, { tes, bahasa, ...contoh(tes) });
       for (const l of layar) {
         await pg.goto(`${alamat}#/${l}`);
         await pg.locator('main h1').waitFor();
         const lebih = await pg.evaluate(() => document.documentElement.scrollWidth - innerWidth);
         pastikan(lebih <= 0, `${l} ${tes} ${bahasa} meluber ${lebih} px`);
-        pastikan(!(await pg.getByText(/gagal dibuka|did not open/).count()), `${l} ${tes} gagal dibuka`);
+        pastikan(!(await pg.getByText(/gagal dibuka|did not open|tidak ditemukan|not found|\[object|^false$|undefined/).count()), `${l} ${tes} gagal dibuka atau menampilkan teks rusak`);
       }
     }
   }, { lebar });

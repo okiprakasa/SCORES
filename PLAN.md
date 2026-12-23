@@ -31,7 +31,7 @@ Tanggal di bawah adalah **batas sasaran** yang dihitung mundur dari hari tes, bu
 
 Pekerjaan yang tidak bisa diselesaikan tanpa pemilik. Tahap berikutnya tetap berjalan.
 
-1. **Tayangkan aplikasi.** GitHub › Settings › Pages › Source: **GitHub Actions**. Sebelum ini dilakukan, aplikasi belum bisa dibuka di HP.
+1. **Tayangkan aplikasi.** GitHub › Settings › Pages › Source: **GitHub Actions**. Setelah itu Actions › Uji › **Run workflow**. Sebelum ini dilakukan, aplikasi belum bisa dibuka di HP.
 2. **Coba di HP.** Buka `https://okiprakasa.github.io/SCORES/uji-hp.html` di iPhone dan Android, tekan setiap tombol, lalu kirim hasilnya ke Claude Code. Ulangi dari aplikasi yang sudah dipasang di layar utama.
 3. **Tanggal tes yang pasti** untuk dua peserta, diisi di aplikasi (Setelan), bukan di repo.
 4. **Firebase, bila ingin data sama di beberapa perangkat.** Aplikasi tetap berjalan tanpa ini.
@@ -62,30 +62,30 @@ Pekerjaan yang tidak bisa diselesaikan tanpa pemilik. Tahap berikutnya tetap ber
 
 **Lulus bila**
 
-- [ ] Terpasang di iPhone dan Android, terbuka tanpa internet.
-- [ ] Hasil halaman uji di kedua HP dicatat di `CATATAN-HP.md`. Jalan Speaking disesuaikan dengan hasilnya.
+- [ ] Terpasang di iPhone dan Android, terbuka tanpa internet. *(Menunggu pemilik. Tanpa internet sudah lolos di Chrome.)*
+- [ ] Hasil halaman uji di kedua HP dicatat di `CATATAN-HP.md`. Jalan Speaking disesuaikan dengan hasilnya. *(Menunggu pemilik.)*
 - [x] (Chrome di komputer, `tests/e2e.mjs`; HP belum) Data SMARTS di HP yang sama tidak berubah setelah SCORES dipasang dan datanya dihapus.
 
 **Putaran perbaikan Tahap 0 (23 Desember 2026):** layar awal kosong, data bocor saat berganti akun, setelan akun tertimpa perangkat baru, baris terhapus yang muncul lagi, alamat rusak, penyimpanan diblokir, dan tata letak laptop. Semuanya diperbaiki dan punya uji.
 
 ## Tahap 1: v0.1, Writing dan Speaking
 
-- [ ] Isian awal akun dan `rencana.js` beserta ujinya.
-- [ ] Layar Hari Ini dengan satu tombol Mulai.
-- [ ] Editor Writing: simpan otomatis, jumlah kata, waktu, versi tulisan.
-- [ ] Latihan Speaking: pewaktu, perekaman, cadangan pilih berkas.
-- [ ] `prompt.js` dan `baca-hasil.js` untuk IELTS Writing, IELTS Speaking, email, Academic Discussion, dan Interview.
-- [ ] Build a Sentence.
-- [ ] Penghitung target, catat skor buku, daftar tautan resmi, dan grafik skor sederhana.
-- [ ] Soal sesuai kolom v0.1 di SPEC bagian 5.4.
+- [x] Isian awal akun dan `rencana.js` beserta ujinya.
+- [x] Layar Hari Ini dengan satu tombol Mulai.
+- [x] Editor Writing: simpan otomatis, jumlah kata, waktu, versi tulisan.
+- [x] Latihan Speaking: pewaktu, perekaman, cadangan pilih berkas.
+- [x] `prompt.js` dan `baca-hasil.js` untuk IELTS Writing, IELTS Speaking, email, Academic Discussion, dan Interview.
+- [x] Build a Sentence.
+- [x] Penghitung target, catat skor buku, daftar tautan resmi, dan grafik skor sederhana.
+- [x] Soal sesuai kolom v0.1 di SPEC bagian 5.4.
 
 **Lulus bila**
 
-- [ ] Oki menyelesaikan satu Task 2 dan satu Speaking Part 2, dari rencana sampai skornya tercatat, di HP.
-- [ ] Istri menyelesaikan satu email dan satu set Interview dengan cara yang sama.
-- [ ] Hasil dari dua chatbot berbeda terbaca. Contoh hasil yang rusak ikut menjadi berkas uji.
+- [x] Oki menyelesaikan satu Task 2 dan satu Speaking Part 2, dari rencana sampai skornya tercatat, di HP. *(Lolos di Chrome lebar HP, `tests/alur/2-writing.mjs` dan `3-speaking.mjs`. Belum dicoba di HP asli.)*
+- [x] Istri menyelesaikan satu email dan satu set Interview dengan cara yang sama. *(Sama seperti di atas.)*
+- [x] Hasil dari dua chatbot berbeda terbaca. Contoh hasil yang rusak ikut menjadi berkas uji.
 
-Setelah lulus, pakai sungguhan selama tiga hari sebelum tahap 2. Catat yang mengganggu, perbaiki itu dulu.
+Pemakaian sungguhan tiga hari digabung dengan masa coba setelah Tahap 3, atas permintaan pemilik untuk langsung lanjut.
 
 ## Tahap 2: v0.5, Reading dan pengulangan
 

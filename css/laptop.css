@@ -12,3 +12,7 @@ body:not(.fokus) #app { padding-left: 216px; }
 .daftar.kisi { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 #kabar { bottom: 32px; }
 h1 { font-size: 30px; }
+body.fokus .isi:not(.dua) { max-width: 760px; }
+.isi.kerja { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); max-width: 1320px; align-items: start; }
+.kerja .soal-samping { position: sticky; top: 84px; max-height: calc(100dvh - 100px); overflow: auto; }
+.kerja .tulis { min-height: calc(100dvh - 240px); }

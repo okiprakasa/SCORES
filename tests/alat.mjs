@@ -29,6 +29,7 @@ for (const [nama, f, isi] of [
   ['kunci rahasia', 'PLAN.md', `ghp_${'a'.repeat(36)}`],
   ['email pribadi', 'SPEC.md', 'hubungi seseorang@gmail.com'],
   ['format rekaman', 'js/rekam.js', 'new MediaRecorder(aliran)'],
+  ['append bawaan', 'js/fitur-a.js', "isi.append(ada && h('p', {}))"],
 ]) uji(`larangan menangkap: ${nama}`, periksa(f, isi).length > 0);
 for (const [nama, f, isi] of [
   ['kunci berawalan', 'js/a.js', "localStorage.setItem('scores.bahasa', 'id')"],

@@ -7,3 +7,5 @@ Bentuk: `tanggal · yang terjadi · sebabnya · cara menghindarinya`
 2026-12-23 · uji mikrofon menggantung di Chrome tanpa layar · izin mikrofon macOS tidak pernah dijawab · pakai `mikrofonPalsu` dari `tests/layar.mjs`
 2026-12-23 · agen baru di `.claude/agents` tidak dikenal · daftar agen hanya dibaca saat sesi dimulai · di sesi yang sama, pakai `general-purpose` dan suruh membaca berkas agennya
 2026-12-23 · uji sinkron lolos padahal kodenya salah · Firebase tiruan memulihkan sesi seketika · tiruan harus meniru jeda dan urutan aslinya
+2026-12-23 · catatan lama menimpa versi baru dari perangkat lain · layar menyimpan saat ditutup walaupun tidak ada ketikan · simpan hanya setelah ada perubahan, dan bandingkan `_u` sebelum menimpa
+2026-12-23 · latihan berjalan ganda karena ketuk dua kali · fungsi async dipanggil lagi sebelum selesai · kunci per langkah, dan uji dengan dua `click()` berurutan

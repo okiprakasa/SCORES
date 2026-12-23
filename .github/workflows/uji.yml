@@ -11,6 +11,7 @@ on:
 
 permissions:
   contents: read
+  pages: read
 
 concurrency:
   group: uji-${{ github.ref }}
@@ -46,7 +47,12 @@ jobs:
           git config --global user.email uji@example.com
           node tests/uji.mjs
       - id: situs
-        run: if [ -f index.html ] || [ -f uji-hp.html ]; then echo ada=ya >> "$GITHUB_OUTPUT"; fi
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -f index.html ] || exit 0
+          if gh api "repos/$GITHUB_REPOSITORY/pages" --silent 2>/dev/null; then echo ada=ya >> "$GITHUB_OUTPUT"
+          else echo "::notice::Uji lolos, tetapi belum ditayangkan. Pemilik perlu memilih Settings › Pages › Source: GitHub Actions, lalu Actions › Uji › Run workflow."; fi
 
   tayang:
     needs: uji

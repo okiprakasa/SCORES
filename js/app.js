@@ -2,13 +2,13 @@
 import { ikon } from './ikon.js';
 import { muatSetelan, setelan } from './setelan.js';
 import { setBahasa, bahasa, t } from './teks.js';
-import { $, ganti, h } from './util.js';
+import { $, ganti, h, tambah } from './util.js';
 import * as sync from './sync.js';
 
-export const APP_VERSION = '0.0.1';
+export const APP_VERSION = '0.1.0';
 const MENU = [['hariIni', 'hari-ini'], ['latihan', 'latihan'], ['kata', 'kata'], ['kemajuan', 'kemajuan'], ['setelan', 'setelan']];
 /** Layar di luar menu bawah dan menu yang disorot saat layar itu terbuka. */
-const LAIN = { mulai: 'hariIni' };
+const LAIN = { mulai: 'hari-ini', tulis: 'latihan', susun: 'latihan', bicara: 'latihan', nilai: 'latihan' };
 
 let bersih = null; // penutup layar yang sedang tampil: menyimpan dan menghentikan pewaktu
 let urut = 0;
@@ -39,7 +39,7 @@ async function tampil() {
     document.title = `${$('h1', isi)?.textContent || t('menu.hariIni')} · SCORES`;
     window.scrollTo(0, 0);
     hasil.sesudah?.();
-  } catch (e) { gagal(e, 'galat.layar', gambarMenu(nama)); }
+  } catch (e) { gagal(e, 'galat.layar', gambarMenu(LAIN[nama] || nama)); }
 }
 function gagal(e, pesan, menu = '') {
   console.error(e);
@@ -53,7 +53,7 @@ async function pasangSw() {
   if (!r) return;
   const tawarkan = (sw) => {
     if (!navigator.serviceWorker.controller || $('#baru')) return;
-    document.body.append(h('div', { id: 'baru', class: 'kartu baris pembaruan' }, h('span', { class: 'tumbuh' }, t('umum.versiBaru')), h('button', { class: 'tombol utama', onclick: () => sw.postMessage('pakaiBaru') }, t('umum.perbarui'))));
+    tambah(document.body, h('div', { id: 'baru', class: 'kartu baris pembaruan' }, h('span', { class: 'tumbuh' }, t('umum.versiBaru')), h('button', { class: 'tombol utama', onclick: () => sw.postMessage('pakaiBaru') }, t('umum.perbarui'))));
   };
   if (r.waiting) tawarkan(r.waiting);
   r.addEventListener('updatefound', () => r.installing?.addEventListener('statechange', (e) => { if (e.target.state === 'installed') tawarkan(e.target); }));
