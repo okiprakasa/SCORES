@@ -89,14 +89,23 @@ export async function bukaDraf(pg, tambahan = {}) {
  */
 export async function bukaLayar(pg, alamat, tujuan, jeda = 350) {
   const [jalur, ...langkah] = tujuan.split(/(?<! )>(?! )/).map((x) => x.trim());
-  if (pg.url() === `${alamat}#/${jalur}`) { await pg.goto(`${alamat}#/latihan`); await pg.waitForTimeout(jeda); } // alamat yang sama tidak membuka ulang layarnya
-  await pg.goto(`${alamat}#/${jalur}`);
-  await pg.waitForTimeout(jeda);
+  const ke = async (tuju) => { // aplikasi membuat <main> baru untuk setiap layar: tunggu yang baru, bukan sekian milidetik
+    await pg.evaluate(() => document.querySelector('main')?.setAttribute('data-lama', ''));
+    await pg.goto(`${alamat}#/${tuju}`);
+    await pg.locator('main:not([data-lama]) h1').first().waitFor({ timeout: 10000 });
+    await pg.waitForTimeout(jeda);
+  };
+  if (pg.url() === `${alamat}#/${jalur}`) await ke('latihan'); // alamat yang sama tidak membuka ulang layarnya
+  await ke(jalur);
   for (const x of langkah) {
     const l = x.replace(/^\?/, '');
     const calon = /^[#.[]/.test(l) ? [pg.locator(l)] : [pg.locator('dialog, main').getByRole('button', { name: l }), pg.locator('dialog, main').getByRole('link', { name: l }), pg.locator('dialog, main').getByText(l)];
     let kena = false;
-    for (const c of calon) { const y = c.filter({ visible: true }).first(); if (await y.count()) { await y.click(); kena = true; break; } }
+    for (const batas = Date.now() + (x === l ? 5000 : 0); !kena;) {
+      for (const c of calon) { const y = c.filter({ visible: true }).first(); if (await y.count()) { await y.click(); kena = true; break; } }
+      if (kena || Date.now() >= batas) break;
+      await pg.waitForTimeout(50);
+    }
     if (!kena && x === l) throw new Error(`"${l}" tidak ditemukan`);
     await pg.waitForTimeout(jeda);
   }
