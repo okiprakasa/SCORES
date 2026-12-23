@@ -1,0 +1,10 @@
+/* Layar mengerjakan soal: polos, tanpa menu, tanpa animasi. */
+body.fokus .menu { display: none; }
+body.fokus .isi { padding-bottom: calc(28px + var(--bawah)); }
+.bilah { position: sticky; top: 0; z-index: 4; display: flex; align-items: center; gap: 8px; margin: calc(-18px - var(--atas)) -16px 0; padding: calc(8px + var(--atas)) 12px 8px; background: var(--latar); border-bottom: 1px solid var(--garis); }
+.bilah .judul { flex: 1; min-width: 0; font-weight: 650; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.waktu { font-weight: 700; font-variant-numeric: tabular-nums; padding: 6px 12px; border-radius: 99px; background: var(--lembut); }
+.waktu.sedikit { background: var(--aksen); color: var(--di-aksen); }
+.soal-teks { font: 17px/1.6 ui-serif, Georgia, "Times New Roman", serif; white-space: pre-line; overflow-wrap: anywhere; }
+.bacaan { font: var(--ukuran-baca, 18px)/1.6 ui-serif, Georgia, "Times New Roman", serif; }
+.tulis { min-height: 46dvh; font: 17px/1.6 ui-serif, Georgia, "Times New Roman", serif; }

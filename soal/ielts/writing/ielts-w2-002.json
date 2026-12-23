@@ -1,0 +1,32 @@
+{
+  "skema": 1,
+  "id": "ielts-w2-002",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "Choosing a Career",
+  "tingkat": 2,
+  "menit": 40,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task2",
+      "tipe": "discussion",
+      "tanya": "Some people think that young adults should choose a job they enjoy, while others argue that a secure and well-paid career is a more sensible goal.\n\nDiscuss both views and give your own opinion.",
+      "contoh": "Few decisions trouble school leavers more than what kind of work to pursue. While some advise them to follow their interests, others insist that income and security should come first. In my view, financial stability is a necessary foundation, but it should not be the only measure of a good choice.\n\nThose who favour a secure, well-paid career have a practical case. Money problems affect almost every part of life, from housing to health, and a job that cannot cover the rent is unlikely to remain enjoyable for long. A young musician, for instance, may love performing but find that irregular bookings cause constant anxiety. A stable profession such as accounting or nursing can also provide the means to enjoy hobbies and support relatives.\n\nOn the other hand, people spend a large share of their waking hours at work, so disliking it carries a heavy cost. Someone who enters law purely for the salary may feel exhausted and resentful within a few years, and may eventually have to retrain. Genuine interest, by contrast, tends to make people persistent. They practise more, cope better with setbacks and are therefore more likely to advance, which means that enjoyment and good earnings are often connected.\n\nI believe the wisest approach is to look for overlap between the two. Young adults could first identify several fields that attract them and then compare the prospects of each. A person who enjoys drawing might consider product design rather than relying entirely on selling paintings. Where no such compromise exists, accepting a lower income can be reasonable, as long as it still meets basic needs.\n\nTo conclude, both pleasure and security matter. Rather than treating them as opposites, school leavers should choose work they can tolerate or even love, and that also allows them to live without persistent financial worry.",
+      "bahas": {
+        "id": "Anda harus membahas kedua pandangan secara seimbang dan menyampaikan pendapat sendiri. Skor Task Response sering turun karena pendapat baru muncul di kalimat terakhir atau salah satu pandangan hanya disinggung sekilas. Contoh ini menyatakan posisi sejak pembukaan, memberi tiap pandangan satu paragraf, lalu menawarkan jalan tengah.",
+        "en": "You need to treat both views fairly and give your own. Task Response often suffers when the opinion appears only in the last line or one view is barely mentioned. The model states its position in the introduction, gives each view a paragraph and then proposes a middle way."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "136d8adae73c7370"
+  }
+}

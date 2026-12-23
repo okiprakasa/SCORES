@@ -1,0 +1,41 @@
+{
+  "skema": 1,
+  "id": "ibt-diskusi-007",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Contested Monuments",
+  "tingkat": 4,
+  "menit": 10,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "diskusi",
+      "guru": "Dr. Adeyemi",
+      "tanya": "We have been discussing how societies remember the past. Some public statues honor people whose actions are now widely criticized. One view is that such monuments should be removed from public squares; another is that removing them hides history. What do you think a community should do with a controversial statue? Explain your reasoning.",
+      "teman": [
+        {
+          "nama": "Clara",
+          "isi": "I believe they should be moved to museums. A statue in a central square looks like an honor, and some residents have to walk past it every day. In a museum, it can be preserved and explained without seeming to celebrate the person."
+        },
+        {
+          "nama": "Ravi",
+          "isi": "I would leave them where they are and add information. Once objects disappear from public view, many people never think about that period again. A clear sign describing both achievements and wrongs could teach far more than an empty space."
+        }
+      ],
+      "contoh": "I think the community should decide each case through a public process, and in many cases relocation with a visible record is the best result. Ravi worries that removal erases memory, but a statue by itself teaches very little. Most passersby see a heroic pose and a name, and a small sign can hardly compete with that image.\n\nClara's museum option solves this, yet the original site should not be left silent. The city could install a display there showing why the statue was raised, why people objected, and how the decision was made. That third element is often forgotten. Future residents would learn not only about the historical figure but also about how values changed. Public hearings matter as well, because a choice made overnight by a few officials usually deepens the disagreement it was meant to settle.",
+      "bahas": {
+        "id": "Tugas ini meminta usulan tentang patung kontroversial dengan penalaran yang tenang dan berimbang. Kesalahan yang sering terjadi adalah membahas satu tokoh panjang lebar sehingga pertanyaan umumnya tidak terjawab.",
+        "en": "This task asks what a community should do with a controversial statue, argued calmly. A common mistake is dwelling on one historical figure and never answering the general question."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "0c5bc17fd6e34149"
+  }
+}

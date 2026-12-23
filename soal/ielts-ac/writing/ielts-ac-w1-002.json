@@ -1,0 +1,78 @@
+{
+  "skema": 1,
+  "id": "ielts-ac-w1-002",
+  "tes": [
+    "ielts-ac"
+  ],
+  "bagian": "writing",
+  "judul": "Seasonal Resort Visitors",
+  "tingkat": 3,
+  "menit": 20,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task1",
+      "tanya": "The line graph shows how many visitors three holiday resorts on an imaginary island received in selected months of one year.\n\nReport the main features in a summary, making comparisons wherever they are relevant. Write at least 150 words.",
+      "data": {
+        "jenis": "garis",
+        "judul": "Visitors to three island resorts in selected months",
+        "satuan": "thousand visitors",
+        "x": [
+          "Jan",
+          "Mar",
+          "May",
+          "Jul",
+          "Sep",
+          "Nov"
+        ],
+        "seri": [
+          {
+            "nama": "Coral Bay",
+            "nilai": [
+              40,
+              35,
+              20,
+              15,
+              25,
+              35
+            ]
+          },
+          {
+            "nama": "Pine Ridge",
+            "nilai": [
+              10,
+              15,
+              30,
+              55,
+              35,
+              15
+            ]
+          },
+          {
+            "nama": "Old Harbour",
+            "nilai": [
+              25,
+              25,
+              30,
+              30,
+              30,
+              25
+            ]
+          }
+        ]
+      },
+      "contoh": "The graph illustrates monthly visitor numbers at three resorts, Coral Bay, Pine Ridge and Old Harbour, at two-month intervals from January to November.\n\nOverall, demand at Coral Bay and Pine Ridge was highly seasonal, with the two moving in almost opposite directions. Old Harbour, by contrast, attracted a fairly constant number of people all year.\n\nCoral Bay was the busiest destination in January, when it welcomed 40,000 visitors. Its figure then declined to 35,000 in March and 20,000 in May, reaching a low of 15,000 in July. After that, it recovered to 25,000 in September and 35,000 in November.\n\nPine Ridge started as the quietest resort, with only 10,000 visitors in January. Numbers increased to 15,000 in March and 30,000 in May before peaking at 55,000 in July, the highest figure on the graph. They subsequently fell to 35,000 in September and 15,000 in November.\n\nAs for Old Harbour, it received 25,000 people in January, March and November, and slightly more, 30,000, in each of May, July and September.",
+      "bahas": {
+        "id": "Ringkasan umum Anda wajib menyebut pola musiman Coral Bay dan Pine Ridge yang berlawanan serta angka Old Harbour yang relatif stabil. Jangan menulis seolah-olah ada data untuk bulan yang tidak ditampilkan, dan jangan menambahkan alasan seperti cuaca.",
+        "en": "The overview should mention the opposite seasonal patterns of Coral Bay and Pine Ridge and the stability of Old Harbour. Do not describe months that are not shown, and do not add causes such as the weather."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "60926599d9879bb4"
+  }
+}

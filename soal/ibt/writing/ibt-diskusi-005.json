@@ -1,0 +1,41 @@
+{
+  "skema": 1,
+  "id": "ibt-diskusi-005",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Rewards and Motivation",
+  "tingkat": 4,
+  "menit": 10,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "diskusi",
+      "guru": "Dr. Novak",
+      "tanya": "Our current topic is motivation. Parents and teachers often offer rewards, such as money, prizes, or extra screen time, to encourage children to read or study. Some psychologists caution that rewards can weaken a child's natural interest. Do you think rewarding children for learning is a good idea? Support your answer.",
+      "teman": [
+        {
+          "nama": "Priyanka",
+          "isi": "I think rewards are helpful. Some children would never open a book without a push. Once they start reading for a prize, they may discover stories they love and continue on their own. Adults also work for rewards, so there is nothing strange about it."
+        },
+        {
+          "nama": "Marcus",
+          "isi": "I disagree. When my little brother was paid for each book, he chose the shortest ones and stopped as soon as the payments ended. Children begin to think reading is a chore that nobody would do for free."
+        }
+      ],
+      "contoh": "Whether rewards help depends mostly on what exactly is rewarded, and paying per book is one of the weakest designs. Marcus's brother did what the system asked: he collected as many books as possible. That shows a poorly chosen target, not that every kind of encouragement is harmful.\n\nI would reward children in ways that lead back to the activity itself and come partly as a surprise. For instance, after a child finishes a story about space, a parent might suggest a visit to a planetarium or let the child choose the next book at a store. These gestures say that curiosity opens interesting doors. Specific praise can work similarly. Telling a girl that her guess about the ending was clever draws attention to her thinking, whereas a coin draws attention to the coin. Priyanka's push can be useful if it gradually becomes unnecessary.",
+      "bahas": {
+        "id": "Tugas ini meminta pendapat tentang hadiah untuk anak yang belajar, dengan penjelasan mengapa cara itu membantu atau merugikan. Kesalahan yang sering terjadi adalah hanya menyatakan setuju dengan salah satu teman tanpa alasan sendiri.",
+        "en": "This task asks whether rewarding children for learning is wise and why. A common mistake is simply agreeing with one classmate without reasoning of your own."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "fceb436b64dd35fe"
+  }
+}

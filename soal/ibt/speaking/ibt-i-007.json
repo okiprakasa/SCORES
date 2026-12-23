@@ -1,0 +1,61 @@
+{
+  "skema": 1,
+  "id": "ibt-i-007",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "speaking",
+  "judul": "Staying Active",
+  "tingkat": 2,
+  "menit": 4,
+  "status": "tayang",
+  "pengantar": "You are participating in a health study about physical activity. The interviewer will ask what you do to stay active and what you think about exercise.",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "interview",
+      "tanya": "To begin, what kind of physical activity do you do in a normal week?",
+      "contoh": "I mostly walk and play badminton. I walk to the train station every weekday, which is about fifteen minutes each way. Then on Saturday mornings I play badminton with a few people from my old neighborhood. We rent a court for two hours and play doubles until we're too tired to argue about the score. I used to think I didn't exercise much, because I never go to a gym. But when I started counting steps, I noticed that my weekdays were more active than I'd thought.",
+      "bahas": {
+        "id": "Sebutkan kegiatan dan seberapa sering Anda melakukannya.",
+        "en": "Name the activities and say how often you do them."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "interview",
+      "tanya": "Can you tell me about a sport or activity you tried for the first time? How did it go?",
+      "contoh": "I tried swimming lessons last summer, at twenty-two, which was a little embarrassing. Most people in the shallow end were children. The first day I couldn't put my face in the water without panicking. The coach had me just blow bubbles for ten minutes, and that helped more than I expected. After about six weeks, I could swim the length of the pool, very slowly, with one stop. I haven't gone much since classes started again, but I'm not afraid of water anymore, and that was my real goal.",
+      "bahas": {
+        "id": "Gambarkan awalnya, kemajuannya, dan perasaan Anda tentang hasilnya.",
+        "en": "Describe the start, the progress, and how you feel about the result."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "interview",
+      "tanya": "Do you think people need to join a gym to stay healthy? Why or why not?",
+      "contoh": "No, I don't think so. A gym is useful if you want to build a lot of strength or you like having equipment and a trainer. But for basic health, regular movement matters more than where you do it. My mother has never been inside a gym. She walks to the market, works in her garden, and does stretches while watching the news, and her doctor is very happy with her. Also, many people pay for a membership and go twice. Free habits that fit your day are easier to keep.",
+      "bahas": {
+        "id": "Akui kapan pilihan lain berguna, lalu jelaskan posisi Anda dengan contoh.",
+        "en": "Admit when the other option helps, then support your position with an example."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "interview",
+      "tanya": "What could a city do to encourage its residents to be more active?",
+      "contoh": "The first thing I'd fix is the sidewalks. In many parts of my city they're broken or full of parked motorcycles, so walking feels unsafe. People can't make a habit of something that's unpleasant every day. Near my aunt's house, the city repaired a riverside path and added lights, and now it's full of walkers and runners in the evening. Before that, hardly anyone went there. Big sports events are fun, but they happen once a year. A safe place to walk near home works every single day.",
+      "bahas": {
+        "id": "Pilih satu tindakan konkret dan tunjukkan contoh tempat yang sudah merasakannya.",
+        "en": "Choose one concrete action and point to a place where it made a difference."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "b8ee4612f22b6d07"
+  }
+}

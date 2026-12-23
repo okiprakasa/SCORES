@@ -1,0 +1,61 @@
+{
+  "skema": 1,
+  "id": "ibt-i-010",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "speaking",
+  "judul": "Working in Teams",
+  "tingkat": 4,
+  "menit": 4,
+  "status": "tayang",
+  "pengantar": "A researcher is studying how students work together. You will be asked about your experiences in teams and your opinions about group work.",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "interview",
+      "tanya": "To start, what role do you usually take when you work in a group?",
+      "contoh": "I'm usually the organizer. I don't necessarily lead the discussion, but I write down what we decided, who's doing what, and when it's due. In our last marketing project, I made a shared page with all the tasks and checked it every couple of days. That way, we all noticed quite early that nobody was working on the survey questions. I like this role because uncertainty makes me nervous. The downside is that people sometimes expect me to remind them about everything, and I've had to learn to say no to that.",
+      "bahas": {
+        "id": "Sebutkan peran Anda, contoh tugasnya, dan satu kelemahannya.",
+        "en": "Name your role, give an example of the work, and mention one drawback."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "interview",
+      "tanya": "Tell me about a disagreement you experienced in a team. How was it resolved?",
+      "contoh": "We once disagreed about the topic of a documentary. Two of us wanted to film street vendors, and the other two wanted to cover a river cleanup. We argued for a whole meeting and got nowhere. Then someone suggested that each side spend two days checking whether they could actually get interviews. The vendors were happy to talk, but the cleanup group didn't reply at all. So the decision basically made itself. Nobody felt they'd lost, because we were judging the ideas by something practical instead of by who argued louder.",
+      "bahas": {
+        "id": "Jelaskan perbedaan pendapatnya, langkah penyelesaian, dan mengapa langkah itu berhasil.",
+        "en": "Explain the disagreement, the step that solved it, and why it worked."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "interview",
+      "tanya": "Should students be allowed to choose their own group members? Why or why not?",
+      "contoh": "I think instructors should form the groups, at least some of the time. When students choose, friends stick together, and new or shy students are left to find whoever's available. I was that person after transferring schools, and it was really uncomfortable. Assigned groups also feel more like a real workplace, where you can't pick your colleagues. I understand the worry about getting someone who doesn't contribute. That's why I'd add a short peer evaluation at the end, so each person's effort affects their own grade.",
+      "bahas": {
+        "id": "Ambil posisi, pakai pengalaman pribadi, lalu tanggapi kekhawatiran pihak lain.",
+        "en": "Take a position, use your own experience, and address the other side's concern."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "interview",
+      "tanya": "What do you think is the most important quality in a good team leader?",
+      "contoh": "I'd say it's the ability to listen before deciding. A leader who talks the most can miss problems that others have already noticed. In one of my projects, the leader began every meeting by asking the quietest person for an update. Because of that habit, we learned that our data file had errors a week before the deadline, not the night before. Being confident is useful, too, and someone does have to make the final call. But that decision is much better when everybody's information is on the table.",
+      "bahas": {
+        "id": "Pilih satu sifat, tunjukkan dampaknya lewat contoh, dan bandingkan dengan sifat lain.",
+        "en": "Pick one quality, show its effect with an example, and compare it with another."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "d5de4eb51c9bcfd0"
+  }
+}

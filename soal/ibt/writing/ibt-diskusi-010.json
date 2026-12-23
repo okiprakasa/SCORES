@@ -1,0 +1,41 @@
+{
+  "skema": 1,
+  "id": "ibt-diskusi-010",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Local or Online",
+  "tingkat": 3,
+  "menit": 10,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "diskusi",
+      "guru": "Dr. Chen",
+      "tanya": "In this unit we are considering how consumer choices shape local economies. Online retailers often offer lower prices and wider selection than neighborhood stores. Some people believe consumers have a responsibility to support local businesses even when it costs more. Do you agree that shoppers have such a responsibility? Explain.",
+      "teman": [
+        {
+          "nama": "Gabriela",
+          "isi": "Yes, I agree to some extent. Local stores hire people from the area and pay local taxes. When they close, streets become empty and jobs disappear. Spending a little more is an investment in the place where we live."
+        },
+        {
+          "nama": "Owen",
+          "isi": "I don't think so. Families have tight budgets and should buy wherever they get the best value. It is the business's job to give customers a reason to come, such as better service, not the customer's duty to keep it open."
+        }
+      ],
+      "contoh": "I do not think shoppers have a duty, although they often have good reasons to buy locally. Owen's point about budgets is important, because asking a struggling family to pay more for detergent is hard to justify. Responsibility should not fall most heavily on those with the least money.\n\nGabriela's concern about empty streets is real, but local governments are better placed to address it than individual buyers. A single purchase changes little, whereas a city can lower fees for new small shops, improve parking and sidewalks, or buy school supplies from nearby sellers. Owners can also offer what websites cannot. A hardware store near me stays busy because the staff show customers how to fix things. People pay slightly more there willingly, since they receive something valuable in return rather than simply feeling obligated.",
+      "bahas": {
+        "id": "Tugas ini meminta pendapat apakah pembeli berkewajiban mendukung toko lokal, bukan sekadar apakah toko lokal itu baik. Kesalahan yang sering terjadi adalah menjawab pertanyaan kedua itu sehingga soal kewajiban terlewat.",
+        "en": "This task asks whether shoppers have a responsibility, not merely whether local stores are good. A common mistake is answering the second question and missing the issue of duty."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "f1bcf2d062bf6651"
+  }
+}

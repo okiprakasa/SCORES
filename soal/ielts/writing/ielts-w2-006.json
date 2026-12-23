@@ -1,0 +1,32 @@
+{
+  "skema": 1,
+  "id": "ielts-w2-006",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "Sugary Drinks Tax",
+  "tingkat": 3,
+  "menit": 40,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task2",
+      "tipe": "opinion",
+      "tanya": "Some people argue that placing a higher tax on sugary drinks is an effective and fair way to improve public health.\n\nTo what extent do you agree or disagree?",
+      "contoh": "Concern about diabetes, obesity and tooth decay has led some to propose higher taxes on sweetened drinks. I agree that such a tax can be a useful measure, although it is only fair and effective when it forms part of a broader plan.\n\nThe main reason for supporting it is that price influences behaviour. A teenager with limited pocket money is likely to think twice if a bottle of cola costs noticeably more than water. Manufacturers also respond: to avoid the charge, they may reduce the sugar in their recipes, which benefits even those who never look at a label. Sweet drinks are a sensible target because they offer little nourishment and are easy to replace.\n\nCritics object that the tax hits poorer households hardest, since they spend a larger proportion of their income on food and drink. This is a serious point. Nevertheless, low-income communities often suffer most from diet-related illness, so they also stand to gain most from drinking less sugar. The unfairness can be reduced further if the money raised is spent visibly on them, for example on free school meals, public drinking fountains or affordable sports facilities.\n\nWhat a tax cannot do is solve the problem alone. People may simply switch to sweets or fried snacks, and someone who sits at a desk all day and rarely exercises will not become healthy merely because lemonade is dearer. Clear nutrition information, limits on advertising aimed at children and safe places to be active are needed alongside it.\n\nIn conclusion, I largely agree with taxing sugary drinks. It is a simple step that can change both buying habits and recipes, provided that the revenue helps those who pay most and that it is not treated as a complete answer.",
+      "bahas": {
+        "id": "Pernyataannya memuat dua klaim, yaitu pajak itu efektif dan adil, jadi Anda perlu menanggapi keduanya. Banyak penulis hanya membahas kesehatan dan melupakan soal keadilan, atau melebar ke semua makanan tidak sehat. Contoh ini setuju dengan syarat dan menjawab keberatan bahwa keluarga berpenghasilan rendah paling terbebani.",
+        "en": "The statement makes two claims, that the tax is effective and that it is fair, so address both. Many writers discuss health and forget fairness, or widen the topic to all unhealthy food. The model agrees with conditions and answers the objection about poorer households."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "1405aaddf92f4a02"
+  }
+}

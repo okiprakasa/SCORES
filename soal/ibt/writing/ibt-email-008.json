@@ -1,0 +1,37 @@
+{
+  "skema": 1,
+  "id": "ibt-email-008",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Evening Swim Schedule",
+  "tingkat": 4,
+  "menit": 7,
+  "status": "draf",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "email",
+      "tanya": "Your local recreation center has announced that evening swimming hours will be cut next month, with the pool closing at 6 p.m. instead of 9 p.m. You swim there regularly after work. You decide to write to the center's director, Mr. Banerjee.",
+      "poin": [
+        "Say how you currently use the pool",
+        "Explain how the new hours would affect you and others",
+        "Suggest an alternative"
+      ],
+      "kepada": "Mr. Banerjee",
+      "perihal": "Upcoming changes to evening pool hours",
+      "contoh": "Dear Mr. Banerjee,\n\nI have been a member of the recreation center for three years, and I swim laps there three evenings a week, usually from 7 to 8 p.m. I was concerned to read that the pool will soon close at 6 p.m.\n\nSince my workday ends at 5:30 across town, I could no longer swim on weekdays at all. I am not the only one. Many of the people I see in the evening are nurses, teachers, and parents who can only come after dinner, and some may cancel their memberships.\n\nI realize that staffing the pool is expensive. Instead of closing early every night, could the center stay open until 9 p.m. on Tuesdays and Thursdays and close at 6 on the other days? A short member survey would also show which evenings are most popular.\n\nThank you for your consideration.\n\nSincerely,\nLucia Ferreira",
+      "bahas": {
+        "id": "Tugas ini meminta keberatan yang santun dengan bukti pemakaian, dampak bagi diri sendiri dan orang lain, serta usulan yang realistis. Kesalahan yang sering terjadi adalah melupakan dampak bagi orang lain atau hanya meminta aturan lama dipertahankan.",
+        "en": "This task asks for a courteous objection that shows your use, the impact on you and others, and a realistic proposal. A common mistake is skipping the effect on others or simply asking to keep the old schedule."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": false,
+    "sidik": "49b714b6b4394932"
+  }
+}

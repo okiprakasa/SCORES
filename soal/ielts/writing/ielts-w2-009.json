@@ -1,0 +1,32 @@
+{
+  "skema": 1,
+  "id": "ielts-w2-009",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "Three Generations Together",
+  "tingkat": 2,
+  "menit": 40,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task2",
+      "tipe": "advantages",
+      "tanya": "In some families, grandparents, parents and children all live in the same home.\n\nWhat are the advantages and disadvantages of this way of living?",
+      "contoh": "Sharing a house across three generations is normal in many cultures and is returning in others as housing becomes more expensive. This arrangement offers considerable practical and emotional support, but it can also create tension over space and independence.\n\nOne clear benefit is that care is available in both directions. Grandparents can collect children from school or prepare dinner, allowing parents to work without paying for childcare. In return, an elderly relative who becomes unsteady or forgetful has someone nearby to help with shopping and medicine. Costs such as rent and electricity are also divided among more adults. There are less obvious gains too. Children who eat with their grandparents every evening may pick up a family language, recipes and stories that would otherwise disappear. Older people, for their part, are less likely to feel lonely or useless when they have a role in daily life.\n\nNevertheless, living closely together is not always comfortable. In a small flat, a teenager may have nowhere quiet to study, and a couple may find it hard to discuss private matters. Disagreements about bringing up children are particularly common. A mother who limits sweets and screen time, for instance, can feel undermined if a grandparent quietly allows both.\n\nResponsibilities may also fall unevenly. One adult, often a woman, can end up caring for both the young and the old while holding a job, which leads to exhaustion. Some younger members may even turn down work in another city because they feel unable to leave.\n\nIn summary, a three-generation home can save money, share the burden of care and strengthen family bonds. Its success, however, depends on having enough room and on a willingness to agree clear boundaries and divide duties fairly.",
+      "bahas": {
+        "id": "Soal ini hanya meminta kelebihan dan kekurangan, tidak menanyakan pendapat Anda tentang mana yang lebih besar. Jebakannya adalah berat sebelah atau menulis daftar butir tanpa penjelasan. Contoh ini memberi porsi yang seimbang untuk kedua sisi dengan contoh sehari-hari yang jelas.",
+        "en": "This task asks only for advantages and disadvantages, not which side is stronger. The trap is an unbalanced answer or a list of points with no development. The model gives both sides balanced space with clear everyday examples."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "9d176b8b3b207225"
+  }
+}

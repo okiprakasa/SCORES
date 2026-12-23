@@ -1,0 +1,37 @@
+{
+  "skema": 1,
+  "id": "ibt-email-006",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Missed Lab Session",
+  "tingkat": 3,
+  "menit": 7,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "email",
+      "tanya": "You missed your chemistry lab yesterday because you were ill. The lab results are needed for a report due next week. You need to write to your instructor, Professor Lindqvist.",
+      "poin": [
+        "Explain why you were absent",
+        "Ask how you can complete the lab work",
+        "Describe what you have already done to catch up"
+      ],
+      "kepada": "Professor Lindqvist",
+      "perihal": "Missed lab on Tuesday, Section 3",
+      "contoh": "Dear Professor Lindqvist,\n\nMy name is Kenji Watanabe, and I am in your Tuesday chemistry lab, Section 3. I am sorry that I missed yesterday's session. I came down with a high fever on Monday night, and the campus clinic advised me to stay home. I can send you the note from the nurse if you need it.\n\nSince the report is due next week, I would like to know how I can collect the data. Is there a place for me in the Thursday afternoon section, or could I come during your office hours? If neither is possible, would you allow me to analyze a sample data set instead?\n\nIn the meantime, I have read the lab manual and borrowed my partner's notes on the procedure. I have also drafted the introduction, so I will be ready to work as soon as I have results.\n\nRespectfully,\nKenji Watanabe",
+      "bahas": {
+        "id": "Tugas ini meminta email resmi kepada dosen: perkenalkan diri, jelaskan alasan secara ringkas, ajukan pilihan jalan keluar, dan tunjukkan usaha Anda. Kesalahan yang sering terjadi adalah menyapa terlalu santai atau bertanya \"Did I miss anything important?\".",
+        "en": "This task asks for a formal email to an instructor that identifies you, gives a short reason, proposes options, and shows your effort. A common mistake is an overly casual greeting or asking \"Did I miss anything important?\""
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "60b525007acb393f"
+  }
+}

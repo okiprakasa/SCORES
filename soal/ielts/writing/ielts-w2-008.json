@@ -1,0 +1,32 @@
+{
+  "skema": 1,
+  "id": "ielts-w2-008",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "Misleading Online News",
+  "tingkat": 4,
+  "menit": 40,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task2",
+      "tipe": "problem-solution",
+      "tanya": "False or misleading news stories now spread very quickly through social media.\n\nWhat problems does this cause, and how can these problems be addressed?",
+      "contoh": "A rumour that once travelled from neighbour to neighbour can now reach millions of screens within hours. This creates serious risks for personal safety and public trust, and dealing with them requires action from technology companies, schools and individual users.\n\nThe most immediate danger is that people act on wrong information. During a disease outbreak, for example, a confident video recommending a useless remedy may persuade viewers to delay proper treatment. False accusations can be equally destructive: an innocent shopkeeper wrongly linked to a crime may lose customers, or even be threatened, long before any correction appears.\n\nA less visible problem is the gradual loss of trust. When readers have been deceived several times, some begin to doubt everything, including careful reporting and official safety warnings. Public debate then becomes difficult, because citizens cannot agree on basic facts before discussing what should be done.\n\nSocial media firms are well placed to slow the damage. Their systems tend to reward posts that provoke strong emotion, so they could reduce the promotion of unverified claims, attach links to reliable sources and ask users whether they have read an article before sharing it. Governments may need to require this, although they should not be given the power to decide alone what is true, as that could easily be used to silence criticism. Education offers a more lasting remedy. Pupils can learn to check who published a story, whether other outlets report it and when a photograph was first taken. Adults can adopt the same habit of pausing before they forward anything alarming.\n\nIn conclusion, misleading news can endanger individuals and weaken confidence in all information. Better platform design, limited and transparent regulation, and more careful readers together offer the best protection.",
+      "bahas": {
+        "id": "Anda diminta menjelaskan masalah yang ditimbulkan dan cara mengatasinya, bukan penyebab berita palsu menyebar. Skor sering turun karena separuh esai habis untuk penyebab yang tidak ditanyakan. Contoh ini membahas dua dampak yang berbeda, lalu solusi dari platform dan dari pembaca.",
+        "en": "The question asks for problems and ways to address them, not why false news spreads. Marks often fall when half the essay covers causes that were not requested. The model develops two distinct effects, then remedies from platforms and from readers."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "986b1ded4e91f7d1"
+  }
+}

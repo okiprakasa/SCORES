@@ -1,0 +1,226 @@
+{
+  "skema": 1,
+  "id": "ibt-susun-003",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Office Hours",
+  "tingkat": 3,
+  "menit": 6,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "susun",
+      "tanya": "I heard you met with your advisor about your thesis.",
+      "potongan": [
+        "that",
+        "suggested",
+        "I narrow",
+        "she",
+        "the topic before",
+        "collecting data"
+      ],
+      "jawab": [
+        "She suggested that I narrow the topic before collecting data."
+      ],
+      "bahas": {
+        "id": "Setelah suggest that dipakai kata kerja dasar, dan before diikuti verb-ing.",
+        "en": "Suggest that takes a base verb, and before is followed by an -ing form."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "susun",
+      "tanya": "I have a question about the research assignment.",
+      "potongan": [
+        "which part",
+        "is",
+        "giving you",
+        "could you",
+        "trouble",
+        "tell me"
+      ],
+      "jawab": [
+        "Could you tell me which part is giving you trouble?"
+      ],
+      "bahas": {
+        "id": "Bila kata tanya menjadi subjek, urutannya tetap which part is giving.",
+        "en": "When the question word is the subject, the order stays which part is giving."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "susun",
+      "tanya": "The lab results don't look right.",
+      "potongan": [
+        "the wrong column",
+        "might have",
+        "the temperature in",
+        "we",
+        "might of",
+        "recorded"
+      ],
+      "jawab": [
+        "We might have recorded the temperature in the wrong column."
+      ],
+      "bahas": {
+        "id": "Dugaan tentang masa lalu memakai might have + past participle; might of salah.",
+        "en": "Past possibility uses might have plus a past participle; might of is incorrect."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "susun",
+      "tanya": "Why was your presentation postponed?",
+      "potongan": [
+        "had not",
+        "repaired by the time",
+        "the projector",
+        "began",
+        "been",
+        "class"
+      ],
+      "jawab": [
+        "The projector had not been repaired by the time class began."
+      ],
+      "bahas": {
+        "id": "Past perfect pasif (had not been repaired) menunjukkan keadaan sebelum peristiwa lain.",
+        "en": "The past perfect passive shows a state before another past event."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "susun",
+      "tanya": "Is Professor Kim still accepting applications for the field trip?",
+      "potongan": [
+        "forms",
+        "whose",
+        "will be",
+        "complete",
+        "are",
+        "only students",
+        "considered"
+      ],
+      "jawab": [
+        "Only students whose forms are complete will be considered."
+      ],
+      "bahas": {
+        "id": "Whose menunjukkan kepemilikan dalam klausa relatif.",
+        "en": "Whose shows possession in a relative clause."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "susun",
+      "tanya": "I'm worried about the final paper.",
+      "potongan": [
+        "it",
+        "the less",
+        "will be",
+        "stressful",
+        "you start,",
+        "the sooner"
+      ],
+      "jawab": [
+        "The sooner you start, the less stressful it will be."
+      ],
+      "bahas": {
+        "id": "Pola the + komparatif, the + komparatif menyatakan dua hal yang berubah bersama.",
+        "en": "The pattern the + comparative, the + comparative links two changes."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "susun",
+      "tanya": "Did the committee approve your proposal?",
+      "potongan": [
+        "us to",
+        "participants' privacy",
+        "how",
+        "protect",
+        "they want",
+        "we will",
+        "explain"
+      ],
+      "jawab": [
+        "They want us to explain how we will protect participants' privacy."
+      ],
+      "bahas": {
+        "id": "Want diikuti objek + to, dan how memulai klausa berurutan subjek lalu kata kerja.",
+        "en": "Want takes object + to, and how begins a clause in subject-verb order."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "susun",
+      "tanya": "Where can I find the reading for next week?",
+      "potongan": [
+        "posted",
+        "for",
+        "course",
+        "Monday",
+        "on the",
+        "it has been",
+        "website since"
+      ],
+      "nama": [
+        "Monday"
+      ],
+      "jawab": [
+        "It has been posted on the course website since Monday."
+      ],
+      "bahas": {
+        "id": "Since dipakai untuk titik waktu, sedangkan for untuk lama waktu.",
+        "en": "Since marks a starting point, while for marks a duration."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "susun",
+      "tanya": "I didn't know the deadline had changed.",
+      "potongan": [
+        "did I",
+        "neither",
+        "it out",
+        "pointed",
+        "a classmate",
+        "until"
+      ],
+      "jawab": [
+        "Neither did I until a classmate pointed it out."
+      ],
+      "bahas": {
+        "id": "Neither diikuti kata kerja bantu lalu subjek, dan kata ganti diletakkan di antara pointed dan out.",
+        "en": "Neither is followed by auxiliary + subject, and a pronoun goes between pointed and out."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "susun",
+      "tanya": "How did your interview for the internship go?",
+      "potongan": [
+        "it to go",
+        "than",
+        "better",
+        "expected",
+        "I had",
+        "much"
+      ],
+      "jawab": [
+        "Much better than I had expected it to go."
+      ],
+      "bahas": {
+        "id": "Than diikuti past perfect untuk membandingkan dengan harapan sebelumnya.",
+        "en": "Than is followed by the past perfect to compare with an earlier expectation."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "2a02b8e5da9f36d9"
+  }
+}

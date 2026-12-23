@@ -1,0 +1,32 @@
+{
+  "skema": 1,
+  "id": "ielts-w2-007",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "Museum Admission Fees",
+  "tingkat": 3,
+  "menit": 40,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task2",
+      "tipe": "discussion",
+      "tanya": "Some people think that national museums and galleries should be free to enter, while others believe that visitors should pay for admission.\n\nDiscuss both views and give your own opinion.",
+      "contoh": "Whether the public should pay to see a nation's treasures is a matter of some disagreement. There are reasonable arguments for charging, but I believe that the permanent collections of national museums should be free.\n\nSupporters of entry fees point out that museums are expensive to run. Buildings must be heated and guarded, fragile objects need expert conservation, and government budgets are under pressure from hospitals and schools. It seems fair to them that people who actually use these institutions should contribute, rather than taxpayers who never visit. Foreign tourists, in particular, enjoy the collections without having paid any local taxes, and ticket income could fund longer opening hours or better displays.\n\nThose who favour free entry argue that these collections already belong to the public. A charge, even a small one, discourages families with little money, and these are often the children who have the fewest other chances to see original paintings or ancient objects. Free admission also changes how people visit. A student can drop in for twenty minutes to study a single sculpture, something few would do if each visit required a ticket.\n\nIn my opinion, this second argument is more persuasive. Education and a shared sense of history benefit society as a whole, just as public libraries do, so it is reasonable for everyone to support them. The financial difficulty is real, but it can be eased in other ways. Museums could charge for special temporary exhibitions, run shops and cafés, invite voluntary donations or ask overseas visitors to pay where this is practical.\n\nTo sum up, fees offer a direct source of income, yet they risk turning culture into a privilege. Keeping the main galleries open to all, while earning money from optional extras, strikes the best balance.",
+      "bahas": {
+        "id": "Anda perlu membahas alasan pihak yang ingin gratis dan yang ingin berbayar, lalu menyatakan pilihan Anda. Jebakannya adalah menulis esai satu sisi sehingga pandangan lawan tidak dibahas sungguh-sungguh. Contoh ini menjelaskan kedua alasan secara adil, lalu memilih gratis sambil menjawab masalah biayanya.",
+        "en": "You should explain why some want free entry and why others want fees, then choose. The trap is a one-sided essay that never takes the other view seriously. The model presents both fairly, then favours free entry while dealing with the cost."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "267b94081976f3b3"
+  }
+}

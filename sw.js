@@ -1,0 +1,63 @@
+// Service worker: semua berkas aplikasi disimpan supaya bisa dibuka tanpa internet. Audio disimpan terpisah per paket.
+// VERSION dinaikkan alat/rilis.mjs bersama APP_VERSION. Browser ini juga menyimpan data SMARTS, jadi hanya cache berawalan scores- yang disentuh.
+const VERSION = 'v0.0.1';
+const CACHE = `scores-app-${VERSION}`;
+const CACHE_AUDIO = 'scores-audio';
+const CACHE_SDK = 'scores-sdk';
+const CACHE_SOAL = 'scores-soal';
+const ASSETS = [
+  './', './index.html', './privasi.html', './uji-hp.html', './manifest.webmanifest',
+  './css/app.css', './css/tes.css', './css/laptop.css',
+  './icons/ikon.svg', './icons/ikon-192.png',
+  './js/app.js', './js/awal.js', './js/db.js', './js/firebase-config.js', './js/format-tes.js', './js/ikon.js', './js/konversi.js',
+  './js/rekam.js', './js/riwayat.js', './js/setelan.js', './js/sync.js', './js/teks.js', './js/teks-id.js', './js/teks-en.js', './js/uji-hp.js', './js/util.js',
+  './js/fitur-hari-ini.js', './js/fitur-kata.js', './js/fitur-kemajuan.js', './js/fitur-latihan.js', './js/fitur-mulai.js', './js/fitur-setelan.js',
+];
+
+self.addEventListener('install', (e) => {
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS.map((u) => new Request(u, { cache: 'reload' })))));
+});
+self.addEventListener('activate', (e) => {
+  e.waitUntil((async () => {
+    for (const k of await caches.keys()) if (k.startsWith('scores-app-') && k !== CACHE) await caches.delete(k);
+    await self.clients.claim();
+  })());
+});
+self.addEventListener('message', (e) => { if (e.data === 'pakaiBaru') self.skipWaiting(); });
+
+const simpan = async (nama, req, res) => { if (res.ok && res.status === 200) await (await caches.open(nama)).put(req, res.clone()); return res; };
+
+self.addEventListener('fetch', (e) => {
+  const { request: req } = e;
+  const url = new URL(req.url);
+  if (req.method !== 'GET') return;
+  // SDK Firebase: alamatnya memuat nomor versi, jadi tidak pernah berubah
+  if (url.origin === 'https://www.gstatic.com' && url.pathname.startsWith('/firebasejs/')) {
+    e.respondWith(caches.open(CACHE_SDK).then(async (c) => (await c.match(req)) || simpan(CACHE_SDK, req, await fetch(req))));
+    return;
+  }
+  if (url.origin !== location.origin || !url.pathname.startsWith(new URL('./', location).pathname)) return;
+  const jalur = url.pathname.slice(new URL('./', location).pathname.length);
+  if (jalur.startsWith('audio/')) { // hanya diunduh lewat tombol, lihat js/audio.js
+    e.respondWith(caches.open(CACHE_AUDIO).then(async (c) => (await c.match(url.pathname)) || fetch(req)));
+    return;
+  }
+  if (jalur.startsWith('soal/')) { // yang terbaru lebih dulu, salinan lama bila tanpa internet
+    e.respondWith((async () => {
+      const lama = await caches.match(req, { cacheName: CACHE_SOAL });
+      const baru = fetch(req).then((r) => simpan(CACHE_SOAL, req, r));
+      if (!lama) return baru.catch(() => Response.error());
+      return Promise.race([baru.then((r) => (r.ok ? r : lama), () => lama), new Promise((ok) => { setTimeout(ok, 2500, lama); })]);
+    })());
+    return;
+  }
+  e.respondWith((async () => {
+    const c = await caches.open(CACHE);
+    const ada = await c.match(req, { ignoreSearch: true });
+    if (ada) return ada;
+    try { return await fetch(req); } catch (galat) {
+      if (req.mode === 'navigate') return (await c.match('./index.html')) || Response.error();
+      throw galat;
+    }
+  })());
+});

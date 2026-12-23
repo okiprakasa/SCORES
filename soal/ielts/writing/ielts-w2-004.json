@@ -1,0 +1,32 @@
+{
+  "skema": 1,
+  "id": "ielts-w2-004",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "Household Food Waste",
+  "tingkat": 3,
+  "menit": 40,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task2",
+      "tipe": "problem-solution",
+      "tanya": "In many countries, households throw away a large amount of food that could still have been eaten.\n\nWhat are the causes of this problem, and what measures could be taken to reduce it?",
+      "contoh": "A surprising quantity of perfectly edible food ends up in kitchen bins. This wastes money as well as the water, land and fuel used to produce it. The main causes are poor planning and confusion about freshness, and both can be tackled by shops, schools and local authorities.\n\nOne important reason is the way people shop. Busy families often buy a week's groceries without checking what is already in the cupboard, and supermarket offers such as three for the price of two encourage them to take more than they need. A bag of salad bought because it was cheap may be forgotten at the back of the fridge until it has wilted.\n\nA second cause is uncertainty about when food is safe. Many consumers treat a \"best before\" date as a deadline, although it usually refers to quality rather than safety. As a result, yoghurt, bread or eggs are discarded while they are still good. Cooking skills matter too, because someone who knows only a few recipes may not see how to use leftover rice or soft vegetables.\n\nTo address the first problem, supermarkets could be encouraged or required to replace multi-buy offers with discounts on single items, so that shoppers save money without overbuying. Local councils might also collect food waste separately, which makes each household notice how much it is throwing out. As for the second, governments could insist on clearer labels that distinguish safety dates from quality advice. Schools and community centres could teach pupils and adults how to store ingredients properly and turn leftovers into meals. These lessons are inexpensive and their effect can last a lifetime.\n\nIn short, food is wasted largely because people buy too much and misjudge what can still be eaten. Better retail practices, honest labelling and practical education would reduce the problem considerably.",
+      "bahas": {
+        "id": "Anda diminta menjelaskan penyebab sekaligus langkah pengurangannya, khusus untuk rumah tangga. Skor sering turun karena solusinya tidak menjawab penyebab yang sudah disebut, atau malah membahas limbah restoran dan pertanian. Contoh ini memasangkan setiap penyebab dengan solusi yang sesuai.",
+        "en": "You need both causes and measures, focused on households. Marks are often lost when solutions do not match the causes, or when the essay drifts to restaurant or farm waste. The model pairs each cause with a fitting remedy."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "42c119ca2fe49eb6"
+  }
+}

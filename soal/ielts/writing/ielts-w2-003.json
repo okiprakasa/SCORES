@@ -1,0 +1,32 @@
+{
+  "skema": 1,
+  "id": "ielts-w2-003",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "Cashless Payments",
+  "tingkat": 2,
+  "menit": 40,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task2",
+      "tipe": "advantages",
+      "tanya": "In a growing number of places, shops and services accept only card or phone payments and no longer take cash.\n\nDo the advantages of this development outweigh the disadvantages?",
+      "contoh": "It is increasingly common to find cafés, buses and even market stalls that refuse coins and notes. Although paying electronically is quick and convenient, I believe that abandoning cash altogether brings more drawbacks than benefits.\n\nThe advantages are easy to see. A tap of a card or phone takes only seconds, which shortens queues and saves staff from counting change. Businesses no longer need to keep large sums on the premises or carry them to a bank, so the risk of theft falls. Customers also receive an automatic record of their spending, which can help a family work out where its money goes each month.\n\nHowever, these gains come at the expense of people who cannot easily use digital systems. Some elderly residents find banking applications confusing, and those without a fixed address or a regular income may be unable to open an account at all. When a pharmacy or bus service stops accepting cash, such people are shut out of something essential, not merely inconvenienced.\n\nReliability and privacy are further concerns. A power cut or a network failure can leave an entire town unable to buy food, whereas banknotes continue to work. In addition, every electronic payment leaves a trace that banks and companies can store and analyse. Many people would prefer that their purchases of medicine, for example, were not recorded anywhere. Children, too, may find it harder to understand the value of money when they never see it change hands.\n\nIn conclusion, cashless payment is a useful option, but making it the only option is a mistake. The speed and security it offers do not justify excluding vulnerable customers and depending completely on technology, so shops providing basic goods should continue to accept cash.",
+      "bahas": {
+        "id": "Anda harus menimbang: apakah kelebihannya lebih besar daripada kekurangannya. Jebakan yang sering terjadi adalah membuat daftar untung rugi tanpa putusan, atau membahas pembayaran digital secara umum padahal soalnya tentang toko yang menolak uang tunai. Contoh ini memberi putusan sejak awal dan menjelaskan mengapa kekurangannya lebih berat.",
+        "en": "You must weigh the two sides and decide. A frequent mistake is listing pros and cons without a verdict, or discussing digital payment in general when the question is about refusing cash. The model gives its verdict at once and shows why the drawbacks are weightier."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "3d090f54e4dc6174"
+  }
+}

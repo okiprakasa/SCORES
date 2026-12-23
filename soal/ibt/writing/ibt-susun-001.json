@@ -1,0 +1,222 @@
+{
+  "skema": 1,
+  "id": "ibt-susun-001",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Campus Conversations",
+  "tingkat": 2,
+  "menit": 6,
+  "status": "draf",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "susun",
+      "tanya": "Did you talk to the new exchange student this morning?",
+      "potongan": [
+        "a used",
+        "bicycle",
+        "buy",
+        "she asked me",
+        "could",
+        "where",
+        "she"
+      ],
+      "jawab": [
+        "She asked me where she could buy a used bicycle."
+      ],
+      "bahas": {
+        "id": "Dalam pertanyaan tidak langsung, subjek mendahului kata kerja bantu: where she could buy.",
+        "en": "In an indirect question, the subject comes before the modal: where she could buy."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "susun",
+      "tanya": "I missed the announcement at the end of class.",
+      "potongan": [
+        "said that",
+        "has been",
+        "to Friday",
+        "the professor",
+        "moved",
+        "the quiz"
+      ],
+      "jawab": [
+        "The professor said that the quiz has been moved to Friday."
+      ],
+      "bahas": {
+        "id": "Kalimat pasif present perfect dibentuk dengan has been + past participle.",
+        "en": "The present perfect passive is formed with has been plus a past participle."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "susun",
+      "tanya": "You look relieved. What happened?",
+      "potongan": [
+        "that",
+        "the notebook",
+        "finally found",
+        "I left in the lab",
+        "I"
+      ],
+      "jawab": [
+        "I finally found the notebook that I left in the lab."
+      ],
+      "bahas": {
+        "id": "Klausa relatif that I left in the lab diletakkan tepat setelah benda yang diterangkan.",
+        "en": "The relative clause that I left in the lab follows the noun it describes."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "susun",
+      "tanya": "The library closes early tonight.",
+      "potongan": [
+        "will",
+        "open tomorrow",
+        "it",
+        "does",
+        "what time",
+        "do you know"
+      ],
+      "jawab": [
+        "Do you know what time it will open tomorrow?"
+      ],
+      "bahas": {
+        "id": "Setelah Do you know, urutannya seperti kalimat berita (it will open), tanpa does.",
+        "en": "After Do you know, use statement order (it will open) without does."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "susun",
+      "tanya": "Why didn't you join us for lunch?",
+      "potongan": [
+        "finish",
+        "a report before",
+        "my shift",
+        "started",
+        "I had to"
+      ],
+      "jawab": [
+        "I had to finish a report before my shift started."
+      ],
+      "bahas": {
+        "id": "Had to menyatakan keharusan di masa lalu, dan before diikuti klausa lengkap.",
+        "en": "Had to expresses past obligation, and before is followed by a full clause."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "susun",
+      "tanya": "How was the chemistry midterm?",
+      "potongan": [
+        "much",
+        "harder",
+        "we took",
+        "it was",
+        "than",
+        "more",
+        "the practice test"
+      ],
+      "jawab": [
+        "It was much harder than the practice test we took."
+      ],
+      "bahas": {
+        "id": "Bentuk perbandingan dari hard adalah harder, sehingga more tidak diperlukan.",
+        "en": "The comparative of hard is harder, so more is not needed."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "susun",
+      "tanya": "I can't decide whether to take the statistics course.",
+      "potongan": [
+        "you,",
+        "an advisor first",
+        "talk to",
+        "if I were",
+        "I would"
+      ],
+      "jawab": [
+        "If I were you, I would talk to an advisor first."
+      ],
+      "bahas": {
+        "id": "Pengandaian yang tidak nyata memakai If I were you, I would + kata kerja dasar.",
+        "en": "The unreal conditional uses If I were you, I would plus a base verb."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "susun",
+      "tanya": "The printer on the second floor is broken again.",
+      "potongan": [
+        "about it",
+        "so",
+        "a sign",
+        "someone",
+        "should put up",
+        "know",
+        "people"
+      ],
+      "jawab": [
+        "Someone should put up a sign so people know about it.",
+        "Someone should put up a sign about it so people know."
+      ],
+      "bahas": {
+        "id": "Put up adalah kata kerja berpartikel, dan so memperkenalkan tujuan.",
+        "en": "Put up is a phrasal verb, and so introduces the purpose."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "susun",
+      "tanya": "Has Daniel replied about the group project?",
+      "potongan": [
+        "sent",
+        "his part",
+        "already",
+        "slides yet",
+        "of the",
+        "he hasn't",
+        "me"
+      ],
+      "jawab": [
+        "He hasn't sent me his part of the slides yet."
+      ],
+      "bahas": {
+        "id": "Kalimat negatif present perfect memakai yet di akhir, bukan already.",
+        "en": "A negative present perfect sentence uses yet at the end, not already."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "susun",
+      "tanya": "That seminar was really popular.",
+      "potongan": [
+        "to stand",
+        "so full",
+        "the room was",
+        "several students",
+        "that",
+        "had"
+      ],
+      "jawab": [
+        "The room was so full that several students had to stand."
+      ],
+      "bahas": {
+        "id": "Pola so + kata sifat + that menyatakan akibat.",
+        "en": "The pattern so + adjective + that shows a result."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": false,
+    "sidik": "69125d3deedffb97"
+  }
+}

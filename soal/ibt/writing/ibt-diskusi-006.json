@@ -1,0 +1,41 @@
+{
+  "skema": 1,
+  "id": "ibt-diskusi-006",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Car-Free Downtowns",
+  "tingkat": 3,
+  "menit": 10,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "diskusi",
+      "guru": "Dr. Moreau",
+      "tanya": "Next week we will examine how cities share street space. Several cities have closed parts of their downtown areas to private cars, creating room for walking, cycling, and outdoor seating. Some residents welcome the change, while some business owners oppose it. Should a city ban private cars from its center? Why or why not?",
+      "teman": [
+        {
+          "nama": "Yuki",
+          "isi": "Yes, I think it should. Streets without cars are quieter, safer, and cleaner. People walking tend to stop at cafés and small shops, so businesses could actually gain customers. Children and older people would also feel more comfortable there."
+        },
+        {
+          "nama": "Andre",
+          "isi": "I don't agree. Many people live far away and have poor access to public transportation. If they cannot drive downtown, they may go to a suburban mall instead. Deliveries and people with disabilities could face serious difficulties too."
+        }
+      ],
+      "contoh": "I support removing private cars from the center, provided the city improves access before closing any street. Andre raises the strongest objection: a ban is unfair if driving is currently the only practical way to get there. Yuki's vision of lively streets will not happen if visitors simply cannot arrive.\n\nFor that reason, I would proceed in stages. First, the city could build parking lots at the edge of downtown and run free shuttle buses every few minutes. Permits would remain available for drivers with disabilities, and delivery trucks could enter early in the morning. Then officials could close a few blocks on weekends and count visitors and shop sales. Business owners are more likely to accept a change when they can see figures from their own street. Full closure should follow only if those results are encouraging.",
+      "bahas": {
+        "id": "Tugas ini meminta sikap tentang larangan mobil pribadi di pusat kota beserta alasannya. Kesalahan yang sering terjadi adalah menulis manfaat umum tanpa menanggapi masalah akses yang diangkat dalam diskusi.",
+        "en": "This task asks for your stance on banning private cars downtown, with reasons. A common mistake is listing general benefits while ignoring the access problem raised in the discussion."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "728a2229c2491a4f"
+  }
+}

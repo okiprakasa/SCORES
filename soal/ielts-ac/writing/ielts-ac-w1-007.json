@@ -1,0 +1,66 @@
+{
+  "skema": 1,
+  "id": "ielts-ac-w1-007",
+  "tes": [
+    "ielts-ac"
+  ],
+  "bagian": "writing",
+  "judul": "Household Monthly Spending",
+  "tingkat": 4,
+  "menit": 20,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task1",
+      "tanya": "The table shows how much an average household spent each month on four types of expense in three imaginary cities.\n\nReport the main features in a summary, making comparisons wherever they are relevant. Write at least 150 words.",
+      "data": {
+        "jenis": "tabel",
+        "judul": "Average monthly household spending in three cities (dollars)",
+        "kolom": [
+          "Category",
+          "Hillford",
+          "Lakeside",
+          "Marlow"
+        ],
+        "baris": [
+          [
+            "Housing",
+            900,
+            1200,
+            700
+          ],
+          [
+            "Food",
+            500,
+            550,
+            450
+          ],
+          [
+            "Transport",
+            300,
+            200,
+            350
+          ],
+          [
+            "Leisure",
+            200,
+            350,
+            100
+          ]
+        ]
+      },
+      "contoh": "The table compares average household expenditure per month on housing, food, transport and leisure in Hillford, Lakeside and Marlow.\n\nOverall, housing was by far the largest cost in all three cities, followed by food. Lakeside households spent the most in total and Marlow households the least, although transport did not follow this order.\n\nIn Lakeside, families paid 1,200 dollars for housing, compared with 900 in Hillford and 700 in Marlow. Lakeside also led in food, at 550 dollars, though the gap was much narrower, with Hillford spending 500 and Marlow 450. A similar ranking applied to leisure: Lakeside's 350 dollars was well above the 200 recorded in Hillford and more than three times Marlow's 100.\n\nTransport presented the opposite picture. Marlow residents spent the most on getting around, 350 dollars, slightly more than the 300 paid in Hillford, whereas the figure for Lakeside was only 200. Adding all four items together, monthly outgoings came to 2,300 dollars in Lakeside, 1,900 in Hillford and 1,600 in Marlow.",
+      "bahas": {
+        "id": "Ringkasan umum Anda wajib menyebut perumahan sebagai pengeluaran terbesar di semua kota, urutan total dari Lakeside sampai Marlow, dan transportasi sebagai pengecualian. Bandingkan menurut kategori atau kota, jangan membaca tabel baris demi baris tanpa perbandingan. Bila Anda menyebut total, hitung dengan teliti.",
+        "en": "The overview needs housing as the biggest cost everywhere, the order of total spending and transport as the exception. Compare across cities instead of reading the table cell by cell. If you quote totals, add them carefully."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "0cd9f76308938dfa"
+  }
+}

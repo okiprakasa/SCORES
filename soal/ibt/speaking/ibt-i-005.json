@@ -1,0 +1,61 @@
+{
+  "skema": 1,
+  "id": "ibt-i-005",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "speaking",
+  "judul": "Helping in the Community",
+  "tingkat": 3,
+  "menit": 4,
+  "status": "tayang",
+  "pengantar": "You are being interviewed for a study about volunteering and community life. The interviewer will ask about your experiences and your views.",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "interview",
+      "tanya": "Have you ever helped with a community activity? Tell me what you did.",
+      "contoh": "Yes, I help with a monthly cleanup in my neighborhood. About twenty people meet on the first Sunday, and we clear trash from the drainage channels before the rainy season. My job is usually sorting what we collect into plastic, metal, and everything else. It isn't glamorous, but it matters, because our street used to flood whenever those channels were blocked. I started going because my neighbor kept inviting me and I ran out of excuses. Now I kind of enjoy it, especially the coffee and fried bananas that someone always brings afterward.",
+      "bahas": {
+        "id": "Sebutkan kegiatan, peran Anda, dan mengapa hal itu penting.",
+        "en": "Name the activity, your role, and why it matters."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "interview",
+      "tanya": "What did you find most rewarding or most difficult about that kind of activity?",
+      "contoh": "The most difficult part is keeping people involved. The first cleanup after a flood gets a big crowd, because everyone remembers the mud in their living room. A few months later, only the same handful show up. Once there were just six of us for the whole street, and we didn't finish until the afternoon. The rewarding part is that the work shows quickly. The next time it rained heavily, the water drained within an hour. I took a picture and sent it to the group chat, and several people came back the following month.",
+      "bahas": {
+        "id": "Pilih satu hal yang sulit atau berkesan, lalu buktikan dengan kejadian tertentu.",
+        "en": "Choose one difficulty or reward and show it with a particular event."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "interview",
+      "tanya": "Should schools require students to do volunteer work? Why or why not?",
+      "contoh": "I'm not in favor of making it a strict requirement. When people are forced to volunteer, some of them just collect a signature and leave. My high school required twenty hours, and a few classmates stood around at a library looking at their phones. That didn't help the librarians at all. I think schools should offer interesting projects, give students time for them, and let them choose. Someone who likes animals could help at a shelter, for example. People tend to keep doing things they picked themselves, even after graduation.",
+      "bahas": {
+        "id": "Jelaskan akibat kewajiban itu lalu tawarkan alternatif yang lebih baik menurut Anda.",
+        "en": "Explain the effect of a requirement, then offer the alternative you prefer."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "interview",
+      "tanya": "In your opinion, what makes a neighborhood a good place to live?",
+      "contoh": "For me, it's knowing that people will help each other. Parks and good roads are nice, but they don't check on you when you're sick. Last year my father had surgery, and for two weeks different neighbors brought us food and one drove him to the clinic. We hadn't asked anyone. That happened because people on our street actually talk, mostly at the small shop on the corner. So I'd say a good neighborhood needs places where people run into each other often. Trust grows from those short, ordinary conversations.",
+      "bahas": {
+        "id": "Utamakan satu ciri, bandingkan dengan ciri lain, dan beri pengalaman pribadi.",
+        "en": "Put one quality first, compare it with another, and give a personal experience."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "3f39dc96e60c075c"
+  }
+}

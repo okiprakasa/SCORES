@@ -1,0 +1,61 @@
+{
+  "skema": 1,
+  "id": "ibt-i-006",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "speaking",
+  "judul": "Life With Phones",
+  "tingkat": 3,
+  "menit": 4,
+  "status": "tayang",
+  "pengantar": "A media research team is studying how people use their phones. You will answer questions about your habits and give your opinions.",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "interview",
+      "tanya": "Let's start simply. What do you use your phone for most during the day?",
+      "contoh": "Mostly for messaging, to be honest. My classes, my family, and my part-time job all have group chats, so there's always something to read. For example, my manager posts the weekly shifts there, and if someone needs to swap, they ask in the same chat. After messaging, I'd say maps and music. I commute by train and listen to podcasts on the way. I don't play many games. When I checked my screen time last week, it was about four hours a day, which was more than I expected.",
+      "bahas": {
+        "id": "Jawab dengan satu penggunaan utama, lalu beri contoh bagaimana Anda memakainya.",
+        "en": "Answer with one main use and give an example of how you use it."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "interview",
+      "tanya": "Have you ever tried to use your phone less? What was that experience like?",
+      "contoh": "I have, about two months ago. I deleted the video apps for one week because I kept watching them in bed. The first two days were strange. I'd unlock the phone, look for the icon, and then just stare at the screen. By the fourth day I was reading on the train again, and I finished a book I'd started months earlier. I did install one app again afterward, since some of my friends share things there. Now I only keep it on my tablet at home, and that seems to work.",
+      "bahas": {
+        "id": "Ceritakan apa yang Anda coba, bagaimana rasanya, dan apa yang bertahan sesudahnya.",
+        "en": "Say what you tried, how it felt, and what stayed afterward."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "interview",
+      "tanya": "Some people think phones should be banned in classrooms. Where do you stand?",
+      "contoh": "I don't think a complete ban is necessary for university students. Phones can be useful in class. In my language course, we look up pronunciation and answer quick polls with them. The problem is using them for things unrelated to the lesson, which distracts the people sitting nearby too. I'd rather have the instructor say clearly when phones are needed and when they should be put away. Young children are different, though. They find it much harder to control themselves, so keeping phones out of elementary classrooms makes sense to me.",
+      "bahas": {
+        "id": "Bedakan kelompok atau situasi bila jawaban Anda tidak sama untuk semuanya.",
+        "en": "Separate groups or situations if your answer is not the same for all of them."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "interview",
+      "tanya": "Do you think smartphones have made it easier or harder to keep friendships? Why?",
+      "contoh": "I think they've made it easier to keep in touch but not always easier to stay close. I can send a photo to a friend who moved overseas, and she answers the same day. Ten years ago, we probably would have lost contact. On the other hand, it's easy to think that reacting to someone's post counts as talking. I realized that with an old classmate. I'd liked her pictures for a year and had no idea she'd changed jobs. A real phone call now and then still does more.",
+      "bahas": {
+        "id": "Timbang dua sisi secara singkat, lalu tegaskan kesimpulan Anda.",
+        "en": "Weigh both sides briefly and finish with your conclusion."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "d14f669ed0853ab4"
+  }
+}

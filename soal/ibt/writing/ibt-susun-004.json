@@ -1,0 +1,220 @@
+{
+  "skema": 1,
+  "id": "ibt-susun-004",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Around Town",
+  "tingkat": 4,
+  "menit": 6,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "susun",
+      "tanya": "The new museum downtown is finally open.",
+      "potongan": [
+        "offer",
+        "a discount",
+        "do",
+        "for students",
+        "whether",
+        "I wonder",
+        "they"
+      ],
+      "jawab": [
+        "I wonder whether they offer a discount for students."
+      ],
+      "bahas": {
+        "id": "Setelah I wonder whether, urutannya subjek lalu kata kerja tanpa do.",
+        "en": "After I wonder whether, use subject-verb order without do."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "susun",
+      "tanya": "Why do you look so tired?",
+      "potongan": [
+        "kept",
+        "my neighbors",
+        "loud music",
+        "their",
+        "me up with"
+      ],
+      "jawab": [
+        "My neighbors kept me up with their loud music."
+      ],
+      "bahas": {
+        "id": "Keep someone up berarti membuat seseorang tidak bisa tidur; objek berada di tengah.",
+        "en": "Keep someone up means to stop them from sleeping; the object goes in the middle."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "susun",
+      "tanya": "I thought you were getting your car fixed.",
+      "potongan": [
+        "recommended",
+        "by a mechanic",
+        "checked",
+        "it",
+        "I'm having",
+        "my uncle"
+      ],
+      "jawab": [
+        "I'm having it checked by a mechanic my uncle recommended."
+      ],
+      "bahas": {
+        "id": "Have something done berarti meminta orang lain mengerjakannya.",
+        "en": "Have something done means someone else does the work for you."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "susun",
+      "tanya": "It's supposed to rain all weekend.",
+      "potongan": [
+        "indoors just",
+        "in case",
+        "the picnic",
+        "we'd better",
+        "move"
+      ],
+      "jawab": [
+        "We'd better move the picnic indoors just in case."
+      ],
+      "bahas": {
+        "id": "Had better diikuti kata kerja dasar tanpa to.",
+        "en": "Had better is followed by a base verb without to."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "susun",
+      "tanya": "Did you see the line outside the bakery?",
+      "potongan": [
+        "talking",
+        "the place",
+        "has been",
+        "everyone",
+        "it must be",
+        "about"
+      ],
+      "jawab": [
+        "It must be the place everyone has been talking about."
+      ],
+      "bahas": {
+        "id": "Must be menyatakan kesimpulan, dan preposisi about tetap di akhir klausa relatif.",
+        "en": "Must be shows a conclusion, and the preposition stays at the end of the relative clause."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "susun",
+      "tanya": "How was your visit to your hometown?",
+      "potongan": [
+        "it used",
+        "to be",
+        "it's not",
+        "as",
+        "as quiet"
+      ],
+      "jawab": [
+        "It's not as quiet as it used to be."
+      ],
+      "bahas": {
+        "id": "Perbandingan negatif memakai not as ... as, dan used to menyatakan keadaan dahulu.",
+        "en": "A negative comparison uses not as ... as, and used to describes a past state."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "susun",
+      "tanya": "I can't find a parking space anywhere.",
+      "potongan": [
+        "we",
+        "wouldn't be",
+        "if we had",
+        "have left",
+        "driving",
+        "left earlier,",
+        "in circles"
+      ],
+      "jawab": [
+        "If we had left earlier, we wouldn't be driving in circles."
+      ],
+      "bahas": {
+        "id": "Pengandaian campuran: if + past perfect untuk masa lalu, would be untuk akibat sekarang.",
+        "en": "Mixed conditional: if + past perfect for the past, would be for the present result."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "susun",
+      "tanya": "Which apartment did you end up choosing?",
+      "potongan": [
+        "face",
+        "the park",
+        "windows",
+        "the one",
+        "we took",
+        "whose"
+      ],
+      "jawab": [
+        "We took the one whose windows face the park."
+      ],
+      "bahas": {
+        "id": "Whose menghubungkan the one dengan sesuatu yang dimilikinya.",
+        "en": "Whose links the one to something that belongs to it."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "susun",
+      "tanya": "Is the gym on Oak Street any good?",
+      "potongan": [
+        "open late",
+        "cheap,",
+        "is it",
+        "but it",
+        "not only",
+        "also stays"
+      ],
+      "jawab": [
+        "Not only is it cheap, but it also stays open late."
+      ],
+      "bahas": {
+        "id": "Setelah Not only di awal kalimat, kata kerja bantu mendahului subjek.",
+        "en": "After Not only at the start, the verb comes before the subject."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "susun",
+      "tanya": "Your sister's photography show opens soon, doesn't it?",
+      "potongan": [
+        "people",
+        "she's looking",
+        "see",
+        "think of it",
+        "seeing",
+        "forward to",
+        "what"
+      ],
+      "jawab": [
+        "She's looking forward to seeing what people think of it."
+      ],
+      "bahas": {
+        "id": "Look forward to diikuti verb-ing karena to di sini adalah preposisi.",
+        "en": "Look forward to takes an -ing form because to is a preposition here."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "286f7cad52d42fda"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "skema": 1,
+  "id": "ielts-s-008",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "speaking",
+  "judul": "A Family Celebration",
+  "tingkat": 2,
+  "menit": 14,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "part1",
+      "tema": "Your hometown",
+      "tanya": "What was it like growing up in your hometown?"
+    },
+    {
+      "id": 2,
+      "jenis": "part1",
+      "tema": "Your hometown",
+      "tanya": "What do visitors usually do there?"
+    },
+    {
+      "id": 3,
+      "jenis": "part1",
+      "tema": "Your hometown",
+      "tanya": "Is it easy to get around?"
+    },
+    {
+      "id": 4,
+      "jenis": "part1",
+      "tema": "Your hometown",
+      "tanya": "Would you like to live there again in the future?"
+    },
+    {
+      "id": 5,
+      "jenis": "part1",
+      "tema": "Phone calls",
+      "tanya": "Do you prefer calling people or sending messages?"
+    },
+    {
+      "id": 6,
+      "jenis": "part1",
+      "tema": "Phone calls",
+      "tanya": "Who do you phone most often?"
+    },
+    {
+      "id": 7,
+      "jenis": "part1",
+      "tema": "Phone calls",
+      "tanya": "Do you answer calls from numbers you do not know?"
+    },
+    {
+      "id": 8,
+      "jenis": "part1",
+      "tema": "Phone calls",
+      "tanya": "Did you enjoy talking on the phone as a child?"
+    },
+    {
+      "id": 9,
+      "jenis": "part2",
+      "tanya": "Describe a family celebration that you remember well.",
+      "poin": [
+        "what was being celebrated",
+        "where and when it took place",
+        "what people did during the celebration",
+        "and explain why you still remember it so clearly"
+      ],
+      "contoh": "The celebration that comes to mind is my grandparents' fiftieth wedding anniversary, which we held about three years ago in the front yard of their house in the village. My grandmother had insisted she didn't want any fuss, which, naturally, everyone ignored.\n\nRelatives turned up from all over. We borrowed plastic chairs from the neighbourhood hall, strung little lamps between two rambutan trees, and my uncles spent the whole morning arguing over how to grill the fish. There was yellow rice shaped into a tall cone, and my grandparents cut the top off together, rather clumsily.\n\nAfter dinner my cousins put on a short play about how the two of them met. According to family legend, he'd lent her an umbrella and then turned up every afternoon for a month to ask for it back. My youngest cousin played grandpa with a moustache drawn on in charcoal, and people were crying with laughter.\n\nWhat's stayed with me, though, is a tiny moment near the end. My grandfather, who I'd never once heard say anything sentimental, stood up and thanked her for putting up with him. He couldn't finish the sentence. He passed away the following year, so that evening was the last time all of us were together with him, and I'm so glad we didn't listen to her.",
+      "bahas": {
+        "id": "Saat persiapan, catat acaranya, dua atau tiga kegiatan, dan satu momen yang paling berkesan. Simpan momen itu untuk akhir, lalu jelaskan mengapa ia masih Anda ingat.",
+        "en": "While preparing, note the occasion, two or three activities and one standout moment. Save that moment for the end and explain why it has stayed with you."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "part3",
+      "tanya": "What kinds of occasions do families celebrate in your country?"
+    },
+    {
+      "id": 11,
+      "jenis": "part3",
+      "tanya": "Why are celebrations important for family relationships?"
+    },
+    {
+      "id": 12,
+      "jenis": "part3",
+      "tanya": "Have the ways people celebrate changed since your parents were young?"
+    },
+    {
+      "id": 13,
+      "jenis": "part3",
+      "tanya": "Do you think people spend too much money on celebrations these days?"
+    },
+    {
+      "id": 14,
+      "jenis": "part3",
+      "tanya": "Why might some traditions disappear while others survive for generations?"
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "746ce2d36adc52af"
+  }
+}

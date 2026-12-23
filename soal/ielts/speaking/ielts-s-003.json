@@ -1,0 +1,110 @@
+{
+  "skema": 1,
+  "id": "ielts-s-003",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "speaking",
+  "judul": "A Repaired Object",
+  "tingkat": 3,
+  "menit": 14,
+  "status": "draf",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "part1",
+      "tema": "Work or studies",
+      "tanya": "Do you work, or are you a student?"
+    },
+    {
+      "id": 2,
+      "jenis": "part1",
+      "tema": "Work or studies",
+      "tanya": "What is the first thing you do when you start your day there?"
+    },
+    {
+      "id": 3,
+      "jenis": "part1",
+      "tema": "Work or studies",
+      "tanya": "Which part of your work or studies do you enjoy least?"
+    },
+    {
+      "id": 4,
+      "jenis": "part1",
+      "tema": "Work or studies",
+      "tanya": "Would you like to be doing the same thing in ten years?"
+    },
+    {
+      "id": 5,
+      "jenis": "part1",
+      "tema": "Photographs",
+      "tanya": "Do you take many photos?"
+    },
+    {
+      "id": 6,
+      "jenis": "part1",
+      "tema": "Photographs",
+      "tanya": "What do you usually take pictures of?"
+    },
+    {
+      "id": 7,
+      "jenis": "part1",
+      "tema": "Photographs",
+      "tanya": "Do you ever print your photos?"
+    },
+    {
+      "id": 8,
+      "jenis": "part1",
+      "tema": "Photographs",
+      "tanya": "How do you feel about being photographed?"
+    },
+    {
+      "id": 9,
+      "jenis": "part2",
+      "tanya": "Describe something you owned that was broken and then repaired.",
+      "poin": [
+        "what the object was",
+        "how it got broken",
+        "who repaired it and how",
+        "and explain why you decided to repair it rather than replace it"
+      ],
+      "contoh": "I'm going to talk about an old wristwatch that used to belong to my grandfather. It's nothing fancy, just a steel watch with a cream-coloured face and a leather strap that had gone all stiff. I got it after he passed away, and I wore it pretty much every day.\n\nThen one morning, while I was rushing to catch a train, I knocked my wrist against a metal railing. The glass cracked right across, and a few hours later I realised the second hand had stopped moving. I felt awful, as though I'd let him down.\n\nMy first stop was a shopping centre, where the man behind the counter told me, quite cheerfully, that I'd be better off buying a new one. A colleague then told me about a repairer who has a tiny stall near the old market. He's been doing it for over thirty years. He opened the back, studied it through a magnifying glass, and said one small part had come loose and he'd have to hunt for matching glass. It took almost three weeks.\n\nThe bill was probably more than the watch is worth on paper. But I didn't want a replacement, because a new watch wouldn't have sat on my grandfather's wrist while he was teaching me to ride a bicycle. It's running a few minutes slow these days, and frankly, I don't mind at all.",
+      "bahas": {
+        "id": "Dalam 1 menit, susun ceritanya sebagai urutan: barang, saat rusak, proses perbaikan, lalu alasan. Butir terakhir paling mudah diperpanjang dengan menjelaskan nilai kenangan barang itu dan pilihan lain yang Anda tolak.",
+        "en": "In one minute, arrange the story in order: the object, the damage, the repair and then your reason. The last point is the easiest to develop by explaining what the object means to you and which other option you turned down."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "part3",
+      "tanya": "What kinds of things do people in your country usually get repaired?"
+    },
+    {
+      "id": 11,
+      "jenis": "part3",
+      "tanya": "Why do many people prefer to buy something new instead of fixing it?"
+    },
+    {
+      "id": 12,
+      "jenis": "part3",
+      "tanya": "Should schools teach children how to repair everyday items?"
+    },
+    {
+      "id": 13,
+      "jenis": "part3",
+      "tanya": "Should manufacturers be required to make products that are easier to repair?"
+    },
+    {
+      "id": 14,
+      "jenis": "part3",
+      "tanya": "How might a throwaway culture affect society in the long run?"
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": false,
+    "sidik": "8b3ad219081fc6a1"
+  }
+}

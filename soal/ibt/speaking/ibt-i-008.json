@@ -1,0 +1,61 @@
+{
+  "skema": 1,
+  "id": "ibt-i-008",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "speaking",
+  "judul": "Books and Libraries",
+  "tingkat": 3,
+  "menit": 4,
+  "status": "tayang",
+  "pengantar": "A library is gathering information about how people read. You will be asked about your reading habits and your views on libraries.",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "interview",
+      "tanya": "First, what kinds of things do you enjoy reading, and when do you read them?",
+      "contoh": "I enjoy mystery novels and long articles about science. I usually read the novels right before bed, maybe one or two chapters, and the articles on the bus. Mysteries are great at night because I want to guess who did it, although that sometimes keeps me up too late. Last week I told myself I'd stop at chapter twelve and ended up finishing the whole book around one in the morning. For school I read a lot of textbooks, of course, but I don't really count that as enjoyment.",
+      "bahas": {
+        "id": "Sebutkan jenis bacaan dan waktunya, lalu tambahkan satu cerita pendek.",
+        "en": "Give the type of reading and when you do it, then add a short story."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "interview",
+      "tanya": "Tell me about a book or article that changed the way you think about something.",
+      "contoh": "An article about food waste really stuck with me. It explained that when we throw away food, we also waste the water, fuel, and labor used to produce it. I had always thought leftover rice was a small thing. After reading it, I started looking at our kitchen differently and noticed we threw out vegetables almost every week. So my family began writing a short list before shopping and putting older items at the front of the fridge. It isn't perfect, but we waste much less now, and we spend less too.",
+      "bahas": {
+        "id": "Jelaskan pandangan lama Anda, apa yang Anda baca, dan perubahan sesudahnya.",
+        "en": "Explain your old view, what you read, and what changed."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "interview",
+      "tanya": "Now that so much is available online, do you think libraries are still important?",
+      "contoh": "Definitely. Not everything online is free, and a lot of it isn't reliable. Our university library pays for research journals that I couldn't afford on my own. Libraries also offer something the internet can't, which is a quiet place to work. I share a small room with my brother, who practices guitar, so during exams the library is the only place I can think. And the librarians are really helpful. One of them showed me how to search a database properly, and it probably saved me several hours on my last paper.",
+      "bahas": {
+        "id": "Berikan dua alasan singkat dan dukung masing-masing dengan pengalaman.",
+        "en": "Give two short reasons and back each with experience."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "interview",
+      "tanya": "How do you think parents or teachers can help children enjoy reading?",
+      "contoh": "I think the key is letting children choose what they read. If every book feels like an assignment, reading becomes a chore. My younger sister didn't like reading until our aunt gave her a comic about a girl who solves puzzles. She read it four times and then asked for the next one. Now she reads regular novels, too. Some adults worry that comics aren't serious enough, but they're a good doorway. It also helps when children see grown-ups reading for fun, because they copy what we do more than what we say.",
+      "bahas": {
+        "id": "Ajukan satu saran utama dan buktikan dengan contoh yang khusus.",
+        "en": "Offer one main suggestion and support it with a specific example."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "ebc77bcede114459"
+  }
+}

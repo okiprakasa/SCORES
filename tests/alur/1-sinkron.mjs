@@ -1,0 +1,140 @@
+import { KONFIG_PALSU, buatFirestore, pasangFirebase } from '../firebase-palsu.mjs';
+
+export default ({ uji, pastikan, siapkan }) => {
+  const server = { ubah: KONFIG_PALSU };
+  const masuk = async (pg, alamat, uid) => {
+    await pg.goto(`${alamat}#/setelan`);
+    await pg.evaluate((u) => { window.__akun = u; window.__lama = true; }, uid);
+    await pg.getByRole('button', { name: 'Masuk dengan Google' }).click();
+  };
+  const sudahMasuk = async (pg, uid) => { await pg.waitForFunction((u) => !window.__lama && document.body?.innerText.includes(u), `${uid}@contoh.test`); }; // setelah halaman dimuat ulang
+  const tulis = (pg, id, isi) => pg.evaluate(async ([id, isi]) => { const { db } = await import('./js/db.js'); await db.simpan('tulisan', { id, isi }); }, [id, isi]);
+  const baca = (pg) => pg.evaluate(async () => { const { db } = await import('./js/db.js'); return (await db.semua('tulisan')).map((x) => `${x.id}:${x.isi}`).sort().join(); });
+  const samakan = (pg) => pg.evaluate(async () => { await (await import('./js/sync.js')).sinkron({ tunggu: true }); });
+  const perangkatLain = async (browser, awan) => {
+    const ctx = await browser.newContext({ viewport: { width: 360, height: 740 }, locale: 'id-ID', serviceWorkers: 'block' });
+    await pasangFirebase(ctx, awan);
+    const pg = await ctx.newPage(); pg.setDefaultTimeout(8000);
+    return { ctx, pg };
+  };
+
+  uji('data perangkat ikut ke akun dan muncul di perangkat kedua', async ({ pg, ctx, browser, alamat }) => {
+    const awan = buatFirestore();
+    await pasangFirebase(ctx, awan);
+    await siapkan(pg, alamat);
+    await tulis(pg, 'a', 'satu'); await tulis(pg, 'b', 'dua');
+    await masuk(pg, alamat, 'oki'); await sudahMasuk(pg, 'oki'); await samakan(pg);
+    pastikan([...awan.data.keys()].every((k) => k.startsWith('users/oki/')), 'ada data di luar akun');
+    const lain = await perangkatLain(browser, awan);
+    await lain.pg.goto(alamat); // perangkat baru: masuk dari layar pertama tanpa mengisi ulang
+    await lain.pg.getByRole('link', { name: /Masuk dulu/ }).click();
+    await lain.pg.getByRole('heading', { name: 'Setelan' }).waitFor();
+    await masuk(lain.pg, alamat, 'oki'); await sudahMasuk(lain.pg, 'oki');
+    pastikan(await baca(lain.pg) === 'a:satu,b:dua', `perangkat kedua berisi ${await baca(lain.pg)}`);
+    await lain.pg.goto(`${alamat}#/hari-ini`);
+    await lain.pg.getByRole('heading', { name: 'Halo, Oki' }).waitFor();
+    // ubah dan hapus bolak-balik
+    await tulis(lain.pg, 'a', 'satu baru');
+    await lain.pg.evaluate(async () => { const { db } = await import('./js/db.js'); await db.hapus('tulisan', 'b'); });
+    await samakan(lain.pg); await samakan(pg);
+    pastikan(await baca(pg) === 'a:satu baru', `perangkat pertama berisi ${await baca(pg)}`);
+    await lain.ctx.close();
+  }, { server });
+
+  uji('perangkat kedua yang sudah diisi: setelan akun yang dipakai', async ({ pg, ctx, browser, alamat }) => {
+    const awan = buatFirestore();
+    await pasangFirebase(ctx, awan);
+    await siapkan(pg, alamat, { tanggal: '2099-03-14', target: 8 });
+    await masuk(pg, alamat, 'oki'); await sudahMasuk(pg, 'oki'); await samakan(pg);
+    const lain = await perangkatLain(browser, awan);
+    await siapkan(lain.pg, alamat, { tes: 'ibt', nama: 'Isian baru', setelan: { _u: Date.now() + 5000 } });
+    await masuk(lain.pg, alamat, 'oki'); await sudahMasuk(lain.pg, 'oki'); await samakan(lain.pg);
+    pastikan(/2099-03-14/.test(awan.data.get('users/oki/meta/setelan').j), 'tanggal tes di akun tertimpa isian awal perangkat baru');
+    pastikan(await lain.pg.evaluate(async () => { const { db } = await import('./js/db.js'); return (await db.kv('setelan')).tes; }) === 'ielts-ac', 'setelan akun tidak dipakai');
+    await lain.ctx.close();
+  }, { server });
+
+  uji('baris yang dihapus saat sedang terkirim tidak hidup lagi', async ({ pg, ctx, alamat }) => {
+    const awan = buatFirestore();
+    await pasangFirebase(ctx, awan);
+    await siapkan(pg, alamat);
+    await masuk(pg, alamat, 'oki'); await sudahMasuk(pg, 'oki'); await samakan(pg);
+    await tulis(pg, 'a', 'x');
+    awan.data.set('users/oki/tulisan/a', { j: '{"id":"a","isi":"x"}', u: 5, s: { __ts: awan.jam + 50 } }); // sudah sampai di server, jawabannya belum diterima
+    await pg.evaluate(async () => { const { db } = await import('./js/db.js'); await db.hapus('tulisan', 'a'); });
+    await samakan(pg);
+    pastikan(await baca(pg) === '', `hidup lagi: ${await baca(pg)}`);
+  }, { server });
+
+  uji('keluar menahan setelan yang belum terkirim dan bertanya soal rekaman', async ({ pg, ctx, alamat }) => {
+    const awan = buatFirestore();
+    await pasangFirebase(ctx, awan);
+    await siapkan(pg, alamat, { isi: { rekaman: [{ id: 'r', tgl: '2099-01-01' }] } });
+    await masuk(pg, alamat, 'oki'); await sudahMasuk(pg, 'oki'); await samakan(pg);
+    awan.putus = true;
+    await pg.getByLabel('Target skor').selectOption('9');
+    await pg.getByRole('button', { name: 'Keluar' }).click();
+    await pg.getByRole('button', { name: 'Keluar dan hapus rekaman' }).click();
+    await pg.getByText(/belum terkirim/i).waitFor();
+    pastikan(await pg.evaluate(async () => { const { db } = await import('./js/db.js'); return (await db.semua('rekaman')).length; }) === 1, 'rekaman terhapus walaupun keluar ditahan');
+  }, { server });
+
+  uji('orang kedua membatalkan: data orang pertama tetap dan tidak bocor', async ({ pg, ctx, alamat }) => {
+    const awan = buatFirestore();
+    await pasangFirebase(ctx, awan);
+    await siapkan(pg, alamat);
+    await masuk(pg, alamat, 'oki'); await sudahMasuk(pg, 'oki'); await samakan(pg);
+    await pg.evaluate(() => localStorage.removeItem('palsu.uid')); // sesi berakhir sendiri
+    await tulis(pg, 'rahasia', 'belum terkirim');
+    await pg.reload();
+    await masuk(pg, alamat, 'tamu');
+    await pg.getByRole('button', { name: 'Batal' }).click();
+    await pg.waitForTimeout(400);
+    pastikan(await baca(pg) === 'rahasia:belum terkirim', `data di perangkat: "${await baca(pg)}"`);
+    pastikan(![...awan.data.keys()].some((k) => k.startsWith('users/tamu')), 'data terkirim ke akun tamu');
+    pastikan(await pg.evaluate(() => localStorage.getItem('palsu.uid')) === null, 'tamu masih masuk');
+  }, { server });
+
+  uji('orang kedua melanjutkan: perangkat berisi datanya sendiri', async ({ pg, ctx, alamat }) => {
+    const awan = buatFirestore();
+    await pasangFirebase(ctx, awan);
+    await siapkan(pg, alamat); await tulis(pg, 'a', 'milik oki');
+    await masuk(pg, alamat, 'oki'); await sudahMasuk(pg, 'oki'); await samakan(pg);
+    await pg.evaluate(() => localStorage.removeItem('palsu.uid')); await pg.reload();
+    await masuk(pg, alamat, 'tamu');
+    await pg.getByRole('button', { name: 'Ganti akun' }).click();
+    await sudahMasuk(pg, 'tamu');
+    pastikan(await baca(pg) === '', 'tulisan akun lama masih ada');
+    pastikan(![...awan.data.keys()].some((k) => k.startsWith('users/tamu/tulisan')), 'tulisan akun lama terkirim ke tamu');
+  }, { server });
+
+  uji('internet putus: perubahan menunggu lalu terkirim, keluar ditahan', async ({ pg, ctx, alamat }) => {
+    const awan = buatFirestore();
+    await pasangFirebase(ctx, awan);
+    await siapkan(pg, alamat);
+    await masuk(pg, alamat, 'oki'); await sudahMasuk(pg, 'oki'); await samakan(pg);
+    awan.putus = true;
+    await tulis(pg, 'a', 'saat putus');
+    await pg.getByRole('button', { name: 'Keluar' }).click();
+    await pg.getByText(/belum terkirim/i).waitFor();
+    pastikan(await baca(pg) === 'a:saat putus', 'data hilang saat gagal keluar');
+    awan.putus = false;
+    await samakan(pg);
+    pastikan(awan.data.has('users/oki/tulisan/a'), 'tidak terkirim setelah tersambung');
+    await pg.getByRole('button', { name: 'Keluar' }).click();
+    await pg.getByRole('button', { name: 'Masuk dengan Google' }).waitFor();
+    pastikan(await baca(pg) === '', 'data masih ada setelah keluar');
+  }, { server });
+
+  uji('hapus akun menghapus data di server', async ({ pg, ctx, alamat }) => {
+    const awan = buatFirestore();
+    await pasangFirebase(ctx, awan);
+    await siapkan(pg, alamat); await tulis(pg, 'a', 'x');
+    await masuk(pg, alamat, 'oki'); await sudahMasuk(pg, 'oki'); await samakan(pg);
+    pastikan(awan.data.size > 1, 'data awal tidak terkirim');
+    await pg.getByRole('button', { name: 'Hapus semua data' }).click();
+    await pg.getByRole('button', { name: 'Hapus semuanya' }).click();
+    await pg.getByRole('button', { name: 'Buat rencana saya' }).waitFor();
+    pastikan(awan.data.size === 0, `tersisa di server: ${[...awan.data.keys()]}`);
+  }, { server });
+};

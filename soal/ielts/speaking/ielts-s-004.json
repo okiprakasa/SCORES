@@ -1,0 +1,110 @@
+{
+  "skema": 1,
+  "id": "ielts-s-004",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "speaking",
+  "judul": "A Dish I Cook",
+  "tingkat": 2,
+  "menit": 14,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "part1",
+      "tema": "Your studies",
+      "tanya": "What are you studying, or what did you study?"
+    },
+    {
+      "id": 2,
+      "jenis": "part1",
+      "tema": "Your studies",
+      "tanya": "Why did you choose that subject?"
+    },
+    {
+      "id": 3,
+      "jenis": "part1",
+      "tema": "Your studies",
+      "tanya": "Do you prefer studying alone or with other people?"
+    },
+    {
+      "id": 4,
+      "jenis": "part1",
+      "tema": "Your studies",
+      "tanya": "Which class do you remember most clearly?"
+    },
+    {
+      "id": 5,
+      "jenis": "part1",
+      "tema": "Mornings",
+      "tanya": "What time do you usually get up?"
+    },
+    {
+      "id": 6,
+      "jenis": "part1",
+      "tema": "Mornings",
+      "tanya": "What is the first thing you do after waking up?"
+    },
+    {
+      "id": 7,
+      "jenis": "part1",
+      "tema": "Mornings",
+      "tanya": "Do you find it easy to get out of bed?"
+    },
+    {
+      "id": 8,
+      "jenis": "part1",
+      "tema": "Mornings",
+      "tanya": "Are your weekend mornings different from your weekday mornings?"
+    },
+    {
+      "id": 9,
+      "jenis": "part2",
+      "tanya": "Describe a dish that you enjoy preparing for other people.",
+      "poin": [
+        "what the dish is",
+        "who taught you to make it",
+        "when you usually prepare it",
+        "and explain why you enjoy making it for others"
+      ],
+      "contoh": "The dish I'd pick is chicken soup, or soto ayam as we call it, the yellow kind with turmeric and lemongrass. It's hardly an exotic choice, I know, but it's the one thing I can cook with real confidence.\n\nI learnt it from my aunt during a school holiday. She never used measurements, so I'd stand next to her while she threw in a bit of this and a handful of that, and whenever I asked how much, she'd just say, \"Until it smells right.\" I wasn't much help, to be honest. My main job was shredding the chicken and burning my fingers.\n\nThese days I usually make it on the first Sunday of the month, when a few friends from my old boarding house come round. I start quite early, since the broth needs a couple of hours, and I lay everything out in separate bowls: bean sprouts, boiled eggs, fried shallots, lime, and a fiercely hot chilli paste. Then everyone builds their own bowl.\n\nThat's actually the part I enjoy most. People who've been quiet all week suddenly start arguing about whether you should put the rice in the soup or eat it on the side. It doesn't cost much, it's very forgiving if you make a mistake, and there's something lovely about watching someone go back for seconds without even asking.",
+      "bahas": {
+        "id": "Catat bahan khas, satu langkah memasak, dan satu momen makan bersama selama persiapan. Perpanjang dengan cerita saat Anda belajar memasaknya dan reaksi orang yang memakannya.",
+        "en": "During preparation, note the key ingredients, one cooking step and one moment at the table. Lengthen your answer with the story of learning the dish and how people react when they eat it."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "part3",
+      "tanya": "Why is sharing food important in many cultures?"
+    },
+    {
+      "id": 11,
+      "jenis": "part3",
+      "tanya": "Are young people in your country learning to cook traditional dishes?"
+    },
+    {
+      "id": 12,
+      "jenis": "part3",
+      "tanya": "How have food delivery services changed family mealtimes?"
+    },
+    {
+      "id": 13,
+      "jenis": "part3",
+      "tanya": "Should cooking be a compulsory subject at school?"
+    },
+    {
+      "id": 14,
+      "jenis": "part3",
+      "tanya": "To what extent can a traditional dish change and still remain part of a culture?"
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "9ad4c8efc3fd2def"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "skema": 1,
+  "id": "ielts-w2-005",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "Empty City Centres",
+  "tingkat": 3,
+  "menit": 40,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task2",
+      "tipe": "two-part",
+      "tanya": "In many towns and cities, shops and offices in the central area are standing empty.\n\nWhy is this happening? What could be done to bring life back to these areas?",
+      "contoh": "Walking through the middle of many towns today, one passes shuttered windows and \"to let\" signs. This decline is mainly the result of changes in how people shop and work, and I believe it can be reversed if central areas are given a wider range of uses.\n\nThe most obvious explanation is the growth of online shopping. When a pair of shoes can be ordered from the sofa and returned free of charge, there is less reason to travel into town, especially if parking is expensive. Large retail parks on the outskirts have drawn away many of the remaining customers. Meanwhile, more employees now work from home for part of the week, so cafés, dry cleaners and other businesses that depended on office workers have lost regular trade. High rents then make it hard for new tenants to replace those who leave.\n\nThe solution is unlikely to lie in recreating the shopping streets of the past. Instead, city councils should make the centre a place where people live and spend their free time. Unused offices could be converted into flats, which would provide much-needed housing and ensure that streets are busy in the evenings as well as at midday. Vacant shops might be offered at low rents on short leases to craftspeople, clinics, libraries or community groups, giving residents a reason to visit that a website cannot provide.\n\nPublic space matters as well. A square with trees, seating and a weekend market invites people to linger, and those who linger tend to spend money nearby. Reliable buses and safe cycle routes would make the journey easier.\n\nIn summary, city centres are emptying because shopping and office work have moved elsewhere. Mixing homes, services and attractive public areas offers the most realistic way to revive them.",
+      "bahas": {
+        "id": "Ada dua pertanyaan, yaitu mengapa hal ini terjadi dan apa yang bisa dilakukan, dan keduanya harus dijawab dengan porsi yang cukup. Jebakannya adalah panjang membahas belanja daring lalu memberi solusi dalam satu kalimat. Contoh ini memberi satu paragraf untuk sebab dan dua paragraf untuk solusi yang konkret.",
+        "en": "There are two questions, why it happens and what could be done, and each needs real development. The trap is a long account of online shopping followed by a one-line solution. The model gives one paragraph to causes and two to concrete remedies."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "8e548ea4d3c82fe4"
+  }
+}

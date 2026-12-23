@@ -1,0 +1,37 @@
+{
+  "skema": 1,
+  "id": "ibt-email-007",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Garden Plot Inquiry",
+  "tingkat": 4,
+  "menit": 7,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "email",
+      "tanya": "A community garden near your home has announced that a few planting plots will be available this spring. You have little gardening experience but would like to join. You want to write to the garden coordinator, Mrs. Mensah.",
+      "poin": [
+        "Explain why you want a plot",
+        "Describe what you can contribute to the garden",
+        "Ask about something you need to know before joining"
+      ],
+      "kepada": "Mrs. Mensah",
+      "perihal": "Interest in a spring planting plot",
+      "contoh": "Dear Mrs. Mensah,\n\nI saw the notice on Elm Street about the plots opening this spring, and I would very much like to be considered for one. I live in a small apartment with no balcony, and I have wanted to learn how to grow vegetables ever since my daughter asked where carrots come from.\n\nAlthough I am a beginner, I can offer a few useful things. I am a bookkeeper, so I would be glad to help track membership fees and supply costs. I am also free on Saturday mornings and happy to take on less glamorous jobs, such as turning compost or repairing fences.\n\nBefore applying, could you tell me whether new members are paired with experienced gardeners? I would also like to know if tools are shared or if each person needs to bring their own.\n\nI look forward to hearing from you.\n\nKind regards,\nElena Petrova",
+      "bahas": {
+        "id": "Tugas ini meminta Anda memperkenalkan minat dengan alasan pribadi, menawarkan kontribusi nyata, dan bertanya dengan sopan. Kesalahan yang sering terjadi adalah hanya menulis \"I love nature\" tanpa rincian, atau lupa mengajukan pertanyaan.",
+        "en": "This task asks you to express interest with a personal reason, offer a concrete contribution, and ask a polite question. A common mistake is writing only \"I love nature\" with no detail, or forgetting the question."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "768fe19a681c53e8"
+  }
+}

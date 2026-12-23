@@ -1,0 +1,41 @@
+{
+  "skema": 1,
+  "id": "ibt-diskusi-009",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Paying for News",
+  "tingkat": 4,
+  "menit": 10,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "diskusi",
+      "guru": "Dr. Kaplan",
+      "tanya": "Today's topic is the future of journalism. Many news organizations now require readers to pay for online articles, while others stay free and depend on advertising or donations. Some people argue that reliable information should be available to everyone. Is it reasonable for news websites to charge readers? Why do you think so?",
+      "teman": [
+        {
+          "nama": "Noor",
+          "isi": "I think it is reasonable. Good reporting takes time, travel, and trained people. If readers do not pay, companies must rely on advertisements, which pushes them to publish dramatic headlines that attract clicks rather than careful stories."
+        },
+        {
+          "nama": "Felix",
+          "isi": "I'm not comfortable with it. When accurate articles are locked, people who cannot afford them turn to free sources that may be full of rumors. That is bad for elections and public safety, not just for individual readers."
+        }
+      ],
+      "contoh": "Charging is reasonable, but not for every story and not at one price for everyone. Noor is right that reporting costs money. A journalist who spends three months examining a city budget cannot be paid with good intentions. Still, Felix points to a danger that matters to the whole society, not only to the news company.\n\nA practical answer is to separate urgent public information from other content. Articles about storms, disease outbreaks, and how to vote could remain open to all, while long features, opinion columns, and sports analysis require a subscription. Publishers could also offer free access through public libraries and schools. My local library already does this with two newspapers, so people can read them without paying anything themselves. Such arrangements keep journalists employed while preventing money from deciding who stays informed in an emergency.",
+      "bahas": {
+        "id": "Tugas ini meminta penilaian apakah wajar situs berita memungut biaya, dengan alasan yang menimbang pembaca dan penerbit. Kesalahan yang sering terjadi adalah hanya bicara soal keuangan pribadi tanpa membahas akses informasi.",
+        "en": "This task asks whether charging for news is reasonable, weighing both readers and publishers. A common mistake is discussing personal budgets only and skipping access to information."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "4558909847bc05bc"
+  }
+}

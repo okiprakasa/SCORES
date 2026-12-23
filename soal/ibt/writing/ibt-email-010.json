@@ -1,0 +1,37 @@
+{
+  "skema": 1,
+  "id": "ibt-email-010",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Advice for Newcomer",
+  "tingkat": 3,
+  "menit": 7,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "email",
+      "tanya": "A new coworker, Thandiwe, will join your office next week. Thandiwe has written to ask you about getting to work, since you have made the same trip for two years. You want to reply with helpful advice.",
+      "poin": [
+        "Recommend a way to get to the office",
+        "Warn Thandiwe about one possible problem",
+        "Offer help during the first week"
+      ],
+      "kepada": "Thandiwe",
+      "perihal": "Re: Getting to the office",
+      "contoh": "Hi Thandiwe,\n\nWelcome to the team! We're all looking forward to having you here on Monday.\n\nFrom your neighborhood, I'd skip driving and take the Number 12 train to Harbor Station. The office is a five-minute walk from the south exit, and the ride takes about half an hour. A monthly pass costs much less than parking downtown, and the company pays part of it if you submit the form to Human Resources.\n\nOne thing to watch out for: the south exit closes for cleaning on some mornings. If you see the gate down, use the north exit and allow an extra ten minutes. It confused me more than once when I started.\n\nIf you like, I can meet you at the station at 8:30 on Monday and walk over with you. I could also show you around and introduce you at lunch.\n\nSee you soon,\nRafael",
+      "bahas": {
+        "id": "Tugas ini meminta balasan yang ramah kepada rekan kerja baru dengan saran, peringatan, dan tawaran bantuan yang konkret. Kesalahan yang sering terjadi adalah saran tanpa alasan atau tawaran sekadar \"let me know if you need anything\".",
+        "en": "This task asks for a warm reply to a new colleague with concrete advice, a warning, and an offer of help. A common mistake is giving advice without reasons or offering only \"let me know if you need anything.\""
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "aef6e6a57d566790"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "skema": 1,
+  "id": "ielts-w2-001",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "Practical Life Skills",
+  "tingkat": 2,
+  "menit": 40,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task2",
+      "tipe": "opinion",
+      "tanya": "Some people believe that secondary schools should set aside regular lesson time for everyday skills such as cooking, budgeting and basic repairs, even if this means less time for academic subjects.\n\nTo what extent do you agree or disagree?",
+      "contoh": "Many teenagers can solve a quadratic equation but have no idea how to read a payslip or prepare a simple meal. For this reason, some argue that schools should teach everyday skills during normal lesson time. I largely agree, provided that the time taken from academic study is modest.\n\nThe strongest argument for such lessons is that they prepare young people for problems they are certain to face. Not every pupil will need advanced chemistry, but all of them will have to manage money and feed themselves. Parents are often assumed to pass on these abilities, yet many are too busy, or were never taught them. A weekly class in budgeting could show a sixteen-year-old how interest on a loan grows before they sign up for one, which is far better than learning through debt.\n\nPractical lessons may also support academic learning instead of simply competing with it. Working out the cost of a week's meals requires percentages and estimation, while fixing a leaking tap makes ideas about pressure concrete. Students who feel lost in abstract lessons often gain confidence when they can see an immediate result.\n\nAdmittedly, there is a limit to how much a timetable can hold. If mathematics, science or literature were cut heavily, pupils might struggle to enter university, and schools cannot replace families entirely. However, this is a reason to design the course carefully rather than to reject it. One period a week, taken partly from optional activities or revision sessions, would be enough to cover the essentials over several years.\n\nIn conclusion, I believe that everyday skills deserve a regular place in secondary education. As long as core subjects remain the priority, a small amount of practical teaching would leave school leavers better equipped for adult life without seriously weakening their qualifications.",
+      "bahas": {
+        "id": "Anda diminta menyatakan sejauh mana setuju, termasuk soal syarat \"walaupun waktu pelajaran akademik berkurang\". Jebakan umumnya adalah hanya memuji manfaat keterampilan hidup tanpa membahas pengorbanan waktu tersebut. Contoh ini mengambil posisi setuju dengan batasan yang jelas, lalu menjawab keberatan utamanya.",
+        "en": "You are asked how far you agree, including the condition that academic time would be reduced. A common mistake is to praise life skills without discussing that trade-off. The model takes a clear position with a limit and then answers the main objection."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "e1246ebf20e64a8c"
+  }
+}

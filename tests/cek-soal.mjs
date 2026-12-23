@@ -7,6 +7,7 @@ import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { AKAR } from '../alat/umum.mjs';
+import { periksaTugas } from './bentuk-tugas.mjs';
 
 const TES = ['ielts-ac', 'ielts-gt', 'ibt', 'itp'];
 const BAGIAN = ['listening', 'reading', 'writing', 'speaking', 'structure'];
@@ -73,6 +74,7 @@ export function periksaPaket(jalur, p) {
     }
     for (const b of ['id', 'en']) if (!terisi(s.bahas?.[b])) salah(`pembahasan ${b} kosong`);
   }
+  periksaTugas(p, (pesan) => g.push(pesan));
   if (p.status === 'tayang') {
     const t = p.tinjau || {};
     if (t.cocok !== true || !terisi(t.oleh) || !terisi(t.tanggal)) g.push('tayang tanpa uji buta yang cocok');

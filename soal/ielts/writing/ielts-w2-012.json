@@ -1,0 +1,32 @@
+{
+  "skema": 1,
+  "id": "ielts-w2-012",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "Learning Languages Later",
+  "tingkat": 3,
+  "menit": 40,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task2",
+      "tipe": "two-part",
+      "tanya": "An increasing number of adults are choosing to learn a foreign language long after they have left school.\n\nWhy are they doing this? Is it a positive or a negative development?",
+      "contoh": "Evening classes and language applications are now filled with people in their thirties, fifties and beyond. They have both practical and personal motives for returning to study, and I regard this as a clearly positive trend.\n\nFor many, the reason is work or migration. Companies trade across borders, and an employee who can greet a client and follow a meeting in Spanish or Mandarin may be considered for posts that were previously out of reach. Others have moved abroad and need the local language to talk to a doctor or understand a letter from their child's school. Easier access is a further factor, since a short lesson on a phone can now be fitted into a bus journey.\n\nPersonal interest matters just as much. Cheap travel and foreign television series have made other cultures feel closer, and some learners want to enjoy them without relying on subtitles. Retired people often take up a language to keep their minds active and to meet others, while those who married into a family from another country may wish to chat with their relatives.\n\nI believe these developments are beneficial. Learning a language in adulthood demands patience and a willingness to make mistakes, qualities that can carry over into other parts of life. It can also reduce prejudice, because someone who studies how other people express themselves usually becomes curious about how they live. One possible drawback is that busy adults sometimes spend money on courses, make slow progress and give up discouraged. However, this reflects unrealistic expectations rather than any harm in the activity itself.\n\nIn summary, adults study languages to improve their prospects, settle in new places and satisfy their curiosity. The benefits to individuals and to understanding between communities make this a welcome change.",
+      "bahas": {
+        "id": "Ada dua pertanyaan: alasannya, dan apakah perkembangan ini positif atau negatif. Jebakannya adalah menjelaskan alasan dengan panjang lalu tidak memberi penilaian yang tegas. Contoh ini menyatakan sikap sejak pembukaan, menjelaskan motif praktis dan pribadi, lalu mempertahankan penilaian positifnya.",
+        "en": "There are two questions: the reasons, and whether the trend is positive or negative. The trap is explaining reasons at length and never giving a firm judgement. The model states its view in the introduction, covers practical and personal motives, then defends the positive verdict."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "045f1ee7ddaf6d73"
+  }
+}

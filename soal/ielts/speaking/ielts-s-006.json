@@ -1,0 +1,110 @@
+{
+  "skema": 1,
+  "id": "ielts-s-006",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "speaking",
+  "judul": "A Self-Taught Skill",
+  "tingkat": 3,
+  "menit": 14,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "part1",
+      "tema": "Your home",
+      "tanya": "How long have you lived in your current home?"
+    },
+    {
+      "id": 2,
+      "jenis": "part1",
+      "tema": "Your home",
+      "tanya": "Who do you share it with?"
+    },
+    {
+      "id": 3,
+      "jenis": "part1",
+      "tema": "Your home",
+      "tanya": "Which household task do you mind the least?"
+    },
+    {
+      "id": 4,
+      "jenis": "part1",
+      "tema": "Your home",
+      "tanya": "What would your ideal living room look like?"
+    },
+    {
+      "id": 5,
+      "jenis": "part1",
+      "tema": "Plants",
+      "tanya": "Do you have any plants at home?"
+    },
+    {
+      "id": 6,
+      "jenis": "part1",
+      "tema": "Plants",
+      "tanya": "Did your family grow anything when you were a child?"
+    },
+    {
+      "id": 7,
+      "jenis": "part1",
+      "tema": "Plants",
+      "tanya": "Are there many green areas near you?"
+    },
+    {
+      "id": 8,
+      "jenis": "part1",
+      "tema": "Plants",
+      "tanya": "Would you like to learn more about gardening?"
+    },
+    {
+      "id": 9,
+      "jenis": "part2",
+      "tanya": "Describe a practical skill that you taught yourself.",
+      "poin": [
+        "what the skill is",
+        "when you started learning it",
+        "how you went about learning it",
+        "and explain what difference it has made to your life"
+      ],
+      "contoh": "I'd like to tell you about how I learnt to cut hair, which isn't something I ever imagined myself doing. It all started a few years back when everything was shut for weeks and my younger brother was beginning to look like a mop.\n\nI ordered a cheap pair of scissors and an electric clipper online, and I watched an awful lot of videos. My favourite was by a barber who explained why you do each step, instead of just showing off the finished result. I'd pause it every few seconds, try the movement in the air, and only then go anywhere near my brother's head.\n\nThe first attempt was, well, memorable. One side ended up noticeably shorter than the other, and he wore a cap indoors for about a week. But I kept at it. I realised that going slowly and checking in the mirror from different angles mattered far more than having expensive equipment.\n\nNow I do his hair and my dad's roughly once a month. It saves us some money, obviously, but the bigger change is that my dad and I actually talk while I'm doing it. He's not a chatty man, yet put a towel round his shoulders and he'll tell you all about his first job. It's also made me less afraid of being bad at something new, because I've seen how quickly bad can turn into decent.",
+      "bahas": {
+        "id": "Pilih keterampilan yang punya cerita gagal agar mudah diceritakan; catat awal belajar, caranya, satu kesalahan, dan manfaatnya. Kesalahan pertama dan perubahan yang Anda rasakan memberi bahan untuk mengisi 2 menit.",
+        "en": "Choose a skill that comes with a story of failure, and note how you started, your method, one mistake and the benefit. That first mistake and the change you noticed will help you fill two minutes."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "part3",
+      "tanya": "Which practical skills are useful for adults to have?"
+    },
+    {
+      "id": 11,
+      "jenis": "part3",
+      "tanya": "Is learning from online videos as effective as learning from a teacher?"
+    },
+    {
+      "id": 12,
+      "jenis": "part3",
+      "tanya": "Why do some people give up quickly when they try something new?"
+    },
+    {
+      "id": 13,
+      "jenis": "part3",
+      "tanya": "Do you think practical skills are valued as highly as academic qualifications?"
+    },
+    {
+      "id": 14,
+      "jenis": "part3",
+      "tanya": "As machines take over more tasks, which human skills will remain important?"
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "55580c54ad023643"
+  }
+}

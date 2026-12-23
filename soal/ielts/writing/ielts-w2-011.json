@@ -1,0 +1,32 @@
+{
+  "skema": 1,
+  "id": "ielts-w2-011",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "Free Public Transport",
+  "tingkat": 3,
+  "menit": 40,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task2",
+      "tipe": "opinion",
+      "tanya": "Some people say that the best way to reduce traffic congestion in cities is to make all public transport free.\n\nTo what extent do you agree or disagree?",
+      "contoh": "Traffic jams waste time and pollute the air in cities around the world, and free buses and trains are sometimes presented as the ideal cure. Although removing fares would help some people, I disagree that it is the best way to reduce congestion.\n\nThe main weakness of the idea is that price is rarely what keeps drivers in their cars. A commuter who must wait twenty-five minutes for a crowded bus, change twice and then walk in the rain is unlikely to give up a private vehicle simply because the ticket costs nothing. Those most attracted by free travel may be people who previously walked or cycled, which does nothing to clear the roads.\n\nThere is also the question of money. Fares pay for part of the drivers, fuel and repairs that keep a network running. If this income disappeared, the authorities would have to raise taxes or cut spending, and services might become less frequent. A free system that is slow and unreliable would probably persuade even fewer motorists to switch.\n\nA better strategy is to improve quality while making driving less attractive in the busiest areas. Dedicated bus lanes allow passengers to pass queuing cars, and frequent services remove the need to study a timetable. At the same time, charging vehicles to enter the centre or limiting cheap parking gives drivers a direct reason to reconsider, and the money raised can be invested in new routes. Reduced fares could still be offered to students, pensioners and low-income residents, who benefit most from them.\n\nIn conclusion, free public transport may be a generous social policy, but it is not the most effective answer to congestion. Fast, dependable services combined with sensible restrictions on car use are far more likely to succeed.",
+      "bahas": {
+        "id": "Kata kuncinya adalah \"the best way\": Anda harus menilai apakah transportasi gratis merupakan cara terbaik, bukan sekadar cara yang baik. Banyak penulis hanya menyebut manfaat transportasi umum tanpa membandingkannya dengan cara lain. Contoh ini tidak setuju, menjelaskan kelemahannya, lalu menawarkan alternatif yang lebih kuat.",
+        "en": "The key words are \"the best way\": judge whether free transport is the best measure, not merely a good one. Many writers praise public transport without comparing it with other options. The model disagrees, explains the weaknesses and offers a stronger alternative."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "fddb7ab6525cf7cd"
+  }
+}

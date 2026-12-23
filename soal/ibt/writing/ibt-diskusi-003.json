@@ -1,0 +1,41 @@
+{
+  "skema": 1,
+  "id": "ibt-diskusi-003",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Grading Group Work",
+  "tingkat": 3,
+  "menit": 10,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "diskusi",
+      "guru": "Dr. Whitfield",
+      "tanya": "Many college courses require group projects, but grading them is difficult. Some instructors give every member the same grade to encourage cooperation. Others prefer to grade each student separately according to individual contributions. In your opinion, which approach is fairer and more useful for learning? Please give reasons for your view.",
+      "teman": [
+        {
+          "nama": "Hana",
+          "isi": "A shared grade makes the most sense to me. In real workplaces, a team succeeds or fails together. If students know they share the result, they have a reason to help a member who is struggling instead of protecting only their own part."
+        },
+        {
+          "nama": "Luis",
+          "isi": "I strongly prefer individual grades. I have been in groups where one or two people did nearly everything and everyone received the same score. That rewards students who contribute little and discourages those who work hard."
+        }
+      ],
+      "contoh": "I think a mixed system is fairest, with most of the grade based on individual work. Luis describes a real problem, and it affects learning as well as fairness: a student who lets others write the whole report never practices writing it. Hana's concern is also valid, because purely separate grades can turn teammates into competitors.\n\nMy suggestion is to give perhaps thirty percent for the final product and seventy percent for each person's contribution. To measure contribution, instructors could require short progress notes every week, in which students record what they completed and whom they helped. Including help in the record is important. In my statistics course, a classmate spent an hour explaining a graph to me, and that effort deserved credit even though it did not appear on any slide.",
+      "bahas": {
+        "id": "Tugas ini meminta pilihan antara dua cara menilai, atau gabungannya, dengan alasan tentang keadilan dan manfaat belajar. Kesalahan yang sering terjadi adalah hanya membahas keadilan dan melupakan bagian pertanyaan tentang pembelajaran.",
+        "en": "This task asks you to choose a grading approach, or a mix, and address both fairness and learning. A common mistake is discussing fairness only and ignoring the learning part of the question."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "fac35635b6c3000b"
+  }
+}

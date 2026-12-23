@@ -1,0 +1,61 @@
+{
+  "skema": 1,
+  "id": "ielts-ac-w1-003",
+  "tes": [
+    "ielts-ac"
+  ],
+  "bagian": "writing",
+  "judul": "Town Recycling Rates",
+  "tingkat": 2,
+  "menit": 20,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task1",
+      "tanya": "The bar chart shows the percentage of household waste that was recycled in four towns in 2010 and 2020.\n\nReport the main features in a summary, making comparisons wherever they are relevant. Write at least 150 words.",
+      "data": {
+        "jenis": "batang",
+        "judul": "Household waste recycled in four towns, 2010 and 2020",
+        "satuan": "%",
+        "x": [
+          "Ashby",
+          "Brookdale",
+          "Carwick",
+          "Dunmore"
+        ],
+        "seri": [
+          {
+            "nama": "2010",
+            "nilai": [
+              20,
+              35,
+              50,
+              15
+            ]
+          },
+          {
+            "nama": "2020",
+            "nilai": [
+              45,
+              50,
+              40,
+              30
+            ]
+          }
+        ]
+      },
+      "contoh": "The chart compares the proportion of domestic rubbish recycled by residents of Ashby, Brookdale, Carwick and Dunmore in two years a decade apart.\n\nOverall, recycling became more common in three of the four towns, Carwick being the only exception. In addition, the leading position passed from Carwick to Brookdale, while Dunmore ranked last in both years.\n\nIn 2010, Carwick recycled half of its household waste, far more than Brookdale, which stood at 35%. The figures for Ashby and Dunmore were considerably lower, at 20% and 15% respectively.\n\nTen years later, Ashby had experienced the most dramatic change, with its rate rising by 25 percentage points to 45%. Brookdale and Dunmore both recorded increases of 15 points, reaching 50% and 30% in turn. Carwick, however, moved in the opposite direction, as its figure dropped by 10 points to 40%. As a result, it fell from first to third place, behind both Brookdale and Ashby. Dunmore, despite doubling its rate, remained at the bottom of the ranking.",
+      "bahas": {
+        "id": "Ringkasan umum Anda wajib menyebut bahwa tiga kota naik, Carwick justru turun, dan peringkat teratas berpindah ke Brookdale. Bedakan poin persentase dengan persen: kenaikan dari 20% ke 45% adalah 25 poin persentase, bukan 25%.",
+        "en": "State in the overview that three towns improved, Carwick declined and Brookdale took the lead. Distinguish percentage points from per cent: a rise from 20% to 45% is 25 percentage points, not 25%."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "f3d390931ea947e8"
+  }
+}

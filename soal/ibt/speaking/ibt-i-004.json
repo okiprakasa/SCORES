@@ -1,0 +1,61 @@
+{
+  "skema": 1,
+  "id": "ibt-i-004",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "speaking",
+  "judul": "Sleep and Energy",
+  "tingkat": 3,
+  "menit": 4,
+  "status": "tayang",
+  "pengantar": "You have volunteered for a research project on sleep among young adults. The researcher will ask about your sleep habits and your opinions about rest.",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "interview",
+      "tanya": "To begin, what does a typical night look like for you before you go to sleep?",
+      "contoh": "A typical night starts with me telling myself I'll go to bed at eleven, and then it's usually closer to midnight. After dinner I finish any coursework, take a shower, and get into bed with my phone. That last part is the trouble. I'll open a short video just to relax, and suddenly forty minutes are gone. Lately I've been charging the phone across the room and reading a few pages of a novel instead. On the nights I actually do that, I fall asleep much faster and feel better in the morning.",
+      "bahas": {
+        "id": "Ceritakan rutinitas secara berurutan dan akui satu kebiasaan yang ingin Anda ubah.",
+        "en": "Walk through your routine in order and mention one habit you would like to change."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "interview",
+      "tanya": "Tell me about a time when you didn't get enough sleep. How did it affect you?",
+      "contoh": "During finals last year, I slept only about three hours before an accounting exam because I was trying to cover every chapter. In the exam room I read the first question three times and still couldn't understand what it was asking. I knew the material, but I kept making silly addition mistakes. Afterward, I had a headache and slept the whole afternoon, so I lost study time anyway. My score was lower than on the midterm. That convinced me that sleeping is part of preparing, not something I can trade for more reading.",
+      "bahas": {
+        "id": "Hubungkan kurang tidur dengan akibat yang spesifik, bukan hanya mengatakan Anda lelah.",
+        "en": "Link the lack of sleep to specific effects instead of just saying you were tired."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "interview",
+      "tanya": "Some people believe classes should not start early in the morning. Do you agree?",
+      "contoh": "Yes, I'd support starting a bit later, maybe at nine instead of seven. A lot of students live far away, so a seven o'clock class means waking up before five thirty. I had one like that, and half the room looked asleep for the first thirty minutes. The instructor was good, but we weren't really learning much. Some people argue that early classes build discipline, and I understand that. Still, I think a class is for learning, and it's hard to learn when your brain isn't awake yet.",
+      "bahas": {
+        "id": "Sebutkan pandangan lawan secara singkat, lalu jelaskan mengapa Anda tetap pada pendapat Anda.",
+        "en": "Briefly mention the opposing view, then explain why you keep your position."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "interview",
+      "tanya": "Why do you think so many young people find it hard to get enough rest?",
+      "contoh": "I think the biggest reason is that the day never really ends anymore. Homework is online, work messages arrive at night, and entertainment is right next to the pillow. My friend works part-time for an online store, and customers message her at midnight expecting an answer. She feels rude if she waits. So people don't stay up because they don't care about sleep. They stay up because something is always asking for their attention. Setting a clear time to stop replying would probably help more than another article about healthy habits.",
+      "bahas": {
+        "id": "Ajukan satu penyebab utama, beri contoh, lalu sarankan jalan keluar singkat.",
+        "en": "Offer one main cause, give an example, and suggest a brief solution."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "9990bbedb6f8c794"
+  }
+}

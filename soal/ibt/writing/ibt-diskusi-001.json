@@ -1,0 +1,41 @@
+{
+  "skema": 1,
+  "id": "ibt-diskusi-001",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Knowing Your Neighbors",
+  "tingkat": 2,
+  "menit": 10,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "diskusi",
+      "guru": "Dr. Osei",
+      "tanya": "This week we are looking at social ties in neighborhoods. Many researchers note that people today often know little about those who live next door. Some see this as a serious loss, while others argue that online and workplace friendships have simply taken its place. Do you think it still matters to know your neighbors? Why or why not?",
+      "teman": [
+        {
+          "nama": "Marta",
+          "isi": "I think it matters a lot. When my family had a water leak, the woman next door noticed it first and called us. Friends online may be supportive, but they cannot knock on your door or watch your house while you are away."
+        },
+        {
+          "nama": "Devin",
+          "isi": "Honestly, I don't think it is essential anymore. People can choose friends who share their interests instead of depending on whoever happens to live nearby. For emergencies, we have phones and professional services that are usually more reliable than a neighbor."
+        }
+      ],
+      "contoh": "I believe knowing our neighbors still matters, even if they never become close friends. Devin is right that professional services handle serious emergencies, but many everyday problems are too small for them and too urgent for a distant friend. A dead car battery or a child locked out after school is solved fastest by someone across the hall.\n\nThere is also a benefit that neither classmate mentioned: neighbors expose us to people we would not choose. Online, we tend to gather with those who share our age and opinions. On my street, I have chatted with a retired bus driver and a young nurse, and each changed how I saw a local issue, such as a proposed bus route. That kind of casual contact helps a community discuss problems calmly, because the other side has a familiar face.",
+      "bahas": {
+        "id": "Tugas ini meminta pendapat Anda tentang pentingnya mengenal tetangga, dengan alasan dan contoh yang menambah diskusi. Kesalahan yang sering terjadi adalah mengulang contoh teman tanpa gagasan baru.",
+        "en": "This task asks for your position on knowing neighbors, supported by reasons and an example that add to the discussion. A common mistake is repeating a classmate's example without a new idea."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "4b6078ea1a36d3de"
+  }
+}

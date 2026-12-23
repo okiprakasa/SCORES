@@ -1,0 +1,32 @@
+{
+  "skema": 1,
+  "id": "ielts-w2-010",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "Sentencing Young Offenders",
+  "tingkat": 4,
+  "menit": 40,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task2",
+      "tipe": "discussion",
+      "tanya": "Some people believe that teenagers who break the law should be punished in the same way as adults, while others think they should be treated differently.\n\nDiscuss both these views and give your own opinion.",
+      "contoh": "How the law should respond to young offenders is a sensitive question. Some favour identical treatment for all ages, whereas others want a separate approach for teenagers. I support the latter, although serious offences must still have serious consequences.\n\nThose who argue for equal punishment emphasise fairness to victims. A person who is beaten or robbed suffers just as much when the attacker is sixteen as when the attacker is thirty. They also claim that most teenagers know perfectly well that such acts are wrong, and that lenient sentences may encourage them, or the older criminals who recruit them, to believe that there is little to fear.\n\nThe opposing view rests on the fact that adolescents are still developing. They tend to be more impulsive and more easily influenced by friends, and they often think little about long-term results. A boy who steals a car to impress his group is not necessarily set on a criminal life. Sending him to an adult prison, however, would expose him to experienced offenders and interrupt his education, making honest employment much harder to find afterwards.\n\nI find the second position more convincing because it is likely to protect the public better in the long run. A system for young people can require them to attend school or training, repair damage and, where appropriate, meet those they have harmed. This is not the same as doing nothing. For violent or repeated crimes, secure detention may well be necessary, but it should be in facilities designed to change behaviour.\n\nIn conclusion, the harm caused by teenage crime deserves a firm response. Yet because young people have a greater capacity to change, their punishment should be designed differently from that of adults, with rehabilitation at its centre.",
+      "bahas": {
+        "id": "Anda harus membahas kedua pandangan tentang hukuman bagi remaja dan menyatakan pendapat. Jebakannya adalah berbicara tentang penyebab kejahatan remaja, yang tidak ditanyakan. Contoh ini memberi alasan untuk kedua pihak, lalu memilih perlakuan berbeda sambil menegaskan bahwa itu bukan berarti tanpa hukuman.",
+        "en": "Discuss both views on punishing teenagers and give your own. The trap is writing about the causes of youth crime, which is not asked. The model gives reasons for each side, then backs different treatment while stressing that this does not mean no punishment."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "2a4181a6d668eb16"
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "skema": 1,
+  "id": "ibt-susun-002",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Everyday Plans",
+  "tingkat": 2,
+  "menit": 6,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "susun",
+      "tanya": "Are you still going to the concert on Saturday?",
+      "potongan": [
+        "work that night",
+        "I didn't",
+        "have to",
+        "I would go",
+        "if"
+      ],
+      "jawab": [
+        "I would go if I didn't have to work that night.",
+        "If I didn't have to work that night I would go."
+      ],
+      "bahas": {
+        "id": "Pengandaian tipe dua: would + kata kerja dasar, lalu if + past tense.",
+        "en": "Second conditional: would plus base verb, then if plus the past tense."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "susun",
+      "tanya": "Your new apartment sounds nice.",
+      "potongan": [
+        "it's",
+        "train station",
+        "to the",
+        "close",
+        "is that",
+        "the best thing"
+      ],
+      "jawab": [
+        "The best thing is that it's close to the train station."
+      ],
+      "bahas": {
+        "id": "The best thing is that diikuti klausa lengkap dengan subjek dan kata kerja.",
+        "en": "The best thing is that is followed by a full clause with a subject and verb."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "susun",
+      "tanya": "I'm thinking of selling my old desk.",
+      "potongan": [
+        "are you",
+        "planning",
+        "how much",
+        "do you",
+        "to ask",
+        "for it"
+      ],
+      "jawab": [
+        "How much are you planning to ask for it?"
+      ],
+      "bahas": {
+        "id": "Present continuous dalam pertanyaan: kata tanya + are you + verb-ing.",
+        "en": "A present continuous question is question word + are you + verb-ing."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "susun",
+      "tanya": "Why is the cafeteria so quiet today?",
+      "potongan": [
+        "the students",
+        "most of",
+        "the holiday",
+        "gone home for",
+        "have"
+      ],
+      "jawab": [
+        "Most of the students have gone home for the holiday."
+      ],
+      "bahas": {
+        "id": "Most of the students bersifat jamak sehingga memakai have gone.",
+        "en": "Most of the students is plural, so it takes have gone."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "susun",
+      "tanya": "Can you help me move a sofa this weekend?",
+      "potongan": [
+        "in the morning",
+        "do it",
+        "happy to",
+        "we",
+        "as long as",
+        "I'd be"
+      ],
+      "jawab": [
+        "I'd be happy to as long as we do it in the morning.",
+        "As long as we do it in the morning I'd be happy to."
+      ],
+      "bahas": {
+        "id": "As long as berarti asalkan dan diikuti present tense untuk masa depan.",
+        "en": "As long as means provided that and takes the present tense for the future."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "susun",
+      "tanya": "The bus was twenty minutes late again.",
+      "potongan": [
+        "a bicycle",
+        "like mine",
+        "think about",
+        "you should",
+        "getting",
+        "to get"
+      ],
+      "jawab": [
+        "You should think about getting a bicycle like mine."
+      ],
+      "bahas": {
+        "id": "Setelah preposisi seperti about, kata kerja berbentuk -ing.",
+        "en": "After a preposition such as about, the verb takes the -ing form."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "susun",
+      "tanya": "Who made this delicious cake?",
+      "potongan": [
+        "the woman",
+        "who",
+        "next door",
+        "it was",
+        "lives",
+        "made by"
+      ],
+      "jawab": [
+        "It was made by the woman who lives next door."
+      ],
+      "bahas": {
+        "id": "Kalimat pasif memakai was made by, lalu who menerangkan orangnya.",
+        "en": "The passive uses was made by, and who describes the person."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "susun",
+      "tanya": "Did you remember to call the landlord?",
+      "potongan": [
+        "but",
+        "I was",
+        "my phone",
+        "died",
+        "call him,",
+        "going to"
+      ],
+      "jawab": [
+        "I was going to call him, but my phone died."
+      ],
+      "bahas": {
+        "id": "Was going to menyatakan rencana di masa lalu yang tidak terlaksana.",
+        "en": "Was going to expresses a past plan that did not happen."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "susun",
+      "tanya": "You've been studying Japanese for a while, haven't you?",
+      "potongan": [
+        "I learn,",
+        "yes, and",
+        "the more",
+        "enjoy it",
+        "the more I"
+      ],
+      "jawab": [
+        "Yes, and the more I learn, the more I enjoy it."
+      ],
+      "bahas": {
+        "id": "Pola the more ..., the more ... menyatakan dua hal yang meningkat bersama.",
+        "en": "The pattern the more ..., the more ... shows two things rising together."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "susun",
+      "tanya": "Where did you put the tickets?",
+      "potongan": [
+        "we",
+        "forget them",
+        "I left them",
+        "the table",
+        "wouldn't",
+        "so",
+        "on"
+      ],
+      "jawab": [
+        "I left them on the table so we wouldn't forget them."
+      ],
+      "bahas": {
+        "id": "So diikuti subjek + wouldn't untuk menyatakan tujuan di masa lalu.",
+        "en": "So is followed by subject + wouldn't to express a past purpose."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "76625fed9c7e8d7b"
+  }
+}

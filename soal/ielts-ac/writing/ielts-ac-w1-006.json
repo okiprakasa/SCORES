@@ -1,0 +1,66 @@
+{
+  "skema": 1,
+  "id": "ielts-ac-w1-006",
+  "tes": [
+    "ielts-ac"
+  ],
+  "bagian": "writing",
+  "judul": "Eastport Museum Figures",
+  "tingkat": 3,
+  "menit": 20,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task1",
+      "tanya": "The table gives information about ticket prices, visitor numbers and visitor satisfaction at four museums in the city of Eastport in one year.\n\nReport the main features in a summary, making comparisons wherever they are relevant. Write at least 150 words.",
+      "data": {
+        "jenis": "tabel",
+        "judul": "Four museums in Eastport",
+        "kolom": [
+          "Museum",
+          "Adult ticket (dollars)",
+          "Visitors (thousands)",
+          "Satisfied visitors (%)"
+        ],
+        "baris": [
+          [
+            "Art Gallery",
+            0,
+            310,
+            75
+          ],
+          [
+            "Science Centre",
+            15,
+            240,
+            90
+          ],
+          [
+            "Maritime Museum",
+            10,
+            150,
+            85
+          ],
+          [
+            "History House",
+            5,
+            60,
+            95
+          ]
+        ]
+      },
+      "contoh": "The table compares four museums in Eastport in terms of the price of adult admission, the number of people who visited and the percentage of visitors who were satisfied.\n\nOverall, the free Art Gallery drew the largest crowds but received the lowest satisfaction rating. History House showed the reverse pattern, being the least visited yet the most appreciated. In addition, the most expensive attraction was far from the least popular.\n\nThe Art Gallery, which charged nothing, attracted 310,000 people, although only 75% of them were content with their visit. The Science Centre came second in popularity, with 240,000 visitors, despite having the most expensive ticket at 15 dollars. It also performed well on satisfaction, scoring 90%.\n\nThe Maritime Museum, where entry cost 10 dollars, welcomed 150,000 people and satisfied 85% of them. Finally, History House sold adult tickets for just 5 dollars but had only 60,000 visitors, fewer than a fifth of the Art Gallery's total. Nevertheless, its satisfaction level of 95% was the highest of the four.",
+      "bahas": {
+        "id": "Ringkasan umum Anda wajib menyebut Art Gallery yang paling ramai tetapi paling rendah kepuasannya, serta History House yang sebaliknya. Tabel ini memuat tiga satuan berbeda, jadi jangan membandingkan angka antarkolom. Jangan menyimpulkan bahwa harga menyebabkan naik atau turunnya jumlah pengunjung.",
+        "en": "The overview should contrast the busy but lowest-rated Art Gallery with History House, which shows the opposite. The table uses three different units, so do not compare numbers across columns. Do not conclude that price caused visitor numbers to rise or fall."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "fbac1baddddca11b"
+  }
+}

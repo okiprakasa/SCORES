@@ -1,0 +1,61 @@
+{
+  "skema": 1,
+  "id": "ibt-i-002",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "speaking",
+  "judul": "How You Study",
+  "tingkat": 2,
+  "menit": 4,
+  "status": "tayang",
+  "pengantar": "You are taking part in a study about learning habits. An interviewer will ask you about the way you study and what you think helps students learn.",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "interview",
+      "tanya": "Let's begin with your routine. When and where do you usually study?",
+      "contoh": "I usually study in the evening, after dinner, at a small desk in my bedroom. Mornings are hard for me because my head doesn't really start working until around ten. At night the house gets quiet, so I can focus. For example, when I was preparing for a statistics test last month, I did practice problems from eight to ten every night for a week. I kept my phone in the kitchen while I worked. That little change helped a lot, because I stopped checking messages every few minutes.",
+      "bahas": {
+        "id": "Jawab kapan dan di mana secara langsung, lalu jelaskan mengapa waktu itu cocok bagi Anda.",
+        "en": "Answer when and where directly, then explain why that time works for you."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "interview",
+      "tanya": "Can you describe a subject or skill that was difficult for you at first? How did you handle it?",
+      "contoh": "Public speaking was really hard for me. In my first year I had to give a five-minute presentation, and my voice was shaking so badly that I lost my place twice. After that, I started practicing with two classmates every Friday. We took turns talking about random topics for two minutes and then gave each other one suggestion. Mine was usually to slow down. It felt awkward in the beginning, but by the end of the semester I could present without reading from my notes. I still get nervous, just not nearly as much.",
+      "bahas": {
+        "id": "Gambarkan kesulitannya dengan satu contoh, sebutkan tindakan Anda, lalu hasilnya.",
+        "en": "Describe the difficulty with one example, say what you did, and give the result."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "interview",
+      "tanya": "Some students prefer studying in groups, while others prefer studying alone. Which do you think works better?",
+      "contoh": "I'd say studying alone works better for learning something the first time, and groups work better for checking it. When I read a new chapter, I need to go at my own speed and stop whenever I'm confused. In a group, someone always wants to move on. But once I know the basics, explaining them to friends is really useful. Before our biology final, I tried to explain how vaccines work and realized I'd skipped a whole step. I wouldn't have noticed that by just reading my notes again.",
+      "bahas": {
+        "id": "Anda boleh memilih jawaban bersyarat, asalkan jelas kapan masing-masing cara lebih baik.",
+        "en": "A conditional answer is fine as long as you say clearly when each option works better."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "interview",
+      "tanya": "Do you think teachers should give more frequent short quizzes instead of a few big exams? Why?",
+      "contoh": "Yes, I think short quizzes are better for most courses. With only two big exams, many students wait until the last few days and then forget everything a week later. A short quiz every week makes you review while the material is still fresh. My economics instructor did this, and I never had to stay up all night for that class. It also showed me early on that I didn't understand supply curves, so I could ask for help. The quizzes should be worth only a little, though, so one bad day doesn't matter much.",
+      "bahas": {
+        "id": "Berikan alasan, contoh dari satu mata kuliah, lalu satu syarat agar usul itu adil.",
+        "en": "Give a reason, an example from one course, and one condition that makes the idea fair."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "d6aeba72ae47e02c"
+  }
+}

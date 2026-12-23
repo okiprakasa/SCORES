@@ -1,0 +1,46 @@
+{
+  "skema": 1,
+  "id": "ielts-ac-w1-008",
+  "tes": [
+    "ielts-ac"
+  ],
+  "bagian": "writing",
+  "judul": "Glass Bottle Recycling",
+  "tingkat": 4,
+  "menit": 20,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task1",
+      "tanya": "The diagram shows the stages by which used glass bottles are recycled into new ones.\n\nReport the main features in a summary, making comparisons wherever they are relevant. Write at least 150 words.",
+      "data": {
+        "jenis": "proses",
+        "judul": "How glass bottles are recycled",
+        "melingkar": true,
+        "langkah": [
+          "Used bottles are dropped into collection banks",
+          "Lorries take the glass to a recycling plant",
+          "Glass is sorted by colour and metal caps are removed",
+          "The glass is washed to remove dirt",
+          "Clean glass is crushed into small pieces called cullet",
+          "Cullet is melted in a furnace with sand, soda ash and limestone at about 1,500°C",
+          "Molten glass is moulded into new bottles",
+          "Bottles are cooled slowly and checked for faults",
+          "New bottles are filled and sent to shops"
+        ]
+      },
+      "contoh": "The diagram illustrates how glass bottles that have already been used are turned into new containers.\n\nOverall, the process is a continuous cycle consisting of nine stages. It begins with the collection of empty bottles and ends with their replacements being delivered to shops, after which they can be recycled again. The main phases are preparation, melting and manufacturing.\n\nFirst, people deposit their used bottles in collection banks, and lorries then transport the glass to a recycling plant. There, it is separated according to colour, and metal caps are taken off. Next, the glass is washed so that any dirt is eliminated, before being crushed into small fragments known as cullet.\n\nIn the following stage, the cullet is placed in a furnace together with sand, soda ash and limestone, and the mixture is melted at a temperature of about 1,500°C. The liquid glass is subsequently shaped in moulds to form bottles. These are cooled gradually and inspected for faults. Finally, the new bottles are filled and distributed to shops, where the cycle starts once more.",
+      "bahas": {
+        "id": "Ringkasan umum Anda wajib menyebut jumlah tahap, titik awal dan akhir, serta bahwa prosesnya berupa siklus. Gunakan kalimat pasif dan penanda urutan yang bervariasi. Jangan menambahkan tahap atau manfaat lingkungan yang tidak ada di diagram.",
+        "en": "The overview should give the number of stages, the start and end points and the fact that it is a cycle. Use passive forms and varied sequencing words. Do not add steps or environmental benefits that are not shown."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "e6232744200e87ed"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "skema": 1,
+  "id": "ibt-email-005",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Wrong Order Delivered",
+  "tingkat": 3,
+  "menit": 7,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "email",
+      "tanya": "You ordered a desk lamp from an online store as a birthday present for your sister. The package that arrived yesterday contained a different item, and the birthday is in ten days. You decide to write to the store's customer service team.",
+      "poin": [
+        "Identify your order and describe the mistake",
+        "Explain why the timing matters",
+        "State what you want the company to do"
+      ],
+      "kepada": "Customer Service",
+      "perihal": "Incorrect item in order 58213",
+      "contoh": "Dear Customer Service Team,\n\nI am contacting you about order number 58213, which I placed on March 3. I ordered an adjustable brass desk lamp, but the box that arrived yesterday contained a white ceramic vase. The packing slip inside lists the lamp, so the items may have been switched in your warehouse. I have attached photos of the vase, the slip, and the shipping label.\n\nThe lamp is a birthday present for my sister, who is starting graduate school and needs better light for studying. Her birthday is on March 18, only ten days from now.\n\nCould you please send the correct lamp by express shipping so that it arrives before the 16th? Please also email me a prepaid label for returning the vase. If the lamp is no longer in stock, I would like a full refund.\n\nThank you,\nAmara Nwosu",
+      "bahas": {
+        "id": "Tugas ini meminta email resmi yang memuat data pesanan, masalah, tenggat, dan tindakan yang diinginkan. Kesalahan yang sering terjadi adalah mengungkapkan kekesalan tanpa rincian atau tanpa menyebut penyelesaian yang diharapkan.",
+        "en": "This task asks for a formal email that gives order details, the problem, the deadline, and the action you want. A common mistake is venting frustration without specifics or without naming the remedy you expect."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "dc99869f8e5a42fe"
+  }
+}

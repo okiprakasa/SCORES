@@ -122,19 +122,23 @@ Reading dan Listening adaptif: hasil tahap pertama menentukan tahap kedua lebih 
 
 Semua pilihan ganda dengan empat pilihan. Tidak ada Writing. Speaking adalah tes tambahan digital dan tidak didukung. Batas C1: total 620.
 
-### 2.4 Yang harus diperiksa ulang sebelum soal dibuat
+### 2.4 Yang sudah diperiksa ulang
 
-- Pembagian subbagian Listening dan Structure di TOEFL ITP, dari contoh soal resmi ETS.
-- Tabel konversi skor per bagian TOEFL iBT, langsung dari PDF ETS. Tabelnya tidak terbaca utuh saat spesifikasi ini disusun.
-- Waktu periksa jawaban di akhir Listening IELTS versi komputer.
-- Jumlah soal TOEFL iBT. Satu halaman ETS untuk Tiongkok menulis Reading 35-48 dan Listening 35-45 soal. Dokumen spesifikasi ETS menulis 50 dan 47, dan itu yang dipakai di sini.
+Diperiksa 23 Desember 2026 dari dokumen resmi. Tautan sumbernya ada di `js/format-tes.js` dan `js/konversi.js`.
 
----
+| Hal | Hasil |
+|---|---|
+| Jumlah soal TOEFL iBT | Cocok: Reading 50, Listening 47, Writing 12, Speaking 11. Angka 50 dan 47 termasuk soal yang tidak dinilai |
+| Konversi skor per bagian TOEFL iBT | Ada di dokumen ETS (skala 1 sampai 6 dengan padanan CEFR) dan dipakai di `konversi.js` |
+| Tabel jawaban benar ke band IELTS | Hanya beberapa titik yang diterbitkan ielts.org. Titik di antaranya dihitung dan selalu berlabel perkiraan |
+| Subbagian Listening dan Structure TOEFL ITP | Jumlah per bagian cocok. Pembagian 30/8/12 dan 15/25 tidak ditemukan di dokumen ETS yang diperiksa, jadi ditandai `pasti: false` |
+| Waktu periksa Listening IELTS komputer | 2 menit, belum ditemukan di dokumen resmi yang diperiksa, jadi ditandai `pasti: false` |
 
 ## 3. Akun dan data pengguna
 
 - Masuk dengan **Google saja**. Tidak ada password, kode email, atau PIN. Akun Google mana pun boleh masuk.
-- Tanpa masuk, pengunjung bisa mencoba satu contoh latihan. Kemajuannya tidak disimpan.
+- Selama Firebase belum dipasang (`js/firebase-config.js` kosong), aplikasi berjalan penuh tanpa masuk dan data tersimpan di perangkat itu saja. Begitu Firebase dipasang dan pengguna masuk, data di perangkat ikut dibawa ke akunnya.
+- Setelah Firebase dipasang pun aplikasi tetap bisa dipakai tanpa masuk. Masuk hanya untuk menyamakan data antarperangkat dan ikut kelompok.
 - Pertama kali masuk, empat isian: nama panggilan, tes, tanggal tes (boleh "belum ada"), target skor. Menit per hari (bawaan 30) dan hari panjang (bawaan Sabtu, 60 menit) sudah terisi dan bisa diubah.
 - Setiap akun hanya bisa membaca datanya sendiri. Satu-satunya pengecualian adalah hari beruntun di dalam kelompok (bagian 4.9).
 - Setelan memuat **Unduh data saya** (JSON) dan **Hapus akun dan semua data**.
@@ -331,6 +335,19 @@ Satu paket soal satu berkas JSON: `soal/<tes>/<bagian>/<id>.json`. Daftarnya di 
 
 - `jawab` berisi semua jawaban yang diterima. Bila `pilih` lebih dari 1, semuanya harus dipilih.
 - Kolom lain per soal: `pilihan`, `batasKata` (isian), `petunjuk`, `kelompok`, `potongan` (Build a Sentence), `data` (grafik Task 1).
+- Tugas Writing dan Speaking tidak punya `jawab`, tetapi punya `contoh` (contoh jawaban buatan sendiri) dan `bahas` (kiat dan alasan contohnya baik). Panjangnya diperiksa `tests/bentuk-tugas.mjs`.
+
+| `jenis` | Letak dan id | Kolom khusus |
+|---|---|---|
+| `task2` | `ielts/writing/ielts-w2-001` | `tipe`: opinion, discussion, advantages, problem-solution, two-part |
+| `task1` | `ielts-ac/writing/ielts-ac-w1-001` | `data`: `{jenis: garis atau batang, judul, satuan, x[], seri[{nama, nilai[]}]}`, `{jenis: pai, judul, bagan[{judul, isi[[nama, persen]]}]}`, `{jenis: tabel, judul, kolom[], baris[][]}`, `{jenis: proses, judul, langkah[], melingkar}` |
+| `surat` | `ielts-gt/writing/ielts-gt-w1-001` | `poin` (tiga), `tipe`: formal, semi-formal, informal |
+| `part1`, `part2`, `part3` | `ielts/speaking/ielts-s-001`, satu set berisi ketiganya | `tema` (part1), `poin` dan `contoh` (part2) |
+| `email` | `ibt/writing/ibt-email-001` | `poin` (tiga), `kepada`, `perihal` |
+| `diskusi` | `ibt/writing/ibt-diskusi-001` | `guru`, `teman[{nama, isi}]` (dua) |
+| `susun` | `ibt/writing/ibt-susun-001`, 10 soal | `tanya` = kalimat lawan bicara, `potongan` huruf kecil dan teracak (boleh satu pengecoh), `nama` = potongan yang memang berhuruf besar, `jawab` = semua susunan yang benar |
+| `interview` | `ibt/speaking/ibt-i-001`, 4 soal | `pengantar` di tingkat paket |
+
 - `tinjau` diisi `alat/uji-buta.mjs`, termasuk `sidik` isi soal. Soal yang diubah setelah uji buta harus diuji lagi. Paket beraudio juga butuh `tinjau.didengar` dari pemilik.
 - `soal/daftar.json` dibuat `node tests/cek-soal.mjs --daftar`, tidak diedit dengan tangan.
 
@@ -479,14 +496,15 @@ IndexedDB `scores`:
 Firestore:
 
 ```text
-users/{uid}/{store}/{id}          { j: JSON | null, u: waktu ubah, h: true bila dihapus }
-users/{uid}/meta/setelan          { j, u }
+users/{uid}/{store}/{id}          { j: JSON | null, u: waktu ubah di perangkat, s: waktu server, h: true bila dihapus }
+users/{uid}/meta/setelan          { j, u, s }
 kelompok/{kode}                   { nama, pemilik, dibuat }
 kelompok/{kode}/anggota/{uid}     { panggilan, beruntun, terakhir }
 ```
 
 Aturan Firestore:
 
+- Memakai Firestore versi ringan (`firestore/lite`). Kolom `s` menjadi penanda pengambilan berikutnya, `u` menentukan versi yang menang.
 - `users/{uid}` hanya bisa dibaca dan ditulis pemiliknya, dengan batas ukuran dokumen dan daftar store yang diizinkan.
 - Kode kelompok acak paling sedikit 10 karakter. Daftar kelompok tidak bisa dibaca.
 - Daftar anggota hanya bisa dibaca anggota. Tiap orang hanya bisa menulis dokumennya sendiri, dan hanya tiga kolom di atas yang diterima.
@@ -535,6 +553,7 @@ Ubah di sini bila tidak sesuai.
 | Push ke `main` | Langsung setelah semua uji lolos, seperti SMARTS | Kebiasaan yang sudah berjalan |
 | Persetujuan tahap | Tahap 0 sampai 5 disetujui dikerjakan berurutan tanpa menunggu, dengan pilihan yang paling disarankan | Permintaan pemilik, 23 Desember 2026 |
 | Putaran perbaikan | Dijalankan di akhir setiap tahap dan terjadwal. Perbaikan aman langsung tayang, sisanya lewat PR sesuai `agen/batas.json` | Permintaan pemilik, 23 Desember 2026 |
+| Masuk tidak diwajibkan | Aplikasi bisa dipakai penuh tanpa akun, bukan hanya satu contoh | Pemasangan Firebase dilewati dulu, dan belajar tidak boleh menunggu akun |
 | Alat kerja | Skrip, skill, agen, dan hook di repo. Tanpa server MCP dan plugin | MCP menambah token di setiap sesi, sedangkan skrip hanya saat dipakai |
 
 ## 10. Sumber format tes

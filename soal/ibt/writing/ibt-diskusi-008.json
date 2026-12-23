@@ -1,0 +1,41 @@
+{
+  "skema": 1,
+  "id": "ibt-diskusi-008",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Encouraging Daily Exercise",
+  "tingkat": 2,
+  "menit": 10,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "diskusi",
+      "guru": "Dr. Santos",
+      "tanya": "Public health officials are concerned that many adults do not get enough physical activity. Cities have limited budgets, so they must choose carefully. Which would encourage more people to exercise: building free sports facilities, offering organized group activities, or making streets better for walking and cycling? Explain your choice.",
+      "teman": [
+        {
+          "nama": "Ingrid",
+          "isi": "I would build free sports facilities. Gym memberships are expensive, and many people simply cannot pay. A public court or a set of outdoor exercise machines in each neighborhood would give everyone a chance to be active whenever they like."
+        },
+        {
+          "nama": "Bilal",
+          "isi": "Group activities would work better, in my opinion. Equipment often sits unused. A weekly dance class or walking club gives people a schedule and friends who expect them, which makes it much harder to quit."
+        }
+      ],
+      "contoh": "I would spend the money on safer streets for walking and cycling. Ingrid and Bilal both offer good ideas, but each asks busy adults to find extra time. Someone who works all day and then cooks for a family may never reach the basketball court or the dance class, however cheap it is.\n\nBetter streets turn necessary trips into exercise. If there are wide sidewalks, good lighting, and protected bike lanes, people can walk to the market or ride to work without setting aside a separate hour. My aunt began walking to her office only after her city added a crossing on a dangerous road, and she now walks about forty minutes a day. Improvements like these also serve children and older residents, so the benefit of one investment spreads across the whole community.",
+      "bahas": {
+        "id": "Tugas ini meminta satu dari tiga pilihan beserta alasan mengapa pilihan itu paling mendorong orang bergerak. Kesalahan yang sering terjadi adalah memuji ketiganya sehingga pilihan Anda tidak jelas.",
+        "en": "This task asks you to choose one of three options and explain why it would get more people moving. A common mistake is praising all three so that your choice is unclear."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "2bc3503f0da33370"
+  }
+}

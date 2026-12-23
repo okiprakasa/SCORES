@@ -84,7 +84,7 @@ const rilis = (data, a = [], e = {}) => jalan(process.execPath, ['alat/rilis.mjs
 try {
   writeFileSync(env.GIT_CONFIG_GLOBAL, '[user]\n\tname = uji\n\temail = uji@example.com\n[init]\n\tdefaultBranch = main\n');
   mkdirSync(R);
-  for (const f of berkasRepo().filter((x) => /^(alat|tests|agen|\.claude|\.githooks)\/|\.md$|^\.gitignore$/.test(x) && x !== 'tests/e2e.mjs')) cpSync(join(AKAR, f), join(R, f));
+  for (const f of berkasRepo().filter((x) => /^(alat|tests|agen|\.claude|\.githooks)\/|\.md$|^\.gitignore$|^js\/util\.js$/.test(x) && x !== 'tests/e2e.mjs')) cpSync(join(AKAR, f), join(R, f));
   // aplikasi terkecil yang memenuhi cek-modul
   tulis('js/app.js', "import { t } from './teks.js';\nexport const APP_VERSION = '0.1.0';\nexport const judul = () => t('judul');\n");
   tulis('js/teks.js', "import id from './teks-id.js';\nimport en from './teks-en.js';\nexport const t = (k, b = 'id') => (b === 'id' ? id : en)[k];\n");

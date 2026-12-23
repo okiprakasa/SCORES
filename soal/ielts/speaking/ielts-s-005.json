@@ -1,0 +1,110 @@
+{
+  "skema": 1,
+  "id": "ielts-s-005",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "speaking",
+  "judul": "A Disrupted Trip",
+  "tingkat": 3,
+  "menit": 14,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "part1",
+      "tema": "Your neighbourhood",
+      "tanya": "What sort of area do you live in?"
+    },
+    {
+      "id": 2,
+      "jenis": "part1",
+      "tema": "Your neighbourhood",
+      "tanya": "Is there anywhere nearby where you can take a walk?"
+    },
+    {
+      "id": 3,
+      "jenis": "part1",
+      "tema": "Your neighbourhood",
+      "tanya": "What do people in your area do in the evenings?"
+    },
+    {
+      "id": 4,
+      "jenis": "part1",
+      "tema": "Your neighbourhood",
+      "tanya": "Would you recommend your area to a young family?"
+    },
+    {
+      "id": 5,
+      "jenis": "part1",
+      "tema": "Shoes",
+      "tanya": "What kind of shoes do you wear most often?"
+    },
+    {
+      "id": 6,
+      "jenis": "part1",
+      "tema": "Shoes",
+      "tanya": "Do you enjoy shopping for shoes?"
+    },
+    {
+      "id": 7,
+      "jenis": "part1",
+      "tema": "Shoes",
+      "tanya": "How long does a pair usually last you?"
+    },
+    {
+      "id": 8,
+      "jenis": "part1",
+      "tema": "Shoes",
+      "tanya": "Do people take their shoes off indoors where you live?"
+    },
+    {
+      "id": 9,
+      "jenis": "part2",
+      "tanya": "Describe a journey that did not go as you had planned.",
+      "poin": [
+        "where you were going",
+        "who you were with",
+        "what went wrong",
+        "and explain how you felt about the experience afterwards"
+      ],
+      "contoh": "This happened when my cousin Dimas and I decided to visit a beach on the south coast, about five hours from home. We'd seen some gorgeous pictures of it and, being very pleased with ourselves, we set off on a motorbike before sunrise with one backpack between us.\n\nThe first couple of hours were fine. Then the map on my phone suggested a shortcut through the hills, and we took it without thinking twice. The tarmac gradually turned into gravel and the gravel turned into mud. Just as it started pouring, we got a flat tyre, miles from any workshop, and of course there was no signal.\n\nWe pushed the bike for what felt like forever until a farmer spotted us. He didn't just point us in the right direction. He invited us in, gave us hot sweet tea and fried cassava, and sent his son off to fetch someone who could patch the tyre.\n\nWe never made it to the beach that day, because it was getting dark, so we turned back. At the time I was soaked and grumpy, and I blamed Dimas, rather unfairly, since I was the one holding the phone. Looking back, though, it's the trip we talk about most. If everything had gone smoothly, I doubt I'd remember much beyond a few photos. It also taught me to check the route properly before trusting any shortcut.",
+      "bahas": {
+        "id": "Buat garis waktu singkat saat persiapan: rencana awal, masalah, jalan keluar, dan perasaan. Untuk mencapai 2 menit, bedakan perasaan Anda saat kejadian dengan pendapat Anda sekarang.",
+        "en": "Sketch a quick timeline: the plan, the problem, the solution and your feelings. To reach two minutes, contrast how you felt at the time with what you think about it now."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "part3",
+      "tanya": "What problems do travellers commonly face in your country?"
+    },
+    {
+      "id": 11,
+      "jenis": "part3",
+      "tanya": "Do you think it is better to plan a trip carefully or to be spontaneous?"
+    },
+    {
+      "id": 12,
+      "jenis": "part3",
+      "tanya": "How has technology changed the way people find their way around?"
+    },
+    {
+      "id": 13,
+      "jenis": "part3",
+      "tanya": "Why do some people remember difficult trips more fondly than easy ones?"
+    },
+    {
+      "id": 14,
+      "jenis": "part3",
+      "tanya": "What should governments prioritise: faster transport or cheaper transport?"
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "1da2f8c8d330cef3"
+  }
+}

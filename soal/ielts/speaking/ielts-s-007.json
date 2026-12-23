@@ -1,0 +1,110 @@
+{
+  "skema": 1,
+  "id": "ielts-s-007",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "speaking",
+  "judul": "A New Habit",
+  "tingkat": 3,
+  "menit": 14,
+  "status": "draf",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "part1",
+      "tema": "Work or studies",
+      "tanya": "Do you have a job at the moment, or are you studying?"
+    },
+    {
+      "id": 2,
+      "jenis": "part1",
+      "tema": "Work or studies",
+      "tanya": "How do you usually get there?"
+    },
+    {
+      "id": 3,
+      "jenis": "part1",
+      "tema": "Work or studies",
+      "tanya": "Do you spend more of your day with other people or on your own?"
+    },
+    {
+      "id": 4,
+      "jenis": "part1",
+      "tema": "Work or studies",
+      "tanya": "What did you want to be when you were a child?"
+    },
+    {
+      "id": 5,
+      "jenis": "part1",
+      "tema": "Colours",
+      "tanya": "Do you have a favourite colour?"
+    },
+    {
+      "id": 6,
+      "jenis": "part1",
+      "tema": "Colours",
+      "tanya": "Which colours do you usually wear?"
+    },
+    {
+      "id": 7,
+      "jenis": "part1",
+      "tema": "Colours",
+      "tanya": "Would you paint your bedroom a bright colour?"
+    },
+    {
+      "id": 8,
+      "jenis": "part1",
+      "tema": "Colours",
+      "tanya": "Do you think colours can affect your mood?"
+    },
+    {
+      "id": 9,
+      "jenis": "part2",
+      "tanya": "Describe a habit that you would like to build in the near future.",
+      "poin": [
+        "what the habit is",
+        "when you plan to start it",
+        "what you will need to do to keep it up",
+        "and explain why this habit is important to you"
+      ],
+      "contoh": "Something I really want to get into the habit of is going for a half-hour walk before work. It sounds terribly simple, I realise, but I've failed at it at least twice already, so I'm treating it as a serious project this time.\n\nThe plan is to start at the beginning of next month, partly because the rainy season should be easing off by then, and partly because I like a clean starting point. There's a loop around a small lake near my house that takes just about thirty minutes if you don't stop to buy breakfast.\n\nTo keep it going, I'll have to sort out my evenings first. My real problem isn't the walking, it's that I stay up scrolling until midnight. So I'm going to leave my phone charging in the kitchen and put my shoes right by the bedroom door. I've also asked a neighbour to join me, because I can easily let myself down, but I'd feel guilty leaving her standing outside.\n\nAs for why it matters, I sit at a desk for nine hours a day, and by the afternoon my back aches and my brain's like cotton wool. My parents both have high blood pressure, too, which is a bit of a warning. I'm not trying to become an athlete. I'd just like to reach my sixties still able to climb stairs without complaining.",
+      "bahas": {
+        "id": "Catat kebiasaannya, waktu mulai, hambatan, dan alasan pribadi. Perpanjang dengan menyebut kegagalan sebelumnya dan strategi agar kali ini berhasil.",
+        "en": "Note the habit, the start date, the obstacle and your personal reason. Extend your answer by mentioning a past failure and how you plan to succeed this time."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "part3",
+      "tanya": "What healthy habits are becoming popular where you live?"
+    },
+    {
+      "id": 11,
+      "jenis": "part3",
+      "tanya": "Why is it often hard for people to change their daily routine?"
+    },
+    {
+      "id": 12,
+      "jenis": "part3",
+      "tanya": "Do you think habits formed in childhood last a lifetime?"
+    },
+    {
+      "id": 13,
+      "jenis": "part3",
+      "tanya": "Should employers encourage staff to live more healthily?"
+    },
+    {
+      "id": 14,
+      "jenis": "part3",
+      "tanya": "How far is a healthy lifestyle a matter of personal willpower rather than circumstances?"
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": false,
+    "sidik": "63b8a09ccc922717"
+  }
+}

@@ -31,6 +31,14 @@ Tanggal di bawah adalah **batas sasaran** yang dihitung mundur dari hari tes, bu
 
 Pekerjaan yang tidak bisa diselesaikan tanpa pemilik. Tahap berikutnya tetap berjalan.
 
+1. **Tayangkan aplikasi.** GitHub › Settings › Pages › Source: **GitHub Actions**. Sebelum ini dilakukan, aplikasi belum bisa dibuka di HP.
+2. **Coba di HP.** Buka `https://okiprakasa.github.io/SCORES/uji-hp.html` di iPhone dan Android, tekan setiap tombol, lalu kirim hasilnya ke Claude Code. Ulangi dari aplikasi yang sudah dipasang di layar utama.
+3. **Tanggal tes yang pasti** untuk dua peserta, diisi di aplikasi (Setelan), bukan di repo.
+4. **Firebase, bila ingin data sama di beberapa perangkat.** Aplikasi tetap berjalan tanpa ini.
+   - Buat proyek baru paket Spark, aktifkan login Google saja, tambahkan `okiprakasa.github.io` ke Authorized domains.
+   - Buat Firestore di `asia-southeast2` mode produksi, tempel isi `firestore.rules` di tab Rules, lalu Publish.
+   - Project settings › Your apps › Web: salin `firebaseConfig` ke `js/firebase-config.js`, atau tempel ke Claude Code.
+
 ---
 
 ## Tahap 0: Fondasi
@@ -46,17 +54,19 @@ Pekerjaan yang tidak bisa diselesaikan tanpa pemilik. Tahap berikutnya tetap ber
 
 **Yang dikerjakan Claude Code**
 
-- [ ] Kerangka aplikasi: lima menu, dua bahasa, tema terang dan gelap, manifest, ikon, service worker.
-- [ ] `format-tes.js` dan `konversi.js`, setelah memeriksa ulang daftar di SPEC bagian 2.4.
-- [ ] Login Google, IndexedDB, sinkronisasi, aturan Firestore beserta ujinya.
-- [ ] Uji otomatis dan penayangan lewat GitHub Actions.
-- [ ] Halaman uji `uji-hp.html`: rekam, putar ulang, bagikan berkas, pengenalan suara, salin dan tempel, putar audio dari `Blob`.
+- [x] Kerangka aplikasi: lima menu, dua bahasa, tema terang dan gelap, manifest, ikon, service worker.
+- [x] `format-tes.js` dan `konversi.js`, setelah memeriksa ulang daftar di SPEC bagian 2.4.
+- [x] Login Google, IndexedDB, sinkronisasi, aturan Firestore beserta ujinya. Login dan sinkronisasi belum dicoba ke Firebase asli karena proyeknya belum ada.
+- [x] Uji otomatis dan penayangan lewat GitHub Actions.
+- [x] Halaman uji `uji-hp.html`: rekam, putar ulang, bagikan berkas, pengenalan suara, salin dan tempel, putar audio dari `Blob`.
 
 **Lulus bila**
 
 - [ ] Terpasang di iPhone dan Android, terbuka tanpa internet.
 - [ ] Hasil halaman uji di kedua HP dicatat di `CATATAN-HP.md`. Jalan Speaking disesuaikan dengan hasilnya.
-- [ ] Data SMARTS di HP yang sama tidak berubah setelah SCORES dipasang dan datanya dihapus.
+- [x] (Chrome di komputer, `tests/e2e.mjs`; HP belum) Data SMARTS di HP yang sama tidak berubah setelah SCORES dipasang dan datanya dihapus.
+
+**Putaran perbaikan Tahap 0 (23 Desember 2026):** layar awal kosong, data bocor saat berganti akun, setelan akun tertimpa perangkat baru, baris terhapus yang muncul lagi, alamat rusak, penyimpanan diblokir, dan tata letak laptop. Semuanya diperbaiki dan punya uji.
 
 ## Tahap 1: v0.1, Writing dan Speaking
 

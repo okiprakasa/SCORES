@@ -1,0 +1,86 @@
+{
+  "skema": 1,
+  "id": "ielts-ac-w1-005",
+  "tes": [
+    "ielts-ac"
+  ],
+  "bagian": "writing",
+  "judul": "Westhaven Commuting Methods",
+  "tingkat": 3,
+  "menit": 20,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task1",
+      "tanya": "The two pie charts show how workers in the town of Westhaven travelled to their jobs in 2005 and 2025.\n\nReport the main features in a summary, making comparisons wherever they are relevant. Write at least 150 words.",
+      "data": {
+        "jenis": "pai",
+        "judul": "Main method of travel to work in Westhaven",
+        "bagan": [
+          {
+            "judul": "2005",
+            "isi": [
+              [
+                "Car",
+                55
+              ],
+              [
+                "Bus",
+                20
+              ],
+              [
+                "Bicycle",
+                10
+              ],
+              [
+                "Walking",
+                10
+              ],
+              [
+                "Other",
+                5
+              ]
+            ]
+          },
+          {
+            "judul": "2025",
+            "isi": [
+              [
+                "Car",
+                30
+              ],
+              [
+                "Bus",
+                25
+              ],
+              [
+                "Bicycle",
+                25
+              ],
+              [
+                "Walking",
+                10
+              ],
+              [
+                "Other",
+                10
+              ]
+            ]
+          }
+        ]
+      },
+      "contoh": "The pie charts compare the main ways in which employees in Westhaven got to work in two years, two decades apart.\n\nOverall, although the car remained the most common choice, it lost a large part of its share. Cycling expanded the most, and travel habits were much more evenly spread by the end of the period.\n\nIn 2005, more than half of all workers, 55%, drove to their jobs. The bus was a distant second at 20%, while cycling and walking each represented 10%. The remaining 5% used other methods.\n\nBy 2025, the proportion travelling by car had fallen sharply to 30%. In contrast, the figure for bicycles rose from 10% to 25%, an increase of 15 percentage points. Bus use also grew, though more modestly, to 25%, which put it level with cycling and only 5 points behind the car.\n\nWalking was the one category that did not change, staying at 10%. Finally, the share of other forms of transport doubled, from 5% to 10%, matching that of journeys on foot.",
+      "bahas": {
+        "id": "Ringkasan umum Anda wajib menyebut bahwa mobil tetap terbanyak tetapi turun tajam, sepeda naik paling besar, dan sebarannya menjadi lebih merata. Diagram pai menunjukkan persentase, bukan jumlah orang, jadi jangan menulis bahwa jumlah pengendara mobil berkurang.",
+        "en": "Say in the overview that the car stayed on top but fell sharply, cycling gained the most and the split became more even. Pie charts give shares, not head counts, so do not claim that the number of drivers went down."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "049b9235c34f627f"
+  }
+}

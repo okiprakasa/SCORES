@@ -1,0 +1,37 @@
+{
+  "skema": 1,
+  "id": "ibt-email-003",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Early Morning Drilling",
+  "tingkat": 3,
+  "menit": 7,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "email",
+      "tanya": "Your upstairs neighbor, Mr. Haddad, is remodeling his kitchen. For the past week, loud work has started before 7 a.m. You work late shifts and need to sleep in the morning, but you want to stay on good terms with him.",
+      "poin": [
+        "Describe the problem",
+        "Explain why it is difficult for you",
+        "Propose a compromise"
+      ],
+      "kepada": "Mr. Haddad",
+      "perihal": "Morning noise from the renovation",
+      "contoh": "Dear Mr. Haddad,\n\nI hope the new kitchen is coming along well. I wanted to mention something about the work, since I suspect you may not realize how far the sound carries.\n\nFor the past week, the drilling and hammering have started around 6:45 a.m., directly above my bedroom. I work the late shift at the hospital and usually get home after 1 a.m., so those early hours are the only time I can get real rest. By Thursday, I was struggling to concentrate at work.\n\nI understand that the project has to get done. Would your workers be willing to save the loudest jobs until after 9:30? They could still begin earlier with quieter tasks, such as painting or measuring. If a particular day has to start early, a note the night before would let me plan ahead.\n\nThank you for considering this.\n\nBest regards,\nMei Lin",
+      "bahas": {
+        "id": "Tugas ini meminta Anda menyampaikan gangguan tanpa merusak hubungan, lalu menawarkan jalan tengah yang masuk akal bagi kedua pihak. Kesalahan yang sering terjadi adalah hanya mengeluh atau menuntut pekerjaan dihentikan.",
+        "en": "This task asks you to raise a problem without damaging the relationship and to offer a compromise that works for both sides. A common mistake is only complaining or demanding that the work stop."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "d4635f73f771351d"
+  }
+}

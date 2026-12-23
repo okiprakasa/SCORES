@@ -1,0 +1,37 @@
+{
+  "skema": 1,
+  "id": "ibt-email-009",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Project Meeting Change",
+  "tingkat": 2,
+  "menit": 7,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "email",
+      "tanya": "You and your classmate Omar planned to meet tomorrow evening to work on a history project. Something has come up and you cannot make it. The project is due in one week. You need to write to Omar.",
+      "poin": [
+        "Apologize and explain what happened",
+        "Suggest a new time to meet",
+        "Say what you will do before then"
+      ],
+      "kepada": "Omar",
+      "perihal": "Can we move tomorrow's meeting?",
+      "contoh": "Hey Omar,\n\nI'm really sorry, but I can't make it tomorrow evening. My roommate locked herself out of her car two hours away, and I'm the only one who has the spare key. I promised to drive it over after my last class, so I probably won't be back until nearly eleven.\n\nCould we meet on Thursday instead? I'm free any time after 3, and the second-floor lounge in the student center is usually quiet then. If Thursday's bad for you, Friday morning works too.\n\nSo we don't lose time, I'll finish reading the two newspaper articles about the dock strike tonight and write up the main points. I'll also put together a rough timeline and share it with you by Wednesday. That way we can start on the slides as soon as we sit down.\n\nThanks for understanding!\nNadia",
+      "bahas": {
+        "id": "Tugas ini berupa email akrab yang meminta maaf, menawarkan jadwal pengganti, dan meyakinkan teman bahwa proyek tetap berjalan. Kesalahan yang sering terjadi adalah tidak menyebut waktu yang pasti atau pekerjaan yang akan diselesaikan.",
+        "en": "This is a friendly email that apologizes, offers a new time, and reassures your partner that the project is still moving. A common mistake is not naming a specific time or a specific task you will finish."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "c13dae0f3981ac80"
+  }
+}

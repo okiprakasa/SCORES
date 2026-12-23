@@ -1,0 +1,110 @@
+{
+  "skema": 1,
+  "id": "ielts-s-002",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "speaking",
+  "judul": "A Quiet Place",
+  "tingkat": 2,
+  "menit": 14,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "part1",
+      "tema": "Your hometown",
+      "tanya": "Where is your hometown?"
+    },
+    {
+      "id": 2,
+      "jenis": "part1",
+      "tema": "Your hometown",
+      "tanya": "What is it best known for?"
+    },
+    {
+      "id": 3,
+      "jenis": "part1",
+      "tema": "Your hometown",
+      "tanya": "How often do you go back there?"
+    },
+    {
+      "id": 4,
+      "jenis": "part1",
+      "tema": "Your hometown",
+      "tanya": "What has changed there in recent years?"
+    },
+    {
+      "id": 5,
+      "jenis": "part1",
+      "tema": "Music",
+      "tanya": "What kind of music do you listen to most?"
+    },
+    {
+      "id": 6,
+      "jenis": "part1",
+      "tema": "Music",
+      "tanya": "When do you usually listen to it?"
+    },
+    {
+      "id": 7,
+      "jenis": "part1",
+      "tema": "Music",
+      "tanya": "Did you learn an instrument when you were younger?"
+    },
+    {
+      "id": 8,
+      "jenis": "part1",
+      "tema": "Music",
+      "tanya": "Is there a song that reminds you of school?"
+    },
+    {
+      "id": 9,
+      "jenis": "part2",
+      "tanya": "Describe a quiet place where you like to spend time.",
+      "poin": [
+        "where this place is",
+        "when you usually go there",
+        "what you do there",
+        "and explain why you find it relaxing"
+      ],
+      "contoh": "The place I have in mind is a small reading corner on the second floor of our city library. It's not the main reading hall, which can get pretty crowded with students. You have to walk past the old newspaper archive and turn left, and there it is: three wooden tables and a big window facing a mango tree.\n\nI usually go on Saturday mornings, ideally just after it opens, because I've got that part of the building almost to myself. There's one elderly man who's often there doing crossword puzzles, and we nod to each other, but that's about the extent of our friendship.\n\nAs for what I do, it varies. Sometimes I bring a novel I've been meaning to finish. Other times I plan my week in a notebook, or I just sit and watch the squirrels running along the branches. I make a point of keeping my phone in my bag, which was surprisingly hard at first.\n\nWhy is it so relaxing? I suppose it's because nothing there asks for my attention. At home there's always laundry to fold or somebody calling my name, and at work my inbox never stops. In that corner, all I can hear is the ceiling fan and pages turning. I come out feeling as if my head's been tidied up, and the rest of the weekend just goes more smoothly.",
+      "bahas": {
+        "id": "Pakai 1 menit persiapan untuk membayangkan tempatnya, lalu catat rincian yang bisa dilihat dan didengar. Perpanjang dengan membandingkan suasana di sana dengan rumah atau tempat kerja Anda.",
+        "en": "Use the preparation minute to picture the place and note things you can see and hear there. Extend your answer by comparing its atmosphere with your home or workplace."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "part3",
+      "tanya": "Why do people need quiet places?"
+    },
+    {
+      "id": 11,
+      "jenis": "part3",
+      "tanya": "Is it getting harder to find peace and quiet in towns and cities?"
+    },
+    {
+      "id": 12,
+      "jenis": "part3",
+      "tanya": "Should local governments spend money on public spaces where people can relax?"
+    },
+    {
+      "id": 13,
+      "jenis": "part3",
+      "tanya": "How might constant noise affect the way people work or study?"
+    },
+    {
+      "id": 14,
+      "jenis": "part3",
+      "tanya": "Some people say they cannot stand silence. Why do you think that is?"
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "d954126394d47ed4"
+  }
+}

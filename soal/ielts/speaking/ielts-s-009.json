@@ -1,0 +1,110 @@
+{
+  "skema": 1,
+  "id": "ielts-s-009",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "speaking",
+  "judul": "Good Advice",
+  "tingkat": 4,
+  "menit": 14,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "part1",
+      "tema": "Your studies",
+      "tanya": "Are you studying anything at the moment?"
+    },
+    {
+      "id": 2,
+      "jenis": "part1",
+      "tema": "Your studies",
+      "tanya": "Where do you usually study?"
+    },
+    {
+      "id": 3,
+      "jenis": "part1",
+      "tema": "Your studies",
+      "tanya": "How do you take notes?"
+    },
+    {
+      "id": 4,
+      "jenis": "part1",
+      "tema": "Your studies",
+      "tanya": "Is there a subject you wish you had studied?"
+    },
+    {
+      "id": 5,
+      "jenis": "part1",
+      "tema": "Queues",
+      "tanya": "How often do you have to wait in a queue?"
+    },
+    {
+      "id": 6,
+      "jenis": "part1",
+      "tema": "Queues",
+      "tanya": "What do you do while you are waiting?"
+    },
+    {
+      "id": 7,
+      "jenis": "part1",
+      "tema": "Queues",
+      "tanya": "Are you a patient person?"
+    },
+    {
+      "id": 8,
+      "jenis": "part1",
+      "tema": "Queues",
+      "tanya": "Is there anything you would happily queue a long time for?"
+    },
+    {
+      "id": 9,
+      "jenis": "part2",
+      "tanya": "Describe a piece of advice that turned out to be useful to you.",
+      "poin": [
+        "what the advice was",
+        "who gave it to you",
+        "what situation you were in at the time",
+        "and explain how the advice helped you"
+      ],
+      "contoh": "I've had plenty of advice over the years, most of which I've cheerfully ignored, but there's one bit that stuck. It came from my first supervisor, a very soft-spoken man called Pak Hendra, and it was simply this: \"Before you reply to something that makes you angry, sleep on it.\"\n\nI was about six months into the job at the time. A client had sent a long email accusing our team of being careless, and the mistake he described wasn't even ours. I'd typed out a reply that was, let's say, extremely detailed, with a few sarcastic remarks thrown in. I was rather proud of it, actually. Pak Hendra happened to walk past, read it over my shoulder, and suggested I save it as a draft.\n\nThe next morning I opened it and honestly winced. I rewrote it in about five lines, explained what had happened without blaming anyone, and offered to help sort it out. The client rang that afternoon to apologise, and he's stayed with the company ever since.\n\nSince then I've used the same rule well beyond the office, with my sister, with our landlord, even in the family group chat. It doesn't mean I swallow everything. I still say what I think, but I say it once I've worked out what I actually want to achieve, which usually isn't winning the argument.",
+      "bahas": {
+        "id": "Catat bunyi nasihatnya, pemberinya, situasinya, dan hasilnya. Ceritakan apa yang hampir Anda lakukan, lalu apa yang berubah karena nasihat itu dan di mana lagi Anda memakainya.",
+        "en": "Note the advice itself, who gave it, the situation and the outcome. Describe what you nearly did, what changed because of the advice and where else you have used it."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "part3",
+      "tanya": "Who do people usually turn to for advice?"
+    },
+    {
+      "id": 11,
+      "jenis": "part3",
+      "tanya": "Why do people sometimes reject advice even when it is sensible?"
+    },
+    {
+      "id": 12,
+      "jenis": "part3",
+      "tanya": "Is advice from older people always more valuable than advice from friends?"
+    },
+    {
+      "id": 13,
+      "jenis": "part3",
+      "tanya": "What are the risks of relying on the internet for personal advice?"
+    },
+    {
+      "id": 14,
+      "jenis": "part3",
+      "tanya": "Is it ever better to let people make their own mistakes than to advise them?"
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "efe458b3cbbb8fa7"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "skema": 1,
+  "id": "ibt-email-004",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Trading a Shift",
+  "tingkat": 2,
+  "menit": 7,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "email",
+      "tanya": "You work part-time at a bookstore. You are scheduled to work next Saturday, but you have just learned that you must take a certification exam that day. You need to write to your manager, Mr. Alvarez.",
+      "poin": [
+        "Explain why you cannot work on Saturday",
+        "Describe how your shift could be covered",
+        "Ask the manager to approve the change"
+      ],
+      "kepada": "Mr. Alvarez",
+      "perihal": "Shift change request for Saturday",
+      "contoh": "Hi Mr. Alvarez,\n\nI'm writing about my shift next Saturday, from 10 a.m. to 6 p.m. I just found out that my first aid certification exam has been moved to that morning. The testing center only offers it twice a year, and I need the certificate for my summer job as a camp counselor.\n\nI've already talked with Grace, and she is happy to take my Saturday shift. In exchange, I would cover her Sunday afternoon on the 14th. She has worked the front register many times, so the weekend book signing should run smoothly. I can also set up the signing table on Friday before I leave.\n\nCould you let me know whether this swap is all right with you? If you would prefer a different arrangement, I'm glad to discuss it.\n\nThanks so much,\nJordan",
+      "bahas": {
+        "id": "Tugas ini meminta permohonan yang sopan kepada atasan, disertai alasan singkat dan rencana pengganti yang sudah dipikirkan. Kesalahan yang sering terjadi adalah panjang lebar tentang alasan, tetapi lupa menjelaskan siapa yang menggantikan dan meminta persetujuan.",
+        "en": "This task asks for a polite request to a manager with a brief reason and a worked-out coverage plan. A common mistake is dwelling on the excuse while forgetting to say who will cover the shift and to ask for approval."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "80b07b2df36af8a8"
+  }
+}

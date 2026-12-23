@@ -9,8 +9,8 @@ import { cariPaket, periksaPaket, sidikSoal, tulisDaftar } from '../tests/cek-so
 import { AKAR, hariIni } from './umum.mjs';
 
 const BUTA = join(AKAR, '.buta');
-const KOLOM = ['id', 'jenis', 'tanya', 'pilihan', 'pilih', 'batasKata', 'petunjuk', 'potongan', 'kelompok', 'data', 'gambar']; // selain ini tidak ikut
-const TAHU = [...KOLOM, 'jawab', 'bukti', 'bahas', 'contoh', 'periksa'];
+const KOLOM = ['id', 'jenis', 'tanya', 'pilihan', 'pilih', 'batasKata', 'petunjuk', 'potongan', 'kelompok', 'data', 'gambar', 'poin', 'tema', 'kepada', 'perihal', 'guru', 'teman', 'nama']; // selain ini tidak ikut
+const TAHU = [...KOLOM, 'jawab', 'bukti', 'bahas', 'contoh', 'tipe', 'periksa'];
 const [mode, ...id] = process.argv.slice(2);
 if (!['siapkan', 'banding', 'tayang'].includes(mode) || !id.length) { console.error('Pemakaian: node alat/uji-buta.mjs siapkan|banding|tayang <id…>'); process.exit(2); }
 
@@ -32,7 +32,7 @@ for (const i of id) {
   const jawaban = join(BUTA, `${i}.jawaban.json`);
   if (mode === 'siapkan') {
     const asing = [...new Set(p.soal.flatMap((s) => Object.keys(s)))].filter((k) => !TAHU.includes(k));
-    simpan(salinan, { id: p.id, tes: p.tes, bagian: p.bagian, judul: p.judul, teks: p.teks, soal: p.soal.map((s) => Object.fromEntries(KOLOM.filter((k) => s[k] !== undefined).map((k) => [k, s[k]]))) });
+    simpan(salinan, { id: p.id, tes: p.tes, bagian: p.bagian, judul: p.judul, pengantar: p.pengantar, teks: p.teks, soal: p.soal.map((s) => Object.fromEntries(KOLOM.filter((k) => s[k] !== undefined).map((k) => [k, s[k]]))) });
     rmSync(jawaban, { force: true });
     console.log(`${salinan}${asing.length ? ` (kolom tidak diikutkan: ${asing.join(', ')})` : ''}`);
   } else if (mode === 'banding') {

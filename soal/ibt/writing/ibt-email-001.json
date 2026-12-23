@@ -1,0 +1,37 @@
+{
+  "skema": 1,
+  "id": "ibt-email-001",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Study Room Mix-Up",
+  "tingkat": 2,
+  "menit": 7,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "email",
+      "tanya": "You reserved a group study room at your university library for yesterday afternoon. When you arrived with your classmates, another group was already using it and said they had a reservation too. You want to tell the librarian, Ms. Okafor, what happened.",
+      "poin": [
+        "Describe what happened when you arrived",
+        "Explain how the problem affected your group",
+        "Ask for a specific solution"
+      ],
+      "kepada": "Ms. Okafor",
+      "perihal": "Double-booked study room",
+      "contoh": "Dear Ms. Okafor,\n\nI am writing to let you know about a problem with Study Room 4 yesterday. I had reserved it from 2:00 to 4:00 p.m., but when my three classmates and I arrived, another group was already working there. They showed us a confirmation message for exactly the same time.\n\nBecause no other rooms were free, we had to practice our presentation in a hallway. It was noisy, and we could not connect a laptop to a screen, so we never rehearsed with our slides. Our presentation is this Friday, and we are feeling underprepared.\n\nWould it be possible to reserve a room for us on Wednesday or Thursday afternoon? I would also appreciate it if someone could check the booking system so this does not happen again.\n\nThank you for your help.\n\nSincerely,\nDaniel Reyes",
+      "bahas": {
+        "id": "Tugas ini meminta keluhan yang sopan kepada petugas, lengkap dengan kejadian, dampak, dan permintaan yang jelas. Kesalahan yang sering terjadi adalah nada menyalahkan atau permintaan yang kabur seperti \"please do something\".",
+        "en": "This task asks for a polite complaint that states what happened, how it affected you, and a clear request. A common mistake is sounding accusatory or ending with a vague request such as \"please do something.\""
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "9a98c2df287bc803"
+  }
+}

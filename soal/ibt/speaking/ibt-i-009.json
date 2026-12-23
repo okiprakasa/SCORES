@@ -1,0 +1,61 @@
+{
+  "skema": 1,
+  "id": "ibt-i-009",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "speaking",
+  "judul": "Spending and Saving",
+  "tingkat": 3,
+  "menit": 4,
+  "status": "tayang",
+  "pengantar": "You are taking part in a survey about how students manage money. The interviewer will ask about your own habits and your opinions.",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "interview",
+      "tanya": "Let's begin. How do you usually keep track of the money you spend?",
+      "contoh": "I use a simple note on my phone. Every time I buy something, I type the amount and one word about what it was for. It takes a few seconds, and at the end of the week I add everything up. I started doing it because my money kept disappearing and I couldn't explain where. It turned out that sweet iced drinks were costing me almost as much as my transportation. I didn't stop buying them completely, but now I limit myself to two a week, and I usually have some money left over.",
+      "bahas": {
+        "id": "Sebutkan cara Anda dan apa yang Anda temukan berkat cara itu.",
+        "en": "State your method and what it helped you discover."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "interview",
+      "tanya": "Can you describe something you saved up for? How did you manage it?",
+      "contoh": "Last year I saved for a secondhand laptop, because my old one shut down whenever I opened more than two programs. I needed it for design classes, so I couldn't wait too long. I took extra weekend shifts at a bakery and moved part of each payment into a separate account the same day, before I could spend it. It took about five months. I also sold a camera I hadn't used in ages. When I finally bought the laptop, I took really good care of it, probably because I knew how long it had taken.",
+      "bahas": {
+        "id": "Ceritakan tujuan, cara, dan lama menabung secara berurutan.",
+        "en": "Tell the goal, the method, and how long it took, in order."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "interview",
+      "tanya": "Some people say it is better to spend money on experiences than on things. Do you agree?",
+      "contoh": "I partly agree. Experiences often stay with you longer. I spent some savings on a short trip to the mountains with friends, and we still talk about the night our tent leaked. I can't remember what I bought the month before. However, some things create experiences again and again. My secondhand bicycle wasn't exciting to buy, but it has taken me all over the city for two years. So I'd ask how often something will be used or remembered, instead of deciding only by whether it's a thing.",
+      "bahas": {
+        "id": "Jawaban 'sebagian setuju' baik bila Anda menjelaskan batasnya dengan dua contoh.",
+        "en": "Partial agreement works when you show the limit with two examples."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "interview",
+      "tanya": "Do you think money management should be taught in school? Why?",
+      "contoh": "Yes, I really think it should. Most of us have to handle rent, bills, and maybe loans soon after school, but nobody explains how they work. A friend of mine signed up for a phone on monthly payments without noticing the fees, and he ended up paying far more than the normal price. A few lessons on interest and budgeting could have prevented that. Parents can teach some of it, but not every family talks about money. School is a place where everyone would get at least the basics.",
+      "bahas": {
+        "id": "Beri alasan, contoh akibat bila tidak tahu, lalu jawab keberatan yang mungkin.",
+        "en": "Give a reason, an example of what goes wrong, and answer a likely objection."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "10ccb7e2f507f792"
+  }
+}

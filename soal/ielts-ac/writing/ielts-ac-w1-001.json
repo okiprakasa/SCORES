@@ -1,0 +1,74 @@
+{
+  "skema": 1,
+  "id": "ielts-ac-w1-001",
+  "tes": [
+    "ielts-ac"
+  ],
+  "bagian": "writing",
+  "judul": "Northfield Library Visits",
+  "tingkat": 2,
+  "menit": 20,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task1",
+      "tanya": "The line graph shows the number of visits made each year to three library services in the town of Northfield between 2000 and 2020.\n\nReport the main features in a summary, making comparisons wherever they are relevant. Write at least 150 words.",
+      "data": {
+        "jenis": "garis",
+        "judul": "Annual library visits in Northfield, 2000–2020",
+        "satuan": "thousand visits",
+        "x": [
+          "2000",
+          "2005",
+          "2010",
+          "2015",
+          "2020"
+        ],
+        "seri": [
+          {
+            "nama": "Central Library",
+            "nilai": [
+              80,
+              75,
+              65,
+              55,
+              50
+            ]
+          },
+          {
+            "nama": "Riverside Library",
+            "nilai": [
+              30,
+              35,
+              50,
+              65,
+              70
+            ]
+          },
+          {
+            "nama": "Mobile Library",
+            "nilai": [
+              20,
+              20,
+              15,
+              15,
+              10
+            ]
+          }
+        ]
+      },
+      "contoh": "The graph compares how often people in Northfield used three library services, measured in thousands of visits per year, over a twenty-year period from 2000.\n\nOverall, the Central Library became steadily less popular, whereas the Riverside branch attracted far more visitors and eventually took first place. The mobile service remained the least used throughout and also declined.\n\nIn 2000, the Central Library recorded 80,000 visits, well ahead of Riverside with 30,000. The central figure then fell to 75,000 in 2005 and 65,000 ten years after the start. Over the same decade, visits to Riverside rose to 35,000 and then 50,000.\n\nThe two lines crossed between 2010 and 2015, and by the latter year Riverside had reached 65,000 visits, compared with 55,000 for the Central Library. In 2020, their totals stood at 70,000 and 50,000 respectively.\n\nMeanwhile, the mobile library received 20,000 visits in both 2000 and 2005. This number slipped to 15,000 in 2010, stayed there in 2015 and finally dropped to 10,000, half the original level.",
+      "bahas": {
+        "id": "Ringkasan umum Anda wajib menyebut penurunan Central Library, kenaikan Riverside sampai menyalipnya, dan posisi Mobile Library yang selalu terendah. Jangan menulis tahun persis untuk persilangan garis karena terjadi di antara 2010 dan 2015. Ingat bahwa satuannya ribuan kunjungan, jadi angka 80 berarti 80.000.",
+        "en": "Your overview needs the fall of the Central Library, the rise of Riverside until it moved into the lead, and the mobile service staying lowest. Do not give an exact year for the crossover, since it happens between 2010 and 2015. The unit is thousands of visits, so 80 means 80,000."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "4965d68285882f26"
+  }
+}

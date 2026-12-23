@@ -1,0 +1,70 @@
+{
+  "skema": 1,
+  "id": "ielts-ac-w1-004",
+  "tes": [
+    "ielts-ac"
+  ],
+  "bagian": "writing",
+  "judul": "Weekly Leisure Hours",
+  "tingkat": 3,
+  "menit": 20,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task1",
+      "tanya": "The bar chart shows the average number of hours per week that people in four age groups in one region spent on three leisure activities.\n\nReport the main features in a summary, making comparisons wherever they are relevant. Write at least 150 words.",
+      "data": {
+        "jenis": "batang",
+        "judul": "Average weekly hours spent on three leisure activities, by age group",
+        "satuan": "hours per week",
+        "x": [
+          "16–24",
+          "25–44",
+          "45–64",
+          "65 and over"
+        ],
+        "seri": [
+          {
+            "nama": "Social media",
+            "nilai": [
+              20,
+              15,
+              10,
+              5
+            ]
+          },
+          {
+            "nama": "Television",
+            "nilai": [
+              10,
+              10,
+              15,
+              25
+            ]
+          },
+          {
+            "nama": "Reading",
+            "nilai": [
+              5,
+              5,
+              10,
+              15
+            ]
+          }
+        ]
+      },
+      "contoh": "The chart compares the time that four age groups devoted to social media, television and reading in a typical week.\n\nOverall, the older people were, the less time they spent on social media, while viewing and reading tended to take up more of their week. Social media was therefore the main pastime of younger groups, but television dominated among older ones.\n\nPeople aged 16 to 24 used social media for 20 hours a week, twice as long as they watched television and four times as long as they read. Those in the 25 to 44 bracket showed a similar pattern, although their social media use was lower, at 15 hours, while the figures for television and reading were unchanged at 10 and 5 hours.\n\nIn the 45 to 64 group, television came first with 15 hours, and both social media and reading accounted for 10. The contrast was greatest among those aged 65 and over, who watched for 25 hours, read for 15 and spent just 5 hours on social media.",
+      "bahas": {
+        "id": "Ringkasan umum Anda wajib menyebut bahwa media sosial menurun seiring usia, sedangkan televisi dan membaca cenderung naik. Hindari mendaftar dua belas angka satu per satu; kelompokkan usia yang polanya mirip. Televisi dan membaca tidak berubah di dua kelompok termuda, jadi jangan menulis bahwa keduanya naik terus.",
+        "en": "The overview should say that social media use falls with age while television and reading tend to rise. Avoid listing twelve figures one by one; group ages with similar patterns. Television and reading are flat across the two youngest groups, so do not say they rise at every step."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "aed28aeea4da7557"
+  }
+}

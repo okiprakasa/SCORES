@@ -1,0 +1,37 @@
+{
+  "skema": 1,
+  "id": "ibt-email-002",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Plant Care Favor",
+  "tingkat": 2,
+  "menit": 7,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "email",
+      "tanya": "You are going to visit your family for two weeks. Your friend Priya, who lives near your apartment, has offered to look after your houseplants while you are away. You need to write to Priya before you leave.",
+      "poin": [
+        "Say when you will be gone and how Priya can get in",
+        "Explain how to care for the plants",
+        "Suggest a way to thank Priya"
+      ],
+      "kepada": "Priya",
+      "perihal": "Thanks for watching my plants!",
+      "contoh": "Hi Priya,\n\nThank you so much for offering to rescue my plants! I'm leaving this Saturday morning and I'll be back on the 19th. I'll drop my spare key at your place on Friday evening, if that works for you. The front door sticks a little, so give it a good push.\n\nMost of the plants only need water once a week. The fern by the window is the dramatic one, though. Please give it half a cup every three days, or its leaves turn brown. Don't water the cactus at all, even if it looks lonely.\n\nWhen I get back, let me cook you dinner to say thanks. I've been wanting to try my grandmother's dumpling recipe, and I need an honest taste tester. Are you free that weekend?\n\nYou're the best!\nSam",
+      "bahas": {
+        "id": "Tugas ini berupa email akrab kepada teman, jadi nada santai tepat asalkan ketiga poin tetap dijawab dengan rinci. Kesalahan yang sering terjadi adalah memakai bahasa yang terlalu resmi atau petunjuk yang terlalu umum, misalnya hanya \"water them\".",
+        "en": "This is a casual email to a friend, so a relaxed tone fits as long as all three points get real detail. A common mistake is writing too formally or giving instructions as general as \"water them.\""
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "ac27db1198bcc565"
+  }
+}

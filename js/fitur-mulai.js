@@ -1,0 +1,54 @@
+// Isian awal: nama panggilan, tes, tanggal tes, target, dan bagian lemah. Selesai dalam satu layar.
+import { KODE_TES, TES, bagianTes } from './format-tes.js';
+import { setelan, ubahSetelan, ubahTes } from './setelan.js';
+import { mintaTetap } from './db.js';
+import { buka } from './app.js';
+import * as sync from './sync.js';
+import { bahasa, setBahasa, t } from './teks.js';
+import { ganti, h, tanggal } from './util.js';
+
+const TARGET = { band: [5, 9, 0.5, 7], skala6: [3, 6, 0.5, 5], jumlah: [400, 670, 10, 550] };
+export function pilihanTarget(tes, kini) {
+  const [a, b, langkah, bawaan] = TARGET[TES[tes].hitung];
+  const isi = [];
+  for (let x = a; x <= b; x += langkah) isi.push(h('option', { value: String(x), selected: x === (kini ?? bawaan) }, langkah < 1 ? x.toFixed(1) : String(x)));
+  return isi;
+}
+export function tampil(isi) {
+  const s = setelan();
+  const data = { nama: s.nama, tes: null, tanggal: '', target: null, lemah: [] };
+  const rinci = h('div', { class: 'kartu', hidden: true });
+  const galat = h('p', { class: 'galat', role: 'alert' });
+  const gambarRinci = () => {
+    data.lemah = bagianTes(data.tes).filter((b) => ['writing', 'speaking'].includes(b));
+    data.target = null;
+    ganti(rinci,
+      h('div', { class: 'isian' }, h('label', { for: 'tgl' }, t('mulai.tanggal')), h('input', { id: 'tgl', type: 'date', min: tanggal(), onchange: (e) => { data.tanggal = e.target.value; } }), h('span', { class: 'kecil redup' }, t('mulai.tanggalKosong'))),
+      h('div', { class: 'isian' }, h('label', { for: 'target' }, t('mulai.target')), h('select', { id: 'target', onchange: (e) => { data.target = +e.target.value; } }, pilihanTarget(data.tes))),
+      h('fieldset', {}, h('legend', {}, t('mulai.lemah')), h('span', { class: 'kecil redup' }, t('mulai.lemahJelas')),
+        h('div', { class: 'bungkus' }, bagianTes(data.tes).map((b) => h('button', { type: 'button', class: 'pil', 'aria-pressed': String(data.lemah.includes(b)), onclick: (e) => {
+          data.lemah = data.lemah.includes(b) ? data.lemah.filter((x) => x !== b) : [...data.lemah, b];
+          e.currentTarget.setAttribute('aria-pressed', String(data.lemah.includes(b)));
+        } }, t(`bagian.${b}`))))));
+    rinci.hidden = false;
+  };
+  isi.append(
+    h('div', { class: 'baris' }, h('img', { src: 'icons/ikon.svg', width: 44, height: 44, alt: '' }), h('strong', { class: 'tumbuh' }, 'SCORES'),
+      h('button', { class: 'pil', lang: bahasa() === 'id' ? 'en' : 'id', onclick: () => { setBahasa(bahasa() === 'id' ? 'en' : 'id'); location.reload(); } }, bahasa() === 'id' ? 'English' : 'Indonesia')),
+    h('h1', {}, t('mulai.judul')),
+    h('p', { class: 'redup' }, t('mulai.pengantar')),
+    sync.tersedia() && h('a', { class: 'tautan', href: '#/setelan' }, t('mulai.punyaAkun')),
+    h('form', { class: 'daftar', novalidate: true, onsubmit: async (e) => {
+      e.preventDefault();
+      if (!data.nama.trim() || !data.tes) { galat.textContent = t(data.tes ? 'mulai.isiNama' : 'mulai.isiTes'); return; }
+      await ubahSetelan({ nama: data.nama.trim().slice(0, 30) });
+      await ubahTes(data.tes, { tanggal: data.tanggal || null, target: data.target ?? TARGET[TES[data.tes].hitung][3], lemah: data.lemah });
+      mintaTetap();
+      buka('hari-ini', { ganti: true });
+    } },
+    h('div', { class: 'kartu' },
+      h('div', { class: 'isian' }, h('label', { for: 'nama' }, t('mulai.nama')), h('input', { id: 'nama', autocomplete: 'given-name', maxlength: 30, value: s.nama, oninput: (e) => { data.nama = e.target.value; } })),
+      h('fieldset', {}, h('legend', {}, t('mulai.tes')), KODE_TES.map((k) => h('label', { class: 'pilihan' }, h('input', { type: 'radio', name: 'tes', value: k, onchange: () => { data.tes = k; galat.textContent = ''; gambarRinci(); } }), h('span', {}, h('strong', {}, TES[k].nama), h('br'), h('span', { class: 'kecil redup' }, t(`tes.${k}`))))))),
+    rinci, galat,
+    h('button', { class: 'tombol utama besar penuh' }, t('mulai.simpan'))));
+}

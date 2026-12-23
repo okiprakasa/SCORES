@@ -1,0 +1,41 @@
+{
+  "skema": 1,
+  "id": "ibt-diskusi-002",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Four-Day Workweek",
+  "tingkat": 3,
+  "menit": 10,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "diskusi",
+      "guru": "Dr. Raman",
+      "tanya": "In our next class, we will discuss how companies organize working time. Some firms have moved to a four-day workweek without reducing pay, hoping that rested employees will work more efficiently. Others worry about costs and customer service. If you managed a company, would you adopt a four-day workweek? Explain your decision.",
+      "teman": [
+        {
+          "nama": "Sofia",
+          "isi": "I would adopt it. Tired employees make mistakes and often spend hours looking busy. With one fewer day, people would cut unnecessary meetings and focus. It would also help the company attract talented applicants who value their free time."
+        },
+        {
+          "nama": "Kwame",
+          "isi": "I would be cautious. It may work in an office, but a clinic or a delivery company cannot simply close on Fridays. Hiring extra staff to cover the gap would be expensive, and squeezing five days of tasks into four could increase stress."
+        }
+      ],
+      "contoh": "I would adopt a four-day week, but only after testing it in one department for six months. Sofia's point about wasted meetings is persuasive, yet Kwame is right that not every job can be compressed. A trial would show which is true for our company instead of leaving managers to guess.\n\nThe design of the trial matters. Before it starts, I would agree on a few measures, such as response time to customers, error rates, and the number of sick days. I would also stagger the days off, so that half the team rests on Monday and the other half on Friday. Customers would still reach someone all week, and no extra hiring would be needed at first. If service declined or employees reported working late every night, we could adjust the plan or end it without having made an expensive promise.",
+      "bahas": {
+        "id": "Tugas ini meminta keputusan sebagai manajer beserta alasannya, dan jawaban bersyarat boleh asalkan posisinya jelas. Kesalahan yang sering terjadi adalah menjawab \"it depends\" tanpa pernah memutuskan.",
+        "en": "This task asks for a managerial decision with reasons, and a conditional answer is fine if the position is clear. A common mistake is saying \"it depends\" without ever deciding."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "c9c29978990cb2b0"
+  }
+}

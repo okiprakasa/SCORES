@@ -1,0 +1,41 @@
+{
+  "skema": 1,
+  "id": "ibt-diskusi-004",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Cutting Food Waste",
+  "tingkat": 3,
+  "menit": 10,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "diskusi",
+      "guru": "Dr. Ibarra",
+      "tanya": "We have been studying how food waste affects the environment. Governments and organizations have tried different solutions, including public awareness campaigns, rules requiring stores to donate unsold food, and fees for household garbage. Which measure do you think would reduce food waste most effectively? Why do you think so?",
+      "teman": [
+        {
+          "nama": "Aisha",
+          "isi": "I would require supermarkets to donate food that is still safe to eat. Large stores throw away huge amounts at once, so one rule could make a quick difference. It would also help food banks that often lack fresh products."
+        },
+        {
+          "nama": "Tom",
+          "isi": "I think education is the key. Much waste happens at home because people misunderstand date labels or buy more than they need. If campaigns teach people to plan meals and store food properly, the habit can last for life."
+        }
+      ],
+      "contoh": "I would choose charging households by the weight of the garbage they throw away. Tom is right that much waste happens at home, but information alone rarely changes behavior. Most of us already know that wasting food is bad, yet we still forget the spinach at the back of the refrigerator. A fee gives a reminder that appears every month.\n\nThis approach also encourages people to find their own solutions. One family might start making shopping lists, while another might freeze leftovers or compost peels. To keep the policy fair, the city could offer a free allowance for each resident, so that large families are not punished for their size, and provide free compost bins. Aisha's donation rule would be a useful addition, but it cannot reach the food that is wasted after people bring it home.",
+      "bahas": {
+        "id": "Tugas ini meminta satu tindakan yang paling efektif beserta alasannya, dan Anda boleh mengusulkan yang belum dibela teman. Kesalahan yang sering terjadi adalah mendaftar semua solusi tanpa membandingkan keefektifannya.",
+        "en": "This task asks you to pick the most effective measure and explain why, even one no classmate defended. A common mistake is listing every solution without comparing how effective they are."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "5e1a265b0fc8bcad"
+  }
+}

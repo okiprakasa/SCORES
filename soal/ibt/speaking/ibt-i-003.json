@@ -1,0 +1,61 @@
+{
+  "skema": 1,
+  "id": "ibt-i-003",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "speaking",
+  "judul": "Eating on Campus",
+  "tingkat": 2,
+  "menit": 4,
+  "status": "tayang",
+  "pengantar": "A student services office is collecting opinions about food on campus. You will be asked about your eating habits and your views on campus dining.",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "interview",
+      "tanya": "First, what do you normally do for lunch on a busy day?",
+      "contoh": "On busy days I usually bring lunch from home, something simple like rice, eggs, and vegetables in a container. I have classes back to back on Tuesdays, with only a twenty-minute break, so there's no time to stand in line at the cafeteria. I eat on a bench outside the engineering building. It saves me money, and I know what's in my food. The only problem is that I sometimes forget to pack it the night before. When that happens, I just grab bread from the little shop by the gate.",
+      "bahas": {
+        "id": "Sebutkan kebiasaan Anda lalu alasan praktisnya, misalnya jadwal atau biaya.",
+        "en": "Name your habit and then a practical reason, such as your schedule or cost."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "interview",
+      "tanya": "Can you tell me about a meal you shared with other people that you remember well?",
+      "contoh": "The one I remember best was a dinner after our group project last year. There were five of us, and we'd been working on a design for almost two months. The night we turned it in, we went to a tiny noodle place near the station. The food was good, but what I liked was finally talking about something other than deadlines. One quiet member told us funny stories about working at a zoo, and none of us had any idea. I felt like I met my teammates for the first time that evening.",
+      "bahas": {
+        "id": "Pilih satu kejadian tertentu dan jelaskan mengapa Anda mengingatnya.",
+        "en": "Pick one particular occasion and explain why you remember it."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "interview",
+      "tanya": "Do you think universities have a responsibility to offer healthy food? Why or why not?",
+      "contoh": "I think they do, at least to some degree. Many students spend the whole day on campus, so whatever is sold there becomes their diet. If the only quick choices are fried snacks and sweet drinks, that's what people will buy. At my school, one stall started selling fresh fruit in small cups, and it often sold out before noon, which shows students will choose it when it's there. I wouldn't ban anything, because adults can decide for themselves. But healthy food should be easy to find and not more expensive.",
+      "bahas": {
+        "id": "Jawab setuju atau tidak di awal, lalu gunakan pengamatan nyata sebagai bukti.",
+        "en": "Say whether you agree at the start, then use a real observation as evidence."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "interview",
+      "tanya": "Some people say students should learn to cook before living on their own. What is your opinion?",
+      "contoh": "I agree, although they don't need to be great cooks. Knowing three or four basic dishes is enough. When my cousin moved out for college, he couldn't even cook rice properly, so he ordered delivery almost every night. By the middle of the month, he was out of money and asking his parents for help. If he had known how to make a simple soup or fried vegetables, he would have been fine. Cooking also teaches planning, because you have to think about what to buy and use it before it goes bad.",
+      "bahas": {
+        "id": "Gunakan contoh orang yang Anda kenal untuk menunjukkan akibat dari pendapat yang dibahas.",
+        "en": "Use someone you know to show what happens in practice."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "650ae5fb1514433e"
+  }
+}

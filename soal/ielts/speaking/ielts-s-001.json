@@ -1,0 +1,110 @@
+{
+  "skema": 1,
+  "id": "ielts-s-001",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "speaking",
+  "judul": "A Helpful Neighbour",
+  "tingkat": 2,
+  "menit": 14,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "part1",
+      "tema": "Your home",
+      "tanya": "Do you live in a house or a flat at the moment?"
+    },
+    {
+      "id": 2,
+      "jenis": "part1",
+      "tema": "Your home",
+      "tanya": "Which room do you spend the most time in?"
+    },
+    {
+      "id": 3,
+      "jenis": "part1",
+      "tema": "Your home",
+      "tanya": "What can you see from your front door?"
+    },
+    {
+      "id": 4,
+      "jenis": "part1",
+      "tema": "Your home",
+      "tanya": "Is there anything you would like to change about your home?"
+    },
+    {
+      "id": 5,
+      "jenis": "part1",
+      "tema": "Weather",
+      "tanya": "What is the weather usually like where you live?"
+    },
+    {
+      "id": 6,
+      "jenis": "part1",
+      "tema": "Weather",
+      "tanya": "Do you prefer rainy days or sunny days?"
+    },
+    {
+      "id": 7,
+      "jenis": "part1",
+      "tema": "Weather",
+      "tanya": "Does the weather ever change your plans?"
+    },
+    {
+      "id": 8,
+      "jenis": "part1",
+      "tema": "Weather",
+      "tanya": "How did you feel about heavy rain when you were a child?"
+    },
+    {
+      "id": 9,
+      "jenis": "part2",
+      "tanya": "Describe a neighbour who has been helpful to you.",
+      "poin": [
+        "who this neighbour is",
+        "when they helped you",
+        "what they did to help",
+        "and explain why their help mattered to you"
+      ],
+      "contoh": "I'd like to talk about a woman who lives two doors down from us. Everyone calls her Bu Ratna. She's a retired primary school teacher, probably in her mid-sixties, and she's the sort of person who notices when something's not quite right.\n\nThe time I remember best was about two years ago. My mother had a bad fall in the kitchen one evening, and I was still stuck in traffic on the other side of town. I couldn't get home for at least an hour, and I was honestly panicking. So I rang Bu Ratna, and she didn't even let me finish the sentence. She went straight over with her spare key, which we'd given her ages ago for watering the plants.\n\nShe helped my mum sit up, put a cold cloth on her ankle, and then called her own nephew to drive them both to the clinic. By the time I arrived, the ankle had already been bandaged, and the two of them were chatting away about old television shows, of all things.\n\nWhat really mattered to me wasn't just the practical help, although that was huge. It was that she stayed calm when I couldn't. She also refused to take any money for the petrol. Since then I've tried to be a bit more like that myself, so whenever she needs something heavy carried, I'm the first one there.",
+      "bahas": {
+        "id": "Selama 1 menit persiapan, tulis kata kunci untuk tiap butir: siapa tetangganya, satu kejadian, tindakannya, dan perasaan Anda. Agar cukup 2 menit, ceritakan satu kejadian secara berurutan, lalu tutup dengan pengaruhnya pada sikap Anda sekarang.",
+        "en": "In your preparation minute, note a few key words for each point: the person, one incident, what they did and how you felt. To fill two minutes, tell a single incident in order and finish with how it changed the way you behave."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "part3",
+      "tanya": "What makes someone a good neighbour?"
+    },
+    {
+      "id": 11,
+      "jenis": "part3",
+      "tanya": "Do people in your country know their neighbours as well as they did in the past?"
+    },
+    {
+      "id": 12,
+      "jenis": "part3",
+      "tanya": "Why might people in big cities be less willing to help each other?"
+    },
+    {
+      "id": 13,
+      "jenis": "part3",
+      "tanya": "Should helping neighbours be seen as a duty or a personal choice?"
+    },
+    {
+      "id": 14,
+      "jenis": "part3",
+      "tanya": "Can online community groups replace face-to-face relationships between neighbours?"
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "5098893abab5a2cd"
+  }
+}

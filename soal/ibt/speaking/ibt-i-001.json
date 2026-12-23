@@ -1,0 +1,61 @@
+{
+  "skema": 1,
+  "id": "ibt-i-001",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "speaking",
+  "judul": "Getting Around Campus",
+  "tingkat": 2,
+  "menit": 4,
+  "status": "tayang",
+  "pengantar": "You have agreed to take part in a university study about how students travel. A researcher will ask you about your daily trips and your views on transportation.",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "interview",
+      "tanya": "Thanks for joining us. To start, how do you usually get to class or work, and how long does the trip take?",
+      "contoh": "I usually ride my motorcycle to campus, and the trip takes about twenty-five minutes. It could be shorter, but there's one narrow bridge near the market where everything slows down. For example, last Monday I left a little late and sat there for almost fifteen minutes behind a delivery truck. Since then, I've tried to leave the house before seven. I actually don't mind the ride when the traffic is light, because it gives me time to wake up and think about what I have to do that day.",
+      "bahas": {
+        "id": "Sebutkan cara berangkat dan lamanya di kalimat pertama. Lalu tambahkan satu kejadian nyata agar jawaban terdengar pribadi.",
+        "en": "Give your method and travel time in the first sentence, then add one real incident to make the answer personal."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "interview",
+      "tanya": "Tell me about a time when getting somewhere didn't go as planned. What happened?",
+      "contoh": "Sure. A few months ago I had a job interview on the other side of town, and I decided to take the bus. I checked the schedule the night before, so I felt pretty relaxed. But it turned out the route had changed that week because of road work, and the bus stopped a long way from the building. I ended up running for about ten minutes in formal shoes. I arrived just in time, completely out of breath. Now I always check for service changes on the same morning, not just the night before.",
+      "bahas": {
+        "id": "Ceritakan dengan urutan jelas: rencana, masalah, hasil. Tutup dengan pelajaran yang Anda ambil.",
+        "en": "Tell it in order: the plan, the problem, the result. End with what you learned."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "interview",
+      "tanya": "Some people think universities should limit cars on campus. Do you agree? Why or why not?",
+      "contoh": "I mostly agree, as long as there's a good way for people to get in. On my campus, students walk between buildings all day, and cars looking for parking make that stressful. There's a crossing near the library where I've seen people almost get hit more than once. If cars had to stop at the edge of campus and a free shuttle ran every few minutes, it would be safer and quieter. I'd still make exceptions for people with disabilities and for deliveries, though, because a total ban would be unfair to them.",
+      "bahas": {
+        "id": "Nyatakan posisi dengan tegas, dukung dengan satu contoh khusus, lalu sebutkan batasannya bila ada.",
+        "en": "State your position clearly, support it with one specific example, and mention any limit on it."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "interview",
+      "tanya": "What do you think would persuade more students to use public transportation?",
+      "contoh": "I think reliability matters more than price. A lot of students I know would happily take the bus, but they can't trust it to show up on time. My roommate, for instance, stopped using it after being late for two morning exams. If buses came every ten minutes and there was an app showing where they actually were, people could plan around them. A student discount would be nice, too, but a cheap bus that never arrives doesn't help anyone. So I'd spend the money on more frequent service first.",
+      "bahas": {
+        "id": "Pilih satu faktor utama dan bandingkan dengan faktor lain. Perbandingan membuat alasan Anda lebih kuat.",
+        "en": "Choose one main factor and compare it with another. The comparison strengthens your reason."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-23",
+    "cocok": true,
+    "sidik": "a8e0991e92ecedfb"
+  }
+}

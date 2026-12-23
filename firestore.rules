@@ -1,0 +1,49 @@
+rules_version = '2';
+
+// Aturan keamanan Firestore SCORES. Salin ke Firebase Console › Firestore › Rules, lalu Publish. Tidak ikut tayang lewat push.
+// Diuji dengan: npm --prefix tests run aturan
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function masuk() { return request.auth != null && request.auth.token.email_verified == true; }
+    function pemilik(uid) { return masuk() && request.auth.uid == uid; }
+
+    // Data belajar: hanya pemiliknya. j = JSON atau null, u = waktu ubah perangkat, s = waktu server, h = dihapus.
+    match /users/{uid}/{store}/{id} {
+      allow read, delete: if pemilik(uid);
+      allow create, update: if pemilik(uid)
+        && (store in ['kerja', 'tulisan', 'bicara', 'kata', 'salah', 'skor'] || (store == 'meta' && id == 'setelan'))
+        && id.size() <= 64
+        && request.resource.data.keys().hasOnly(['j', 'u', 's', 'h'])
+        && request.resource.data.keys().hasAll(['j', 'u', 's'])
+        && request.resource.data.u is int
+        && request.resource.data.s == request.time
+        && (request.resource.data.j == null || (request.resource.data.j is string && request.resource.data.j.size() < 200000));
+    }
+
+    // Kelompok hari beruntun. Kodenya acak, jadi mengetahui kode berarti diundang. Daftar kelompok tidak bisa dibaca.
+    function anggota(kode) { return exists(/databases/$(database)/documents/kelompok/$(kode)/anggota/$(request.auth.uid)); }
+    match /kelompok/{kode} {
+      allow get: if masuk();
+      allow list: if false;
+      allow create: if masuk() && kode.matches('^[A-HJ-NP-Z2-9]{10,16}$')
+        && request.resource.data.keys().hasOnly(['nama', 'pemilik', 'dibuat'])
+        && request.resource.data.nama is string && request.resource.data.nama.size() > 0 && request.resource.data.nama.size() <= 40
+        && request.resource.data.pemilik == request.auth.uid
+        && request.resource.data.dibuat == request.time;
+      allow update: if false;
+      allow delete: if masuk() && resource.data.pemilik == request.auth.uid;
+
+      match /anggota/{uid} {
+        allow read: if masuk() && anggota(kode);
+        allow create, update: if pemilik(uid)
+          && exists(/databases/$(database)/documents/kelompok/$(kode))
+          && request.resource.data.keys().hasOnly(['panggilan', 'beruntun', 'terakhir'])
+          && request.resource.data.keys().hasAll(['panggilan', 'beruntun', 'terakhir'])
+          && request.resource.data.panggilan is string && request.resource.data.panggilan.size() > 0 && request.resource.data.panggilan.size() <= 30
+          && request.resource.data.beruntun is int && request.resource.data.beruntun >= 0 && request.resource.data.beruntun < 5000
+          && request.resource.data.terakhir is string && request.resource.data.terakhir.matches('^([0-9]{4}-[0-9]{2}-[0-9]{2})?$');
+        allow delete: if pemilik(uid);
+      }
+    }
+  }
+}
