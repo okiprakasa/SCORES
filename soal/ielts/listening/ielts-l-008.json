@@ -1,0 +1,271 @@
+{
+  "skema": 1,
+  "id": "ielts-l-008",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "listening",
+  "ke": 4,
+  "judul": "The Trade in Natural Ice",
+  "tingkat": 4,
+  "menit": 7,
+  "status": "tayang",
+  "sumber": [
+    "https://en.wikipedia.org/wiki/Ice_trade",
+    "https://en.wikipedia.org/wiki/Frederic_Tudor",
+    "https://www.mentalfloss.com/article/22407/surprisingly-cool-history-ice",
+    "https://www.bu.edu/articles/2022/tracing-the-history-of-new-england-ice-trade"
+  ],
+  "teks": [
+    {
+      "p": "1",
+      "judul": "The Trade in Natural Ice",
+      "suara": {
+        "Narrator": "bm_george",
+        "Lecturer": "bf_emma"
+      },
+      "isi": "Narrator: Part four.\nNarrator: You will hear part of a lecture about the history of the trade in natural ice.\nNarrator: First, you have some time to look at questions thirty-one to forty.\n(jeda 40)\nNarrator: Now listen carefully and answer questions thirty-one to forty.\n(jeda 2)\nLecturer: Hello, everyone. Last week we looked at the trade in spices and silk. Today I want to talk about something that most of us now make in our own kitchens.\nLecturer: In the nineteenth century, natural ice was cut from frozen lakes in the north of the United States, and sold as far away as India.\nLecturer: The man who is usually given credit for starting this business is Frederic Tudor, who came from a wealthy family in Boston.\nLecturer: In eighteen oh six, when he was still a very young man, he filled a ship with ice, and sent it south to the hot Caribbean island of Martinique.\nLecturer: You might think that all of the ice melted on the way. In fact, although some of it did, plenty was still frozen when the ship arrived.\nLecturer: The real problem was storage. There was nowhere on the island where ice could be kept cold, so what was left soon turned to water, and Tudor lost a lot of money.\nLecturer: It took him years to recover, and he even spent time in prison because of his debts. But he went on experimenting, and he made two important improvements.\nLecturer: The first was in the way the ice was packed. You could use hay, and some traders did.\nLecturer: But the material that Tudor relied on was sawdust, the fine powder that's left when trees are cut into boards. The timber companies had no use for it, so in the early days he got it for nothing.\nLecturer: The second improvement was in the buildings. His first ice houses in Cuba were made of wood, with peat in the walls to keep out the heat.\nLecturer: Later he changed to brick, and for these new buildings he chose charcoal instead. One of them could hold more than two hundred tons of ice.\nLecturer: Now, having ice is one thing, but persuading people to buy it is another. In hot countries, many people had never had a cold drink, and they didn't see why they needed one.\nLecturer: Tudor was very clever about this. He went to bars, and asked them to serve the same drinks both with ice and without.\nLecturer: You'd expect the cold ones to cost more, but he insisted that the price should be the same. Then he waited, and customers soon decided which they preferred.\nLecturer: He taught restaurants how to make ice cream. And he visited hospitals. These days, we put ice on an injured knee or ankle, but Tudor had something else in mind. He recommended it for patients with a fever, to bring their temperature down.\nLecturer: Let's move on now to how the ice was collected. First, the snow was cleared off the lake. Then the ice was measured, because it had to be about forty-five centimetres thick to carry the weight of men and horses.\nLecturer: You might imagine them working in the winter sunshine, but the cutting was mostly done at night, because that's when the ice was at its thickest.\nLecturer: Of course, this was dangerous work, and it was very easy to slip. The men had to wear special shoes, and so did the horses. Ordinary metal horseshoes were no good on a frozen lake, so theirs were fitted with spikes, which gave them a better grip.\nLecturer: In the eighteen twenties, one of Tudor's partners invented a cutter that was pulled by a horse, and this changed everything.\nLecturer: It produced square blocks that fitted together tightly, like stones in a wall, so less ice was lost. At one lake, the cost of cutting a ton fell from thirty cents to ten.\nLecturer: The most famous voyage of all came in eighteen thirty-three, when a ship called the Tuscany left Boston for Calcutta, in India. The journey took four months.\nLecturer: When people there were told that a ship full of ice was coming up the river, you might expect great excitement.\nLecturer: But many of them thought it was a joke. In the end, of the hundred and eighty tons that had left Boston, about a hundred arrived safely.\nLecturer: Calcutta became one of Tudor's most profitable markets. Wealthy families bought ice for their drinks, naturally, but they couldn't have all of it. Part of every cargo was kept back for the city's doctors, who used it to treat the sick.\nLecturer: At its height, around eighteen ninety, the American ice trade employed about ninety thousand people. So why did it disappear? Part of the answer is technology. By nineteen fourteen, factories in the United States were making more ice than was taken from lakes and rivers.\nLecturer: But there was another reason, and it goes back much further. From the eighteen seventies, as cities grew, people began to worry about pollution.\nLecturer: They no longer trusted ice from a river that flowed past a large town. Ice from a factory seemed cleaner and safer.\nLecturer: Tudor didn't live to see any of this. He died in eighteen sixty-four, a rich man. But he'd taught people to expect cold drinks on a hot day, and that's an expectation we've never lost.\n(jeda 1)\nNarrator: That is the end of part four, and the end of the listening test.\n(jeda 2)",
+      "detik": 321.4,
+      "waktu": [
+        0,
+        1.4,
+        6.8,
+        11,
+        51,
+        55.4,
+        57.4,
+        66.3,
+        74.5,
+        81.5,
+        89.1,
+        96.5,
+        105.5,
+        114.6,
+        119.4,
+        130.4,
+        138.3,
+        146.4,
+        156.4,
+        163.2,
+        172.1,
+        185.8,
+        197.8,
+        205.5,
+        219.3,
+        226.5,
+        236.4,
+        245.5,
+        251.2,
+        259,
+        272.2,
+        288.2,
+        296.3,
+        303.1,
+        313.7,
+        314.7,
+        319
+      ]
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "judul": "The history of the ice trade",
+      "petunjuk": "Complete the notes. Write ONE WORD ONLY for each answer."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "First voyage, 1806: Tudor lost money because of a lack of ___ in Martinique.",
+      "batasKata": 1,
+      "jawab": [
+        "storage"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "The real problem was storage."
+      },
+      "bahas": {
+        "id": "Masalah sebenarnya adalah penyimpanan (storage). Sebagian es memang mencair di jalan, tetapi masih banyak yang beku ketika kapal tiba.",
+        "en": "The real problem was storage. Some of the ice melted on the way, but plenty was still frozen when the ship arrived."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Packing: Tudor mainly used ___, which was free at first.",
+      "batasKata": 1,
+      "jawab": [
+        "sawdust"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "But the material that Tudor relied on was sawdust"
+      },
+      "bahas": {
+        "id": "Tudor mengandalkan serbuk gergaji (sawdust) yang mula-mula gratis. Jerami kering (hay) dipakai oleh sebagian pedagang lain.",
+        "en": "Tudor relied on sawdust, which timber companies did not want. Hay was used by some other traders."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Storage: his later ice houses were made of brick and used ___ to keep out the heat.",
+      "batasKata": 1,
+      "jawab": [
+        "charcoal"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "for these new buildings he chose charcoal instead"
+      },
+      "bahas": {
+        "id": "Bangunan bata memakai arang (charcoal). Gambut (peat) dipakai di dinding bangunan kayu yang lama.",
+        "en": "The brick buildings used charcoal. Peat was used in the walls of the earlier wooden ones."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Creating demand: bars were asked to sell warm and cold drinks at the same ___.",
+      "batasKata": 1,
+      "jawab": [
+        "price"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "he insisted that the price should be the same"
+      },
+      "bahas": {
+        "id": "Tudor meminta harganya (price) sama. Dugaan bahwa minuman dingin lebih mahal ditolak oleh penutur.",
+        "en": "Tudor insisted on the same price for both. The lecturer says that you would expect the cold drinks to cost more, but they did not."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Creating demand: hospitals were advised to give ice to people with a ___.",
+      "batasKata": 1,
+      "jawab": [
+        "fever"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "He recommended it for patients with a fever"
+      },
+      "bahas": {
+        "id": "Es disarankan untuk pasien demam (fever). Cedera lutut atau pergelangan kaki adalah pemakaian es pada masa kini.",
+        "en": "He recommended ice for patients with a fever. Using it on an injured knee or ankle is what we do today."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Collecting ice: the ice was usually cut at ___.",
+      "batasKata": 1,
+      "jawab": [
+        "night"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "the cutting was mostly done at night, because that's when the ice was at its thickest"
+      },
+      "bahas": {
+        "id": "Pemotongan dilakukan pada malam hari (night) saat es paling tebal, bukan di bawah sinar matahari musim dingin seperti yang mungkin dibayangkan.",
+        "en": "The cutting was mostly done at night, when the ice was thickest, and not in the winter sunshine, as you might imagine."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Collecting ice: to avoid slipping, the horses wore shoes with ___.",
+      "batasKata": 1,
+      "jawab": [
+        "spikes"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "so theirs were fitted with spikes, which gave them a better grip"
+      },
+      "bahas": {
+        "id": "Sepatu kuda dipasangi paku (spikes) supaya tidak tergelincir. Sepatu kuda biasa dari logam (metal) tidak cukup di atas danau beku.",
+        "en": "The horses' shoes had spikes so that they did not slip. Ordinary metal horseshoes were not good enough on a frozen lake."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Calcutta, 1833: many people believed that the news of the ship's cargo was a ___.",
+      "batasKata": 1,
+      "jawab": [
+        "joke"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "But many of them thought it was a joke."
+      },
+      "bahas": {
+        "id": "Banyak orang mengira kabar itu lelucon (joke). Penutur menolak dugaan bahwa mereka bersemangat (excitement), padahal sekitar seratus ton es benar-benar tiba.",
+        "en": "Many people thought the news was a joke. The lecturer rejects the idea of great excitement, although about a hundred tons of ice really did arrive."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Calcutta: some of the ice was always reserved for ___.",
+      "batasKata": 1,
+      "jawab": [
+        "doctors"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "Part of every cargo was kept back for the city's doctors"
+      },
+      "bahas": {
+        "id": "Sebagian muatan disisihkan untuk para dokter (doctors). Keluarga kaya juga membeli es, tetapi tidak boleh mengambil semuanya.",
+        "en": "Part of each cargo was kept for doctors. Wealthy families bought ice too, but they could not have all of it."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Decline: as well as competition from factories, there was growing concern about ___.",
+      "batasKata": 1,
+      "jawab": [
+        "pollution"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "as cities grew, people began to worry about pollution"
+      },
+      "bahas": {
+        "id": "Sejak 1870-an orang mencemaskan pencemaran (pollution). Teknologi, yaitu es buatan pabrik, adalah alasan lain yang sudah disebut di soal.",
+        "en": "From the 1870s people worried about pollution. Technology, in the form of factory ice, is the other reason, which the note already mentions."
+      }
+    }
+  ],
+  "audio": {
+    "kb": 1883,
+    "sidik": "63ee6f53a82ea631"
+  },
+  "tinjau": {
+    "didengar": "mesin 2026-12-24",
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "5a16d698a8535b93"
+  }
+}

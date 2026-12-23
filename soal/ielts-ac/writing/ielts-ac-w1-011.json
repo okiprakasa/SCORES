@@ -1,0 +1,64 @@
+{
+  "skema": 1,
+  "id": "ielts-ac-w1-011",
+  "tes": [
+    "ielts-ac"
+  ],
+  "bagian": "writing",
+  "judul": "Leisure Centre Activities",
+  "tingkat": 2,
+  "menit": 20,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task1",
+      "tanya": "The bar chart shows how many men and women took part in five activities at a leisure centre in the town of Kingsmere during one week.\n\nReport the main features in a summary, making comparisons wherever they are relevant. Write at least 150 words.",
+      "data": {
+        "jenis": "batang",
+        "judul": "Participants in five activities at Kingsmere Leisure Centre in one week",
+        "satuan": "participants",
+        "x": [
+          "Swimming",
+          "Football",
+          "Yoga",
+          "Badminton",
+          "Gym"
+        ],
+        "seri": [
+          {
+            "nama": "Men",
+            "nilai": [
+              120,
+              180,
+              40,
+              90,
+              210
+            ]
+          },
+          {
+            "nama": "Women",
+            "nilai": [
+              160,
+              60,
+              190,
+              95,
+              170
+            ]
+          }
+        ]
+      },
+      "contoh": "The bar chart gives information about how many men and women took part in five activities at a leisure centre in Kingsmere over the course of one week.\n\nOverall, the gym was the most popular activity when both groups are combined, while badminton attracted the fewest people. Preferences differed most clearly in football, which was dominated by men, and yoga, where women formed a large majority.\n\nAmong men, the gym came first with 210 participants, followed by football with 180. The latter figure was three times as high as the number of women who played, which, at just 60, was the lowest female total for any activity. The pattern for yoga was even more uneven: 190 women attended, making it their favourite choice, compared with only 40 men.\n\nThe remaining activities were more balanced. Swimming was somewhat more common among women, at 160 compared with 120, whereas the gym showed the opposite pattern, with 170 women, 40 fewer than the number of men. Badminton was the only activity in which the two groups were almost equal, with 95 women and 90 men.",
+      "bahas": {
+        "id": "Grafik ini tidak punya urutan waktu, jadi hindari \"rose\" dan \"fell\". Kelompokkan menurut selisih pria dan wanita: yang timpang dulu, lalu yang hampir seimbang. Sebelum menulis ringkasan umum, jumlahkan kedua batang di tiap kegiatan agar tahu mana yang paling ramai secara keseluruhan.",
+        "en": "This chart has no time element, so avoid \"rose\" and \"fell\". Group the activities by the gap between men and women: the uneven ones first, then the nearly equal ones. Before writing the overview, add the two bars for each activity to see which was busiest overall."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "a27109c22d157b10"
+  }
+}

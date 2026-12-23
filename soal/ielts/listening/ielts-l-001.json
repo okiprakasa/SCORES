@@ -1,0 +1,310 @@
+{
+  "skema": 1,
+  "id": "ielts-l-001",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "listening",
+  "ke": 1,
+  "judul": "An Evening Pottery Course",
+  "tingkat": 2,
+  "menit": 7,
+  "status": "tayang",
+  "teks": [
+    {
+      "p": "1",
+      "judul": "An Evening Pottery Course",
+      "suara": {
+        "Narrator": "bm_george",
+        "Grace": "bf_emma",
+        "Tom": "bm_lewis"
+      },
+      "isi": "Narrator: Part one.\nNarrator: You will hear a man telephoning a pottery studio to book a place on a course.\nNarrator: First, you have some time to look at questions one to six.\n(jeda 25)\nNarrator: Now listen carefully and answer questions one to six.\n(jeda 2)\nGrace: Good morning, Kilnside Pottery. Grace speaking. How can I help?\nTom: Oh, hello. I'm interested in your evening course for beginners. Are there any places left?\nGrace: Let me check. We have two groups this term. The one most people ask for is on Tuesdays, but I'm afraid that filled up last week.\nTom: Ah, that's a shame.\nGrace: There's still some space in the Thursday group, though. It's the same teacher and exactly the same programme.\nTom: Thursday would be fine, actually. What time is it?\nGrace: It starts at seven and finishes at nine.\nTom: Great. And how long does the course last? A friend of mine did it last year, and I think she came for six weeks.\nGrace: That's right, it was six last year. But people told us they needed more time to finish their pots, so now it runs for eight weeks.\nTom: Even better. Could I book a place, then?\nGrace: Of course. I'll just fill in the form. What's your surname, please?\nTom: It's Harlow.\nGrace: Was that Barlow, with a B?\nTom: No, with an H at the beginning. So that's H, A, R, L, O, W.\nGrace: Thank you. And your first name?\nTom: Tom.\nGrace: And what's your address, Tom?\nTom: Well, I've just moved. I was in Station Road for years, so I still say that by mistake. It's twenty-seven Orchard Road now.\nGrace: Orchard Road. Oh, that's only ten minutes from here.\nTom: Yes, that's one reason why I called.\nGrace: Lovely. Can I ask how you heard about us? Was it through our website?\nTom: I did look at the website this morning, but only to get the phone number. It was a neighbour who told me about you. She's got one of your bowls in her kitchen.\nGrace: That's nice to hear. Now, one question about your health. Some of the work is quite physical. Do you have any injuries that the teacher should know about?\nTom: Um, I used to have trouble with my back, but that's completely better now. My shoulder is a bit of a problem, though. I hurt it playing tennis in the summer.\nGrace: I'll make a note of that. The teacher can show you an easier way to lift the clay.\nTom: Thanks. That would be a help.\n(jeda 1)\nNarrator: Before you hear the rest of the conversation, you have some time to look at questions seven to ten.\n(jeda 20)\nNarrator: Now listen and answer questions seven to ten.\n(jeda 2)\nGrace: Right, let's talk about the cost. The full price is a hundred and twenty pounds.\nTom: Hmm. That's a little more than I expected.\nGrace: Well, if you pay before the end of this month, there's a discount, so it's only ninety-five.\nTom: Oh, good. I'll pay today, then. Does that include the clay?\nGrace: Yes, the clay and the tools are all included, and you can keep everything you make.\nTom: So I don't need to bring anything with me?\nGrace: Just an apron. We've got plenty of towels here, so leave those at home. But clay does get everywhere.\nTom: Right. I'm sure I can borrow one from my sister.\nGrace: Will you be walking here, or coming by car?\nTom: I'll probably drive, because I'll be coming straight from work. Is there a car park?\nGrace: Not here, I'm afraid. Most people try the supermarket across the road, but you can only stay there for an hour, and after that you get a fine. The best place is behind the library. It's free in the evenings.\nTom: Behind the library. Okay. And when does the course begin? I think your website says the fifth of September.\nGrace: Ah, yes, I need to change that. We're having the studio painted that week, so we've had to move everything back. The first class is now on the twelfth.\nTom: That's better for me, actually. I'll only just be back from my holiday on the fifth.\nGrace: Good. Please come ten minutes early on the first evening, so that we can show you where everything is.\nTom: I will. Shall I give you my card number now?\nGrace: Yes, please. Just one moment while I open the page.\n(jeda 1)\nNarrator: That is the end of part one. You now have thirty seconds to check your answers.\n(jeda 30)",
+      "detik": 320.2,
+      "waktu": [
+        0,
+        1.3,
+        6.9,
+        10.5,
+        35.5,
+        39.3,
+        41.3,
+        45.5,
+        51.6,
+        59.1,
+        61,
+        66.9,
+        70.7,
+        73.6,
+        81.1,
+        88.6,
+        91.6,
+        95.4,
+        96.8,
+        98.9,
+        104.3,
+        106.5,
+        107.6,
+        109.8,
+        118.5,
+        121.8,
+        124.7,
+        129,
+        138.6,
+        146.9,
+        156.9,
+        161.7,
+        163.5,
+        164.5,
+        170.5,
+        190.5,
+        194.1,
+        196.1,
+        200.9,
+        204,
+        209.1,
+        213.4,
+        218.1,
+        220.7,
+        226.9,
+        230.2,
+        233,
+        238.8,
+        250.8,
+        258.1,
+        266.9,
+        272.2,
+        277.8,
+        280.9,
+        283.8,
+        284.8,
+        289.8
+      ]
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "judul": "Kilnside Pottery: booking form",
+      "petunjuk": "Complete the form. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "id": "b",
+      "judul": "Information for new students",
+      "petunjuk": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Day of class: ___ evenings",
+      "batasKata": 1,
+      "angka": true,
+      "jawab": [
+        "Thursday",
+        "Thursdays"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "There's still some space in the Thursday group"
+      },
+      "bahas": {
+        "id": "Masih ada tempat di kelompok hari Kamis (Thursday). Kelompok hari Selasa (Tuesday) sudah penuh sejak minggu lalu.",
+        "en": "There is still space in the Thursday group. The Tuesday group filled up last week."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Length of course: ___ weeks",
+      "batasKata": 1,
+      "angka": true,
+      "jawab": [
+        "8",
+        "eight"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "so now it runs for eight weeks"
+      },
+      "bahas": {
+        "id": "Kursusnya kini delapan minggu (eight). Enam minggu adalah lamanya tahun lalu, sebelum ditambah atas permintaan peserta.",
+        "en": "The course now runs for eight weeks. Six weeks was the length last year, before it was extended."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Name: Tom ___",
+      "batasKata": 1,
+      "angka": true,
+      "jawab": [
+        "Harlow"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "So that's H, A, R, L, O, W."
+      },
+      "bahas": {
+        "id": "Tom mengeja namanya H, A, R, L, O, W. Grace salah mendengarnya sebagai Barlow, lalu Tom membetulkannya.",
+        "en": "Tom spells his name H, A, R, L, O, W. Grace first hears it as Barlow, and Tom corrects her."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Address: 27 ___ Road",
+      "batasKata": 1,
+      "angka": true,
+      "jawab": [
+        "Orchard"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "It's twenty-seven Orchard Road now."
+      },
+      "bahas": {
+        "id": "Alamatnya sekarang Orchard Road. Station Road adalah alamat lama yang masih sering ia sebut karena kebiasaan.",
+        "en": "He now lives in Orchard Road. Station Road is his old address, which he still says by mistake."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Heard about the course from: a ___",
+      "batasKata": 1,
+      "angka": true,
+      "jawab": [
+        "neighbour",
+        "neighbor"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "It was a neighbour who told me about you."
+      },
+      "bahas": {
+        "id": "Ia tahu kursus ini dari tetangga (neighbour). Situs web hanya dibukanya untuk mencari nomor telepon, dan temannya (friend) hanya disebut sebagai peserta tahun lalu.",
+        "en": "A neighbour told him about the studio. He used the website only to find the phone number, and the friend is mentioned only because she did the course last year."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Health: has a problem with his ___",
+      "batasKata": 1,
+      "angka": true,
+      "jawab": [
+        "shoulder"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "My shoulder is a bit of a problem, though."
+      },
+      "bahas": {
+        "id": "Yang masih bermasalah adalah bahunya (shoulder). Punggungnya (back) dulu sakit, tetapi sudah sembuh.",
+        "en": "His shoulder is still a problem. He used to have trouble with his back, but that is completely better."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Price if he pays this month: £ ___",
+      "batasKata": 1,
+      "angka": true,
+      "jawab": [
+        "95",
+        "£95",
+        "95.00",
+        "£95.00",
+        "ninety-five"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "there's a discount, so it's only ninety-five"
+      },
+      "bahas": {
+        "id": "Bila dibayar sebelum akhir bulan, harganya 95 pound. Harga penuhnya 120 pound, tetapi Tom membayar hari ini sehingga mendapat potongan.",
+        "en": "The price is £95 if he pays before the end of the month. £120 is the full price without the discount."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Students must bring: an ___",
+      "batasKata": 1,
+      "angka": true,
+      "jawab": [
+        "apron"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "Just an apron."
+      },
+      "bahas": {
+        "id": "Peserta hanya perlu membawa celemek (apron). Handuk sudah tersedia, dan tanah liat serta alatnya termasuk dalam harga.",
+        "en": "Students need only an apron. Towels are provided at the studio, and the clay and tools are included."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Best place to park: behind the ___",
+      "batasKata": 1,
+      "angka": true,
+      "jawab": [
+        "library"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "The best place is behind the library."
+      },
+      "bahas": {
+        "id": "Tempat parkir terbaik ada di belakang perpustakaan (library). Di supermarket hanya boleh satu jam, lebih dari itu kena denda.",
+        "en": "The best place is behind the library. Drivers may stay at the supermarket for only an hour before they get a fine."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Date of first class: ___ September",
+      "batasKata": 1,
+      "angka": true,
+      "jawab": [
+        "12",
+        "12th",
+        "twelfth"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "The first class is now on the twelfth."
+      },
+      "bahas": {
+        "id": "Kelas pertama diundur ke tanggal 12 karena studionya dicat. Tanggal 5 di situs web sudah tidak berlaku.",
+        "en": "The first class has been moved back to the twelfth because the studio is being painted. The fifth, on the website, is out of date."
+      }
+    }
+  ],
+  "audio": {
+    "kb": 1876,
+    "sidik": "61f21f490083e478"
+  },
+  "tinjau": {
+    "didengar": "mesin 2026-12-24",
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "049053a31674af96"
+  }
+}

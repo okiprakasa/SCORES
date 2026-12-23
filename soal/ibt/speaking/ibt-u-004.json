@@ -1,0 +1,189 @@
+{
+  "skema": 1,
+  "id": "ibt-u-004",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "speaking",
+  "judul": "At the Fitness Center",
+  "tingkat": 2,
+  "menit": 5,
+  "status": "tayang",
+  "pengantar": "You are learning to introduce new members to a fitness center. Listen and repeat what the trainer says.",
+  "teks": [
+    {
+      "p": "1",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "am_fenrir"
+      },
+      "isi": "Guide: Let's look around the gym.",
+      "detik": 1.8,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "2",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "am_fenrir"
+      },
+      "isi": "Guide: The lockers are over there.",
+      "detik": 1.7,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "3",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "am_fenrir"
+      },
+      "isi": "Guide: Wipe off the machines after you've used them.",
+      "detik": 2.6,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "4",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "am_fenrir"
+      },
+      "isi": "Guide: Fresh towels cost fifty cents at the desk.",
+      "detik": 2.7,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "5",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "am_fenrir"
+      },
+      "isi": "Guide: Beginners should stretch for at least five minutes first.",
+      "detik": 3.2,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "6",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "am_fenrir"
+      },
+      "isi": "Guide: The weights must be returned to their racks as soon as you've finished.",
+      "detik": 3.7,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "7",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "am_fenrir"
+      },
+      "isi": "Guide: If you'd like to join a class, sign up online the night before it meets.",
+      "detik": 4.2,
+      "waktu": [
+        0
+      ]
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "ulang",
+      "p": "1",
+      "tanya": "Let's look around the gym.",
+      "bahas": {
+        "id": "Bunyikan /ts/ di akhir \"let's\", karena tanpa bunyi itu artinya berubah.",
+        "en": "Pronounce the /ts/ at the end of \"let's\", because the meaning changes without it."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "ulang",
+      "p": "2",
+      "tanya": "The lockers are over there.",
+      "bahas": {
+        "id": "Bunyikan /v/ di \"over\", dan akhiri \"lockers\" dengan /z/.",
+        "en": "Use a clear /v/ in \"over\", and end \"lockers\" with /z/."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "ulang",
+      "p": "3",
+      "tanya": "Wipe off the machines after you've used them.",
+      "bahas": {
+        "id": "Tekan suku kedua \"maCHINES\", dan ucapkan \"ch\" di kata ini seperti \"sh\".",
+        "en": "Stress the second syllable of \"maCHINES\", and say its \"ch\" like \"sh\"."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "ulang",
+      "p": "4",
+      "tanya": "Fresh towels cost fifty cents at the desk.",
+      "bahas": {
+        "id": "\"Fifty\" memuat dua bunyi /f/ dan ditekan di awal, sedangkan \"cents\" berakhir dengan /ts/.",
+        "en": "\"Fifty\" has two /f/ sounds and is stressed at the start, while \"cents\" ends in /ts/."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "ulang",
+      "p": "5",
+      "tanya": "Beginners should stretch for at least five minutes first.",
+      "bahas": {
+        "id": "\"Stretch\" diawali tiga konsonan /str/ tanpa vokal di antaranya.",
+        "en": "\"Stretch\" begins with three consonants, /str/, with no vowel between them."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "ulang",
+      "p": "6",
+      "tanya": "The weights must be returned to their racks as soon as you've finished.",
+      "bahas": {
+        "id": "\"Returned\" berakhir dengan /nd/ dan \"finished\" dengan /ʃt/, keduanya tanpa suku kata tambahan.",
+        "en": "\"Returned\" ends in /nd/ and \"finished\" in /ʃt/, and neither has an extra syllable."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "ulang",
+      "p": "7",
+      "tanya": "If you'd like to join a class, sign up online the night before it meets.",
+      "bahas": {
+        "id": "Beri tekanan pada \"up\" di \"sign UP\", karena itu kata kerja dua bagian.",
+        "en": "Stress \"up\" in \"sign UP\", because it is a two-part verb."
+      }
+    }
+  ],
+  "audio": {
+    "kb": 119,
+    "sidik": "dc7a5699e0bf51bf"
+  },
+  "tinjau": {
+    "didengar": "mesin 2026-12-24",
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "0ae45bc0bc95533a"
+  }
+}

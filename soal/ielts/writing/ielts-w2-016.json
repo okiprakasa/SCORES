@@ -1,0 +1,32 @@
+{
+  "skema": 1,
+  "id": "ielts-w2-016",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "Teaching in Local Languages",
+  "tingkat": 4,
+  "menit": 40,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task2",
+      "tipe": "discussion",
+      "tanya": "In regions where a minority language is spoken, some people think that primary school children should be taught in that language. Others believe that all lessons should be in the national language.\n\nDiscuss both these views and give your own opinion.",
+      "contoh": "Many countries contain communities whose home language differs from the official one, and their schools have to decide which of the two to use in class. While there are sensible reasons for teaching everything in the national language, I believe that young children should begin in the language they already speak.\n\nThose who favour the national language are usually thinking about opportunity. University courses, government jobs and most large employers require it, and a pupil who does not master it early may be at a lasting disadvantage. There are practical arguments too. Textbooks and trained teachers are easier to provide in a single language, and a family that moves to another province can expect its children to continue their lessons without difficulty.\n\nSupporters of the local language point out that a six-year-old cannot easily learn to read in words that he or she does not understand. A child who hears only unfamiliar sounds in class may appear slow when the real obstacle is the language, and may lose confidence before mathematics or science has properly begun. There is also the matter of respect: when a school ignores what is spoken at home, it suggests to pupils that their parents' culture has little value, and the language itself may disappear within a few generations.\n\nIn my opinion, these aims can be combined. Lessons could start in the local language, with the national one taught as a subject from the first year and gradually taking over by the end of primary school. Children would then gain basic skills in words they know and still leave with the language they need for further study.\n\nTo conclude, the national language is essential, but it is best built on the language of the home rather than put in its place.",
+      "bahas": {
+        "id": "Buka setiap paragraf pandangan dengan pemilik pendapatnya, misalnya \"Those who favour...\" dan \"Supporters of... point out\", supaya jelas mana yang bukan pendapat Anda. Pendapat sendiri mendapat paragraf khusus. Jalan tengah boleh dipilih asalkan konkret: contoh ini menyebut kapan bahasa nasional mulai dipakai.",
+        "en": "Open each view with the people who hold it, for example \"Those who favour...\" and \"Supporters of... point out\", so it is clear which ideas are not yours. Give your own opinion a separate paragraph. A middle position is fine if it is concrete: the model says when the national language would take over."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "9798768a61775ab2"
+  }
+}

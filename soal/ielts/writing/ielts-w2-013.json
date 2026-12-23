@@ -1,0 +1,32 @@
+{
+  "skema": 1,
+  "id": "ielts-w2-013",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "Companies Without Offices",
+  "tingkat": 3,
+  "menit": 40,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task2",
+      "tipe": "advantages",
+      "tanya": "Some companies have closed their offices completely and expect all their employees to work from home.\n\nDo the advantages of this arrangement outweigh the disadvantages?",
+      "contoh": "A number of firms have concluded that they no longer need a workplace at all, and have given up their buildings so that everyone works from home. This saves money and time, but I believe that removing the office altogether does more harm than good, mainly because of what new and junior staff lose.\n\nThe benefits are easy to see. A company that pays no rent can spend the money on salaries or equipment, and it can recruit from a much wider area. An accountant in a small town, for instance, may be hired by a firm in the capital without having to move. Employees, for their part, are spared the daily journey, which in a congested city can take two hours or more, and parents of young children find it easier to organise their day.\n\nHowever, much of what people learn at work is never formally taught. A trainee who sits near experienced colleagues hears how they deal with an angry client or correct a mistake, and can ask a quick question without arranging a meeting. When everybody is at home, this kind of learning largely disappears, and newcomers may spend months unsure whether they are doing well. Managers, meanwhile, may not notice that someone is struggling until that person resigns.\n\nThere is also a question of fairness. Senior staff tend to have a spare room and a reliable connection, whereas a junior employee sharing a flat may be working on a bed. By closing its office, the company passes part of its costs to those who can least afford them.\n\nOn balance, then, the drawbacks of this arrangement are greater than its benefits. Most of the savings and flexibility could be achieved by keeping a smaller office and letting staff choose when to use it, whereas the support that a shared workplace offers is hard to replace.",
+      "bahas": {
+        "id": "Yang ditanyakan adalah kantor yang ditutup sepenuhnya, bukan kerja dari rumah secara umum, jadi jangan hanya menulis manfaat umumnya. Jawab \"outweigh\" sejak paragraf pertama, lalu beri ruang lebih banyak untuk sisi yang menurut Anda lebih berat. Di sini dua paragraf kerugian berhadapan dengan satu paragraf manfaat.",
+        "en": "The question is about closing offices completely, not about home working in general, so do not simply list the usual benefits. Answer \"outweigh\" in your first paragraph, then give more space to the side you find weightier. Here two paragraphs of drawbacks stand against one of benefits."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "246957f77fc82484"
+  }
+}

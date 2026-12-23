@@ -1,0 +1,41 @@
+{
+  "skema": 1,
+  "id": "ibt-diskusi-017",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Open or Private Offices",
+  "tingkat": 3,
+  "menit": 10,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "diskusi",
+      "guru": "Dr. Sandoval",
+      "tanya": "In this unit we are looking at how workplaces are designed. Many companies have removed walls and private offices so that employees share one large room. Managers hope this will improve communication, but some employees complain about noise. Would you prefer to work in an open office or in a private one? Explain why.",
+      "teman": [
+        {
+          "nama": "Farah",
+          "isi": "I'd choose an open office. When I was an intern, I learned a lot just by hearing how experienced coworkers talked to clients. In a private office, I would have been alone with my questions."
+        },
+        {
+          "nama": "Colin",
+          "isi": "I'd want a door I can close. My work involves careful calculations, and every conversation nearby breaks my concentration. People can always send a message or schedule a meeting if they need me."
+        }
+      ],
+      "contoh": "I would rather have a private office, even though Farah's point about learning is a strong one for new employees. My reason has less to do with noise than with being watched. At my last job, twelve of us shared one room, and we could all see each other's screens. I noticed that people tried to look busy. Nobody wanted to be seen staring out the window, although that is often when good ideas come.\n\nThe open room did not improve communication much, either. We wore headphones most of the day and sent messages to people sitting ten feet away. A better design might give new employees a shared room for their first few months and then let them move to a quieter space. Companies could also add one comfortable common area, so that conversations happen because people want them.",
+      "bahas": {
+        "id": "Bila sependapat dengan seorang teman, bedakan alasannya dengan kalimat seperti \"My reason has less to do with ... than with ...\". Akui juga kapan pilihan lain lebih baik, misalnya untuk pegawai baru.",
+        "en": "If you share a classmate's position, separate your reason with a sentence such as \"My reason has less to do with ... than with ....\" Also admit when the other option works better, for example for new employees."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "ff6b56a6c80f1362"
+  }
+}

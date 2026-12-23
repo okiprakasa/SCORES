@@ -1,4 +1,7 @@
 // Paket soal: daftar dan isinya. Berkas yang pernah dibuka disimpan service worker, jadi tetap bisa dipakai tanpa internet.
+import { TES } from './format-tes.js';
+import { gabung } from './gabung.js';
+
 let daftar = null;
 const isi = new Map();
 const ambil = async (jalur) => { const r = await fetch(new URL(`../soal/${jalur}`, import.meta.url)); if (!r.ok) throw new Error(`soal/${jalur}: ${r.status}`); return r.json(); };
@@ -11,6 +14,14 @@ export async function semuaPaket() {
 export const paketTes = async (tes) => (await semuaPaket()).filter((p) => p.tes.includes(tes));
 export async function bukaPaket(id) {
   if (isi.has(id)) return isi.get(id);
+  if (id.includes('+')) { // satu bagian tes penuh dari beberapa paket
+    const daftar = await Promise.all(id.split('+').map(bukaPaket)), { tes, bagian } = daftar[0];
+    const gabungan = gabung(id, daftar, bagian === 'listening' ? daftar.reduce((a, p) => a + p.menit, 0) : TES[tes[0]].bagian[bagian].menit);
+    if (daftar.every((p) => p.audio)) gabungan.audio = { kb: daftar.reduce((a, p) => a + p.audio.kb, 0) };
+    gabungan.tinjau = daftar[0].tinjau;
+    isi.set(id, gabungan);
+    return gabungan;
+  }
   const p = (await semuaPaket()).find((x) => x.id === id);
   if (!p) throw new Error(`paket ${id} tidak ada`);
   const paket = await ambil(p.jalur);

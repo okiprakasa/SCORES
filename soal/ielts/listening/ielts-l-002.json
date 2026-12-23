@@ -1,0 +1,295 @@
+{
+  "skema": 1,
+  "id": "ielts-l-002",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "listening",
+  "ke": 2,
+  "judul": "Volunteering at the Lantern Theatre",
+  "tingkat": 2,
+  "menit": 7,
+  "status": "tayang",
+  "teks": [
+    {
+      "p": "1",
+      "judul": "Volunteering at the Lantern Theatre",
+      "suara": {
+        "Narrator": "bm_george",
+        "Helen": "bf_isabella"
+      },
+      "isi": "Narrator: Part two.\nNarrator: You will hear the manager of a theatre talking to a group of new volunteers.\nNarrator: First, you have some time to look at questions eleven to fifteen.\n(jeda 25)\nNarrator: Now listen carefully and answer questions eleven to fifteen.\n(jeda 2)\nHelen: Good morning, everyone, and welcome to the Lantern Theatre. My name's Helen, and I look after the front of the building. That means everything the audience sees, apart from the stage itself.\nHelen: I'd like to start by telling you why we have volunteers. People often assume that it's a way of saving money, but we still have exactly the same number of paid staff.\nHelen: And it isn't because we're busier. Our audiences have stayed about the same for years.\nHelen: What we really wanted was for people who live in this area to feel that the theatre belongs to them. That's why we only advertised in the streets around here.\nHelen: Now, before your first evening with us. You've already done the fire safety session today, so that's out of the way. And you don't need to worry about clothes, because we'll give you a blue shirt when you arrive.\nHelen: But there's one thing I'd like all of you to do in the next two weeks. Please come and see a show, as an ordinary member of the audience.\nHelen: It won't cost you anything, and you'll learn more from it than from anything I can tell you.\nHelen: Next, the timetable. We ask everybody to do two evenings a month, and you choose them yourselves on our website. Of course, we all get ill, or have to work late. If that happens, please don't ring the ticket office, because they're always busy.\nHelen: Instead, put a message on the volunteers' page, and find someone to take your place. People are very helpful. I don't need to know about it, as long as somebody turns up.\nHelen: You may have heard that there are some changes this season. There was talk of making the interval longer, but the actors weren't happy, so it's still twenty minutes. And we've always had shows on Sundays, so that's nothing new.\nHelen: The real difference is that, for the first time, each play will have one performance for families with very young children. The lights stay on, the doors stay open, and nobody minds a bit of noise.\nHelen: And what do you get in return? Well, everyone gets two free tickets a month, starting now. We also used to offer cheap meals in the restaurant next door, but it has a new owner, and that's come to an end.\nHelen: Then, once you've done fifty hours, we invite you to sit in on a rehearsal, and watch the actors and the director at work. Last year's volunteers said that was the best part of the whole experience.\n(jeda 1)\nNarrator: Before you hear the rest of the talk, you have some time to look at questions sixteen to twenty.\n(jeda 20)\nNarrator: Now listen and answer questions sixteen to twenty.\n(jeda 2)\nHelen: Right, in a moment we'll walk round the building, but let me say a few words about it first, because it can be confusing.\nHelen: When people come in, the first thing they ask for is the cloakroom. If you've been here before, you'll remember it on the left of the entrance, beside the stairs.\nHelen: Well, that's where we sell tickets now. The cloakroom has gone down to the lower floor, so you'll need to send people downstairs.\nHelen: At the end of the corridor is the studio. It's a small room that we use for school workshops. It's never locked, so people do wander in by mistake. The important thing is that there's only a thin wall between the studio and the stage.\nHelen: So during a show, please don't say a word when you're in there. The audience will hear everything.\nHelen: Upstairs, you'll find the bar. You won't be serving drinks yourselves, because that's done by our paid staff.\nHelen: But in the interval, nearly everyone heads for the bar at once, and the queue goes right down the stairs. So we'll ask two of you to stand there and keep the stairs clear.\nHelen: Then there's the balcony. The view from up there is wonderful, and people are allowed to take their drinks in with them. But the steps are very steep, and there's no lift to that level.\nHelen: So if somebody has difficulty walking, or doesn't like heights, please offer them a seat downstairs instead. We always keep a few free.\nHelen: And finally, the terrace. This is the outdoor space at the back, and it's a lovely place to sit in the summer. It was repaired in the spring, so it's looking its best.\nHelen: We don't leave it open, though, because we've had problems with people getting in from the street. You'll have to ask for the key at the ticket office, and give it back at the end of the evening.\nHelen: Okay. If there are no questions, please follow me, and mind the step.\n(jeda 1)\nNarrator: That is the end of part two. You now have thirty seconds to check your answers.\n(jeda 30)",
+      "detik": 333,
+      "waktu": [
+        0,
+        1.3,
+        7,
+        11.3,
+        36.3,
+        40.9,
+        42.9,
+        53.9,
+        63.4,
+        68.4,
+        77.2,
+        88.1,
+        95.5,
+        100.2,
+        113.7,
+        123.1,
+        135.1,
+        146.2,
+        157.2,
+        168.5,
+        169.5,
+        175.3,
+        195.3,
+        199.3,
+        201.3,
+        208,
+        216.4,
+        223.3,
+        236.4,
+        241.8,
+        247.8,
+        256.8,
+        266.5,
+        274.3,
+        283.6,
+        293.2,
+        296.9,
+        297.9,
+        302.6
+      ]
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "petunjuk": "Choose the correct answer."
+    },
+    {
+      "id": "b",
+      "judul": "Parts of the theatre",
+      "petunjuk": "What does Helen say about each of the following parts of the theatre? Choose the correct answer from the list. There are more answers than questions, so you will not use them all.",
+      "pilihan": [
+        "Drinks are not allowed there.",
+        "It has moved to a different place.",
+        "It is not suitable for everyone.",
+        "It will be closed for repairs.",
+        "People must stay silent there during shows.",
+        "It is kept locked.",
+        "It becomes very crowded at certain times."
+      ]
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "pilihan",
+      "kelompok": "a",
+      "tanya": "Why does the theatre use volunteers?",
+      "pilihan": [
+        "to reduce the amount it spends on staff",
+        "to build a connection with local people",
+        "to deal with an increase in audience numbers"
+      ],
+      "jawab": [
+        "to build a connection with local people"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "What we really wanted was for people who live in this area to feel that the theatre belongs to them."
+      },
+      "bahas": {
+        "id": "Tujuannya agar warga sekitar merasa memiliki teater itu. Jumlah pegawai berbayar tidak berkurang, dan penonton tidak bertambah.",
+        "en": "The aim was for people in the area to feel that the theatre belongs to them. The number of paid staff has not changed, and audiences have stayed the same."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "pilihan",
+      "kelompok": "a",
+      "tanya": "What do the volunteers still need to do before their first evening?",
+      "pilihan": [
+        "watch a performance at the theatre",
+        "take part in safety training",
+        "collect a uniform from the office"
+      ],
+      "jawab": [
+        "watch a performance at the theatre"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "Please come and see a show, as an ordinary member of the audience."
+      },
+      "bahas": {
+        "id": "Relawan diminta menonton satu pertunjukan dalam dua minggu. Pelatihan keselamatan sudah dilakukan hari itu, dan kemeja diberikan saat mereka datang bertugas.",
+        "en": "They are asked to see a show within two weeks. The fire safety session has already been done today, and the shirt will be given to them when they arrive."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "pilihan",
+      "kelompok": "a",
+      "tanya": "What should volunteers do if they cannot come on an evening they have chosen?",
+      "pilihan": [
+        "telephone the ticket office",
+        "tell Helen as soon as possible",
+        "find another person to replace them"
+      ],
+      "jawab": [
+        "find another person to replace them"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "Instead, put a message on the volunteers' page, and find someone to take your place."
+      },
+      "bahas": {
+        "id": "Relawan harus mencari pengganti sendiri lewat halaman relawan. Helen meminta mereka tidak menelepon loket, dan ia sendiri tidak perlu diberi tahu.",
+        "en": "They should find a replacement through the volunteers' page. Helen asks them not to ring the ticket office and says that she does not need to know."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "pilihan",
+      "kelompok": "a",
+      "tanya": "What is new at the theatre this season?",
+      "pilihan": [
+        "special performances for parents with small children",
+        "performances on a different day of the week",
+        "a longer break in the middle of each show"
+      ],
+      "jawab": [
+        "special performances for parents with small children"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "for the first time, each play will have one performance for families with very young children"
+      },
+      "bahas": {
+        "id": "Yang baru adalah satu pertunjukan khusus keluarga dengan anak kecil. Pertunjukan hari Minggu sudah lama ada, dan usul memperpanjang jeda batal.",
+        "en": "The new thing is a performance of each play for families with young children. Sunday shows have always existed, and the plan for a longer interval was dropped."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "pilihan",
+      "kelompok": "a",
+      "tanya": "What are volunteers offered after they have worked for fifty hours?",
+      "pilihan": [
+        "free tickets for a show",
+        "the chance to see a play being prepared",
+        "meals at a lower price"
+      ],
+      "jawab": [
+        "the chance to see a play being prepared"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "once you've done fifty hours, we invite you to sit in on a rehearsal"
+      },
+      "bahas": {
+        "id": "Setelah 50 jam, relawan boleh menyaksikan latihan (rehearsal). Tiket gratis sudah diberikan sejak awal, dan makan murah sudah dihentikan.",
+        "en": "After fifty hours they can watch a rehearsal. Free tickets are given from the start, and the cheap meals have come to an end."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "the cloakroom",
+      "jawab": [
+        "It has moved to a different place."
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "The cloakroom has gone down to the lower floor, so you'll need to send people downstairs."
+      },
+      "bahas": {
+        "id": "Tempat penitipan mantel dipindahkan ke lantai bawah. Letaknya yang lama di dekat pintu masuk kini menjadi tempat penjualan tiket.",
+        "en": "The cloakroom is now on the lower floor. Its old place by the entrance is where tickets are sold."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "the studio",
+      "jawab": [
+        "People must stay silent there during shows."
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "So during a show, please don't say a word when you're in there."
+      },
+      "bahas": {
+        "id": "Dindingnya tipis, jadi tidak boleh berbicara di studio selama pertunjukan. Studio justru tidak pernah dikunci.",
+        "en": "The wall is thin, so nobody should speak in the studio during a show. It is not the locked room: Helen says that it is never locked."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "the bar",
+      "jawab": [
+        "It becomes very crowded at certain times."
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "in the interval, nearly everyone heads for the bar at once"
+      },
+      "bahas": {
+        "id": "Saat jeda, hampir semua orang menuju bar sehingga antreannya sampai ke tangga. Minuman tentu boleh di sana, dan disajikan pegawai.",
+        "en": "Nearly everyone goes to the bar during the interval, and the queue reaches down the stairs. Drinks are of course served there, by paid staff."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "the balcony",
+      "jawab": [
+        "It is not suitable for everyone."
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "But the steps are very steep, and there's no lift to that level."
+      },
+      "bahas": {
+        "id": "Tangganya curam dan tidak ada lift, jadi balkon tidak cocok bagi orang yang sulit berjalan atau takut ketinggian. Minuman boleh dibawa ke sana.",
+        "en": "The steps are steep and there is no lift, so it does not suit people who have difficulty walking or dislike heights. Drinks are allowed there."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "the terrace",
+      "jawab": [
+        "It is kept locked."
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "You'll have to ask for the key at the ticket office"
+      },
+      "bahas": {
+        "id": "Teras dikunci dan kuncinya diminta di loket. Perbaikannya sudah selesai pada musim semi, jadi bukan akan ditutup untuk perbaikan.",
+        "en": "The terrace is not left open, and the key is at the ticket office. The repairs were finished in the spring, so it will not be closed for them."
+      }
+    }
+  ],
+  "audio": {
+    "kb": 1952,
+    "sidik": "6cde5dcd525de731"
+  },
+  "tinjau": {
+    "didengar": "mesin 2026-12-24",
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "a2617a135fda50b1"
+  }
+}

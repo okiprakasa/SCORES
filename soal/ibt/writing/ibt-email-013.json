@@ -1,0 +1,37 @@
+{
+  "skema": 1,
+  "id": "ibt-email-013",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Inviting a Guest Speaker",
+  "tingkat": 3,
+  "menit": 7,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "email",
+      "tanya": "You belong to the business club at your college. Next month, the club would like a local business owner to speak to its members. You have been asked to write to Ms. Castellanos, who runs a successful bakery in town.",
+      "poin": [
+        "Introduce the club and say why you chose Ms. Castellanos",
+        "Describe what the event will be like",
+        "Ask about a date and anything she might need"
+      ],
+      "kepada": "Ms. Castellanos",
+      "perihal": "Invitation to speak to our business club",
+      "contoh": "Dear Ms. Castellanos,\n\nMy name is Olivia Brandt, and I belong to the Business Club at Ridgeway College. Many of our forty members hope to open small companies someday. We have watched your bakery grow from a market stall into a busy shop on Mill Street, and we would love to hear how you did it.\n\nWould you consider speaking at our meeting next month? We gather on Wednesdays at 5:30 p.m. in Harper Hall. A typical visit includes a twenty-minute talk followed by questions, and nobody expects a polished lecture. Our members are especially curious about hiring a first employee.\n\nCould you let me know whether March 11 or March 18 would suit you better? Please also tell me if you need a projector or a parking pass, and I will arrange it.\n\nBest regards,\nOlivia Brandt",
+      "bahas": {
+        "id": "Beri alasan khusus mengapa orang ini yang diundang, bukan pujian umum. Tawarkan dua tanggal dan sebutkan lamanya acara agar penerima mudah memutuskan.",
+        "en": "Give a specific reason for inviting this person rather than general praise. Offer two dates and say how long the talk is so that it is easy to decide."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "181103f6be297752"
+  }
+}

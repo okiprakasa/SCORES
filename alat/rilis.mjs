@@ -59,6 +59,10 @@ async function kirim(judul) {
   }
   const mau = ada('sw.js') && versiDi(baca('sw.js'), 'sw.js');
   if (!mau) { console.log('✓ GitHub Actions lolos. Belum ada aplikasi yang ditayangkan'); return; }
+  if (/HTTP 404/.test(spawnSync('gh', ['api', 'repos/{owner}/{repo}/pages'], { cwd: AKAR, encoding: 'utf8' }).stderr || '')) {
+    console.log(`✓ GitHub Actions lolos untuk v${mau}. Belum tayang: pemilik perlu memilih Settings › Pages › Source: GitHub Actions, lalu Actions › Uji › Run workflow`);
+    return;
+  }
   for (let i = 0; i < 10; i++) {
     const sw = await fetch(`${SITUS}sw.js?periksa=${Date.now()}`, { cache: 'no-store' }).then((r) => (r.ok ? r.text() : ''), () => '');
     if (versiDi(sw, 'sw.js') === mau) { console.log(`✓ Tayang: v${mau} di ${SITUS}`); return; }

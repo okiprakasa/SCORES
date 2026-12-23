@@ -1,0 +1,1237 @@
+{
+  "skema": 1,
+  "id": "ibt-l-001",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "listening",
+  "judul": "Listening Set 1",
+  "tingkat": 3,
+  "menit": 20,
+  "status": "tayang",
+  "sumber": [
+    "https://en.wikipedia.org/wiki/Leafcutter_ant",
+    "https://en.wikipedia.org/wiki/Bartolomeo_Cristofori",
+    "https://en.wikipedia.org/wiki/Piano",
+    "https://thedecisionlab.com/biases/spotlight-effect",
+    "https://effectiviology.com/spotlight-effect/",
+    "https://en.wikipedia.org/wiki/Spotlight_effect"
+  ],
+  "tahap": {
+    "satu": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "mudah": [
+      "13",
+      "14",
+      "15",
+      "16",
+      "17"
+    ],
+    "sulit": [
+      "18",
+      "19",
+      "20",
+      "21",
+      "22"
+    ]
+  },
+  "teks": [
+    {
+      "p": "1",
+      "jenis": "tanggapan",
+      "judul": "Question",
+      "suara": {
+        "Woman": "af_heart"
+      },
+      "isi": "Woman: When does the campus bookstore open on Saturdays?",
+      "detik": 3.2,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "2",
+      "jenis": "tanggapan",
+      "judul": "Question",
+      "suara": {
+        "Man": "am_michael"
+      },
+      "isi": "Man: Would you like me to carry one of those boxes for you?",
+      "detik": 3.2,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "3",
+      "jenis": "tanggapan",
+      "judul": "Question",
+      "suara": {
+        "Woman": "af_sarah"
+      },
+      "isi": "Woman: The printer on the second floor is out of paper again.",
+      "detik": 3.3,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "4",
+      "jenis": "tanggapan",
+      "judul": "Question",
+      "suara": {
+        "Man": "bm_george"
+      },
+      "isi": "Man: Didn't you sign up for the photography workshop?",
+      "detik": 3.4,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "5",
+      "jenis": "tanggapan",
+      "judul": "Question",
+      "suara": {
+        "Woman": "af_bella"
+      },
+      "isi": "Woman: Is Professor Dalton still in her office?",
+      "detik": 2.6,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "6",
+      "jenis": "tanggapan",
+      "judul": "Question",
+      "suara": {
+        "Man": "am_fenrir"
+      },
+      "isi": "Man: Could you save me a seat if I'm a few minutes late?",
+      "detik": 2.8,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "7",
+      "jenis": "tanggapan",
+      "judul": "Question",
+      "suara": {
+        "Woman": "af_kore"
+      },
+      "isi": "Woman: Who's giving the opening talk at the conference tomorrow?",
+      "detik": 3.3,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "8",
+      "jenis": "tanggapan",
+      "judul": "Question",
+      "suara": {
+        "Man": "am_puck"
+      },
+      "isi": "Man: I can't believe the cafeteria stopped serving breakfast.",
+      "detik": 3.3,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "9",
+      "jenis": "percakapan",
+      "judul": "Conversation at an Equipment Desk",
+      "suara": {
+        "Man": "am_michael",
+        "Woman": "af_sarah"
+      },
+      "isi": "Man: Hi, welcome to the Outdoor Center. Are you returning something?\nWoman: Yeah, this tent. I rented it on Friday. It's due back at five, right?\nMan: Five today, so you're fine. Is it dry?\nWoman: Um, not completely. It rained on us Saturday night, and I didn't have anywhere to spread it out in my dorm.\nMan: Okay, thanks for telling me. If we pack it away wet, it grows mold, and then nobody can use it.\nWoman: Oh, no. Do I have to pay extra for that?\nMan: No, there's only a fee if it's really muddy, and this looks fine. We'll just hang it up in the back for a day.\nWoman: Great. And, actually, one of the metal stakes got bent. I hit a rock.\nMan: That happens all the time. We've got a whole bucket of spares.\nWoman: Oh, good. I was worried about that.",
+      "detik": 46.4,
+      "waktu": [
+        0,
+        4.4,
+        9,
+        12.1,
+        18.6,
+        25.2,
+        27.9,
+        34.9,
+        39.5,
+        44
+      ]
+    },
+    {
+      "p": "10",
+      "jenis": "percakapan",
+      "judul": "Conversation Between Two Students",
+      "suara": {
+        "Woman": "af_heart",
+        "Man": "am_fenrir"
+      },
+      "isi": "Woman: Hey, Ben. You look worn out.\nMan: I was up until two with my statistics homework. I'm thinking about dropping the class.\nWoman: Really? It's only the third week.\nMan: I know, but Friday's the last day to drop it without it showing up on my record.\nWoman: So is it the math, or the way it's taught?\nMan: Honestly, the math is okay. It's the software. Everybody else seems to have used it before, and I spend hours just trying to load the data.\nWoman: Oh, I had the same problem last year. The computing center runs a free workshop on that program. After I went, the homework took me half the time.\nMan: Seriously? When's the next one?\nWoman: They're on Wednesday nights, so, tomorrow.\nMan: Then I could go and still have two days to make up my mind.\nWoman: Exactly.",
+      "detik": 45.9,
+      "waktu": [
+        0,
+        2.2,
+        7.8,
+        10.1,
+        15.3,
+        17.8,
+        27,
+        36.5,
+        38.6,
+        41.1,
+        44.6
+      ]
+    },
+    {
+      "p": "11",
+      "jenis": "pengumuman",
+      "judul": "Announcement in a Theater",
+      "suara": {
+        "Speaker": "af_bella"
+      },
+      "isi": "Speaker: Good evening, and welcome to tonight's show. It runs about ninety minutes, and there's no intermission.\nSpeaker: If you need to step out, that's fine, but the ushers can only let you back in during a scene change.\nSpeaker: Please turn your phones all the way off, not just to silent. The actors can see those little screens from the stage.\nSpeaker: And afterward, stick around if you'd like to ask the cast some questions.",
+      "detik": 24,
+      "waktu": [
+        0,
+        6.3,
+        12.5,
+        19.7
+      ]
+    },
+    {
+      "p": "12",
+      "jenis": "kuliah",
+      "judul": "Talk in a Biology Class",
+      "suara": {
+        "Professor": "am_michael"
+      },
+      "isi": "Professor: If you walk through a tropical forest in Central or South America, you may see a long line of ants, each one carrying a piece of green leaf over its head.\nProfessor: Most people assume the leaves are lunch. They aren't. Leafcutter ants are farmers. They take the leaves underground and use them to grow a fungus, and that fungus is what they feed their young.\nProfessor: Now, the ants and their crop depend on each other completely, so the workers pay attention to how it's doing.\nProfessor: If a certain kind of leaf turns out to be bad for the fungus, they stop collecting it. It's like a gardener who sees a plant looking sick and changes the soil.\nProfessor: And like any farm, this one has pests. The worst is another fungus, one that can destroy the whole garden. So the workers weed. They pull out the infected pieces and carry them away.\nProfessor: What I love most is how a new farm begins. When a young queen leaves home, she takes along a tiny bit of the old garden, in a pocket inside her mouth.\nProfessor: That's the only seed she has. Everything her colony will ever grow starts from it.",
+      "detik": 70,
+      "waktu": [
+        0,
+        10.7,
+        23.6,
+        30.6,
+        40.7,
+        53.6,
+        64.3
+      ]
+    },
+    {
+      "p": "13",
+      "jenis": "tanggapan",
+      "judul": "Question",
+      "suara": {
+        "Woman": "af_sarah"
+      },
+      "isi": "Woman: How long is the movie?",
+      "detik": 1.7,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "14",
+      "jenis": "tanggapan",
+      "judul": "Question",
+      "suara": {
+        "Man": "am_puck"
+      },
+      "isi": "Man: Do you want to study together after class?",
+      "detik": 2.5,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "15",
+      "jenis": "tanggapan",
+      "judul": "Question",
+      "suara": {
+        "Woman": "af_kore"
+      },
+      "isi": "Woman: I think I left my umbrella on the bus.",
+      "detik": 2.6,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "16",
+      "jenis": "percakapan",
+      "judul": "Conversation in a Mail Room",
+      "suara": {
+        "Man": "am_fenrir",
+        "Woman": "af_bella"
+      },
+      "isi": "Man: Hi. I got an email about a package for me.\nWoman: Sure. What's your last name?\nMan: Miller.\nWoman: Okay, let me look. Hmm, I don't see it on the shelf. When did you get the email?\nMan: This morning, around nine.\nWoman: Oh, then it isn't ready yet. We have to sort the morning packages first. You can pick them up after two o'clock.\nMan: I have a class at two. Can I come later?\nWoman: Of course. We're open until six today.\nMan: Great. I'll come back at about four. Do I need to bring the email?\nWoman: No, just your student card.\nMan: Okay. Thanks for your help.",
+      "detik": 32.9,
+      "waktu": [
+        0,
+        2.7,
+        4.7,
+        5.8,
+        10.7,
+        12.5,
+        19.5,
+        22.2,
+        25.2,
+        29.1,
+        31
+      ]
+    },
+    {
+      "p": "17",
+      "jenis": "pengumuman",
+      "judul": "Announcement at a Train Station",
+      "suara": {
+        "Speaker": "af_heart"
+      },
+      "isi": "Speaker: Attention, please. The ten thirty train to Lakeview will leave from track six today, not from track two.\nSpeaker: The train is also about fifteen minutes late.\nSpeaker: Please wait here in the main hall until we call your train. Track six is outside, and it's very cold this morning.\nSpeaker: The café next to the ticket office is open, and it has hot drinks. We're sorry for the delay.",
+      "detik": 22.2,
+      "waktu": [
+        0,
+        6.3,
+        9.2,
+        16.3
+      ]
+    },
+    {
+      "p": "18",
+      "jenis": "tanggapan",
+      "judul": "Question",
+      "suara": {
+        "Man": "am_michael"
+      },
+      "isi": "Man: Are you going to Elena's presentation this afternoon?",
+      "detik": 3.5,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "19",
+      "jenis": "tanggapan",
+      "judul": "Question",
+      "suara": {
+        "Woman": "af_heart"
+      },
+      "isi": "Woman: Wasn't the grant money supposed to cover our travel costs?",
+      "detik": 3.6,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "20",
+      "jenis": "tanggapan",
+      "judul": "Question",
+      "suara": {
+        "Man": "am_fenrir"
+      },
+      "isi": "Man: I've rewritten this introduction four times, and it still sounds awkward.",
+      "detik": 4.4,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "21",
+      "jenis": "kuliah",
+      "judul": "Talk in a Music History Class",
+      "suara": {
+        "Professor": "bf_emma"
+      },
+      "isi": "Professor: Imagine you're a keyboard player in Italy around the year seventeen hundred. You have basically two choices, and each one forces you to give something up.\nProfessor: The harpsichord can fill a room. But its strings are plucked, so whether you press a key gently or forcefully, the note comes out at practically the same volume.\nProfessor: The clavichord responds beautifully to your touch, yet even at its loudest, it's hardly more than a whisper.\nProfessor: Then an instrument maker named Cristofori tried striking the strings with small hammers. Sounds obvious, right? Well, tap a glass with a spoon, and leave the spoon there.\nProfessor: The ringing dies instantly. A hammer that rested on the string would silence the very note it had just produced.\nProfessor: So his real achievement was a mechanism that lets the hammer escape. It hits, drops away at once, and gets caught before it can bounce up and strike again.\nProfessor: An early description says the instrument makes soft and loud, and the Italian for that was eventually shortened to piano.\nProfessor: You'd expect musicians to be thrilled. But in seventeen eleven, a writer reported that some professionals found the tone dull. It was also expensive.\nProfessor: It became popular only in the seventeen sixties, when cheaper models appeared. By then, Cristofori had been dead for about thirty years.",
+      "detik": 72.8,
+      "waktu": [
+        0,
+        8.7,
+        17.5,
+        23.7,
+        33.4,
+        39.6,
+        48.4,
+        55.2,
+        64.4
+      ]
+    },
+    {
+      "p": "22",
+      "jenis": "kuliah",
+      "judul": "Talk in a Psychology Class",
+      "suara": {
+        "Professor": "am_puck"
+      },
+      "isi": "Professor: Suppose you spill coffee on your shirt right before a meeting. You walk in convinced that everyone is staring at the stain. Psychologists call this the spotlight effect, and, conveniently, it can be measured.\nProfessor: In one well-known study, researchers asked college students to put on a T-shirt with a picture of a singer they found embarrassing. Each student then stepped briefly into a room where others were working.\nProfessor: Afterward, the wearers guessed how many of those people could say who was on the shirt. Their guesses were far too high.\nProfessor: Now, you might object that embarrassment is a special case. But people wearing a shirt they actually liked made the same kind of mistake.\nProfessor: The leading explanation is that we start from our own experience, because it's so vivid. Then we adjust, since we know that other people don't see everything we see. We just don't adjust enough.\nProfessor: One finding fits this nicely. When people had time to get used to an awkward situation before facing others, the effect shrank. The situation hadn't changed at all. They were simply paying less attention to it themselves.\nProfessor: So, the next time you stumble over a word in a presentation, relax. Your audience is probably busy thinking about their own coffee stains.",
+      "detik": 72.6,
+      "waktu": [
+        0,
+        12.6,
+        24.5,
+        31.2,
+        39.3,
+        50.4,
+        63.9
+      ]
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "pilihan",
+      "p": "1",
+      "tanya": "Choose the best response.",
+      "pilihan": [
+        "It's right across from the gym.",
+        "At ten, an hour later than usual.",
+        "Yes, I bought it on Saturday.",
+        "For about twenty minutes."
+      ],
+      "jawab": [
+        "At ten, an hour later than usual."
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "When does the campus bookstore open on Saturdays?"
+      },
+      "bahas": {
+        "id": "Pertanyaannya \"when\", jadi jawaban yang cocok menyebut jam. \"For about twenty minutes\" menjawab berapa lama, bukan kapan.",
+        "en": "The question asks when, so the right reply gives a time. \"For about twenty minutes\" answers how long, not when."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "pilihan",
+      "p": "2",
+      "tanya": "Choose the best response.",
+      "pilihan": [
+        "No, I haven't opened them yet.",
+        "Yes, I need to buy more boxes.",
+        "You carried them very carefully.",
+        "Thanks, the one on top is the heaviest."
+      ],
+      "jawab": [
+        "Thanks, the one on top is the heaviest."
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "Would you like me to carry one of those boxes for you?"
+      },
+      "bahas": {
+        "id": "Ini tawaran bantuan. Ucapan terima kasih sambil menunjuk kotak terberat berarti tawarannya diterima. \"You carried them\" berbicara tentang hal yang sudah lewat, padahal kotaknya belum dibawa.",
+        "en": "This is an offer of help. Saying thanks and pointing out the heaviest box accepts it. \"You carried them\" is about the past, but nothing has been carried yet."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "pilihan",
+      "p": "3",
+      "tanya": "Choose the best response.",
+      "pilihan": [
+        "I'll let the front desk know.",
+        "I wrote my paper on that last year.",
+        "Yes, it was printed in color.",
+        "No, the second one was better."
+      ],
+      "jawab": [
+        "I'll let the front desk know."
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "The printer on the second floor is out of paper again."
+      },
+      "bahas": {
+        "id": "Keluhan tentang kertas habis wajar dijawab dengan tindakan untuk mengatasinya. \"I wrote my paper\" memakai arti lain dari \"paper\", yaitu tugas tulis.",
+        "en": "A complaint about missing paper is naturally met with a plan to fix it. \"I wrote my paper\" uses a different meaning of \"paper\", a written assignment."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "pilihan",
+      "p": "4",
+      "tanya": "Choose the best response.",
+      "pilihan": [
+        "The sign is next to the door.",
+        "Sure, I'd be happy to take your picture.",
+        "It was full by the time I tried.",
+        "It was a beautiful photograph."
+      ],
+      "jawab": [
+        "It was full by the time I tried."
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "Didn't you sign up for the photography workshop?"
+      },
+      "bahas": {
+        "id": "Pertanyaan negatif ini menanyakan mengapa ia tampaknya tidak terdaftar. Jawabannya menjelaskan bahwa tempatnya sudah penuh. \"The sign\" hanya mengulang bunyi \"sign up\".",
+        "en": "The negative question asks whether the person registered. The reply explains that no places were left. \"The sign\" only repeats the sound of \"sign up\"."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "pilihan",
+      "p": "5",
+      "tanya": "Choose the best response.",
+      "pilihan": [
+        "She's been teaching here for ten years.",
+        "Yes, it's a very large office.",
+        "No, she didn't bring it.",
+        "The light was off when I walked by."
+      ],
+      "jawab": [
+        "The light was off when I walked by."
+      ],
+      "bukti": {
+        "p": "5",
+        "kutip": "Is Professor Dalton still in her office?"
+      },
+      "bahas": {
+        "id": "Jawabannya tidak langsung: lampu yang mati berarti beliau kemungkinan sudah pergi. \"She's been teaching here\" menjawab berapa lama ia bekerja, bukan apakah ia ada di ruangannya.",
+        "en": "The reply is indirect: a dark office suggests that she has gone. \"She's been teaching here\" tells how long she has worked, not whether she is in."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "pilihan",
+      "p": "6",
+      "tanya": "Choose the best response.",
+      "pilihan": [
+        "Sure, I'll keep my bag on the next chair.",
+        "Thanks, but I already ate.",
+        "Yes, you saved a lot of money.",
+        "You were only a little late for the first class."
+      ],
+      "jawab": [
+        "Sure, I'll keep my bag on the next chair."
+      ],
+      "bukti": {
+        "p": "6",
+        "kutip": "Could you save me a seat if I'm a few minutes late?"
+      },
+      "bahas": {
+        "id": "Menaruh tas di kursi sebelah adalah cara menjaga tempat duduk, jadi permintaannya disetujui. \"You were only a little late\" berbicara tentang masa lalu, padahal ia belum datang.",
+        "en": "Putting a bag on the next chair is a way to hold a seat, so the request is accepted. \"You were only a little late\" is about the past, but the event has not happened yet."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "pilihan",
+      "p": "7",
+      "tanya": "Choose the best response.",
+      "pilihan": [
+        "In the main auditorium, I think.",
+        "It lasts about forty minutes.",
+        "They haven't announced it yet.",
+        "I gave it to her yesterday."
+      ],
+      "jawab": [
+        "They haven't announced it yet."
+      ],
+      "bukti": {
+        "p": "7",
+        "kutip": "Who's giving the opening talk at the conference tomorrow?"
+      },
+      "bahas": {
+        "id": "Pertanyaannya \"who\". Mengatakan bahwa namanya belum diumumkan adalah jawaban yang wajar. \"In the main auditorium\" menjawab di mana.",
+        "en": "The question asks who. Saying that the name has not been announced is a natural answer. \"In the main auditorium\" answers where."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "pilihan",
+      "p": "8",
+      "tanya": "Choose the best response.",
+      "pilihan": [
+        "Yes, the service was very friendly.",
+        "At least the coffee cart is still here.",
+        "No, I stopped by after lunch.",
+        "I'd like my eggs scrambled, please."
+      ],
+      "jawab": [
+        "At least the coffee cart is still here."
+      ],
+      "bukti": {
+        "p": "8",
+        "kutip": "I can't believe the cafeteria stopped serving breakfast."
+      },
+      "bahas": {
+        "id": "Keluhan ini dijawab dengan sisi baiknya: masih ada gerobak kopi. \"The service was very friendly\" hanya mengulang bunyi \"serving\" dan tidak menanggapi hilangnya sarapan.",
+        "en": "The reply answers the complaint by naming something good that remains. \"The service was very friendly\" only echoes the word \"serving\" and ignores the loss of breakfast."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "pilihan",
+      "p": "9",
+      "tanya": "Why is the man glad that the woman told him about the tent?",
+      "pilihan": [
+        "Storing it wet would ruin it.",
+        "Another customer is waiting for it.",
+        "He needs to charge her a fee.",
+        "It was returned after the deadline."
+      ],
+      "jawab": [
+        "Storing it wet would ruin it."
+      ],
+      "bukti": {
+        "p": "9",
+        "kutip": "If we pack it away wet, it grows mold, and then nobody can use it."
+      },
+      "bahas": {
+        "id": "Tenda yang disimpan basah akan berjamur dan tidak bisa dipakai lagi. Biaya tambahan hanya berlaku bila tendanya sangat berlumpur, dan tenda ini tidak.",
+        "en": "A tent that is packed away wet grows mold and can no longer be used. A fee applies only to very muddy tents, and this one is not."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "pilihan",
+      "p": "9",
+      "tanya": "What does the man imply about the metal stake?",
+      "pilihan": [
+        "It was already bent on Friday.",
+        "The woman should try to straighten it.",
+        "The woman should have reported it sooner.",
+        "It is easy to replace."
+      ],
+      "jawab": [
+        "It is easy to replace."
+      ],
+      "bukti": {
+        "p": "9",
+        "kutip": "We've got a whole bucket of spares."
+      },
+      "bahas": {
+        "id": "Pasak bengkok sering terjadi dan cadangannya seember penuh, jadi menggantinya mudah. Pasak itu bengkok karena mengenai batu saat dipakai, bukan sejak hari Jumat.",
+        "en": "Bent stakes are common and there is a bucket full of spares, so replacing one is easy. It bent when the woman hit a rock, not before she rented the tent."
+      }
+    },
+    {
+      "id": 11,
+      "jenis": "pilihan",
+      "p": "10",
+      "tanya": "What is the man having trouble with?",
+      "pilihan": [
+        "Understanding the math",
+        "Following the professor's explanations",
+        "Using a computer program",
+        "Finding data for a project"
+      ],
+      "jawab": [
+        "Using a computer program"
+      ],
+      "bukti": {
+        "p": "10",
+        "kutip": "It's the software."
+      },
+      "bahas": {
+        "id": "Ia menegaskan bahwa matematikanya tidak masalah, yang sulit adalah perangkat lunaknya. Datanya sudah ada, tetapi ia sulit memuatnya ke program itu.",
+        "en": "He says that the math is okay and that the software is the problem. He already has the data, but he struggles to load it into the program."
+      }
+    },
+    {
+      "id": 12,
+      "jenis": "pilihan",
+      "p": "10",
+      "tanya": "What will the man probably do next?",
+      "pilihan": [
+        "Study with the woman's old notes",
+        "Attend a workshop before he decides",
+        "Drop the class that afternoon",
+        "Ask for more time to finish his homework"
+      ],
+      "jawab": [
+        "Attend a workshop before he decides"
+      ],
+      "bukti": {
+        "p": "10",
+        "kutip": "Then I could go and still have two days to make up my mind."
+      },
+      "bahas": {
+        "id": "Ia berencana ikut lokakarya besok malam, lalu masih punya dua hari untuk memutuskan. Ia belum akan melepas kelasnya hari ini.",
+        "en": "He plans to go to the workshop the next night and then use the remaining two days to decide. He is not ready to drop the class right away."
+      }
+    },
+    {
+      "id": 13,
+      "jenis": "pilihan",
+      "p": "11",
+      "tanya": "What are audience members told about leaving during the show?",
+      "pilihan": [
+        "They will need to show their tickets.",
+        "They may have to wait to return.",
+        "They should go during the intermission.",
+        "They will lose their seats."
+      ],
+      "jawab": [
+        "They may have to wait to return."
+      ],
+      "bukti": {
+        "p": "11",
+        "kutip": "the ushers can only let you back in during a scene change"
+      },
+      "bahas": {
+        "id": "Penonton yang keluar hanya boleh masuk lagi saat pergantian adegan, jadi mungkin harus menunggu. Pertunjukan ini tidak punya jeda istirahat.",
+        "en": "People who step out can come back in only during a scene change, so they may have to wait. There is no intermission in this show."
+      }
+    },
+    {
+      "id": 14,
+      "jenis": "pilihan",
+      "p": "11",
+      "tanya": "Why should phones be turned completely off?",
+      "pilihan": [
+        "Their signals affect the sound system.",
+        "Recording the show is not allowed.",
+        "Ringing would disturb other people in the audience.",
+        "Their light is visible to the performers."
+      ],
+      "jawab": [
+        "Their light is visible to the performers."
+      ],
+      "bukti": {
+        "p": "11",
+        "kutip": "The actors can see those little screens from the stage."
+      },
+      "bahas": {
+        "id": "Alasan yang disebut adalah layar ponsel terlihat oleh para aktor dari panggung. Suara dering terdengar masuk akal, tetapi pembicara justru mengatakan mode senyap saja tidak cukup.",
+        "en": "The reason given is that the actors can see the screens from the stage. Ringing sounds likely, but the speaker says that silent mode is not enough."
+      }
+    },
+    {
+      "id": 15,
+      "jenis": "pilihan",
+      "p": "12",
+      "tanya": "What is the talk mainly about?",
+      "pilihan": [
+        "How a type of ant raises its own food",
+        "Why ants prefer to live underground",
+        "How insects damage tropical forests",
+        "How farmers protect crops from ants"
+      ],
+      "jawab": [
+        "How a type of ant raises its own food"
+      ],
+      "bukti": {
+        "p": "12",
+        "kutip": "Leafcutter ants are farmers."
+      },
+      "bahas": {
+        "id": "Seluruh ceramah menjelaskan cara semut pemotong daun menanam, merawat, dan memulai kebun jamur sebagai makanan. Pertanian di sini milik semut, bukan petani manusia.",
+        "en": "The whole talk explains how leafcutter ants grow, protect, and start a fungus garden for food. The farmers here are the ants, not people."
+      }
+    },
+    {
+      "id": 16,
+      "jenis": "pilihan",
+      "p": "12",
+      "tanya": "What do the workers do when a kind of leaf harms the fungus?",
+      "pilihan": [
+        "They feed it to the young ants.",
+        "They cut it into smaller pieces.",
+        "They no longer gather it.",
+        "They bury it far from the nest."
+      ],
+      "jawab": [
+        "They no longer gather it."
+      ],
+      "bukti": {
+        "p": "12",
+        "kutip": "If a certain kind of leaf turns out to be bad for the fungus, they stop collecting it."
+      },
+      "bahas": {
+        "id": "Semut pekerja berhenti mengumpulkan jenis daun itu. Yang dibawa pergi adalah bagian jamur yang terinfeksi, bukan daunnya.",
+        "en": "The workers stop collecting that kind of leaf. What they carry away is infected fungus, not the leaves."
+      }
+    },
+    {
+      "id": 17,
+      "jenis": "pilihan",
+      "p": "12",
+      "tanya": "Why does the professor mention a gardener?",
+      "pilihan": [
+        "To suggest that people learned farming from ants",
+        "To describe someone who studied the ants",
+        "To give an example of a job that ants make harder",
+        "To explain how the ants respond to their crop"
+      ],
+      "jawab": [
+        "To explain how the ants respond to their crop"
+      ],
+      "bukti": {
+        "p": "12",
+        "kutip": "It's like a gardener who sees a plant looking sick and changes the soil."
+      },
+      "bahas": {
+        "id": "Tukang kebun dipakai sebagai perbandingan: semut memperhatikan keadaan jamurnya, lalu mengubah tindakannya. Tidak ada pernyataan bahwa manusia belajar bertani dari semut.",
+        "en": "The gardener is a comparison: the ants notice how the fungus is doing and change what they do. Nothing suggests that people learned farming from ants."
+      }
+    },
+    {
+      "id": 18,
+      "jenis": "pilihan",
+      "p": "12",
+      "tanya": "What can be inferred about a young queen who loses the piece of garden she carries?",
+      "pilihan": [
+        "She would have no way to start a crop.",
+        "She would return to her old nest.",
+        "She would grow a different fungus.",
+        "She would feed her young with leaves instead."
+      ],
+      "jawab": [
+        "She would have no way to start a crop."
+      ],
+      "bukti": {
+        "p": "12",
+        "kutip": "That's the only seed she has."
+      },
+      "bahas": {
+        "id": "Potongan itu disebut satu-satunya \"benih\" yang ia punya, jadi tanpa itu ia tidak bisa memulai kebun. Daun bukan makanan untuk anak semut, seperti dijelaskan di awal.",
+        "en": "The piece is called the only seed she has, so without it she could not start a garden. Leaves are not what the young eat, as the professor says earlier."
+      }
+    },
+    {
+      "id": 19,
+      "jenis": "pilihan",
+      "p": "13",
+      "tanya": "Choose the best response.",
+      "pilihan": [
+        "At the theater downtown.",
+        "With my two sisters.",
+        "About two hours.",
+        "It was really funny."
+      ],
+      "jawab": [
+        "About two hours."
+      ],
+      "bukti": {
+        "p": "13",
+        "kutip": "How long is the movie?"
+      },
+      "bahas": {
+        "id": "\"How long\" menanyakan lamanya, jadi jawabannya dua jam. \"At the theater downtown\" menjawab di mana.",
+        "en": "\"How long\" asks about length of time, so the answer is two hours. \"At the theater downtown\" answers where."
+      }
+    },
+    {
+      "id": 20,
+      "jenis": "pilihan",
+      "p": "14",
+      "tanya": "Choose the best response.",
+      "pilihan": [
+        "Sure, let's meet in the library.",
+        "The class was very interesting.",
+        "Yes, they're always together after class.",
+        "He studies biology and math."
+      ],
+      "jawab": [
+        "Sure, let's meet in the library."
+      ],
+      "bukti": {
+        "p": "14",
+        "kutip": "Do you want to study together after class?"
+      },
+      "bahas": {
+        "id": "Ajakan belajar bersama diterima dengan mengusulkan tempat bertemu. \"Yes, they're always together\" berbicara tentang orang lain.",
+        "en": "The invitation is accepted by suggesting a place to meet. \"Yes, they're always together\" is about other people."
+      }
+    },
+    {
+      "id": 21,
+      "jenis": "pilihan",
+      "p": "15",
+      "tanya": "Choose the best response.",
+      "pilihan": [
+        "The bus stop is on the left.",
+        "You should call the lost and found.",
+        "Yes, I like the blue one better, too.",
+        "It rained a lot last week."
+      ],
+      "jawab": [
+        "You should call the lost and found."
+      ],
+      "bukti": {
+        "p": "15",
+        "kutip": "I think I left my umbrella on the bus."
+      },
+      "bahas": {
+        "id": "Orang yang kehilangan payung wajar disarankan menghubungi kantor barang hilang. \"On the left\" hanya mengulang bunyi \"left\", yang di sini berarti tertinggal.",
+        "en": "Someone who has lost an umbrella needs advice about finding it. \"On the left\" only repeats the sound of \"left\", which here means forgot."
+      }
+    },
+    {
+      "id": 22,
+      "jenis": "pilihan",
+      "p": "16",
+      "tanya": "Why can't the man get his package now?",
+      "pilihan": [
+        "He is in the wrong office.",
+        "It was sent to another student.",
+        "The mail room is about to close.",
+        "It is not ready yet."
+      ],
+      "jawab": [
+        "It is not ready yet."
+      ],
+      "bukti": {
+        "p": "16",
+        "kutip": "Oh, then it isn't ready yet."
+      },
+      "bahas": {
+        "id": "Paket yang datang pagi harus disortir dulu dan baru bisa diambil setelah pukul dua. Ruang surat masih buka sampai pukul enam.",
+        "en": "Morning packages have to be sorted and can be picked up only after two. The mail room is open until six."
+      }
+    },
+    {
+      "id": 23,
+      "jenis": "pilihan",
+      "p": "16",
+      "tanya": "What should the man bring when he comes back?",
+      "pilihan": [
+        "The email",
+        "His student card",
+        "His class schedule",
+        "Money for the delivery"
+      ],
+      "jawab": [
+        "His student card"
+      ],
+      "bukti": {
+        "p": "16",
+        "kutip": "No, just your student card."
+      },
+      "bahas": {
+        "id": "Petugas mengatakan cukup membawa kartu mahasiswa. Email ditanyakan oleh pria itu, tetapi dijawab tidak perlu.",
+        "en": "The woman says that he needs only his student card. He asks about the email, but she says no."
+      }
+    },
+    {
+      "id": 24,
+      "jenis": "pilihan",
+      "p": "17",
+      "tanya": "What is different about the train to Lakeview today?",
+      "pilihan": [
+        "It is leaving from another track.",
+        "It is making fewer stops.",
+        "It is leaving earlier than it usually does.",
+        "It has no café."
+      ],
+      "jawab": [
+        "It is leaving from another track."
+      ],
+      "bukti": {
+        "p": "17",
+        "kutip": "The ten thirty train to Lakeview will leave from track six today, not from track two."
+      },
+      "bahas": {
+        "id": "Kereta berangkat dari jalur enam, bukan jalur dua. Kereta itu terlambat sekitar lima belas menit, jadi bukan lebih awal.",
+        "en": "The train is leaving from track six, not track two. It is about fifteen minutes late, so it is not leaving earlier."
+      }
+    },
+    {
+      "id": 25,
+      "jenis": "pilihan",
+      "p": "17",
+      "tanya": "Why should passengers wait in the main hall?",
+      "pilihan": [
+        "They need to buy new tickets.",
+        "The track is being cleaned.",
+        "It is cold outside.",
+        "Free drinks are served there."
+      ],
+      "jawab": [
+        "It is cold outside."
+      ],
+      "bukti": {
+        "p": "17",
+        "kutip": "Track six is outside, and it's very cold this morning."
+      },
+      "bahas": {
+        "id": "Jalur enam ada di luar dan pagi ini sangat dingin. Kafe memang menjual minuman panas, tetapi tidak disebut gratis.",
+        "en": "Track six is outside, and the morning is very cold. The café has hot drinks, but the speaker does not say that they are free."
+      }
+    },
+    {
+      "id": 26,
+      "jenis": "pilihan",
+      "p": "18",
+      "tanya": "Choose the best response.",
+      "pilihan": [
+        "I thought it was very well organized this time.",
+        "Yes, I'll present it to her.",
+        "Everyone was given the same present.",
+        "My lab section doesn't let out until five."
+      ],
+      "jawab": [
+        "My lab section doesn't let out until five."
+      ],
+      "bukti": {
+        "p": "18",
+        "kutip": "Are you going to Elena's presentation this afternoon?"
+      },
+      "bahas": {
+        "id": "Jawabannya tidak langsung: praktikum baru selesai pukul lima, jadi ia tidak bisa datang. \"It was very well organized\" menilai presentasi yang sudah lewat, padahal acaranya baru nanti siang.",
+        "en": "The reply is indirect: the lab ends at five, so the speaker cannot go. \"It was very well organized\" judges a presentation that has not happened yet."
+      }
+    },
+    {
+      "id": 27,
+      "jenis": "pilihan",
+      "p": "19",
+      "tanya": "Choose the best response.",
+      "pilihan": [
+        "We covered the furniture before we left.",
+        "That was before the budget got revised.",
+        "No, I've never traveled there.",
+        "It costs more to ship it overnight."
+      ],
+      "jawab": [
+        "That was before the budget got revised."
+      ],
+      "bukti": {
+        "p": "19",
+        "kutip": "Wasn't the grant money supposed to cover our travel costs?"
+      },
+      "bahas": {
+        "id": "Jawabannya menyiratkan bahwa rencana itu sudah berubah karena anggarannya direvisi. \"Covered the furniture\" memakai arti lain dari \"cover\", yaitu menutupi.",
+        "en": "The reply implies that the plan has changed because the budget was revised. \"Covered the furniture\" uses a different meaning of \"cover\"."
+      }
+    },
+    {
+      "id": 28,
+      "jenis": "pilihan",
+      "p": "20",
+      "tanya": "Choose the best response.",
+      "pilihan": [
+        "Maybe work on another section and come back to it.",
+        "Thanks, I'd love to meet her.",
+        "Yes, four copies should be plenty.",
+        "It does sound like a fun trip."
+      ],
+      "jawab": [
+        "Maybe work on another section and come back to it."
+      ],
+      "bukti": {
+        "p": "20",
+        "kutip": "I've rewritten this introduction four times, and it still sounds awkward."
+      },
+      "bahas": {
+        "id": "Orang yang buntu menulis pendahuluan wajar disarankan mengerjakan bagian lain dulu. \"I'd love to meet her\" menganggap \"introduction\" sebagai perkenalan dengan seseorang.",
+        "en": "Someone stuck on an introduction can be advised to work on another part first. \"I'd love to meet her\" treats \"introduction\" as meeting a person."
+      }
+    },
+    {
+      "id": 29,
+      "jenis": "pilihan",
+      "p": "21",
+      "tanya": "What is the talk mainly about?",
+      "pilihan": [
+        "Why the harpsichord went out of fashion in Italy",
+        "How composers influenced the design of the piano",
+        "How an inventor overcame the limits of earlier keyboards",
+        "Why early pianos were difficult to play"
+      ],
+      "jawab": [
+        "How an inventor overcame the limits of earlier keyboards"
+      ],
+      "bukti": {
+        "p": "21",
+        "kutip": "So his real achievement was a mechanism that lets the hammer escape."
+      },
+      "bahas": {
+        "id": "Ceramah ini membahas kekurangan dua alat musik lama, lalu cara Cristofori mengatasinya dengan palu. Peran para penggubah lagu tidak dibahas.",
+        "en": "The talk describes the limits of two older instruments and how Cristofori got past them with a hammer mechanism. Composers are never discussed."
+      }
+    },
+    {
+      "id": 30,
+      "jenis": "pilihan",
+      "p": "21",
+      "tanya": "According to the professor, what was a weakness of the clavichord?",
+      "pilihan": [
+        "It could produce only soft sounds.",
+        "It ignored how hard the keys were pressed.",
+        "Its strings had to be replaced often.",
+        "It cost more than other keyboards."
+      ],
+      "jawab": [
+        "It could produce only soft sounds."
+      ],
+      "bukti": {
+        "p": "21",
+        "kutip": "The clavichord responds beautifully to your touch, yet even at its loudest, it's hardly more than a whisper."
+      },
+      "bahas": {
+        "id": "Klavikord paling keras pun hanya seperti bisikan. Yang tidak menanggapi kuatnya tekanan jari adalah harpsikord.",
+        "en": "Even at its loudest, the clavichord was hardly more than a whisper. The instrument that ignored the force of the touch was the harpsichord."
+      }
+    },
+    {
+      "id": 31,
+      "jenis": "pilihan",
+      "p": "21",
+      "tanya": "Why does the professor talk about a spoon and a glass?",
+      "pilihan": [
+        "To describe how the first hammers were made",
+        "To show that the idea of using hammers was simple",
+        "To compare the sounds of two instruments",
+        "To illustrate a problem that the inventor had to solve"
+      ],
+      "jawab": [
+        "To illustrate a problem that the inventor had to solve"
+      ],
+      "bukti": {
+        "p": "21",
+        "kutip": "A hammer that rested on the string would silence the very note it had just produced."
+      },
+      "bahas": {
+        "id": "Sendok yang tetap menempel mematikan bunyi gelas, seperti palu yang tetap menempel pada senar. Contoh ini justru menunjukkan bahwa idenya tidak semudah kelihatannya.",
+        "en": "A spoon left on the glass stops the ringing, just as a resting hammer would stop the string. The example shows that the idea was harder than it sounds."
+      }
+    },
+    {
+      "id": 32,
+      "jenis": "pilihan",
+      "p": "21",
+      "tanya": "What can be inferred about Cristofori?",
+      "pilihan": [
+        "He made his later pianos cheaper to attract buyers.",
+        "He never saw his instrument become widely popular.",
+        "He chose the name that the instrument has today.",
+        "He redesigned the piano after musicians criticized it."
+      ],
+      "jawab": [
+        "He never saw his instrument become widely popular."
+      ],
+      "bukti": {
+        "p": "21",
+        "kutip": "By then, Cristofori had been dead for about thirty years."
+      },
+      "bahas": {
+        "id": "Piano baru populer pada 1760-an, sekitar tiga puluh tahun setelah ia wafat. Model yang lebih murah muncul setelah masanya, jadi bukan buatannya.",
+        "en": "The piano became popular in the 1760s, about thirty years after his death. The cheaper models came after his time, so they were not his."
+      }
+    },
+    {
+      "id": 33,
+      "jenis": "pilihan",
+      "p": "22",
+      "tanya": "What is the main topic of the talk?",
+      "pilihan": [
+        "How clothing affects the way that people judge strangers",
+        "Why embarrassing memories are hard to forget",
+        "Why people overestimate how much others notice them",
+        "How to feel confident when speaking in public"
+      ],
+      "jawab": [
+        "Why people overestimate how much others notice them"
+      ],
+      "bukti": {
+        "p": "22",
+        "kutip": "You walk in convinced that everyone is staring at the stain."
+      },
+      "bahas": {
+        "id": "Ceramah ini menjelaskan mengapa kita mengira orang lain lebih memperhatikan kita daripada kenyataannya. Berbicara di depan umum hanya muncul sebagai contoh penutup.",
+        "en": "The talk explains why we think that others notice us more than they really do. Public speaking appears only as a closing example."
+      }
+    },
+    {
+      "id": 34,
+      "jenis": "pilihan",
+      "p": "22",
+      "tanya": "What did the researchers ask the shirt wearers to estimate?",
+      "pilihan": [
+        "How long people looked at the shirt",
+        "How many people liked the singer",
+        "How embarrassed the other shirt wearers had felt",
+        "How many people could identify the singer"
+      ],
+      "jawab": [
+        "How many people could identify the singer"
+      ],
+      "bukti": {
+        "p": "22",
+        "kutip": "the wearers guessed how many of those people could say who was on the shirt"
+      },
+      "bahas": {
+        "id": "Pemakai kaus menebak berapa orang di ruangan itu yang bisa menyebut siapa yang ada di kausnya. Lama orang memandang tidak pernah diukur.",
+        "en": "The wearers guessed how many people in the room could say who was on the shirt. How long people looked is never mentioned."
+      }
+    },
+    {
+      "id": 35,
+      "jenis": "pilihan",
+      "p": "22",
+      "tanya": "Why does the professor mention shirts that people liked?",
+      "pilihan": [
+        "To explain why some students refused to take part",
+        "To show that the effect does not depend on embarrassment",
+        "To question whether the first study was fair",
+        "To give an example of a popular design"
+      ],
+      "jawab": [
+        "To show that the effect does not depend on embarrassment"
+      ],
+      "bukti": {
+        "p": "22",
+        "kutip": "But people wearing a shirt they actually liked made the same kind of mistake."
+      },
+      "bahas": {
+        "id": "Contoh ini menjawab keberatan bahwa rasa malu adalah kasus khusus: kesalahannya tetap terjadi pada kaus yang disukai. Tujuannya memperkuat temuan, bukan meragukan penelitiannya.",
+        "en": "It answers the objection that embarrassment is a special case: the same mistake happened with shirts people liked. It supports the finding instead of questioning the study."
+      }
+    },
+    {
+      "id": 36,
+      "jenis": "pilihan",
+      "p": "22",
+      "tanya": "What does the professor suggest about people watching a presentation?",
+      "pilihan": [
+        "They remember mistakes better than facts.",
+        "They feel nervous for the speaker.",
+        "They are mostly focused on themselves.",
+        "They notice small errors but stay polite."
+      ],
+      "jawab": [
+        "They are mostly focused on themselves."
+      ],
+      "bukti": {
+        "p": "22",
+        "kutip": "Your audience is probably busy thinking about their own coffee stains."
+      },
+      "bahas": {
+        "id": "\"Their own coffee stains\" adalah kiasan untuk kekhawatiran masing-masing, jadi penonton lebih sibuk dengan dirinya sendiri. Profesor tidak mengatakan mereka memperhatikan kesalahan lalu diam karena sopan.",
+        "en": "\"Their own coffee stains\" stands for their own worries, so audience members are thinking about themselves. The professor does not say that they notice errors and stay polite."
+      }
+    }
+  ],
+  "audio": {
+    "kb": 2529,
+    "sidik": "62b12ed0b33360b4"
+  },
+  "tinjau": {
+    "didengar": "mesin 2026-12-24",
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "b97b67f5d0845ad4"
+  }
+}

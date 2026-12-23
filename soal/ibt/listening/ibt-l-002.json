@@ -1,0 +1,1234 @@
+{
+  "skema": 1,
+  "id": "ibt-l-002",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "listening",
+  "judul": "Listening Set 2",
+  "tingkat": 3,
+  "menit": 20,
+  "status": "tayang",
+  "sumber": [
+    "https://en.wikipedia.org/wiki/Clark%27s_nutcracker",
+    "https://www.audubon.org/magazine/better-know-bird-clarks-nutcracker-and-its-obsessive-seed-hoarding",
+    "https://en.wikipedia.org/wiki/Standard_time_in_the_United_States",
+    "https://blogs.loc.gov/law/2024/11/whose-time-is-it-anyway-a-brief-history-of-standardized-time-zones-in-the-united-states/",
+    "https://en.wikipedia.org/wiki/Sailing_stones",
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948"
+  ],
+  "tahap": {
+    "satu": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "mudah": [
+      "13",
+      "14",
+      "15",
+      "16",
+      "17"
+    ],
+    "sulit": [
+      "18",
+      "19",
+      "20",
+      "21",
+      "22"
+    ]
+  },
+  "teks": [
+    {
+      "p": "1",
+      "jenis": "tanggapan",
+      "judul": "Question",
+      "suara": {
+        "Man": "am_michael"
+      },
+      "isi": "Man: Where should I put these folding chairs?",
+      "detik": 2.5,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "2",
+      "jenis": "tanggapan",
+      "judul": "Question",
+      "suara": {
+        "Woman": "bf_emma"
+      },
+      "isi": "Woman: Do you mind if I open a window?",
+      "detik": 2.3,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "3",
+      "jenis": "tanggapan",
+      "judul": "Question",
+      "suara": {
+        "Man": "am_fenrir"
+      },
+      "isi": "Man: My laptop keeps shutting down in the middle of class.",
+      "detik": 3.1,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "4",
+      "jenis": "tanggapan",
+      "judul": "Question",
+      "suara": {
+        "Woman": "af_sarah"
+      },
+      "isi": "Woman: Haven't they fixed the elevator yet?",
+      "detik": 2.4,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "5",
+      "jenis": "tanggapan",
+      "judul": "Question",
+      "suara": {
+        "Man": "am_puck"
+      },
+      "isi": "Man: Is there any coffee left in the lounge?",
+      "detik": 2.3,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "6",
+      "jenis": "tanggapan",
+      "judul": "Question",
+      "suara": {
+        "Woman": "af_bella"
+      },
+      "isi": "Woman: I can give you a ride to the airport on Friday if you'd like.",
+      "detik": 3.7,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "7",
+      "jenis": "tanggapan",
+      "judul": "Question",
+      "suara": {
+        "Man": "am_michael"
+      },
+      "isi": "Man: How did your interview at the museum go?",
+      "detik": 2.7,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "8",
+      "jenis": "tanggapan",
+      "judul": "Question",
+      "suara": {
+        "Woman": "af_kore"
+      },
+      "isi": "Woman: We're supposed to hand in the survey results by noon, aren't we?",
+      "detik": 3.9,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "9",
+      "jenis": "percakapan",
+      "judul": "Conversation About a Room for Rent",
+      "suara": {
+        "Man": "am_fenrir",
+        "Woman": "af_heart"
+      },
+      "isi": "Man: Hi, I'm Carlos. I saw your ad on the housing board. Is the room still available?\nWoman: It is. I'm studying abroad this spring, so I need somebody from January through May.\nMan: That works for me. The ad said the heat was included?\nWoman: Heat and water, yeah. Internet's separate, but it only comes to about ten dollars a month.\nMan: That's not bad. And, um, what are the roommates like? I've got early classes, so I can't really deal with noise at night.\nWoman: Then you'll fit right in. They're both nursing students, and they have to be at the hospital by six in the morning.\nMan: Wow. Okay, so no late parties.\nWoman: Not a chance. Do you want to see the room? I should warn you, it's kind of small, but it gets a lot of light.\nMan: Sure, lead the way.",
+      "detik": 43.2,
+      "waktu": [
+        0,
+        5.1,
+        10.5,
+        13.8,
+        19.7,
+        27.1,
+        33.5,
+        35.6,
+        41.8
+      ]
+    },
+    {
+      "p": "10",
+      "jenis": "percakapan",
+      "judul": "Conversation About a Student Film",
+      "suara": {
+        "Woman": "af_bella",
+        "Man": "bm_george"
+      },
+      "isi": "Woman: Did you finish editing your film? The festival deadline's tonight, isn't it?\nMan: Midnight, yeah. The picture's done, but the sound's a mess. You can hear traffic all the way through the interview.\nWoman: Could you record it again?\nMan: I wish. The woman I interviewed has gone back to Chile.\nWoman: What about putting her words on the screen? Then at least people can follow what she's saying.\nMan: Huh. I hadn't thought of that. It'd take me, what, a couple of hours?\nWoman: If that. It's only a ten-minute film. And she sells flowers on a busy street, right? A little traffic makes sense.\nMan: That's true. I was so focused on getting rid of it.\nWoman: Want me to type while you listen? I'm free until eight.\nMan: You're a lifesaver. Let me get my laptop.",
+      "detik": 46.3,
+      "waktu": [
+        0,
+        5,
+        12.3,
+        14.1,
+        18.1,
+        23.2,
+        28.3,
+        35.9,
+        39.6,
+        43
+      ]
+    },
+    {
+      "p": "11",
+      "jenis": "pengumuman",
+      "judul": "Announcement in Class",
+      "suara": {
+        "Professor": "am_puck"
+      },
+      "isi": "Professor: Before we start, a quick change. Our visit to the recycling plant has moved from Tuesday to Thursday, because they're testing new equipment.\nProfessor: The bus still leaves from the north parking lot at one.\nProfessor: Please, no sandals. They won't let you in without closed shoes, and last semester, two students spent the whole visit sitting on the bus.\nProfessor: If you can't come on Thursday, email me by tomorrow, and I'll give you another assignment.",
+      "detik": 24.2,
+      "waktu": [
+        0,
+        8.3,
+        11.3,
+        19
+      ]
+    },
+    {
+      "p": "12",
+      "jenis": "kuliah",
+      "judul": "Talk in an Ecology Class",
+      "suara": {
+        "Professor": "af_sarah"
+      },
+      "isi": "Professor: High in the mountains of western North America, there's a gray bird called Clark's nutcracker. In the fall, it has one job, and that's hiding food for the winter.\nProfessor: The bird pulls seeds out of pinecones and carries them in a pouch under its tongue. That pouch can hold around a hundred seeds.\nProfessor: Then it buries them, just a few in each spot. By the end of the season, one bird has hidden tens of thousands of seeds.\nProfessor: And here's the amazing part. Months later, it can still find them. It seems to remember each place by using landmarks, like tree trunks. I lose my keys in a one-bedroom apartment, so I'm pretty impressed.\nProfessor: But no memory is perfect, and some of the seeds are never picked up. For one tree, the whitebark pine, that's wonderful news.\nProfessor: Its cones don't open on their own, and its seeds have no wings, so the wind can't spread them. It needs the bird. The seeds that get left in the ground can grow into new trees.\nProfessor: Today, a disease and a kind of beetle are killing whitebark pines. So people who want to bring those forests back are looking for ways to attract nutcrackers.",
+      "detik": 65,
+      "waktu": [
+        0,
+        9.6,
+        16.9,
+        24.1,
+        37,
+        44.6,
+        55.4
+      ]
+    },
+    {
+      "p": "13",
+      "jenis": "tanggapan",
+      "judul": "Question",
+      "suara": {
+        "Man": "am_michael"
+      },
+      "isi": "Man: What time is our group meeting?",
+      "detik": 2.1,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "14",
+      "jenis": "tanggapan",
+      "judul": "Question",
+      "suara": {
+        "Woman": "af_heart"
+      },
+      "isi": "Woman: Can I borrow your calculator for a minute?",
+      "detik": 2.5,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "15",
+      "jenis": "tanggapan",
+      "judul": "Question",
+      "suara": {
+        "Man": "am_fenrir"
+      },
+      "isi": "Man: I don't feel well today.",
+      "detik": 1.7,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "16",
+      "jenis": "percakapan",
+      "judul": "Conversation Between Two Friends",
+      "suara": {
+        "Man": "am_puck",
+        "Woman": "af_kore"
+      },
+      "isi": "Man: Hey, Lucy's birthday is on Friday. Should we have a party for her?\nWoman: Good idea! But she works on Friday night.\nMan: Oh, right. How about Saturday afternoon?\nWoman: Saturday's good. We can have it in the park. It's going to be warm.\nMan: Great. I'll bring some games.\nWoman: And I'll make a cake. She loves chocolate.\nMan: Do you need any help with that?\nWoman: No, thanks. I've got everything I need. But could you call her friends from work? I don't have their phone numbers.\nMan: Sure. I'll call them tonight.\nWoman: Perfect. And don't tell Lucy! I want it to be a surprise.\nMan: Don't worry. I won't say a word.",
+      "detik": 33.4,
+      "waktu": [
+        0,
+        4,
+        6.8,
+        9.2,
+        13,
+        14.8,
+        17.4,
+        19.3,
+        26,
+        27.8,
+        31.4
+      ]
+    },
+    {
+      "p": "17",
+      "jenis": "pengumuman",
+      "judul": "Announcement at a Public Library",
+      "suara": {
+        "Speaker": "af_sarah"
+      },
+      "isi": "Speaker: Good afternoon, everyone. The library will close early today, at four o'clock, because of the snow.\nSpeaker: If you want to borrow any books, please come to the front desk before three forty-five.\nSpeaker: Our story time for children won't happen this evening. We'll have it next Tuesday instead.\nSpeaker: And please be careful when you leave. The steps outside are icy. Thank you, and get home safely.",
+      "detik": 22.2,
+      "waktu": [
+        0,
+        6.1,
+        11,
+        16.1
+      ]
+    },
+    {
+      "p": "18",
+      "jenis": "tanggapan",
+      "judul": "Question",
+      "suara": {
+        "Woman": "af_bella"
+      },
+      "isi": "Woman: Did the committee like our proposal?",
+      "detik": 2.3,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "19",
+      "jenis": "tanggapan",
+      "judul": "Question",
+      "suara": {
+        "Man": "am_michael"
+      },
+      "isi": "Man: Why don't we split the driving on the way to the conference?",
+      "detik": 3.4,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "20",
+      "jenis": "tanggapan",
+      "judul": "Question",
+      "suara": {
+        "Woman": "af_heart"
+      },
+      "isi": "Woman: You wouldn't happen to know how to get this projector working, would you?",
+      "detik": 4,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "21",
+      "jenis": "kuliah",
+      "judul": "Talk in an American History Class",
+      "suara": {
+        "Professor": "am_fenrir"
+      },
+      "isi": "Professor: Ask somebody what time it is, and you expect one correct answer. In the United States of the eighteen seventies, that would've been naive.\nProfessor: Each town set its clocks by the sun. Noon was simply the moment when the sun was highest, so neighboring cities could differ by several minutes. When people traveled by horse, nobody cared.\nProfessor: Then came the railroads. Most companies ran on the time of their home city, so by the early eighteen eighties, there were dozens of railroad times, and a busy station might need several clocks.\nProfessor: This wasn't merely annoying. Back in eighteen fifty-three, two trains had collided in New England because the conductors' watches were set to different times. Fourteen people died.\nProfessor: So, on November eighteenth, eighteen eighty-three, the railroads switched to a few broad time zones. In some cities, noon struck twice that day, once by the old local time and once by the new.\nProfessor: Now, notice who made this decision. Not Congress, and not the voters. One newspaper grumbled that the sun was no longer the boss. Yet most cities went along almost immediately. Would you want to be out of step with the trains?\nProfessor: The federal government finally wrote the zones into law in nineteen eighteen, thirty-five years after the fact.",
+      "detik": 77.6,
+      "waktu": [
+        0,
+        8.7,
+        20.9,
+        32.7,
+        44,
+        56.5,
+        70.3
+      ]
+    },
+    {
+      "p": "22",
+      "jenis": "kuliah",
+      "judul": "Talk in an Earth Science Class",
+      "suara": {
+        "Professor": "af_kore"
+      },
+      "isi": "Professor: In a remote corner of Death Valley, in California, there's a dry lake bed that's almost perfectly flat.\nProfessor: Scattered across it are rocks, and behind many of them are long tracks in the hardened mud. Clearly, the rocks had moved. The trouble was, nobody had ever seen one do it.\nProfessor: For decades, the favorite suspects were ferocious winds, or thick ice that lifted the rocks and carried them along. Some calculations, though, called for winds stronger than a hurricane's.\nProfessor: Then a research team set out fifteen rocks fitted with GPS units, added a weather station and some cameras, and waited.\nProfessor: In December of twenty thirteen, they got lucky. A shallow pond had formed on the lake bed, and it was covered with ice about as thin as a windowpane.\nProfessor: As the ice broke up, a light breeze pushed the floating sheets, and the sheets shoved the rocks through the soft mud, just a few meters per minute.\nProfessor: So why did it take so long to figure out? Well, those conditions rarely occur together. And the tracks form under muddy water, so they show up only after the pond is gone. By then, the ice has vanished, too.\nProfessor: I think there's a lesson here. Everybody had been hunting for something powerful. The real culprit was surprisingly gentle.",
+      "detik": 75.9,
+      "waktu": [
+        0,
+        6.8,
+        17.6,
+        29.2,
+        37.7,
+        47.1,
+        55.5,
+        68.3
+      ]
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "pilihan",
+      "p": "1",
+      "tanya": "Choose the best response.",
+      "pilihan": [
+        "They're very comfortable chairs.",
+        "After the meeting ends.",
+        "Against the back wall is fine.",
+        "No, I folded it twice."
+      ],
+      "jawab": [
+        "Against the back wall is fine."
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "Where should I put these folding chairs?"
+      },
+      "bahas": {
+        "id": "Pertanyaannya \"where\", jadi jawabannya sebuah tempat. \"After the meeting ends\" menjawab kapan.",
+        "en": "The question asks where, so the reply names a place. \"After the meeting ends\" answers when."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "pilihan",
+      "p": "2",
+      "tanya": "Choose the best response.",
+      "pilihan": [
+        "Go ahead, it's pretty warm in here.",
+        "The store opens at nine.",
+        "I changed my mind about it.",
+        "The window seat on the plane was taken."
+      ],
+      "jawab": [
+        "Go ahead, it's pretty warm in here."
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "Do you mind if I open a window?"
+      },
+      "bahas": {
+        "id": "\"Go ahead\" memberi izin, dan udara yang hangat menjadi alasannya. \"I changed my mind\" memakai arti lain dari \"mind\".",
+        "en": "\"Go ahead\" gives permission, and the warm room is the reason. \"I changed my mind\" uses a different meaning of \"mind\"."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "pilihan",
+      "p": "3",
+      "tanya": "Choose the best response.",
+      "pilihan": [
+        "The class starts in ten minutes.",
+        "They shut the door quietly.",
+        "Yes, I usually keep it on my desk at home.",
+        "Have you tried a different charger?"
+      ],
+      "jawab": [
+        "Have you tried a different charger?"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "My laptop keeps shutting down in the middle of class."
+      },
+      "bahas": {
+        "id": "Keluhan tentang laptop yang sering mati dijawab dengan saran untuk mencari penyebabnya. \"Shut the door\" hanya mengulang kata \"shut\".",
+        "en": "The complaint about the laptop is met with a suggestion for solving it. \"Shut the door\" only repeats the word \"shut\"."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "pilihan",
+      "p": "4",
+      "tanya": "Choose the best response.",
+      "pilihan": [
+        "No, I haven't met them yet.",
+        "The repair crew is coming on Monday.",
+        "The rent is fixed for a year.",
+        "He fixed dinner for the whole family."
+      ],
+      "jawab": [
+        "The repair crew is coming on Monday."
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "Haven't they fixed the elevator yet?"
+      },
+      "bahas": {
+        "id": "Tukang reparasi baru datang hari Senin, jadi liftnya memang belum diperbaiki. \"No, I haven't met them yet\" berbicara tentang bertemu orang, bukan tentang lift.",
+        "en": "The repair crew comes on Monday, so the elevator is still broken. \"No, I haven't met them yet\" is about meeting people, not about the elevator."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "pilihan",
+      "p": "5",
+      "tanya": "Choose the best response.",
+      "pilihan": [
+        "She usually leaves for work at seven.",
+        "Nina just poured the last cup.",
+        "No, I left at noon.",
+        "I usually drink it with milk."
+      ],
+      "jawab": [
+        "Nina just poured the last cup."
+      ],
+      "bukti": {
+        "p": "5",
+        "kutip": "Is there any coffee left in the lounge?"
+      },
+      "bahas": {
+        "id": "Cangkir terakhir sudah dituang, artinya kopinya habis. \"I left at noon\" memakai arti lain dari \"left\", yaitu pergi.",
+        "en": "The last cup has been poured, which means that the coffee is gone. \"I left at noon\" uses another meaning of \"left\", went away."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "pilihan",
+      "p": "6",
+      "tanya": "Choose the best response.",
+      "pilihan": [
+        "I liked the airport hotel.",
+        "She rides her bike to work every Friday.",
+        "That'd be great. My flight's at noon.",
+        "No, the flight was on time."
+      ],
+      "jawab": [
+        "That'd be great. My flight's at noon."
+      ],
+      "bukti": {
+        "p": "6",
+        "kutip": "I can give you a ride to the airport on Friday if you'd like."
+      },
+      "bahas": {
+        "id": "Tawaran tumpangan diterima, lalu disebutkan jam terbangnya. \"The flight was on time\" berbicara tentang penerbangan yang sudah lewat.",
+        "en": "The offer of a ride is accepted, and the flight time is added. \"The flight was on time\" is about a flight in the past."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "pilihan",
+      "p": "7",
+      "tanya": "Choose the best response.",
+      "pilihan": [
+        "They asked me to come back next week.",
+        "I went there by subway.",
+        "It's open until six on weekdays.",
+        "The view from there is amazing."
+      ],
+      "jawab": [
+        "They asked me to come back next week."
+      ],
+      "bukti": {
+        "p": "7",
+        "kutip": "How did your interview at the museum go?"
+      },
+      "bahas": {
+        "id": "\"How did it go\" menanyakan hasil wawancara, dan diminta datang lagi adalah kabar tentang hasilnya. \"By subway\" menjawab naik apa.",
+        "en": "\"How did it go\" asks about the result, and being invited back is news about it. \"By subway\" answers how the person traveled."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "pilihan",
+      "p": "8",
+      "tanya": "Choose the best response.",
+      "pilihan": [
+        "Sure, I'll give you a hand with that heavy box.",
+        "They surveyed the land last summer.",
+        "No, I had lunch at noon.",
+        "Actually, we've got until the end of the day."
+      ],
+      "jawab": [
+        "Actually, we've got until the end of the day."
+      ],
+      "bukti": {
+        "p": "8",
+        "kutip": "We're supposed to hand in the survey results by noon, aren't we?"
+      },
+      "bahas": {
+        "id": "Kalimat ini memastikan batas waktu, lalu jawabannya mengoreksi: sampai akhir hari. \"Give you a hand\" berarti membantu, bukan menyerahkan.",
+        "en": "The speaker is checking a deadline, and the reply corrects it: the end of the day. \"Give you a hand\" means to help, not to submit."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "pilihan",
+      "p": "9",
+      "tanya": "Why does the woman want someone to rent the room?",
+      "pilihan": [
+        "She cannot afford the rent anymore.",
+        "She found a larger apartment.",
+        "She wants to live closer to a hospital.",
+        "She will be in another country."
+      ],
+      "jawab": [
+        "She will be in another country."
+      ],
+      "bukti": {
+        "p": "9",
+        "kutip": "I'm studying abroad this spring, so I need somebody from January through May."
+      },
+      "bahas": {
+        "id": "Ia akan belajar di luar negeri pada musim semi, jadi kamarnya kosong dari Januari sampai Mei. Rumah sakit disebut karena teman sekamarnya bertugas di sana.",
+        "en": "She will study abroad in the spring, so the room is free from January through May. The hospital comes up only because her roommates work there."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "pilihan",
+      "p": "9",
+      "tanya": "What does the woman imply about her roommates?",
+      "pilihan": [
+        "They are quiet at night.",
+        "They often invite friends over.",
+        "They are rarely friendly to visitors.",
+        "They would like a bigger room."
+      ],
+      "jawab": [
+        "They are quiet at night."
+      ],
+      "bukti": {
+        "p": "9",
+        "kutip": "They're both nursing students, and they have to be at the hospital by six in the morning."
+      },
+      "bahas": {
+        "id": "Mereka harus tiba di rumah sakit pukul enam pagi, jadi malamnya tenang. Itu sebabnya ia berkata Carlos akan cocok tinggal di sana.",
+        "en": "They have to be at the hospital by six, so the evenings are quiet. That is why she says that Carlos will fit right in."
+      }
+    },
+    {
+      "id": 11,
+      "jenis": "pilihan",
+      "p": "10",
+      "tanya": "What is the problem with the man's film?",
+      "pilihan": [
+        "The picture is too dark to see clearly.",
+        "There is unwanted noise in the interview.",
+        "It is several minutes longer than the festival allows.",
+        "One of the interviews is missing."
+      ],
+      "jawab": [
+        "There is unwanted noise in the interview."
+      ],
+      "bukti": {
+        "p": "10",
+        "kutip": "You can hear traffic all the way through the interview."
+      },
+      "bahas": {
+        "id": "Suara lalu lintas terdengar sepanjang wawancara. Gambarnya sudah selesai, jadi masalahnya bukan di gambar.",
+        "en": "Traffic can be heard all through the interview. The picture is finished, so that is not the problem."
+      }
+    },
+    {
+      "id": 12,
+      "jenis": "pilihan",
+      "p": "10",
+      "tanya": "What will the speakers probably do next?",
+      "pilihan": [
+        "Contact the woman who went back to Chile",
+        "Ask for more time to finish",
+        "Add written text to the film",
+        "Film another street scene"
+      ],
+      "jawab": [
+        "Add written text to the film"
+      ],
+      "bukti": {
+        "p": "10",
+        "kutip": "Want me to type while you listen?"
+      },
+      "bahas": {
+        "id": "Mereka akan mengetik ucapan narasumber supaya tampil di layar. Merekam ulang tidak mungkin karena narasumbernya sudah kembali ke Chili.",
+        "en": "They will type the words of the interview so that they appear on the screen. Recording again is impossible because the woman has gone back to Chile."
+      }
+    },
+    {
+      "id": 13,
+      "jenis": "pilihan",
+      "p": "11",
+      "tanya": "Why was the visit moved to another day?",
+      "pilihan": [
+        "The bus was not available on Tuesday.",
+        "Several students had other classes that afternoon.",
+        "The plant will be trying out new machines.",
+        "The professor will be away on Tuesday."
+      ],
+      "jawab": [
+        "The plant will be trying out new machines."
+      ],
+      "bukti": {
+        "p": "11",
+        "kutip": "because they're testing new equipment"
+      },
+      "bahas": {
+        "id": "Pabrik daur ulang itu sedang menguji peralatan baru. Busnya tetap berangkat dari tempat dan jam yang sama, jadi bukan bus penyebabnya.",
+        "en": "The recycling plant is testing new equipment. The bus still leaves from the same place at the same time, so it is not the reason."
+      }
+    },
+    {
+      "id": 14,
+      "jenis": "pilihan",
+      "p": "11",
+      "tanya": "What does the professor imply about two students last semester?",
+      "pilihan": [
+        "They arrived after the bus had left.",
+        "They wore the wrong kind of shoes.",
+        "They felt sick during the trip.",
+        "They forgot to send an email."
+      ],
+      "jawab": [
+        "They wore the wrong kind of shoes."
+      ],
+      "bukti": {
+        "p": "11",
+        "kutip": "They won't let you in without closed shoes, and last semester, two students spent the whole visit sitting on the bus."
+      },
+      "bahas": {
+        "id": "Pabrik menolak orang tanpa sepatu tertutup, dan contoh dua mahasiswa itu disebut di kalimat yang sama. Mereka duduk di dalam bus, jadi bukan tertinggal bus.",
+        "en": "The plant turns away people without closed shoes, and the two students are the example in the same sentence. They sat on the bus, so they did not miss it."
+      }
+    },
+    {
+      "id": 15,
+      "jenis": "pilihan",
+      "p": "12",
+      "tanya": "What is the talk mainly about?",
+      "pilihan": [
+        "How mountain birds survive cold winters",
+        "Why a forest bird is becoming rare",
+        "How scientists test memory in birds",
+        "How a bird's food storing helps a tree"
+      ],
+      "jawab": [
+        "How a bird's food storing helps a tree"
+      ],
+      "bukti": {
+        "p": "12",
+        "kutip": "The seeds that get left in the ground can grow into new trees."
+      },
+      "bahas": {
+        "id": "Ceramah ini menghubungkan kebiasaan burung menyimpan biji dengan tumbuhnya pinus baru. Yang terancam adalah pohonnya, bukan burungnya.",
+        "en": "The talk connects the bird's habit of storing seeds with the growth of new pines. It is the tree that is in trouble, not the bird."
+      }
+    },
+    {
+      "id": 16,
+      "jenis": "pilihan",
+      "p": "12",
+      "tanya": "How does the bird carry seeds?",
+      "pilihan": [
+        "In a pouch below its tongue",
+        "Inside whole pinecones",
+        "Between its feet",
+        "Under its wings"
+      ],
+      "jawab": [
+        "In a pouch below its tongue"
+      ],
+      "bukti": {
+        "p": "12",
+        "kutip": "carries them in a pouch under its tongue"
+      },
+      "bahas": {
+        "id": "Biji dibawa di kantong di bawah lidahnya. Biji itu dikeluarkan dulu dari buah pinus, jadi buahnya tidak ikut dibawa.",
+        "en": "The seeds travel in a pouch under its tongue. The bird first pulls them out of the cones, so it does not carry whole cones."
+      }
+    },
+    {
+      "id": 17,
+      "jenis": "pilihan",
+      "p": "12",
+      "tanya": "Why does the professor mention losing keys?",
+      "pilihan": [
+        "To emphasize how good the bird's memory is",
+        "To explain why the bird forgets some seeds",
+        "To suggest a way to improve memory",
+        "To show that small objects are hard to hide"
+      ],
+      "jawab": [
+        "To emphasize how good the bird's memory is"
+      ],
+      "bukti": {
+        "p": "12",
+        "kutip": "I lose my keys in a one-bedroom apartment, so I'm pretty impressed."
+      },
+      "bahas": {
+        "id": "Profesor membandingkan dirinya yang sering kehilangan kunci di apartemen kecil dengan burung yang mengingat ribuan tempat. Kata \"impressed\" menunjukkan kekaguman, bukan penjelasan mengapa burung lupa.",
+        "en": "The professor, who loses keys in a small apartment, is comparing that with a bird that remembers so many places. \"Impressed\" shows admiration, not a reason for forgetting."
+      }
+    },
+    {
+      "id": 18,
+      "jenis": "pilihan",
+      "p": "12",
+      "tanya": "Why do some people probably want to attract nutcrackers?",
+      "pilihan": [
+        "The birds would eat harmful beetles.",
+        "The birds would bring visitors to the forests.",
+        "The birds would clear away dead trees.",
+        "The birds would plant new pines."
+      ],
+      "jawab": [
+        "The birds would plant new pines."
+      ],
+      "bukti": {
+        "p": "12",
+        "kutip": "So people who want to bring those forests back are looking for ways to attract nutcrackers."
+      },
+      "bahas": {
+        "id": "Orang ingin memulihkan hutan pinus, dan burung ini mengubur biji yang bisa tumbuh menjadi pohon. Ceramah tidak menyebut burung itu memakan kumbang.",
+        "en": "They want to restore the pine forests, and the birds bury seeds that can grow into trees. The talk never says that the birds eat beetles."
+      }
+    },
+    {
+      "id": 19,
+      "jenis": "pilihan",
+      "p": "13",
+      "tanya": "Choose the best response.",
+      "pilihan": [
+        "In the computer room upstairs.",
+        "At three thirty, I think.",
+        "There are five people.",
+        "It was very helpful."
+      ],
+      "jawab": [
+        "At three thirty, I think."
+      ],
+      "bukti": {
+        "p": "13",
+        "kutip": "What time is our group meeting?"
+      },
+      "bahas": {
+        "id": "\"What time\" menanyakan jam. \"In the computer room\" menjawab di mana.",
+        "en": "\"What time\" asks for an hour. \"In the computer room\" answers where."
+      }
+    },
+    {
+      "id": 20,
+      "jenis": "pilihan",
+      "p": "14",
+      "tanya": "Choose the best response.",
+      "pilihan": [
+        "It takes about five minutes.",
+        "Yes, she borrowed my book.",
+        "No, math has always been my favorite class.",
+        "Sorry, I'm using it right now."
+      ],
+      "jawab": [
+        "Sorry, I'm using it right now."
+      ],
+      "bukti": {
+        "p": "14",
+        "kutip": "Can I borrow your calculator for a minute?"
+      },
+      "bahas": {
+        "id": "Permintaan meminjam ditolak dengan sopan karena barangnya sedang dipakai. \"Yes, she borrowed my book\" berbicara tentang orang dan barang lain.",
+        "en": "The request is politely refused because the calculator is in use. \"Yes, she borrowed my book\" is about another person and another thing."
+      }
+    },
+    {
+      "id": 21,
+      "jenis": "pilihan",
+      "p": "15",
+      "tanya": "Choose the best response.",
+      "pilihan": [
+        "Yes, the weather is nice today.",
+        "He fell down the stairs.",
+        "Maybe you should go home and rest.",
+        "I know this town very well."
+      ],
+      "jawab": [
+        "Maybe you should go home and rest."
+      ],
+      "bukti": {
+        "p": "15",
+        "kutip": "I don't feel well today."
+      },
+      "bahas": {
+        "id": "Orang yang merasa tidak sehat wajar disarankan pulang dan beristirahat. \"Very well\" di pilihan lain berarti \"dengan baik\", bukan sehat.",
+        "en": "Someone who feels sick can be advised to go home and rest. In the other choice, \"very well\" does not mean healthy."
+      }
+    },
+    {
+      "id": 22,
+      "jenis": "pilihan",
+      "p": "16",
+      "tanya": "Why won't they have the party on Friday?",
+      "pilihan": [
+        "Lucy has to work that night.",
+        "The weather will be bad.",
+        "The park will be closed.",
+        "The man has other plans that evening."
+      ],
+      "jawab": [
+        "Lucy has to work that night."
+      ],
+      "bukti": {
+        "p": "16",
+        "kutip": "But she works on Friday night."
+      },
+      "bahas": {
+        "id": "Lucy bekerja pada Jumat malam, jadi pestanya pindah ke Sabtu. Cuaca disebut hangat untuk hari Sabtu, bukan buruk pada hari Jumat.",
+        "en": "Lucy works on Friday night, so they choose Saturday. The weather comes up only because Saturday will be warm."
+      }
+    },
+    {
+      "id": 23,
+      "jenis": "pilihan",
+      "p": "16",
+      "tanya": "What does the woman ask the man to do?",
+      "pilihan": [
+        "Help her make a cake",
+        "Call some of Lucy's friends",
+        "Find a better place for the party",
+        "Buy some food"
+      ],
+      "jawab": [
+        "Call some of Lucy's friends"
+      ],
+      "bukti": {
+        "p": "16",
+        "kutip": "But could you call her friends from work?"
+      },
+      "bahas": {
+        "id": "Ia meminta pria itu menelepon teman kerja Lucy. Tawaran membantu membuat kue justru ditolaknya.",
+        "en": "She asks him to call Lucy's friends from work. She turns down his offer to help with the cake."
+      }
+    },
+    {
+      "id": 24,
+      "jenis": "pilihan",
+      "p": "17",
+      "tanya": "Why is the library closing early?",
+      "pilihan": [
+        "The steps are being repaired.",
+        "There is a children's event.",
+        "The weather is bad.",
+        "Some workers are sick."
+      ],
+      "jawab": [
+        "The weather is bad."
+      ],
+      "bukti": {
+        "p": "17",
+        "kutip": "The library will close early today, at four o'clock, because of the snow."
+      },
+      "bahas": {
+        "id": "Perpustakaan tutup lebih awal karena salju. Tangga di luar licin karena es, bukan sedang diperbaiki.",
+        "en": "The library is closing early because of the snow. The steps are icy, but nobody is repairing them."
+      }
+    },
+    {
+      "id": 25,
+      "jenis": "pilihan",
+      "p": "17",
+      "tanya": "When will the story time for children be?",
+      "pilihan": [
+        "Next Tuesday",
+        "This evening",
+        "Today at four o'clock",
+        "Tomorrow afternoon"
+      ],
+      "jawab": [
+        "Next Tuesday"
+      ],
+      "bukti": {
+        "p": "17",
+        "kutip": "We'll have it next Tuesday instead."
+      },
+      "bahas": {
+        "id": "Acara cerita malam ini dipindahkan ke Selasa depan. Pukul empat adalah jam perpustakaan tutup.",
+        "en": "This evening's story time has been moved to next Tuesday. Four o'clock is when the library closes."
+      }
+    },
+    {
+      "id": 26,
+      "jenis": "pilihan",
+      "p": "18",
+      "tanya": "Choose the best response.",
+      "pilihan": [
+        "He proposed to her last spring.",
+        "It has nine members, including the chair.",
+        "No, I'd like the smaller one.",
+        "Let's just say we have some rewriting to do."
+      ],
+      "jawab": [
+        "Let's just say we have some rewriting to do."
+      ],
+      "bukti": {
+        "p": "18",
+        "kutip": "Did the committee like our proposal?"
+      },
+      "bahas": {
+        "id": "Jawabannya halus: masih banyak yang harus ditulis ulang, artinya panitia belum puas. \"Nine members\" menjelaskan siapa panitianya, bukan pendapat mereka.",
+        "en": "The reply is a gentle no: rewriting is needed, so the committee was not satisfied. \"Nine members\" describes the committee, not its opinion."
+      }
+    },
+    {
+      "id": 27,
+      "jenis": "pilihan",
+      "p": "19",
+      "tanya": "Choose the best response.",
+      "pilihan": [
+        "Because the road was closed for repairs.",
+        "The split happened a few years ago.",
+        "I'd have to renew my license first.",
+        "It's a three-day conference with two panels."
+      ],
+      "jawab": [
+        "I'd have to renew my license first."
+      ],
+      "bukti": {
+        "p": "19",
+        "kutip": "Why don't we split the driving on the way to the conference?"
+      },
+      "bahas": {
+        "id": "\"Why don't we\" adalah ajakan bergantian menyetir. Jawabannya menyiratkan ia belum boleh menyetir karena surat izinnya habis masa berlakunya. \"Because the road was closed\" memperlakukannya sebagai pertanyaan \"mengapa\".",
+        "en": "\"Why don't we\" is a suggestion to share the driving. The reply implies that the person cannot legally drive yet. \"Because the road was closed\" treats it as a real \"why\" question."
+      }
+    },
+    {
+      "id": 28,
+      "jenis": "pilihan",
+      "p": "20",
+      "tanya": "Choose the best response.",
+      "pilihan": [
+        "No, that didn't happen to me.",
+        "I've been meaning to ask Omar the same thing.",
+        "The project is due a week from Monday.",
+        "She's working on Saturday, too."
+      ],
+      "jawab": [
+        "I've been meaning to ask Omar the same thing."
+      ],
+      "bukti": {
+        "p": "20",
+        "kutip": "You wouldn't happen to know how to get this projector working, would you?"
+      },
+      "bahas": {
+        "id": "Jawabannya menyiratkan bahwa ia juga tidak tahu dan ingin bertanya kepada Omar. \"That didn't happen to me\" salah mengartikan \"happen to know\", yang berarti kebetulan tahu.",
+        "en": "The reply implies that the person does not know either and wants to ask Omar. \"That didn't happen to me\" misreads \"happen to know\"."
+      }
+    },
+    {
+      "id": 29,
+      "jenis": "pilihan",
+      "p": "21",
+      "tanya": "What is the talk mainly about?",
+      "pilihan": [
+        "How a government tried to make rail travel safer and faster",
+        "Why people opposed the building of railroads",
+        "How clocks became more accurate over time",
+        "How private companies changed the way a country kept time"
+      ],
+      "jawab": [
+        "How private companies changed the way a country kept time"
+      ],
+      "bukti": {
+        "p": "21",
+        "kutip": "the railroads switched to a few broad time zones"
+      },
+      "bahas": {
+        "id": "Perusahaan kereta api, bukan pemerintah, yang memperkenalkan zona waktu, lalu kota-kota mengikutinya. Pemerintah baru mengesahkannya jauh kemudian.",
+        "en": "Railroad companies, not the government, introduced the time zones, and the cities followed. The government made them law only much later."
+      }
+    },
+    {
+      "id": 30,
+      "jenis": "pilihan",
+      "p": "21",
+      "tanya": "According to the professor, why did nearby cities have different times?",
+      "pilihan": [
+        "They bought their clocks from different makers.",
+        "They depended on the position of the sun.",
+        "They were served by competing railroads.",
+        "They wanted to be independent of the government."
+      ],
+      "jawab": [
+        "They depended on the position of the sun."
+      ],
+      "bukti": {
+        "p": "21",
+        "kutip": "Noon was simply the moment when the sun was highest, so neighboring cities could differ by several minutes."
+      },
+      "bahas": {
+        "id": "Setiap kota menyetel jam menurut matahari, sehingga tengah hari berbeda beberapa menit. Waktu yang berbeda antarperusahaan kereta adalah masalah lain yang datang kemudian.",
+        "en": "Each town set its clocks by the sun, so noon came a few minutes apart. The different times used by railroads were a separate problem that came later."
+      }
+    },
+    {
+      "id": 31,
+      "jenis": "pilihan",
+      "p": "21",
+      "tanya": "Why does the professor mention an event from 1853?",
+      "pilihan": [
+        "To show that inconsistent times could be dangerous",
+        "To explain when and where the first time zones were tested",
+        "To prove that trains were badly built back then",
+        "To describe why people avoided traveling by train"
+      ],
+      "jawab": [
+        "To show that inconsistent times could be dangerous"
+      ],
+      "bukti": {
+        "p": "21",
+        "kutip": "two trains had collided in New England because the conductors' watches were set to different times"
+      },
+      "bahas": {
+        "id": "Tabrakan itu terjadi karena jam para kondektur berbeda, jadi perbedaan waktu bukan sekadar merepotkan. Mutu keretanya tidak disinggung.",
+        "en": "The crash happened because the conductors had different times, so the confusion was more than annoying. The quality of the trains is not discussed."
+      }
+    },
+    {
+      "id": 32,
+      "jenis": "pilihan",
+      "p": "21",
+      "tanya": "What does the professor imply about the 1918 law?",
+      "pilihan": [
+        "It gave cities the right to choose their own time.",
+        "It was passed because the railroads demanded it.",
+        "It confirmed a system that was already in use.",
+        "It replaced the zones that the railroads had created."
+      ],
+      "jawab": [
+        "It confirmed a system that was already in use."
+      ],
+      "bukti": {
+        "p": "21",
+        "kutip": "The federal government finally wrote the zones into law in nineteen eighteen, thirty-five years after the fact."
+      },
+      "bahas": {
+        "id": "\"After the fact\" berarti zona itu sudah lama dipakai sebelum menjadi undang-undang. Undang-undangnya mengesahkan zona yang ada, bukan menggantinya.",
+        "en": "\"After the fact\" means that the zones had long been in use before they became law. The law made the existing zones official instead of replacing them."
+      }
+    },
+    {
+      "id": 33,
+      "jenis": "pilihan",
+      "p": "22",
+      "tanya": "What is the main purpose of the talk?",
+      "pilihan": [
+        "To describe how lakes in the desert dry up",
+        "To compare ways of measuring strong winds",
+        "To argue that more research on ice is needed",
+        "To explain how a scientific mystery was solved"
+      ],
+      "jawab": [
+        "To explain how a scientific mystery was solved"
+      ],
+      "bukti": {
+        "p": "22",
+        "kutip": "So why did it take so long to figure out?"
+      },
+      "bahas": {
+        "id": "Ceramah ini menceritakan teka-teki batu yang berpindah, cara tim meneliti, dan jawabannya. Danau yang mengering hanya menjadi latarnya.",
+        "en": "The talk presents the puzzle of the moving rocks, how a team studied it, and the answer. The dry lake is only the setting."
+      }
+    },
+    {
+      "id": 34,
+      "jenis": "pilihan",
+      "p": "22",
+      "tanya": "According to the professor, what made the rocks move?",
+      "pilihan": [
+        "Floating ice that was pushed by a light wind",
+        "Rainwater that flowed quickly across the mud",
+        "Thick ice that lifted them up and carried them along",
+        "Sudden winds as strong as a hurricane"
+      ],
+      "jawab": [
+        "Floating ice that was pushed by a light wind"
+      ],
+      "bukti": {
+        "p": "22",
+        "kutip": "a light breeze pushed the floating sheets, and the sheets shoved the rocks through the soft mud"
+      },
+      "bahas": {
+        "id": "Angin ringan mendorong lembaran es tipis, lalu es itu mendorong batunya. Es tebal dan angin kencang adalah dugaan lama yang ternyata keliru.",
+        "en": "A light breeze pushed thin sheets of ice, and the ice pushed the rocks. Thick ice and violent winds were the older ideas that turned out to be wrong."
+      }
+    },
+    {
+      "id": 35,
+      "jenis": "pilihan",
+      "p": "22",
+      "tanya": "Why does the professor mention a windowpane?",
+      "pilihan": [
+        "To describe how flat the lake bed is",
+        "To explain how the cameras were protected",
+        "To indicate how thin the ice was",
+        "To suggest that the water was very clear"
+      ],
+      "jawab": [
+        "To indicate how thin the ice was"
+      ],
+      "bukti": {
+        "p": "22",
+        "kutip": "it was covered with ice about as thin as a windowpane"
+      },
+      "bahas": {
+        "id": "Kaca jendela dipakai untuk menggambarkan tipisnya es. Airnya justru disebut berlumpur, jadi bukan soal kejernihan.",
+        "en": "The windowpane gives an idea of how thin the ice was. The water is described as muddy, so the point is not that it was clear."
+      }
+    },
+    {
+      "id": 36,
+      "jenis": "pilihan",
+      "p": "22",
+      "tanya": "What does the professor imply about earlier explanations?",
+      "pilihan": [
+        "They were based on careful measurements at the site.",
+        "They assumed that a great force was necessary.",
+        "They ignored the possibility that ice was involved.",
+        "They were accepted only after the cameras were installed."
+      ],
+      "jawab": [
+        "They assumed that a great force was necessary."
+      ],
+      "bukti": {
+        "p": "22",
+        "kutip": "Everybody had been hunting for something powerful."
+      },
+      "bahas": {
+        "id": "Penjelasan lama mencari sesuatu yang kuat, seperti angin dahsyat atau es tebal, padahal penyebabnya lembut. Es sudah pernah diduga, jadi kemungkinan itu tidak diabaikan.",
+        "en": "Earlier explanations looked for something powerful, such as fierce winds or thick ice, but the real cause was gentle. Ice had been suggested, so it was not ignored."
+      }
+    }
+  ],
+  "audio": {
+    "kb": 2508,
+    "sidik": "41ae22f7cb4a7bf8"
+  },
+  "tinjau": {
+    "didengar": "mesin 2026-12-24",
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "ebfb79e83795521b"
+  }
+}

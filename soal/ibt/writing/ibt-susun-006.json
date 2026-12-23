@@ -1,0 +1,221 @@
+{
+  "skema": 1,
+  "id": "ibt-susun-006",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "On the Job",
+  "tingkat": 3,
+  "menit": 6,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "susun",
+      "tanya": "Why did the manager want to see you?",
+      "potongan": [
+        "for",
+        "to thank",
+        "she",
+        "helping out last weekend",
+        "to help",
+        "me",
+        "wanted"
+      ],
+      "jawab": [
+        "She wanted to thank me for helping out last weekend."
+      ],
+      "bahas": {
+        "id": "Polanya thank + orang + for + verb-ing. Setelah for tidak boleh ada to help.",
+        "en": "The pattern is thank + person + for + -ing. To help cannot follow for."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "susun",
+      "tanya": "Does the new schedule start today?",
+      "potongan": [
+        "next Monday",
+        "isn't",
+        "it",
+        "take effect until",
+        "doesn't",
+        "no,"
+      ],
+      "jawab": [
+        "No, it doesn't take effect until next Monday."
+      ],
+      "bahas": {
+        "id": "Not ... until berarti baru mulai pada waktu itu. Kata kerja take memerlukan doesn't, bukan isn't.",
+        "en": "Not ... until means it begins only at that time. The verb take needs doesn't, not isn't."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "susun",
+      "tanya": "Our old copy machine keeps breaking down.",
+      "potongan": [
+        "cheaper",
+        "new one",
+        "be",
+        "wouldn't it",
+        "to buy a"
+      ],
+      "jawab": [
+        "Wouldn't it be cheaper to buy a new one?"
+      ],
+      "bahas": {
+        "id": "Wouldn't it be + kata sifat + to dipakai untuk memberi saran dengan halus.",
+        "en": "Wouldn't it be plus an adjective plus to is a gentle way to make a suggestion."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "susun",
+      "tanya": "Have you finished training the new cashier?",
+      "potongan": [
+        "we",
+        "a fast",
+        "she's",
+        "finished early",
+        "learner that",
+        "such"
+      ],
+      "jawab": [
+        "She's such a fast learner that we finished early."
+      ],
+      "bahas": {
+        "id": "Such + a + kata sifat + kata benda + that menyatakan akibat.",
+        "en": "Such + a + adjective + noun + that shows a result."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "susun",
+      "tanya": "Is it true that the store is closing?",
+      "potongan": [
+        "told us",
+        "have",
+        "about it yet",
+        "nobody",
+        "anything",
+        "has"
+      ],
+      "jawab": [
+        "Nobody has told us anything about it yet."
+      ],
+      "bahas": {
+        "id": "Nobody dianggap tunggal, jadi memakai has, dan diikuti anything karena kalimatnya sudah negatif.",
+        "en": "Nobody is singular, so it takes has, and it is followed by anything because the sentence is already negative."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "susun",
+      "tanya": "Who should I give this time sheet to?",
+      "potongan": [
+        "working at",
+        "who",
+        "it to",
+        "is",
+        "the front desk",
+        "give",
+        "whoever"
+      ],
+      "jawab": [
+        "Give it to whoever is working at the front desk."
+      ],
+      "bahas": {
+        "id": "Whoever berarti siapa pun orangnya, dan di sini menjadi subjek dari is working.",
+        "en": "Whoever means any person who, and here it is the subject of is working."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "susun",
+      "tanya": "You finished that report fast!",
+      "potongan": [
+        "have done",
+        "your notes",
+        "couldn't",
+        "it without",
+        "I"
+      ],
+      "jawab": [
+        "I couldn't have done it without your notes."
+      ],
+      "bahas": {
+        "id": "Couldn't have + past participle menyatakan hal yang mustahil terjadi di masa lalu tanpa syarat itu.",
+        "en": "Couldn't have plus a past participle says that something was impossible in the past without that help."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "susun",
+      "tanya": "Are you still thinking about quitting?",
+      "potongan": [
+        "to home",
+        "something",
+        "looking for",
+        "closer",
+        "I'd rather",
+        "look for"
+      ],
+      "jawab": [
+        "I'd rather look for something closer to home."
+      ],
+      "bahas": {
+        "id": "I'd rather diikuti kata kerja dasar, dan kata sifat diletakkan setelah something.",
+        "en": "I'd rather is followed by a base verb, and the adjective comes after something."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "susun",
+      "tanya": "Why is everyone wearing a name tag?",
+      "potongan": [
+        "the training",
+        "supposed",
+        "them until",
+        "we're",
+        "suppose",
+        "ends",
+        "to wear"
+      ],
+      "jawab": [
+        "We're supposed to wear them until the training ends."
+      ],
+      "bahas": {
+        "id": "Be supposed to menyatakan aturan. Bentuknya selalu supposed, bukan suppose.",
+        "en": "Be supposed to describes a rule. The form is always supposed, not suppose."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "susun",
+      "tanya": "How did you hear about the job at the bakery?",
+      "potongan": [
+        "handed me",
+        "was",
+        "a flyer",
+        "I",
+        "walking past when",
+        "someone"
+      ],
+      "jawab": [
+        "I was walking past when someone handed me a flyer."
+      ],
+      "bahas": {
+        "id": "Past continuous menyatakan kegiatan yang sedang berjalan, dan past simple menyatakan kejadian yang memotongnya.",
+        "en": "The past continuous gives the action in progress, and the past simple gives the event that interrupted it."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "0bff58c0f95fe331"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "skema": 1,
+  "id": "ielts-w2-019",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "Research for Its Own Sake",
+  "tingkat": 4,
+  "menit": 40,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task2",
+      "tipe": "discussion",
+      "tanya": "Some people think that public money should be given only to scientific research that has a clear practical use. Others believe that governments should also pay for research that simply increases human knowledge.\n\nDiscuss both these views and give your own opinion.",
+      "contoh": "Governments cannot finance every scientist who asks for support, so they have to decide which projects deserve taxpayers' money. Some would limit it to work with an obvious application, whereas others would also pay for research driven by curiosity. I side with the latter group, although I think practical projects should receive the larger share.\n\nThe argument for usefulness begins with responsibility. Taxes are paid by people who may be waiting for an operation or living beside a polluted river, and they can reasonably expect research to address such concerns. Projects with a defined goal, such as a crop that survives drought, are also easier to judge: after several years, it is possible to say whether the money was well spent. By comparison, a study of distant galaxies may appear to be a luxury.\n\nOn the other hand, it is often impossible to know in advance what will prove useful. The physicists who first investigated the behaviour of atoms were not trying to invent anything, yet their discoveries later made medical scanners and computer chips possible. If officials had demanded a product from the outset, that work might never have started. Private companies seldom fill this gap, because they usually need a return within a few years. Without public support, therefore, the ideas on which future industries depend would be neglected.\n\nMy own view is that a balanced budget is the wisest course. A government might devote most of its funds to pressing needs such as health and clean energy, while protecting a smaller, guaranteed portion for basic science, chosen by experts on the quality of the question rather than the promise of profit.\n\nIn conclusion, practical research rightly comes first, but a country that pays for nothing else is likely to run out of discoveries to apply.",
+      "bahas": {
+        "id": "Topik abstrak mudah menjadi kabur, jadi siapkan satu contoh nyata untuk tiap pandangan sebelum menulis. Di sini tanaman tahan kering mewakili riset terapan dan penelitian atom mewakili riset dasar. Perhatikan kata \"only\" di pandangan pertama, karena di situlah kedua pihak sebenarnya berbeda.",
+        "en": "Abstract topics easily become vague, so prepare one real example for each view before you write. Here a drought-resistant crop stands for applied research and the study of atoms for basic research. Notice \"only\" in the first view, because that is where the two sides really differ."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "787d528ca127a1a6"
+  }
+}

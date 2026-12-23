@@ -1,0 +1,110 @@
+{
+  "skema": 1,
+  "id": "ielts-s-019",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "speaking",
+  "judul": "Something I Lost",
+  "tingkat": 3,
+  "menit": 14,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "part1",
+      "tema": "Your holidays",
+      "tanya": "How many holidays do you usually have in a year?"
+    },
+    {
+      "id": 2,
+      "jenis": "part1",
+      "tema": "Your holidays",
+      "tanya": "What did you do on your last holiday?"
+    },
+    {
+      "id": 3,
+      "jenis": "part1",
+      "tema": "Your holidays",
+      "tanya": "Do you prefer to travel or to stay at home during a holiday?"
+    },
+    {
+      "id": 4,
+      "jenis": "part1",
+      "tema": "Your holidays",
+      "tanya": "Where would you like to go for your next holiday?"
+    },
+    {
+      "id": 5,
+      "jenis": "part1",
+      "tema": "Walking",
+      "tanya": "Do you walk a lot?"
+    },
+    {
+      "id": 6,
+      "jenis": "part1",
+      "tema": "Walking",
+      "tanya": "Is there a good place to go for a walk near your home?"
+    },
+    {
+      "id": 7,
+      "jenis": "part1",
+      "tema": "Walking",
+      "tanya": "Do you prefer walking alone or with someone else?"
+    },
+    {
+      "id": 8,
+      "jenis": "part1",
+      "tema": "Walking",
+      "tanya": "Did you walk to school when you were a child?"
+    },
+    {
+      "id": 9,
+      "jenis": "part2",
+      "tanya": "Describe a time when you lost something that was important to you.",
+      "poin": [
+        "what you lost",
+        "where and when you lost it",
+        "what you did to try to find it",
+        "and explain why it was so important to you"
+      ],
+      "contoh": "What I lost was a notebook, just an ordinary blue one, but it had all the interviews for my final-year project in it. I was studying how street vendors choose where to set up, and I'd spent about two months talking to them.\n\nIt happened on a Friday evening. I'd taken the train home, and I was tired, so I put the notebook in the pocket on the back of the seat in front, and you can probably guess the rest. I noticed when I was standing in my kitchen. I actually went cold.\n\nFirst I rang the station, and they said lost property was closed until Monday. So I went back there anyway, and a cleaner told me that the trains spend the night at a depot at the end of the line. I turned up there at about ten, and the security guard clearly thought I was a bit strange. He wouldn't let me in, which was fair enough, but he took a description and my number.\n\nI spent the whole weekend writing down everything I could remember. Then on Monday morning he called me himself. Somebody had handed it in with a note inside saying, \"This looks like a lot of work.\"\n\nIt mattered so much because I couldn't have done it again. Some of those vendors had moved on, and they'd told me quite personal stories. So now I photograph every page at the end of the day. And I never, ever use the seat pocket.",
+      "bahas": {
+        "id": "Cerita kehilangan berjalan baik dengan urutan \"First\", \"So\", dan \"Then\", tetapi jaga bentuk lampaunya: \"I'd taken\" untuk yang terjadi sebelum kejadian utama, \"I noticed\" untuk kejadiannya. Jelaskan nilai barangnya sejak awal supaya pendengar ikut cemas, lalu perdalam di butir terakhir.",
+        "en": "A story about losing something works well with \"First\", \"So\" and \"Then\", but keep the past forms clear: \"I'd taken\" for what came before the main event, \"I noticed\" for the event itself. Say why the object matters early so the listener shares the worry, then go deeper in the last point."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "part3",
+      "tanya": "What kinds of things do people lose most often?"
+    },
+    {
+      "id": 11,
+      "jenis": "part3",
+      "tanya": "Why are some people more careless with their belongings than others?"
+    },
+    {
+      "id": 12,
+      "jenis": "part3",
+      "tanya": "What should people do if they find something valuable in the street?"
+    },
+    {
+      "id": 13,
+      "jenis": "part3",
+      "tanya": "Is it risky to keep all your important information on one device?"
+    },
+    {
+      "id": 14,
+      "jenis": "part3",
+      "tanya": "Do people today care too much about their possessions?"
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "deba65115b2db412"
+  }
+}

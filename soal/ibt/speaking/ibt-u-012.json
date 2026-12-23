@@ -1,0 +1,189 @@
+{
+  "skema": 1,
+  "id": "ibt-u-012",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "speaking",
+  "judul": "At the Campus Theater",
+  "tingkat": 4,
+  "menit": 5,
+  "status": "tayang",
+  "pengantar": "You are learning to show new volunteers around a campus theater. Listen and repeat what the stage manager says.",
+  "teks": [
+    {
+      "p": "1",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_sarah"
+      },
+      "isi": "Guide: Welcome to the backstage area.",
+      "detik": 2.2,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "2",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_sarah"
+      },
+      "isi": "Guide: Watch your step, please.",
+      "detik": 1.8,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "3",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_sarah"
+      },
+      "isi": "Guide: The costumes are arranged by scene and size.",
+      "detik": 2.8,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "4",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_sarah"
+      },
+      "isi": "Guide: Actors wait behind this curtain until they're called.",
+      "detik": 3.2,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "5",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_sarah"
+      },
+      "isi": "Guide: Nobody should whistle or shout during a performance.",
+      "detik": 3,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "6",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_sarah"
+      },
+      "isi": "Guide: The lights are controlled from a small booth above the last row of seats.",
+      "detik": 4.3,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "7",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_sarah"
+      },
+      "isi": "Guide: Once the audience has left, the crew sweeps the stage and puts everything back in place.",
+      "detik": 5.2,
+      "waktu": [
+        0
+      ]
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "ulang",
+      "p": "1",
+      "tanya": "Welcome to the backstage area.",
+      "bahas": {
+        "id": "Di \"backstage\", ucapkan /kst/ tanpa menyisipkan vokal.",
+        "en": "In \"backstage\", say /kst/ without adding a vowel."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "ulang",
+      "p": "2",
+      "tanya": "Watch your step, please.",
+      "bahas": {
+        "id": "\"Step\" diawali langsung dengan /st/, dan \"watch\" berakhir dengan /tʃ/.",
+        "en": "\"Step\" starts directly with /st/, and \"watch\" ends in /tʃ/."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "ulang",
+      "p": "3",
+      "tanya": "The costumes are arranged by scene and size.",
+      "bahas": {
+        "id": "\"Arranged\" ditekan di suku kedua dan berakhir dengan /dʒd/, tanpa suku kata tambahan.",
+        "en": "\"Arranged\" is stressed on the second syllable and ends in /dʒd/, with no extra syllable."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "ulang",
+      "p": "4",
+      "tanya": "Actors wait behind this curtain until they're called.",
+      "bahas": {
+        "id": "\"Called\" cukup satu suku kata dan berakhir dengan /ld/.",
+        "en": "\"Called\" is a single syllable and ends in /ld/."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "ulang",
+      "p": "5",
+      "tanya": "Nobody should whistle or shout during a performance.",
+      "bahas": {
+        "id": "Huruf \"t\" di \"whistle\" tidak dibunyikan, dan \"perFORmance\" ditekan di suku kedua.",
+        "en": "The \"t\" in \"whistle\" is silent, and \"perFORmance\" is stressed on the second syllable."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "ulang",
+      "p": "6",
+      "tanya": "The lights are controlled from a small booth above the last row of seats.",
+      "bahas": {
+        "id": "\"Booth\" berakhir dengan /θ/, dan \"controlled\" ditekan di suku kedua dengan akhir /ld/.",
+        "en": "\"Booth\" ends in /θ/, and \"controlled\" is stressed on the second syllable and ends in /ld/."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "ulang",
+      "p": "7",
+      "tanya": "Once the audience has left, the crew sweeps the stage and puts everything back in place.",
+      "bahas": {
+        "id": "\"Left\" berakhir dengan /ft/, \"sweeps\" dengan /ps/, dan \"puts\" dengan /ts/.",
+        "en": "\"Left\" ends in /ft/, \"sweeps\" in /ps/, and \"puts\" in /ts/."
+      }
+    }
+  ],
+  "audio": {
+    "kb": 134,
+    "sidik": "e7e025f34a2f1738"
+  },
+  "tinjau": {
+    "didengar": "mesin 2026-12-24",
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "1de9d98656805cfe"
+  }
+}

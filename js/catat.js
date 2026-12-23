@@ -1,9 +1,13 @@
 // Mencatat hasil belajar: pengerjaan (kerja), skor, dan kesalahan untuk Buku Kesalahan.
 import { db } from './db.js';
+import { tandaiSimulasi } from './simulasi.js';
 import { geser, id, tanggal } from './util.js';
 
-/** Satu tugas selesai. Dipakai rencana harian, hari beruntun, dan pemilihan paket berikutnya. */
-export const catatKerja = (k) => db.simpan('kerja', { id: id(), tgl: tanggal(), detik: 0, ...k });
+/** Satu tugas selesai. Dipakai rencana harian, hari beruntun, dan pemilihan paket berikutnya. skor: hanya untuk simulasi yang sedang berjalan. */
+export async function catatKerja(k, skor = null) {
+  await db.simpan('kerja', { id: id(), tgl: tanggal(), detik: 0, ...k });
+  await tandaiSimulasi(k, skor);
+}
 export const catatSkor = (s) => db.simpan('skor', { id: id(), tgl: tanggal(), ...s });
 
 /** Soal berkunci yang salah. Kesalahan yang sama tidak dobel: hitungannya naik dan jadwalnya diulang dari awal. */

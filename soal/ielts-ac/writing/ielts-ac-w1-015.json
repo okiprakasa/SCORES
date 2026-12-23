@@ -1,0 +1,46 @@
+{
+  "skema": 1,
+  "id": "ielts-ac-w1-015",
+  "tes": [
+    "ielts-ac"
+  ],
+  "bagian": "writing",
+  "judul": "Sea Salt Production",
+  "tingkat": 4,
+  "menit": 20,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task1",
+      "tanya": "The diagram shows how salt is produced from sea water.\n\nReport the main features in a summary, making comparisons wherever they are relevant. Write at least 150 words.",
+      "data": {
+        "jenis": "proses",
+        "judul": "How salt is produced from sea water",
+        "melingkar": false,
+        "langkah": [
+          "Sea water flows through a gate into a storage pond at high tide",
+          "The water is left to stand while sand and mud settle",
+          "The water passes through a series of shallow ponds, where sun and wind evaporate much of it",
+          "The remaining strong salt water, called brine, enters a crystallising pond",
+          "Salt crystals form on the floor of the pond over about four weeks",
+          "Workers rake the salt into heaps and leave it to drain",
+          "The salt is washed in clean brine to remove dirt",
+          "The salt is dried with hot air",
+          "The salt is sieved into fine and coarse grains and packed into bags"
+        ]
+      },
+      "contoh": "The diagram explains how salt is obtained from sea water using ponds, sunlight and wind.\n\nOverall, this is a linear process with nine stages, starting when sea water enters a storage pond and ending when the salt is packed. It falls into two main parts: the water is first evaporated until crystals appear, and the salt is then collected, cleaned and sorted.\n\nFirst, sea water flows through a gate into a storage pond at high tide, where it is left to stand so that sand and mud can settle. It then passes through a series of shallow ponds. Here, sun and wind cause much of the water to evaporate, and the strong salty liquid that remains, known as brine, enters a crystallising pond. Over about four weeks, salt crystals form on the floor of this pond.\n\nOnce the crystals are ready, workers rake them into heaps, which are left to drain. The salt is next washed in clean brine to get rid of any dirt, after which it is dried with hot air. Finally, it is sieved to separate fine grains from coarse ones and packed into bags.",
+      "bahas": {
+        "id": "Untuk proses, ringkasan umum memuat jumlah tahap, awal, akhir, dan pembagian besarnya, di sini penguapan lalu pembersihan. Pembagian itu sekaligus menentukan dua paragraf isi. Pakai kalimat pasif untuk tindakan manusia (\"is washed\") dan aktif untuk kejadian alami (\"crystals form\", \"sand and mud settle\").",
+        "en": "For a process, the overview gives the number of stages, the start, the end and the main phases, here evaporation and then cleaning. Those phases also decide your two body paragraphs. Use the passive for what people do (\"is washed\") and the active for what happens naturally (\"crystals form\", \"sand and mud settle\")."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "a0fc35744acd869b"
+  }
+}

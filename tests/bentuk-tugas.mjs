@@ -6,7 +6,7 @@ const rapi = (s) => String(s).replace(/\s+/g, ' ').trim();
 /** Panjang contoh jawaban dalam kata: tidak kurang dari syarat tes, dan masih wajar ditulis atau diucapkan dalam waktunya. */
 const CONTOH = { task1: [150, 220], surat: [150, 220], task2: [250, 340], email: [90, 170], diskusi: [100, 170], part2: [180, 290], interview: [70, 130] };
 /** Susunan paket per tugas: jumlah soal. */
-const JUMLAH = { task1: [1, 1], surat: [1, 1], task2: [1, 1], email: [1, 1], diskusi: [1, 1], interview: [4, 4], susun: [10, 10], part1: [6, 9], part2: [1, 1], part3: [4, 6] };
+const JUMLAH = { task1: [1, 1], surat: [1, 1], task2: [1, 1], email: [1, 1], diskusi: [1, 1], interview: [4, 4], ulang: [7, 7], susun: [10, 10], part1: [6, 9], part2: [1, 1], part3: [4, 6] };
 
 function periksaData(d, salah) {
   const angka = (n) => typeof n === 'number' && Number.isFinite(n);

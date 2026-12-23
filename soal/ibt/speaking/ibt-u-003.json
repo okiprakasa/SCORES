@@ -1,0 +1,189 @@
+{
+  "skema": 1,
+  "id": "ibt-u-003",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "speaking",
+  "judul": "At the Community Garden",
+  "tingkat": 2,
+  "menit": 5,
+  "status": "tayang",
+  "pengantar": "You are learning to show new members around a community garden. Listen and repeat what the guide says.",
+  "teks": [
+    {
+      "p": "1",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_sarah"
+      },
+      "isi": "Guide: This is our garden.",
+      "detik": 1.7,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "2",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_sarah"
+      },
+      "isi": "Guide: Each member gets one plot.",
+      "detik": 2,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "3",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_sarah"
+      },
+      "isi": "Guide: We planted these carrots two weeks ago.",
+      "detik": 2.4,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "4",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_sarah"
+      },
+      "isi": "Guide: The tools are stored behind the green shed.",
+      "detik": 2.7,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "5",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_sarah"
+      },
+      "isi": "Guide: Please water your vegetables before the sun gets strong.",
+      "detik": 3.4,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "6",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_sarah"
+      },
+      "isi": "Guide: Dead leaves and fruit scraps go into the wooden box beside the fence.",
+      "detik": 4.3,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "7",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_sarah"
+      },
+      "isi": "Guide: When your tomatoes are ripe, you're welcome to share the extras with the other members.",
+      "detik": 4.7,
+      "waktu": [
+        0
+      ]
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "ulang",
+      "p": "1",
+      "tanya": "This is our garden.",
+      "bahas": {
+        "id": "Awali \"this\" dengan /ð/, ujung lidah menyentuh gigi atas, bukan dengan /d/.",
+        "en": "Start \"this\" with /ð/, your tongue touching your upper teeth, not with /d/."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "ulang",
+      "p": "2",
+      "tanya": "Each member gets one plot.",
+      "bahas": {
+        "id": "Bunyikan /ts/ di akhir \"gets\", karena akhiran \"-s\" menandai kata kerjanya.",
+        "en": "Pronounce the /ts/ at the end of \"gets\", because the \"-s\" marks the verb."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "ulang",
+      "p": "3",
+      "tanya": "We planted these carrots two weeks ago.",
+      "bahas": {
+        "id": "\"Planted\" punya dua suku kata karena \"-ed\" setelah \"t\" berbunyi /ɪd/.",
+        "en": "\"Planted\" has two syllables, because \"-ed\" after \"t\" is pronounced /ɪd/."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "ulang",
+      "p": "4",
+      "tanya": "The tools are stored behind the green shed.",
+      "bahas": {
+        "id": "\"Stored\" cukup satu suku kata, dan \"-ed\" di akhirnya hanya berbunyi /d/.",
+        "en": "\"Stored\" is a single syllable, and its \"-ed\" is just /d/."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "ulang",
+      "p": "5",
+      "tanya": "Please water your vegetables before the sun gets strong.",
+      "bahas": {
+        "id": "Tekan suku pertama \"VEGetables\" dan ucapkan sebagai tiga suku kata, kira-kira \"VEJ-tuh-bulz\".",
+        "en": "Stress the first syllable of \"VEGetables\" and use only three syllables, roughly \"VEJ-tuh-bulz\"."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "ulang",
+      "p": "6",
+      "tanya": "Dead leaves and fruit scraps go into the wooden box beside the fence.",
+      "bahas": {
+        "id": "\"Scraps\" diawali tiga konsonan /skr/ tanpa vokal di antaranya dan berakhir dengan /ps/.",
+        "en": "\"Scraps\" begins with three consonants, /skr/, with no vowel between them, and ends in /ps/."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "ulang",
+      "p": "7",
+      "tanya": "When your tomatoes are ripe, you're welcome to share the extras with the other members.",
+      "bahas": {
+        "id": "Tekan suku kedua \"toMAtoes\" dan suku pertama \"EXtras\".",
+        "en": "Stress the second syllable of \"toMAtoes\" and the first syllable of \"EXtras\"."
+      }
+    }
+  ],
+  "audio": {
+    "kb": 127,
+    "sidik": "9177f8f08655a67a"
+  },
+  "tinjau": {
+    "didengar": "mesin 2026-12-24",
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "30df344dc3cfa696"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "skema": 1,
+  "id": "ibt-i-020",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "speaking",
+  "judul": "Making Decisions",
+  "tingkat": 4,
+  "menit": 4,
+  "status": "tayang",
+  "pengantar": "A psychology student is studying how people make choices. You will be asked about decisions in your own life and your views on decision-making.",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "interview",
+      "tanya": "Thank you for helping with this project. To begin, do you usually make decisions quickly or slowly? Give me an example.",
+      "contoh": "It's strange, but I'm fast with big things and slow with small ones. I chose my college major in about ten minutes, but I can stand in front of a menu forever. Last week I was at lunch with some coworkers, and everybody had ordered except me. The waiter came back three times. In the end, I just asked for whatever the person next to me was having. I think with big decisions I already know what I want, because I've been thinking about it quietly for months. With noodles or rice, both answers are fine, and that's exactly what makes it hard.",
+      "bahas": {
+        "id": "Tidak harus memilih satu dari dua. Bedakan menurut jenis keputusan, lalu jelaskan penyebabnya.",
+        "en": "You do not have to pick one of the two. Separate them by type of decision, then explain the cause."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "interview",
+      "tanya": "Can you describe a difficult decision you made? How did you reach it?",
+      "contoh": "Two years ago, I had to choose between a job in the capital and a smaller one close to home. The first one paid a lot more. But my father had just had surgery, and someone needed to drive him to his appointments. I made a list of advantages, and it didn't help at all, because the numbers said one thing and my stomach said another. So I tried imagining that I'd already said no to each job. When I pictured turning down the one near home, I felt awful. That was my answer. He's healthy now, and I don't regret it.",
+      "bahas": {
+        "id": "Sebut kedua pilihan dan mengapa sulit, lalu ceritakan cara Anda memutuskan. Bagian \"how\" itulah inti pertanyaannya.",
+        "en": "Name both options and why it was hard, then tell how you decided. The \"how\" is the heart of the question."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "interview",
+      "tanya": "Some people always ask friends or family for advice before making a decision. Do you think that's wise?",
+      "contoh": "It's wise if you ask the right person and not too many people. When I was buying a used motorcycle, I asked six friends, and I got six different answers. I was more confused than before. Then I spoke to one guy who actually repairs them, and in five minutes he told me what to look for. So I'd say ask someone who has experience with that exact problem. You also have to be honest with yourself about whether you want advice or just want someone to agree with you. And in the end, you're the one who has to live with the result.",
+      "bahas": {
+        "id": "Persempit kata \"always\" di pertanyaan: kapan meminta nasihat berguna, dan kepada siapa. Angka kecil membuat contoh terasa nyata.",
+        "en": "Narrow the word \"always\" in the question: when is advice useful, and from whom? Small numbers make the example feel real."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "interview",
+      "tanya": "Do you think young people today have too many choices? Why or why not?",
+      "contoh": "In some ways, yes. My parents had maybe three or four realistic jobs to choose from. I can study almost anything, work online for a company in another country, or start a channel about cooking. That sounds wonderful, but every time you pick one thing, you keep wondering about the others, and social media shows you people who picked them. I have friends who've changed direction three times because of that. Still, I wouldn't want to go back to having no choice. What we need is permission to try something for a while and change later without feeling that we've failed.",
+      "bahas": {
+        "id": "Bandingkan dua generasi untuk memberi bukti. Setelah menyebut sisi buruknya, katakan apa yang sebenarnya dibutuhkan.",
+        "en": "Compare two generations to provide evidence. After describing the downside, say what is really needed."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "54d847373f14c6f6"
+  }
+}

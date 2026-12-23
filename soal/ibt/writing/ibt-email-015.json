@@ -1,0 +1,37 @@
+{
+  "skema": 1,
+  "id": "ibt-email-015",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Thanking a Host Family",
+  "tingkat": 2,
+  "menit": 7,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "email",
+      "tanya": "Last month you stayed with a host family for two weeks while taking a language course in another city. You are back home now and want to write to Mrs. Salgado, who welcomed you into her house.",
+      "poin": [
+        "Thank Mrs. Salgado for something specific",
+        "Share a memory from your stay",
+        "Suggest a way to stay in touch"
+      ],
+      "kepada": "Mrs. Salgado",
+      "perihal": "Thank you for a wonderful stay",
+      "contoh": "Dear Mrs. Salgado,\n\nI have been home for almost a month now, and I still wake up expecting to smell your cinnamon coffee. Thank you for making me feel like part of the family. I especially appreciated the evenings when you patiently corrected my Spanish at the kitchen table, even after a long day at work.\n\nThe memory I keep telling my friends about is the night the power went out. We lit candles, your father played the guitar, and I finally understood one of his jokes without any help. I was so proud of myself!\n\nI would love to stay in touch. Could we have a video call one Sunday each month, so that I can keep practicing and hear the children's news? I am also mailing you some tea from my hometown.\n\nWith warm wishes,\nAnnika",
+      "bahas": {
+        "id": "Ganti \"thank you for everything\" dengan satu kebaikan yang jelas dan satu kejadian kecil. Nada hangat tetap butuh usul nyata di akhir, misalnya kapan dan bagaimana menghubungi lagi.",
+        "en": "Replace \"thank you for everything\" with one clear kindness and one small scene. A warm tone still needs a concrete suggestion at the end, such as when and how to talk again."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "b233daab39c886c3"
+  }
+}

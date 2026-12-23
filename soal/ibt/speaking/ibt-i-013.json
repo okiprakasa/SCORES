@@ -1,0 +1,61 @@
+{
+  "skema": 1,
+  "id": "ibt-i-013",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "speaking",
+  "judul": "Time in Nature",
+  "tingkat": 3,
+  "menit": 4,
+  "status": "tayang",
+  "pengantar": "An environmental group is interviewing people about nature and outdoor spaces. You will be asked about your experiences outdoors and your opinions about protecting nature.",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "interview",
+      "tanya": "To begin, how often do you spend time outdoors, and where do you usually go?",
+      "contoh": "During the week, not that often, to be honest. I'm outside when I walk to the bus stop, and that's about it. But on weekends I try to go to a small lake about twenty minutes from my house. There's a path around it with big old trees, so it's cool even in the afternoon. I usually bring some fruit and a book, and then I don't read the book at all because I'm watching people fish. I've been going there since I was in middle school. If I skip it for a few weeks, I notice that I get impatient more easily.",
+      "bahas": {
+        "id": "Jawaban jujur seperti \"not that often\" boleh. Lanjutkan dengan kontras: hari kerja dan akhir pekan.",
+        "en": "An honest answer such as \"not that often\" is fine. Continue with a contrast between weekdays and weekends."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "interview",
+      "tanya": "Can you tell me about a time when the weather changed your plans?",
+      "contoh": "Yes, a hiking trip last December. Four of us wanted to see the sunrise from the top of a hill, so we started walking at three in the morning. About halfway up, it began to pour, and the path turned into a little river. One friend wanted to keep going, but we couldn't see more than a few steps ahead, so we stopped in a farmer's hut. He made us hot tea, and we sat there talking until nine. We never saw the sunrise, but that conversation is what I remember best. I also learned to bring a real raincoat.",
+      "bahas": {
+        "id": "Sebut waktu, tempat, dan tujuan di dua kalimat pertama. Gunakan past tense terus sampai akhir cerita.",
+        "en": "Give the time, place, and goal in your first two sentences. Stay in the past tense until the story ends."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "interview",
+      "tanya": "Some people believe that every neighborhood needs a park, even if the land is expensive. What do you think?",
+      "contoh": "I agree, because a park isn't only decoration. Where I live, there's one small park, and you see everybody there: kids after school, older people exercising in the morning, couples who can't afford a café. Without it, they'd have to stay inside or go to a mall. I know land in the city costs a fortune, so I'm not saying every park has to be huge. Even a corner with six trees, a few benches, and some shade makes a difference, especially on hot days. I'd rather have ten small parks that people can walk to than one beautiful park across town.",
+      "bahas": {
+        "id": "Tanggapi bagian \"even if\" di pertanyaan: akui bahwa tanah mahal, lalu tawarkan bentuk yang lebih murah.",
+        "en": "Respond to the \"even if\" part of the question: admit that land is expensive, then offer a cheaper version."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "interview",
+      "tanya": "Who do you think should be most responsible for protecting the environment: individuals, companies, or governments?",
+      "contoh": "I'd say governments, because they're the only ones who can change the rules for everybody. I carry my own water bottle, and I feel good about it, but then I walk past a river full of factory waste, and my bottle seems pretty small. Most companies won't spend extra money on cleaning up if their competitors don't have to. When the law applies to all of them, the excuse disappears. That doesn't mean individuals do nothing, though. We vote, we complain, and we report problems. So people create the pressure, but the government has to turn it into action.",
+      "bahas": {
+        "id": "Pilih satu dari tiga di kalimat pertama. Sebut peran dua pihak lain secara singkat agar pilihan Anda terasa sudah dipikirkan.",
+        "en": "Choose one of the three in your first sentence. Mention the role of the other two briefly so your choice sounds considered."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "e70be642ffc56139"
+  }
+}

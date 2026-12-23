@@ -1,0 +1,70 @@
+{
+  "skema": 1,
+  "id": "ielts-ac-w1-010",
+  "tes": [
+    "ielts-ac"
+  ],
+  "bagian": "writing",
+  "judul": "Water Use in Two Cities",
+  "tingkat": 2,
+  "menit": 20,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task1",
+      "tanya": "The line graph shows the average amount of water used per person each day in the cities of Elmholt and Portlow between 2000 and 2024.\n\nReport the main features in a summary, making comparisons wherever they are relevant. Write at least 150 words.",
+      "data": {
+        "jenis": "garis",
+        "judul": "Average daily water use per person in Elmholt and Portlow, 2000–2024",
+        "satuan": "litres per person per day",
+        "x": [
+          "2000",
+          "2004",
+          "2008",
+          "2012",
+          "2016",
+          "2020",
+          "2024"
+        ],
+        "seri": [
+          {
+            "nama": "Elmholt",
+            "nilai": [
+              190,
+              185,
+              165,
+              155,
+              145,
+              140,
+              135
+            ]
+          },
+          {
+            "nama": "Portlow",
+            "nilai": [
+              110,
+              115,
+              125,
+              140,
+              145,
+              155,
+              150
+            ]
+          }
+        ]
+      },
+      "contoh": "The line graph compares the average amount of water used by each resident of two cities, Elmholt and Portlow, between 2000 and 2024.\n\nOverall, the two cities moved in opposite directions. Consumption in Elmholt declined throughout the period, whereas in Portlow it grew until shortly before the end. As a result, the wide gap at the start closed completely, and Portlow finished as the heavier user.\n\nIn 2000, a typical person in Elmholt used 190 litres a day, compared with just 110 litres in Portlow, a difference of 80 litres. Over the following twelve years, the figure for Elmholt fell to 155 litres, with the steepest drop, of 20 litres, occurring between 2004 and 2008. Portlow's, meanwhile, rose to 140 litres.\n\nBy 2016, both cities had reached the same level, at 145 litres per person. From then on, their positions were reversed. Use in Portlow climbed to a peak of 155 litres in 2020 and then eased to 150, while the decline in Elmholt slowed to 5 litres in each four-year interval, leaving it at 135 litres in 2024. The final gap was therefore only 15 litres.",
+      "bahas": {
+        "id": "Bila hanya ada dua garis, susun paragraf menurut waktu, bukan per garis: sebelum keduanya bertemu dan sesudahnya. Hitung selisih di awal dan di akhir (80 dan 15 liter), karena perbandingan seperti ini lebih bernilai daripada membacakan semua angka. Sebut \"per person\", sebab grafiknya bukan total pemakaian kota.",
+        "en": "With only two lines, organise the paragraphs by time and not by line: before they meet, and after. Work out the gap at the start and at the end (80 and 15 litres), since comparisons like this are worth more than reading out every figure. Say \"per person\", because the graph does not show each city's total use."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "9a7b6bd99fd25849"
+  }
+}

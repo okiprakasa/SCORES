@@ -61,6 +61,15 @@ export const skorTugasIbt = (bagian, nilai) => skorIbt(bagian, Math.floor((nilai
 export const bandKriteria = (nilai) => { const n = Object.values(nilai).filter((x) => x != null); return n.length ? Math.floor((n.reduce((a, b) => a + b, 0) / n.length) * 2) / 2 : null; };
 export const bandWritingIelts = (task1, task2) => setengah((task1 + 2 * task2) / 3);
 
+/** Skor satu bagian dari langkah simulasinya, atau null bila ada yang belum dinilai. langkah: [{ jenis, skor, tugas (0-5), benar, dari }]. Dengar dan ulangi dinilai sendiri, jadi tidak ikut. */
+export function skorLangkah(langkah) {
+  const x = Object.fromEntries(langkah.map((l) => [l.jenis, l])), pertama = x.task1 || x.surat;
+  const dinilai = langkah.filter((l) => !['susun', 'ulang'].includes(l.jenis));
+  if (!dinilai.length || dinilai.some((l) => l.skor == null)) return null;
+  if (pertama && x.task2) return bandWritingIelts(pertama.skor, x.task2.skor);
+  if (x.email && x.diskusi && x.susun?.dari) return x.email.tugas == null || x.diskusi.tugas == null ? null : skorWritingIbt((x.susun.benar / x.susun.dari) * 10, x.email.tugas, x.diskusi.tugas);
+  return Math.round((dinilai.reduce((a, l) => a + l.skor, 0) / dinilai.length) * 2) / 2;
+}
 /** Skor akhir dari skor semua bagian, atau null bila belum lengkap. */
 export function skorAkhir(tes, skor) {
   const n = TES[tes].urutan.map((b) => skor[b]);

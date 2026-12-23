@@ -1,0 +1,72 @@
+{
+  "skema": 1,
+  "id": "ielts-ac-w1-014",
+  "tes": [
+    "ielts-ac"
+  ],
+  "bagian": "writing",
+  "judul": "Evening Course Enrolments",
+  "tingkat": 3,
+  "menit": 20,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task1",
+      "tanya": "The table shows the number of people who enrolled on four types of evening course at Lowfield College in 2015, 2020 and 2025.\n\nReport the main features in a summary, making comparisons wherever they are relevant. Write at least 150 words.",
+      "data": {
+        "jenis": "tabel",
+        "judul": "Evening course enrolments at Lowfield College",
+        "kolom": [
+          "Course",
+          "2015",
+          "2020",
+          "2025"
+        ],
+        "baris": [
+          [
+            "Languages",
+            240,
+            210,
+            150
+          ],
+          [
+            "Cookery",
+            90,
+            130,
+            185
+          ],
+          [
+            "Computing",
+            160,
+            220,
+            205
+          ],
+          [
+            "Photography",
+            110,
+            75,
+            60
+          ],
+          [
+            "Total",
+            600,
+            635,
+            600
+          ]
+        ]
+      },
+      "contoh": "The table shows how many people enrolled on four types of evening course at Lowfield College in 2015, 2020 and 2025.\n\nOverall, the total number of students was the same at the end of the period as at the beginning, but the balance between subjects altered considerably. Languages and photography lost students, cookery became much more popular, and computing replaced languages as the leading choice.\n\nIn 2015, languages attracted the most learners, with 240 enrolments out of 600. This figure declined to 210 in 2020 and then more sharply to 150. Photography followed the same downward path, falling from 110 to 75 and finally to 60, which made it the least popular subject by a wide margin.\n\nCookery moved in the opposite direction. It began as the smallest course, with 90 students, but had more than doubled to 185 by 2025. Enrolments in computing rose from 160 to 220 in 2020, when the subject first took the lead, and remained fairly high at 205 five years later.\n\nThe total reached a peak of 635 in 2020 before returning to its original level.",
+      "bahas": {
+        "id": "Mulai dari baris \"Total\": jumlahnya kembali seperti semula, jadi cerita utamanya adalah pergeseran di dalamnya. Kelompokkan kursus menurut arah, yang turun dan yang naik, lalu pilih angka awal, puncak, dan akhir saja. Dari lima belas angka, Anda tidak wajib menyebut semuanya.",
+        "en": "Start from the \"Total\" row: it ends where it began, so the real story is the shift inside it. Group the courses by direction, those that fell and those that rose, and choose only first, peak and final figures. You are not obliged to mention all fifteen numbers."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "c99e9ae9d26ad0e2"
+  }
+}

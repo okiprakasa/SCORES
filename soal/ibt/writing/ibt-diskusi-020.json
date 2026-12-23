@@ -1,0 +1,41 @@
+{
+  "skema": 1,
+  "id": "ibt-diskusi-020",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Experience or Potential",
+  "tingkat": 4,
+  "menit": 10,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "diskusi",
+      "guru": "Dr. Mbeki",
+      "tanya": "For our next discussion, imagine that you run a small company and need one new employee. One applicant has ten years of experience but seems set in old habits. The other has almost no experience but learns quickly and is full of energy. Which person would you hire? Support your decision with reasons.",
+      "teman": [
+        {
+          "nama": "Ling",
+          "isi": "I would hire the experienced person. A small company has no time to train anyone, and mistakes with customers can be very costly. Someone who has solved the same problems before can start on the first day."
+        },
+        {
+          "nama": "Mateus",
+          "isi": "I'd take the beginner. Skills can be taught, but curiosity can't. A person who learns quickly will probably be more useful than the expert after a year, and the salary would be lower at first."
+        }
+      ],
+      "contoh": "In a small company, I would hire the beginner, but not because of the lower salary that Mateus mentions. What matters to me is that everyone on a small team has to switch tasks constantly. One week you answer the phone, and the next week you design a brochure. Ten years in a single role does not prepare someone for that, especially if the person dislikes new methods.\n\nLing's concern about training is reasonable, so I would test it before deciding. I would invite both applicants for one paid day and give them a task that neither has done before, such as handling a complaint in our computer system. I would watch who asks good questions and how each reacts to a correction. If the experienced applicant adapted well, I would gladly change my mind, because what I want is flexibility, not youth.",
+      "bahas": {
+        "id": "Untuk soal pilihan seperti ini, sebutkan ukuran yang Anda pakai (di sini keluwesan), lalu nilai kedua calon dengan ukuran itu. Menyebut apa yang bisa mengubah keputusan Anda membuat alasan lebih matang.",
+        "en": "For a choice like this, name the standard you are using (here, flexibility) and judge both applicants by it. Saying what could change your mind makes the reasoning more mature."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "3fd7b854f5abae47"
+  }
+}

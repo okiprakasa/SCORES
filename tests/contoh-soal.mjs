@@ -22,3 +22,28 @@ export const PAKET_UJI = {
   ],
 };
 export const JALUR_UJI = 'ielts-ac/reading/uji-r-900.json';
+
+// ---- paket beraudio untuk uji. Audionya nada dua detik dari audioUji() di layar.mjs
+const NASKAH = ['Narrator: Part one.', 'Clerk: Good morning, Hill Farm.', 'Caller: I would like to visit on Friday.', 'Clerk: Bring some boots, please.'];
+const dengar = (n) => ({
+  skema: 1, id: `uji-l-90${n}`, tes: ['ielts-ac', 'ielts-gt'], bagian: 'listening', ke: n, judul: `Farm Visit ${n}`, tingkat: 2, menit: 2, status: 'draf', tinjau: { didengar: 'mesin 2026-12-24' }, audio: { kb: 512, sidik: 'x' },
+  teks: [{ p: '1', isi: NASKAH.join('\n'), suara: {}, detik: 2, waktu: [0, 0.4, 0.9, 1.4] }],
+  kelompok: [{ id: 'a', petunjuk: 'Complete the notes. Write ONE WORD ONLY.', judul: 'Farm visit' }],
+  soal: [
+    { id: 1, jenis: 'isian', kelompok: 'a', tanya: 'Day of visit: ___', jawab: ['Friday'], batasKata: 1, bukti: { p: '1', kutip: 'I would like to visit on Friday.' }, bahas },
+    { id: 2, jenis: 'pilihan', tanya: 'What should the visitor bring?', pilihan: ['Boots', 'Food', 'A camera'], jawab: ['Boots'], bukti: { p: '1', kutip: 'Bring some boots, please.' }, bahas },
+  ],
+});
+export const DENGAR_IELTS = Object.fromEntries([1, 2, 3, 4].map((n) => [`ielts/listening/uji-l-90${n}.json`, dengar(n)]));
+const satuIbt = (p) => ({ p, jenis: 'percakapan', suara: {}, detik: 2, waktu: [0, 1], isi: `Woman: Item ${p} starts here.\nMan: The lab opens at nine.` });
+export const DENGAR_IBT = { 'ibt/listening/uji-b-900.json': {
+  skema: 1, id: 'uji-b-900', tes: ['ibt'], bagian: 'listening', judul: 'Campus Talk', tingkat: 2, menit: 5, status: 'draf', audio: { kb: 300, sidik: 'x' },
+  tahap: { satu: ['a', 'b'], mudah: ['c'], sulit: ['d'] }, teks: ['a', 'b', 'c', 'd'].map(satuIbt),
+  soal: ['a', 'b', 'c', 'd'].map((p, i) => ({ id: i + 1, jenis: 'pilihan', p, tanya: `When does the lab open? (${p})`, pilihan: ['At eight', 'At nine', 'At ten', 'At noon'], jawab: ['At nine'], bukti: { p, kutip: 'The lab opens at nine.' }, bahas })),
+} };
+const KALIMAT = ['The door is open.', 'Please leave your bag beside the desk.'];
+export const ULANG_IBT = { 'ibt/speaking/uji-u-900.json': {
+  skema: 1, id: 'uji-u-900', tes: ['ibt'], bagian: 'speaking', judul: 'At the Library', tingkat: 1, menit: 5, status: 'draf', audio: { kb: 40, sidik: 'x' }, pengantar: 'You are learning to work at a library desk.',
+  teks: KALIMAT.map((k, i) => ({ p: String(i + 1), isi: `Speaker: ${k}`, suara: {}, detik: 2, waktu: [0] })),
+  soal: KALIMAT.map((k, i) => ({ id: i + 1, jenis: 'ulang', p: String(i + 1), tanya: k, jawab: [k], bahas })),
+} };

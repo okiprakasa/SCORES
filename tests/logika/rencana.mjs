@@ -54,7 +54,9 @@ export default ({ sama, benar }) => {
   sama('blok kecil di awal dan akhir', [f(30).tugas[0].jenis, f(30).tugas.at(-1).jenis], ['kata', 'salah']);
   sama('bagian tunggal boleh berturut-turut', pilihBagian({ hari: SENIN, bagian: ['writing'], lemah: [], kerja: [{ bagian: 'writing', tgl: geser(SENIN, -1), jenis: 'x' }] }), 'writing');
 
-  sama('beruntun', [beruntun([geser(SENIN, -1), geser(SENIN, -2)], SENIN), beruntun([SENIN, geser(SENIN, -1), geser(SENIN, -3)], SENIN), beruntun([geser(SENIN, -2)], SENIN)], [2, 2, 0]);
+  sama('beruntun', [beruntun([geser(SENIN, -1), geser(SENIN, -2)], SENIN), beruntun([SENIN, geser(SENIN, -1), geser(SENIN, -3)], SENIN), beruntun([geser(SENIN, -3)], SENIN)], [2, 3, 0]);
+  // SENIN = 4 Januari 2027. Satu hari libur per minggu tidak memutus, dua memutus (SPEC 4.9)
+  sama('beruntun dengan hari libur', [beruntun([1, 2, 3, 5, 6, 7].map((n) => geser(SENIN, -n)), SENIN), beruntun([1, 3, 5, 6, 7].map((n) => geser(SENIN, -n)), SENIN), beruntun([], SENIN)], [6, 2, 0]);
   const S = (x) => Object.entries(x).flatMap(([bg, n]) => [0, 1, 2].map((i) => ({ tes: 'ielts-ac', bagian: bg, tgl: geser(SENIN, -i), skor: n })));
   sama('saran bagian lemah', saranLemah({ tes: 'ielts-ac', target: 8, lemah: LEMAH, skor: S({ listening: 6, reading: 8, writing: 6, speaking: 8 }) }), ['listening', 'writing']);
   sama('sudah sesuai: tanpa saran', saranLemah({ tes: 'ielts-ac', target: 8, lemah: LEMAH, skor: S({ listening: 8, reading: 8, writing: 6, speaking: 6 }) }), null);

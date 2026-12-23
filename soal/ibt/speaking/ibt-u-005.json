@@ -1,0 +1,189 @@
+{
+  "skema": 1,
+  "id": "ibt-u-005",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "speaking",
+  "judul": "At the Chemistry Lab",
+  "tingkat": 3,
+  "menit": 5,
+  "status": "tayang",
+  "pengantar": "You are helping to explain the safety rules in a chemistry lab. Listen and repeat what the instructor says.",
+  "teks": [
+    {
+      "p": "1",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_kore"
+      },
+      "isi": "Guide: Safety always comes first.",
+      "detik": 2,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "2",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_kore"
+      },
+      "isi": "Guide: Gloves are kept in this drawer.",
+      "detik": 1.9,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "3",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_kore"
+      },
+      "isi": "Guide: Always wash your hands before you leave the lab.",
+      "detik": 2.8,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "4",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_kore"
+      },
+      "isi": "Guide: Long sleeves protect your skin from small splashes.",
+      "detik": 3.2,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "5",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_kore"
+      },
+      "isi": "Guide: Nothing from these shelves should ever be tasted.",
+      "detik": 2.8,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "6",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_kore"
+      },
+      "isi": "Guide: If something spills, step back and tell the instructor what was in the glass.",
+      "detik": 4.5,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "7",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_kore"
+      },
+      "isi": "Guide: Broken glass belongs in the blue box, which gets emptied at the end of each week.",
+      "detik": 5.1,
+      "waktu": [
+        0
+      ]
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "ulang",
+      "p": "1",
+      "tanya": "Safety always comes first.",
+      "bahas": {
+        "id": "Bunyikan /f/ di \"safety\", /z/ di akhir \"always\", dan /rst/ di akhir \"first\".",
+        "en": "Say /f/ in \"safety\", /z/ at the end of \"always\", and /rst/ at the end of \"first\"."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "ulang",
+      "p": "2",
+      "tanya": "Gloves are kept in this drawer.",
+      "bahas": {
+        "id": "\"Gloves\" berakhir dengan /vz/, dan \"kept\" berakhir dengan /pt/.",
+        "en": "\"Gloves\" ends in /vz/, and \"kept\" ends in /pt/."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "ulang",
+      "p": "3",
+      "tanya": "Always wash your hands before you leave the lab.",
+      "bahas": {
+        "id": "Vokal \"leave\" panjang /iː/, supaya tidak terdengar seperti \"live\".",
+        "en": "Use the long /iː/ in \"leave\" so that it does not sound like \"live\"."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "ulang",
+      "p": "4",
+      "tanya": "Long sleeves protect your skin from small splashes.",
+      "bahas": {
+        "id": "\"Splashes\" diawali /spl/ dan mendapat satu suku kata tambahan di akhir, /ɪz/.",
+        "en": "\"Splashes\" begins with /spl/ and has an extra syllable at the end, /ɪz/."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "ulang",
+      "p": "5",
+      "tanya": "Nothing from these shelves should ever be tasted.",
+      "bahas": {
+        "id": "\"Nothing\" memakai /θ/ tak bersuara, sedangkan \"these\" memakai /ð/ yang bergetar.",
+        "en": "\"Nothing\" has the voiceless /θ/, while \"these\" has the voiced /ð/."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "ulang",
+      "p": "6",
+      "tanya": "If something spills, step back and tell the instructor what was in the glass.",
+      "bahas": {
+        "id": "Tekan suku kedua \"inSTRUCtor\", dan ucapkan /str/ tanpa vokal di antaranya.",
+        "en": "Stress the second syllable of \"inSTRUCtor\", and say /str/ with no vowel between the sounds."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "ulang",
+      "p": "7",
+      "tanya": "Broken glass belongs in the blue box, which gets emptied at the end of each week.",
+      "bahas": {
+        "id": "\"Emptied\" ditekan di awal dan berakhir dengan /id/, dan \"belongs\" berakhir dengan /ŋz/.",
+        "en": "\"Emptied\" is stressed at the start and ends in /id/, and \"belongs\" ends in /ŋz/."
+      }
+    }
+  ],
+  "audio": {
+    "kb": 133,
+    "sidik": "423fe072c171ee3f"
+  },
+  "tinjau": {
+    "didengar": "mesin 2026-12-24",
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "9d25e1f3f423c46c"
+  }
+}

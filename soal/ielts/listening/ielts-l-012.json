@@ -1,0 +1,269 @@
+{
+  "skema": 1,
+  "id": "ielts-l-012",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "listening",
+  "ke": 4,
+  "judul": "What the Elevator Did to Buildings",
+  "tingkat": 4,
+  "menit": 7,
+  "status": "tayang",
+  "sumber": [
+    "https://en.wikipedia.org/wiki/Elevator",
+    "https://buildingtheskyline.org/?p=3429",
+    "https://en.wikipedia.org/wiki/E._V._Haughwout_Building",
+    "https://en.wikipedia.org/wiki/Chambre_de_bonne"
+  ],
+  "teks": [
+    {
+      "p": "1",
+      "judul": "What the Elevator Did to Buildings",
+      "suara": {
+        "Narrator": "bm_george",
+        "Lecturer": "af_bella"
+      },
+      "isi": "Narrator: Part four.\nNarrator: You will hear part of a lecture about the history of the elevator and its effect on buildings.\nNarrator: First, you have some time to look at questions thirty-one to forty.\n(jeda 40)\nNarrator: Now listen carefully and answer questions thirty-one to forty.\n(jeda 2)\nLecturer: Okay, let's get started. So far in this course, we've talked about steel, concrete and glass, the materials that made the modern city possible.\nLecturer: Today, I'd like to look at a machine, and that's the elevator. Without it, the tall building as we know it simply wouldn't work.\nLecturer: The basic idea is very old. The Colosseum in Rome, which was finished in the year eighty, had around twenty-five of these machines, and each one was operated by a team of up to eight men.\nLecturer: Now, you might guess that they were built for the fighters. In fact, they were designed to lift animals.\nLecturer: For centuries after that, lifting machines were used mainly for goods, and only now and then for people.\nLecturer: In seventeen forty-three, the king of France had one built in his palace near Paris, so that a lady friend could go up without climbing the stairs. It wasn't called an elevator, of course. It was known as the flying chair.\nLecturer: In the nineteenth century, steam power arrived. By the eighteen thirties, there were machines carrying goods up and down in British factories. And in eighteen forty-two, visitors to Boston could ride up to enjoy a view over the whole city.\nLecturer: It may surprise you that this wasn't in a hotel, or an office block. It was inside a stone monument, which had been built to remember a famous battle.\nLecturer: But people were nervous, and they had good reason. If the cable broke, everyone fell. So in eighteen fifty-two, Elisha Otis invented a brake that would stop the platform automatically.\nLecturer: You'll find the next part in almost every book on the subject. In eighteen fifty-four, Otis stood on a platform, high above a crowd in New York, and had the cable cut. The brake worked, and he was perfectly safe.\nLecturer: It's a wonderful story, but when the historian Andreas Bernard looked at the newspapers of the time, he found that hardly anyone had noticed.\nLecturer: Many books show Otis standing on his platform, and people often assume that what they're looking at is a photograph, taken at the time. In fact, the drawing was made in nineteen seventy-eight, for the company's birthday.\nLecturer: What we do know is that the first safe passenger elevator, one with a brake designed by Otis, was installed on Broadway, in New York, in eighteen fifty-seven.\nLecturer: It wasn't in a hotel, although one of the city's grand hotels had its own two years later. It was in a store, only five floors high, which sold expensive glass and china.\nLecturer: So, what did this mean for the way people lived? Think about a large apartment building before the elevator. People with money didn't want to climb six flights of stairs, so they chose the lower floors.\nLecturer: The rooms at the very top, under the roof, were the least popular, and in cities such as Paris, that's where the servants slept.\nLecturer: The elevator turned this upside down. In eighteen seventy, an insurance company opened a new building in New York with two elevators, and it was soon clear that people would pay more for the higher floors than for the lower ones. That's still true today.\nLecturer: Next, who controlled the machine? For many years, each elevator had its own operator, a person who stood inside and worked the controls. Automatic elevators already existed by nineteen hundred, but passengers didn't like the idea of traveling alone in a machine.\nLecturer: What helped to change their minds wasn't a new invention. It was a strike. In nineteen forty-five, the operators in New York stopped work, and thousands of people had to face the stairs. Suddenly, an elevator without an operator seemed a much better idea.\nLecturer: Even so, the companies worked hard to make passengers feel safe. They put in a button to stop the elevator, and a telephone for emergencies.\nLecturer: And they didn't leave people in silence, either. You may be thinking of elevator music, but what I have in mind is a calm, recorded voice.\nLecturer: Finally, what stops us from building higher and higher? In a normal elevator, the limit for a single journey is about five hundred meters. You might think that's because of the weight of the passengers, but it isn't.\nLecturer: In a very tall building, nearly seventy per cent of the weight can come from the cable. The longer it gets, the heavier it is, and in the end it isn't practical.\nLecturer: That's why, in the very tallest towers, you have to change to a second elevator on the way up.\nLecturer: However, one company has now developed a much lighter rope. Instead of being made entirely of steel, it has carbon fiber at its center. With that, a single elevator could travel up to a thousand meters, which is twice as far as before.\nLecturer: So the next time you step into an elevator, take a moment to think about it. It may be the most important room in the building.\n(jeda 1)\nNarrator: That is the end of part four, and the end of the listening test.\n(jeda 2)",
+      "detik": 357.4,
+      "waktu": [
+        0,
+        1.4,
+        7.7,
+        12,
+        52,
+        56.4,
+        58.4,
+        67.7,
+        75.5,
+        87.8,
+        94.1,
+        100.8,
+        114.9,
+        130.5,
+        140.3,
+        152.4,
+        165.9,
+        174.9,
+        188.8,
+        199.6,
+        211.3,
+        223.3,
+        231.1,
+        246.7,
+        264.2,
+        280.7,
+        289.9,
+        298.6,
+        311.5,
+        321.1,
+        326.9,
+        342.5,
+        349.7,
+        350.7,
+        355
+      ]
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "judul": "The history of the elevator",
+      "petunjuk": "Complete the notes. Write ONE WORD ONLY for each answer."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Ancient Rome: the machines in the Colosseum were designed for lifting ___.",
+      "batasKata": 1,
+      "jawab": [
+        "animals"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "In fact, they were designed to lift animals."
+      },
+      "bahas": {
+        "id": "Mesin di Colosseum dibuat untuk mengangkat hewan (animals). Dugaan bahwa mesin itu untuk para petarung (fighters) ditolak penutur.",
+        "en": "The machines were designed to lift animals. The lecturer rejects the guess that they were for the fighters."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "France, 1743: a machine in the king's palace was called the 'flying ___'.",
+      "batasKata": 1,
+      "jawab": [
+        "chair"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "It was known as the flying chair."
+      },
+      "bahas": {
+        "id": "Mesin itu dikenal sebagai flying chair. Penutur menegaskan bahwa namanya waktu itu bukan elevator.",
+        "en": "It was known as the flying chair. The lecturer points out that it was not called an elevator."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Boston, 1842: visitors could ride to the top of a ___ to see the view.",
+      "batasKata": 1,
+      "jawab": [
+        "monument"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "It was inside a stone monument, which had been built to remember a famous battle."
+      },
+      "bahas": {
+        "id": "Mesinnya ada di dalam tugu peringatan (monument), bukan di hotel atau gedung kantor.",
+        "en": "The machine was inside a stone monument, and not in a hotel or an office block."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Otis's demonstration, 1854: the well-known ___ of the event was made much later.",
+      "batasKata": 1,
+      "jawab": [
+        "drawing"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "In fact, the drawing was made in nineteen seventy-eight, for the company's birthday."
+      },
+      "bahas": {
+        "id": "Gambar (drawing) peristiwa itu baru dibuat tahun 1978. Penutur mengatakan itu bukan foto (photograph).",
+        "en": "The drawing was not made until 1978. The lecturer says that it is not a photograph."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "New York, 1857: the first safe elevator for passengers was put in a ___.",
+      "batasKata": 1,
+      "jawab": [
+        "store"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "It was in a store, only five floors high"
+      },
+      "bahas": {
+        "id": "Elevator penumpang pertama yang aman ada di sebuah toko (store). Hotel baru memilikinya dua tahun kemudian.",
+        "en": "The first one was in a store. A hotel had its own elevator two years later."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Before elevators: the highest floor was often used by ___.",
+      "batasKata": 1,
+      "jawab": [
+        "servants"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "in cities such as Paris, that's where the servants slept"
+      },
+      "bahas": {
+        "id": "Lantai teratas ditempati para pelayan (servants). Orang kaya memilih lantai bawah agar tidak perlu naik tangga.",
+        "en": "The servants slept on the top floor. People with money chose the lower floors to avoid the stairs."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Automatic elevators: a ___ in 1945 made people more willing to use them.",
+      "batasKata": 1,
+      "jawab": [
+        "strike"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "It was a strike. In nineteen forty-five, the operators in New York stopped work"
+      },
+      "bahas": {
+        "id": "Yang mengubah pikiran orang adalah pemogokan (strike) para operator, bukan penemuan (invention) baru.",
+        "en": "It was a strike by the operators that changed people's minds, and not a new invention."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Automatic elevators: a recorded ___ helped passengers to feel safe.",
+      "batasKata": 1,
+      "jawab": [
+        "voice"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "what I have in mind is a calm, recorded voice"
+      },
+      "bahas": {
+        "id": "Perusahaan memakai rekaman suara orang (voice) yang menenangkan. Musik lift (music) disebut, tetapi bukan itu yang dimaksud.",
+        "en": "The companies used a calm, recorded voice. Elevator music is mentioned, but the lecturer says that this is not what is meant."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Height limit: in very tall buildings, most of the weight comes from the ___.",
+      "batasKata": 1,
+      "jawab": [
+        "cable"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "nearly seventy per cent of the weight can come from the cable"
+      },
+      "bahas": {
+        "id": "Hampir 70 persen bobotnya berasal dari kabel (cable). Berat penumpang (passengers) disebut sebagai dugaan yang keliru.",
+        "en": "Nearly seventy per cent of the weight can come from the cable. The weight of the passengers is mentioned as a wrong guess."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "New technology: a lighter rope with a centre of ___ fibre allows longer journeys.",
+      "batasKata": 1,
+      "jawab": [
+        "carbon"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "it has carbon fiber at its center"
+      },
+      "bahas": {
+        "id": "Tali baru berinti serat karbon (carbon). Baja (steel) adalah bahan tali biasa yang lebih berat.",
+        "en": "The new rope has carbon fiber at its center. Steel is what heavier, ordinary ropes are made of."
+      }
+    }
+  ],
+  "audio": {
+    "kb": 2094,
+    "sidik": "f399c282d3bf296b"
+  },
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "f1d89d9136130a7b",
+    "didengar": "mesin 2026-12-24"
+  }
+}

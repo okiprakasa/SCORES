@@ -1,0 +1,41 @@
+{
+  "skema": 1,
+  "id": "ibt-diskusi-014",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Ads Aimed at Children",
+  "tingkat": 3,
+  "menit": 10,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "diskusi",
+      "guru": "Dr. Laurent",
+      "tanya": "This week we are discussing the ethics of marketing. Companies spend heavily on advertisements for toys, snacks, and games that are designed to attract young children. Some governments restrict this kind of advertising, while others leave the matter to parents. Should advertising aimed at young children be banned? Give reasons for your answer.",
+      "teman": [
+        {
+          "nama": "Amina",
+          "isi": "I would ban it. My little brother is five, and he believes everything a cartoon character tells him. He can't tell the difference between a story and a sales message, so it isn't a fair situation."
+        },
+        {
+          "nama": "Peter",
+          "isi": "I think parents should handle this themselves. They decide what to buy, and they can turn off the screen. Children also need to learn about advertising, because they will see it for the rest of their lives."
+        }
+      ],
+      "contoh": "I would support a ban for children under about eight, although Peter makes a good point about learning. The trouble is that parents are often not in the room when advertising appears. When I was small, commercials came on the family television, and my father joked about them. Today my niece watches videos on a tablet, where the host of her favorite show opens new toys for ten minutes. Even I needed a moment to realize that it was an advertisement.\n\nA ban for the youngest viewers would also change how companies behave. If they could not speak to children, they would have to convince adults, who ask about price, safety, and quality. Products might improve as a result. Once children are older, schools could teach the skill Peter describes by having students take advertisements apart in class.",
+      "bahas": {
+        "id": "Beri batas pada pendapat Anda, misalnya usia tertentu, supaya mudah dibela. Bandingkan dulu dan sekarang untuk menunjukkan mengapa usul teman tidak lagi cukup.",
+        "en": "Put a limit on your position, such as a certain age, so that it is easier to defend. Compare the past with the present to show why a classmate's suggestion is no longer enough."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "743bc4b00a2893fc"
+  }
+}

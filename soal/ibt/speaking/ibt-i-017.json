@@ -1,0 +1,61 @@
+{
+  "skema": 1,
+  "id": "ibt-i-017",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "speaking",
+  "judul": "First Jobs",
+  "tingkat": 3,
+  "menit": 4,
+  "status": "tayang",
+  "pengantar": "A career center is studying how young people experience work. You will be asked about jobs you have done and your opinions about working life.",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "interview",
+      "tanya": "Thanks for speaking with us. Have you ever had a job, or helped with someone's work? Tell me about it.",
+      "contoh": "Yes, I worked in my neighbor's copy shop for about a year while I was in college. I was there three evenings a week. Mostly I printed other students' papers, fixed paper jams, and helped people who'd saved their files in the wrong format. The week before graduation was crazy. We'd have twenty people in line, and all of them were sure that theirs was the most urgent. The pay wasn't much, but I learned how to stay polite when I was tired. And I still know how to repair almost any printer, so my friends call me constantly.",
+      "bahas": {
+        "id": "Sebut tempat, lama, dan tugas utama dengan cepat, lalu pilih satu saat tersibuk. Membantu usaha keluarga juga termasuk pekerjaan.",
+        "en": "Cover the place, length of time, and main duties quickly, then pick the busiest moment. Helping in a family business counts, too."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "interview",
+      "tanya": "Describe a mistake you made at work or at school. What did you do about it?",
+      "contoh": "At the copy shop, I once printed two hundred wedding programs with the wrong date. The customer had sent two versions, and I'd opened the older one without checking. I noticed it about an hour before she was coming to pick them up. I was tempted to say nothing, but I called my boss right away and told him. He wasn't thrilled, but he helped me print them again, and I offered to pay for the paper. When the customer arrived, everything was ready. Since that day, I read the date and the names out loud before I press print.",
+      "bahas": {
+        "id": "Pertanyaannya dua bagian. Beri waktu lebih banyak untuk tindakan Anda daripada untuk kesalahannya.",
+        "en": "The question has two parts. Spend more time on what you did about it than on the mistake itself."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "interview",
+      "tanya": "Some people think students should focus only on their studies and not work part-time. What do you think?",
+      "contoh": "I don't agree, as long as the hours are reasonable. A job taught me things that my classes didn't, like how to talk to an angry customer or how to plan my week when I had no free evenings. I actually got better grades that year because I couldn't waste time anymore. But I had a classmate who worked until midnight five days a week, and he fell asleep in almost every lecture. That's not building character, that's just exhausting. So I'd say maybe twelve to fifteen hours a week is fine. Beyond that, the job starts to cost you your degree.",
+      "bahas": {
+        "id": "Bandingkan dua orang: Anda dan teman yang bekerja terlalu lama. Dari situ tarik batas jam yang wajar.",
+        "en": "Compare two people, yourself and a classmate who worked too much. Use the contrast to draw a reasonable limit on hours."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "interview",
+      "tanya": "What do you think makes people enjoy their work the most: good pay, interesting tasks, or kind coworkers?",
+      "contoh": "For me, it's the people, once the pay is enough to live on. I've done really boring tasks with funny coworkers, and the evening flew by. And my sister had the opposite experience. She got her dream job designing websites, with a great salary, but her team never spoke to each other, and her manager only wrote to her when something was wrong. She left after eight months. Interesting tasks matter, of course, but even a fun project gets heavy when nobody says thank you. You can get used to dull work. I don't think you ever get used to being treated badly.",
+      "bahas": {
+        "id": "Pakai dua cerita yang berlawanan untuk menguji satu pilihan. Kalimat penutup yang berpasangan membuat pendapat mudah diingat.",
+        "en": "Use two opposite stories to test one choice. A pair of matching closing sentences makes the opinion easy to remember."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "ab772fdedcc84f6a"
+  }
+}

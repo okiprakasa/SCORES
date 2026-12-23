@@ -1,0 +1,32 @@
+{
+  "skema": 1,
+  "id": "ielts-w2-022",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "Children's Photos Online",
+  "tingkat": 3,
+  "menit": 40,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task2",
+      "tipe": "two-part",
+      "tanya": "Many parents regularly post photographs and videos of their children on social media.\n\nWhy do parents do this? What effects might it have on the children?",
+      "contoh": "For many children, a public record of their lives exists before they can even speak, because their parents share pictures of them online. Parents generally do this to stay in touch and to find encouragement, but the practice can put a child's privacy at risk and, later on, damage the relationship between parent and child.\n\nThe most common motive is a harmless one. Relatives often live far apart, and a short video of a baby's first steps allows grandparents in another city to feel involved. Posting it once is far quicker than sending it to a dozen people. Beyond this, raising a small child can be lonely and tiring, and friendly comments reassure mothers and fathers that they are doing well. A small minority also earn money from advertising once their family has attracted enough followers, which gives them a reason to post every day.\n\nFor the children, the most immediate concern is safety. A picture of a girl in uniform outside the school gate can tell strangers which school she attends and where she will be each afternoon. Once it has been copied, her parents can no longer remove it.\n\nThe longer-term effects are subtler. A funny clip of a tantrum may amuse adults, but the same child at thirteen could be teased about it by classmates, and might feel betrayed by the people who were supposed to protect them. Children who are filmed constantly may also learn to perform for the camera and to measure a birthday or a holiday by the reaction it receives.\n\nIn conclusion, parents post such pictures for understandable reasons, yet it is the children who live with the consequences. A private group for close family would meet the original need perfectly well, and older children can simply be asked for permission first.",
+      "bahas": {
+        "id": "Pertanyaan kedua hanya tentang dampak pada anak, jadi dampak pada orang tua tidak perlu dibahas. Karena dampaknya belum pasti, pakai \"can\", \"may\", dan \"could\", seperti di paragraf ketiga dan keempat. Cara mudah mendapat dua gagasan: satu dampak yang langsung terasa, satu yang baru muncul bertahun-tahun kemudian.",
+        "en": "The second question concerns effects on the children only, so leave out effects on the parents. Because these effects are not certain, use \"can\", \"may\" and \"could\", as in paragraphs three and four. An easy way to find two ideas is to pair an immediate effect with one that appears years later."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "2bdc84933e849ccd"
+  }
+}

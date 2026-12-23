@@ -7,7 +7,8 @@ export const SUMBER = {
   itp: ['https://www.ets.org/toefl/itp/test-content.html', 'https://www.ets.org/content/dam/ets-org/pdfs/toefl-itp-test-taker-handbook.pdf'],
 };
 
-const IELTS_LISTENING = { soal: 40, menit: 30, kelompok: 4, periksa: { menit: 2, pasti: false } };
+// sambung: audio bagian berikutnya langsung diputar setelah yang ini selesai
+const IELTS_LISTENING = { soal: 40, menit: 30, kelompok: 4, perBagian: 10, aksenLain: true, sambung: true, periksa: { menit: 2, pasti: false } };
 const IELTS_SPEAKING = {
   menit: 14,
   tugas: {
@@ -43,7 +44,8 @@ export const TES = {
     bagian: {
       // dua tahap: tahap 1 lalu tahap 2 yang lebih mudah atau lebih sulit. Batasnya buatan SCORES, tidak tercantum di dokumen ETS
       reading: { soal: 50, menit: 30, tahap: { satu: 20, mudah: 9, sulit: 9 }, batasTahap: 0.6 },
-      listening: { soal: 47, menit: 29, tahap: { satu: 18, mudah: 7, sulit: 11 }, batasTahap: 0.6 },
+      // soalSetelahAudio: soal baru tampil setelah audionya selesai. maju: tidak bisa kembali ke soal sebelumnya
+      listening: { soal: 47, menit: 29, tahap: { satu: 18, mudah: 7, sulit: 11 }, batasTahap: 0.6, soalSetelahAudio: true, maju: true },
       writing: {
         menit: 23, tugas: { susun: { soal: 10, menit: 6 }, email: { menit: 7, kata: 100, pasti: false }, diskusi: { menit: 10, kata: 100 } },
         kriteria: { email: ['Tugas'], diskusi: ['Tugas'] },
@@ -91,13 +93,25 @@ export const AKTIVITAS = {
   itp: { listening: LISTENING_READING(12), structure: LISTENING_READING(12), reading: LISTENING_READING(12) },
 };
 
+/**
+ * Isi simulasi per bagian. gabung: banyaknya paket yang disatukan menjadi satu bagian penuh. urut: jenis tugas menurut urutannya di tes.
+ */
+export const SIMULASI = {
+  ielts: { listening: { gabung: 4 }, reading: { gabung: 3 }, writing: { urut: ['task1', 'surat', 'task2'] }, speaking: { urut: ['set'] } },
+  ibt: { reading: { gabung: 1 }, listening: { gabung: 1 }, writing: { urut: ['susun', 'email', 'diskusi'] }, speaking: { urut: ['ulang', 'interview'] } },
+  itp: {},
+};
+
 /** Batas panjang teks per jenis, dipakai tests/cek-soal.mjs. Satu bacaan IELTS = sepertiga total resmi, dilonggarkan. */
 export const PANJANG = {
   'ielts-ac/reading': { kata: [650, 1000], soal: [12, 14] },
-  'ielts/listening': { kata: [2000, 3600], soal: [40, 40] },
+  'ielts/listening': { kata: [450, 950], soal: [10, 10] }, // satu bagian, tanpa narator
   'ibt/reading/lengkapi': { kata: [70, 100] },
   'ibt/reading/harian': { kata: [15, 150] },
   'ibt/reading/akademik': { kata: [160, 240] },
-  'ibt/listening/pengumuman': { kata: [40, 85] },
-  'ibt/listening/kuliah': { kata: [100, 250] },
+  'ibt/listening/tanggapan': { kata: [4, 25], soal: [1, 1] },
+  'ibt/listening/percakapan': { kata: [60, 180], soal: [2, 2] },
+  'ibt/listening/pengumuman': { kata: [40, 85], soal: [2, 2] },
+  'ibt/listening/kuliah': { kata: [100, 250], soal: [4, 4] },
+  'ibt/ulang': { kata: [4, 20], soal: [7, 7] },
 };

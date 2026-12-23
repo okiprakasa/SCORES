@@ -1,0 +1,37 @@
+{
+  "skema": 1,
+  "id": "ibt-email-011",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Left on the Train",
+  "tingkat": 2,
+  "menit": 7,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "email",
+      "tanya": "On your way home last night, you left a gray backpack on a commuter train. It contained some things that you need for work this week. You decide to write to the railway's lost and found office.",
+      "poin": [
+        "Give details about the train and where you sat",
+        "Describe the backpack and what was in it",
+        "Ask how you can get it back"
+      ],
+      "kepada": "Lost and Found Office",
+      "perihal": "Backpack left on Tuesday's train",
+      "contoh": "Dear Lost and Found Team,\n\nI left my backpack on a train last night and hope that someone has turned it in. I was on the 6:42 p.m. Green Line train from Central Station to Maple Grove. I sat in the last car, near the rear doors, and put the bag on the rack above my seat.\n\nIt is a dark gray backpack with a red key chain shaped like a fish. Inside are a black notebook, a pair of safety glasses, and my work badge with my name on it. I need the badge by Thursday morning to enter the building.\n\nHas a bag like this been found? If so, could you tell me where to pick it up and what identification I should bring? You can reply to this email at any time.\n\nThank you for your help,\nTariq Aziz",
+      "bahas": {
+        "id": "Dahulukan data yang membuat petugas bisa mencari: jam, jalur, gerbong, lalu satu ciri khas tas. Akhiri dengan pertanyaan yang bisa langsung dijawab, bukan sekadar \"please help me\".",
+        "en": "Lead with facts that let the staff search: time, line, car, and one distinctive feature of the bag. End with a question they can answer right away, not just \"please help me.\""
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "11000eb0da7a6e8d"
+  }
+}

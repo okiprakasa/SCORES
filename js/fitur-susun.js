@@ -6,6 +6,7 @@ import { bilah } from './komponen.js';
 import { bukaPaket } from './konten.js';
 import { pewaktu } from './pewaktu.js';
 import { tugas } from './format-tes.js';
+import { tombolSimulasi } from './simulasi.js';
 import { bahasa, dwi, t } from './teks.js';
 import { ganti, h, tambah } from './util.js';
 
@@ -62,11 +63,12 @@ export async function tampil(isi, [idPaket]) {
     const benar = hasil.filter((x) => x.benar).length;
     const detik = w.henti();
     await catatKerja({ tes: 'ibt', bagian: 'writing', jenis: 'susun', paket: idPaket, detik, benar, dari: hasil.length });
+    const lanjut = await tombolSimulasi();
     kemajuan.textContent = '';
     w.el.hidden = true;
     ganti(badan, h('section', { class: 'sorot' }, h('div', { class: 'hitung' }, h('b', {}, `${benar}/${hasil.length}`), h('span', {}, t('susun.hasil'))), h('p', {}, t(benar === hasil.length ? 'susun.semuaBenar' : 'susun.adaSalah'))),
       hasil.filter((x) => !x.benar).map((x) => h('section', { class: 'kartu' }, h('p', { class: 'redup', lang: 'en' }, x.s.tanya), h('p', { lang: 'en' }, h('s', {}, x.jawab)), h('p', { lang: 'en' }, h('strong', {}, x.s.jawab[0])), h('p', {}, dwi(x.s.bahas)))),
-      h('button', { class: 'tombol utama', onclick: () => buka('hari-ini') }, t('umum.kembaliHariIni')));
+      lanjut, h('button', { class: `tombol ${lanjut ? '' : 'utama'}`, onclick: () => buka('hari-ini') }, t('umum.kembaliHariIni')));
     scrollTo(0, 0);
   };
   tambah(isi, bilah(paket.judul, 'hari-ini', kemajuan, w.el), h('p', { class: 'redup' }, t('susun.petunjuk')), badan);

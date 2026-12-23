@@ -1,0 +1,110 @@
+{
+  "skema": 1,
+  "id": "ielts-s-018",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "speaking",
+  "judul": "A Place in Nature",
+  "tingkat": 2,
+  "menit": 14,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "part1",
+      "tema": "The internet",
+      "tanya": "What do you use the internet for most?"
+    },
+    {
+      "id": 2,
+      "jenis": "part1",
+      "tema": "The internet",
+      "tanya": "How old were you when you first went online?"
+    },
+    {
+      "id": 3,
+      "jenis": "part1",
+      "tema": "The internet",
+      "tanya": "Is there an app that you could not live without?"
+    },
+    {
+      "id": 4,
+      "jenis": "part1",
+      "tema": "The internet",
+      "tanya": "Do you ever try to spend a day offline?"
+    },
+    {
+      "id": 5,
+      "jenis": "part1",
+      "tema": "Animals",
+      "tanya": "Have you ever had a pet?"
+    },
+    {
+      "id": 6,
+      "jenis": "part1",
+      "tema": "Animals",
+      "tanya": "Which animals do you see most often where you live?"
+    },
+    {
+      "id": 7,
+      "jenis": "part1",
+      "tema": "Animals",
+      "tanya": "Are there any animals that you are afraid of?"
+    },
+    {
+      "id": 8,
+      "jenis": "part1",
+      "tema": "Animals",
+      "tanya": "Did you enjoy visiting zoos or farms as a child?"
+    },
+    {
+      "id": 9,
+      "jenis": "part2",
+      "tanya": "Describe a place in nature that you would like to visit again.",
+      "poin": [
+        "where the place is",
+        "when you went there",
+        "what you saw and did there",
+        "and explain why you would like to go back"
+      ],
+      "contoh": "There's a lake up in the hills about four hours from my city, and I've been wanting to go back ever since I left it. It's inside an old volcano, so the sides go up quite steeply all around, and the water's very still.\n\nI went there the year before last with two friends from college. We'd planned to stay one night in a little wooden guesthouse and walk around the edge the next day. And of course it rained, all night, with the most incredible noise on the metal roof, and I thought, well, that's that.\n\nBut when we got up at about half past five, it had stopped, and the whole lake was covered in mist. You couldn't see the other side at all. You could only hear things, like a fisherman tapping his boat and some birds I couldn't name. Then the sun came over the rim and the mist sort of lifted off in pieces. None of us said anything for ages, which is very unusual for those two.\n\nWe did start the walk, but the path was so muddy that we turned back after about an hour. So that's one reason I'd like to return, because I've still got most of it to do!\n\nThe main reason, though, is how I felt there. My job involves a lot of messages and a lot of small decisions, and that morning there was nothing to decide. Next time I'd stay for three nights, not one.",
+      "bahas": {
+        "id": "Hindari daftar kata sifat seperti \"beautiful\" dan \"amazing\". Pilih satu waktu yang sempit, di sini pukul setengah enam pagi, lalu sebut apa yang terlihat dan terdengar. Agar butir terakhir terisi, siapkan dua alasan: satu praktis (jalur yang belum selesai) dan satu tentang perasaan.",
+        "en": "Avoid strings of adjectives like \"beautiful\" and \"amazing\". Choose one narrow moment, here half past five in the morning, and say what you could see and hear. To fill the last point, prepare two reasons: a practical one (the unfinished walk) and one about how you felt."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "part3",
+      "tanya": "Why do people who live in cities enjoy spending time in nature?"
+    },
+    {
+      "id": 11,
+      "jenis": "part3",
+      "tanya": "What damage can tourists do to beautiful natural places?"
+    },
+    {
+      "id": 12,
+      "jenis": "part3",
+      "tanya": "Should visitors have to pay to enter national parks?"
+    },
+    {
+      "id": 13,
+      "jenis": "part3",
+      "tanya": "How can children be encouraged to care about the natural world?"
+    },
+    {
+      "id": 14,
+      "jenis": "part3",
+      "tanya": "Is it possible to develop a country's economy without harming nature?"
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "b4448e6073617605"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "skema": 1,
+  "id": "ibt-diskusi-011",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Recording Lectures",
+  "tingkat": 2,
+  "menit": 10,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "diskusi",
+      "guru": "Dr. Halvorsen",
+      "tanya": "Let's think about how technology is changing the classroom. Many colleges now have equipment that can record every lecture and post it online. Supporters say that recordings help students review, while critics worry that fewer people will come to class. Should professors be required to record all of their lectures? Why or why not?",
+      "teman": [
+        {
+          "nama": "Tomas",
+          "isi": "I'm in favor of it. I often miss details because I'm busy writing notes, and a recording lets me go back to the exact minute I need. It also helps students who get sick or have to work."
+        },
+        {
+          "nama": "Leila",
+          "isi": "I would leave the choice to professors. In my history seminar, people share personal opinions, and I don't think they would speak so openly if a camera were running. Some classes depend on that kind of trust."
+        }
+      ],
+      "contoh": "I agree with Leila that recording should not be required everywhere, but my reason is different: a recording can make students passive. Last year, my statistics lectures were posted online, and I kept telling myself that I would watch them later. By midterm, I had eleven unwatched lectures and had not asked a single question. The videos were excellent, yet they allowed me to postpone the hard part of learning.\n\nTomas mentions students who are sick or working, and they do need support. Instead of recording whole classes, professors could post a ten-minute summary of the most difficult idea each week, along with the slides. That would take less time to review than a full lecture, and it would still give everyone a reason to come to class. Professors who want to record more should be free to do so.",
+      "bahas": {
+        "id": "Setuju dengan seorang teman boleh, asalkan alasannya baru: tulis \"I agree with ..., but my reason is different\". Lalu jawab kebutuhan yang disebut teman lain dengan usul pengganti.",
+        "en": "You may agree with a classmate as long as your reason is new: write \"I agree with ..., but my reason is different.\" Then meet the need the other classmate raised with an alternative."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "9077fbd1e8dc5c4d"
+  }
+}

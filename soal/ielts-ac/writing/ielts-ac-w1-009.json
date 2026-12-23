@@ -1,0 +1,94 @@
+{
+  "skema": 1,
+  "id": "ielts-ac-w1-009",
+  "tes": [
+    "ielts-ac"
+  ],
+  "bagian": "writing",
+  "judul": "Norvane Electricity Sources",
+  "tingkat": 4,
+  "menit": 20,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task1",
+      "tanya": "The line graph shows how much electricity was generated from four sources on the island of Norvane between 1995 and 2025.\n\nReport the main features in a summary, making comparisons wherever they are relevant. Write at least 150 words.",
+      "data": {
+        "jenis": "garis",
+        "judul": "Electricity generated on the island of Norvane, 1995–2025",
+        "satuan": "GWh",
+        "x": [
+          "1995",
+          "2000",
+          "2005",
+          "2010",
+          "2015",
+          "2020",
+          "2025"
+        ],
+        "seri": [
+          {
+            "nama": "Coal",
+            "nilai": [
+              500,
+              520,
+              480,
+              400,
+              300,
+              180,
+              50
+            ]
+          },
+          {
+            "nama": "Natural gas",
+            "nilai": [
+              150,
+              180,
+              240,
+              300,
+              320,
+              310,
+              290
+            ]
+          },
+          {
+            "nama": "Wind",
+            "nilai": [
+              0,
+              10,
+              30,
+              80,
+              170,
+              290,
+              400
+            ]
+          },
+          {
+            "nama": "Hydropower",
+            "nilai": [
+              100,
+              100,
+              110,
+              110,
+              110,
+              120,
+              120
+            ]
+          }
+        ]
+      },
+      "contoh": "The line graph illustrates how much electricity the island of Norvane obtained from coal, natural gas, wind and hydropower over thirty years.\n\nOverall, coal lost its dominant position and became the smallest source, while wind rose from nothing to first place. Gas grew for most of the period before slipping slightly, and hydropower hardly changed.\n\nIn 1995, coal supplied 500 GWh, more than three times as much as gas, at 150 GWh. Its output peaked at 520 GWh in 2000 and then fell at an increasing rate, reaching 300 GWh in 2015 and only 50 GWh in the final year. By 2015, it had already been overtaken by gas, which climbed to a high of 320 GWh in that year and eased back to 290 GWh by 2025.\n\nThe growth of wind power was slow at first, with just 30 GWh generated in 2005. After that, however, the figure more than doubled in each of the next two five-year intervals, to 80 and then 170 GWh, and it ended at 400 GWh, well above every other source. Hydropower, by contrast, increased only marginally, from 100 to 120 GWh.",
+      "bahas": {
+        "id": "Dengan empat garis, jangan menulis satu paragraf per garis. Kelompokkan: batu bara dan gas yang saling menyalip dalam satu paragraf, angin yang melonjak dan air yang datar di paragraf lain. Tulis \"By 2015, it had already been overtaken\" karena persilangannya terjadi di antara dua titik data, sehingga tahun persisnya tidak diketahui.",
+        "en": "With four lines, do not write one paragraph per line. Group them: coal and gas, which cross, in one paragraph, then soaring wind and flat hydropower in another. Write \"By 2015, it had already been overtaken\" because the crossing falls between two data points and its exact year is unknown."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "cf88761f9b2ab9f8"
+  }
+}

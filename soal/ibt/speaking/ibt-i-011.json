@@ -1,0 +1,61 @@
+{
+  "skema": 1,
+  "id": "ibt-i-011",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "speaking",
+  "judul": "Music in Daily Life",
+  "tingkat": 2,
+  "menit": 4,
+  "status": "tayang",
+  "pengantar": "You have agreed to take part in a study about music and daily life. The interviewer will ask about your listening habits and your opinions about music.",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "interview",
+      "tanya": "Thank you for being here. First, when do you usually listen to music, and what do you like to listen to?",
+      "contoh": "Mostly when I'm doing something boring, like washing dishes or riding the bus. I listen to a lot of Indonesian pop, and when I need to concentrate, I switch to piano music without any words. I learned that the hard way, actually. I once tried to write an essay while listening to my favorite singer, and I ended up typing part of the lyrics into my second paragraph. So now I have two playlists, one for chores and one for studying. And on Sunday mornings, my dad takes over the speaker and plays old rock songs for the whole house.",
+      "bahas": {
+        "id": "Jawab \"kapan\" dan \"apa\" di dua kalimat pertama. Lalu ceritakan satu kejadian kecil yang menjelaskan kebiasaan itu.",
+        "en": "Answer \"when\" and \"what\" in your first two sentences. Then tell one small incident that explains the habit."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "interview",
+      "tanya": "Can you describe a song or a concert that has a special meaning for you?",
+      "contoh": "There's a song my mother used to sing when she was cooking. I don't even think it's famous. When I moved to another city for school, I didn't hear it for almost a year. Then one evening I walked past a small food stall, and the woman behind the counter was humming the same tune. I just stood there for a minute, and I suddenly felt really homesick. I called my mother that night, and we sang it together over the phone, pretty badly. Since then, it's become our song, and we usually sing a little of it before we hang up.",
+      "bahas": {
+        "id": "Jangan menjelaskan lagunya terlalu lama. Pindah cepat ke saat lagu itu berarti bagi Anda: di mana, siapa, dan apa yang terjadi sesudahnya.",
+        "en": "Don't spend long describing the song. Move quickly to the moment it mattered: where you were, who was there, and what happened next."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "interview",
+      "tanya": "Some people say that every child should learn to play a musical instrument at school. Do you agree?",
+      "contoh": "I think every child should get the chance, but I wouldn't force anyone to continue for years. In my school, we all learned a simple flute in fifth grade. I was terrible at it, but I learned what it feels like to practice something slowly and to listen to the person next to me. That was useful even though I never became a musician. After one year, though, students should be able to choose. A child who hates the violin might love painting or drama. So I'd say one year for everybody, and after that, it's up to them.",
+      "bahas": {
+        "id": "Bila setuju sebagian, sebut batasnya dengan angka atau waktu, misalnya satu tahun. Ulangi batas itu di kalimat terakhir.",
+        "en": "If you partly agree, set the limit with a number or a period, such as one year. Repeat that limit in your last sentence."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "interview",
+      "tanya": "Do you think music can bring people from different backgrounds together? Why or why not?",
+      "contoh": "Yes, I do, because you don't need to share a language to share a rhythm. Last year there was a street festival near my home, and a drum group from another island invited people to join them. I ended up next to an older man and a tourist, and none of us could really talk to each other. But after five minutes we were all clapping the same pattern and laughing at our mistakes. Of course, one song doesn't solve serious problems between groups. But it gives people a friendly first meeting, and that makes the next conversation a lot easier.",
+      "bahas": {
+        "id": "Beri alasan dalam satu kalimat pendek, buktikan dengan satu adegan, lalu akui batasnya dengan \"Of course, ... But ...\".",
+        "en": "Give your reason in one short sentence, prove it with one scene, and then admit its limit with \"Of course, ... But ....\""
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "5e1e6d5c81100e8d"
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "skema": 1,
+  "id": "ibt-u-009",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "speaking",
+  "judul": "At the Radio Station",
+  "tingkat": 4,
+  "menit": 5,
+  "status": "tayang",
+  "pengantar": "You are preparing to show guests around a campus radio station. Listen and repeat what the producer says.",
+  "teks": [
+    {
+      "p": "1",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "am_michael"
+      },
+      "isi": "Guide: This is the main studio.",
+      "detik": 2.1,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "2",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "am_michael"
+      },
+      "isi": "Guide: Speak directly into the microphone.",
+      "detik": 2.8,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "3",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "am_michael"
+      },
+      "isi": "Guide: The red light means we're on the air.",
+      "detik": 2.4,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "4",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "am_michael"
+      },
+      "isi": "Guide: Guests usually arrive fifteen minutes before their interviews.",
+      "detik": 4.2,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "5",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "am_michael"
+      },
+      "isi": "Guide: Adjust your headphones until the voices sound clear.",
+      "detik": 3.5,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "6",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "am_michael"
+      },
+      "isi": "Guide: The host introduces each song while the engineer watches the volume levels.",
+      "detik": 5.7,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "7",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "am_michael"
+      },
+      "isi": "Guide: If you cough or make a mistake, just pause briefly and start the sentence over.",
+      "detik": 5.4,
+      "waktu": [
+        0
+      ]
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "ulang",
+      "p": "1",
+      "tanya": "This is the main studio.",
+      "bahas": {
+        "id": "\"Studio\" diawali /st/ tanpa vokal di depannya dan ditekan di suku pertama.",
+        "en": "\"Studio\" starts directly with /st/ and is stressed on the first syllable."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "ulang",
+      "p": "2",
+      "tanya": "Speak directly into the microphone.",
+      "bahas": {
+        "id": "Tekan \"RECT\" di \"diRECTly\" dan \"MI\" di \"MIcrophone\".",
+        "en": "Stress \"RECT\" in \"diRECTly\" and \"MI\" in \"MIcrophone\"."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "ulang",
+      "p": "3",
+      "tanya": "The red light means we're on the air.",
+      "bahas": {
+        "id": "\"Means\" berakhir dengan /nz/, dan \"the\" sebelum \"air\" diucapkan \"thee\".",
+        "en": "\"Means\" ends in /nz/, and \"the\" before \"air\" is pronounced \"thee\"."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "ulang",
+      "p": "4",
+      "tanya": "Guests usually arrive fifteen minutes before their interviews.",
+      "bahas": {
+        "id": "\"Guests\" berakhir dengan tiga konsonan /sts/, dan \"fifteen\" berakhir dengan /iːn/ yang panjang supaya tidak terdengar seperti \"fifty\".",
+        "en": "\"Guests\" ends in three consonants, /sts/, and \"fifteen\" ends in a long /iːn/ so that it does not sound like \"fifty\"."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "ulang",
+      "p": "5",
+      "tanya": "Adjust your headphones until the voices sound clear.",
+      "bahas": {
+        "id": "\"Voices\" punya dua suku kata dengan akhiran /ɪz/, dan diawali /v/.",
+        "en": "\"Voices\" has two syllables, begins with /v/, and ends in /ɪz/."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "ulang",
+      "p": "6",
+      "tanya": "The host introduces each song while the engineer watches the volume levels.",
+      "bahas": {
+        "id": "Tekan \"DU\" di \"introDUces\" dan \"NEER\" di \"engiNEER\".",
+        "en": "Stress \"DU\" in \"introDUces\" and \"NEER\" in \"engiNEER\"."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "ulang",
+      "p": "7",
+      "tanya": "If you cough or make a mistake, just pause briefly and start the sentence over.",
+      "bahas": {
+        "id": "\"Cough\" berakhir dengan bunyi /f/, dan \"pause\" berakhir dengan /z/.",
+        "en": "\"Cough\" ends with an /f/ sound, and \"pause\" ends in /z/."
+      }
+    }
+  ],
+  "audio": {
+    "kb": 155,
+    "sidik": "525f38d3ccb38815"
+  },
+  "tinjau": {
+    "didengar": "mesin 2026-12-24",
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "b134b319bea8a079"
+  }
+}

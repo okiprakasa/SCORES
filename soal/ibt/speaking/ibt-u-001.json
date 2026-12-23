@@ -1,0 +1,189 @@
+{
+  "skema": 1,
+  "id": "ibt-u-001",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "speaking",
+  "judul": "At the Campus Library",
+  "tingkat": 2,
+  "menit": 5,
+  "status": "tayang",
+  "pengantar": "You are learning to welcome visitors to the campus library. Listen and repeat what the guide says.",
+  "teks": [
+    {
+      "p": "1",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_heart"
+      },
+      "isi": "Guide: Welcome to the campus library.",
+      "detik": 2.3,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "2",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_heart"
+      },
+      "isi": "Guide: The front desk is downstairs.",
+      "detik": 2.2,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "3",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_heart"
+      },
+      "isi": "Guide: You can borrow six books at a time.",
+      "detik": 2.4,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "4",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_heart"
+      },
+      "isi": "Guide: Most students study on the third floor.",
+      "detik": 2.4,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "5",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_heart"
+      },
+      "isi": "Guide: Please leave your drinks and snacks at the entrance.",
+      "detik": 2.8,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "6",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_heart"
+      },
+      "isi": "Guide: The computers near the windows are reserved for students who need to print.",
+      "detik": 4.3,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "7",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_heart"
+      },
+      "isi": "Guide: If the book you want is checked out, the staff can request it from another library.",
+      "detik": 4.9,
+      "waktu": [
+        0
+      ]
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "ulang",
+      "p": "1",
+      "tanya": "Welcome to the campus library.",
+      "bahas": {
+        "id": "Tekanan jatuh di suku pertama pada \"WELcome\", \"CAMpus\", dan \"LIbrary\".",
+        "en": "Stress the first syllable in \"WELcome\", \"CAMpus\", and \"LIbrary\"."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "ulang",
+      "p": "2",
+      "tanya": "The front desk is downstairs.",
+      "bahas": {
+        "id": "Ucapkan gugus konsonan di \"front desk\" sampai selesai, dan beri tekanan pada \"stairs\" di \"downSTAIRS\".",
+        "en": "Finish the consonant clusters in \"front desk\", and stress \"stairs\" in \"downSTAIRS\"."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "ulang",
+      "p": "3",
+      "tanya": "You can borrow six books at a time.",
+      "bahas": {
+        "id": "\"Six\" dan \"books\" sama-sama berakhir dengan bunyi /ks/, jadi jangan hilangkan \"s\" di \"books\".",
+        "en": "Both \"six\" and \"books\" end in /ks/, so do not drop the \"s\" in \"books\"."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "ulang",
+      "p": "4",
+      "tanya": "Most students study on the third floor.",
+      "bahas": {
+        "id": "Awali \"third\" dengan /θ/, ujung lidah di antara gigi, bukan dengan /t/.",
+        "en": "Start \"third\" with /θ/, the tip of your tongue between your teeth, not with /t/."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "ulang",
+      "p": "5",
+      "tanya": "Please leave your drinks and snacks at the entrance.",
+      "bahas": {
+        "id": "Bunyikan akhiran \"-s\" di \"drinks\" dan \"snacks\", dan getarkan bibir bawah untuk /v/ di \"leave\".",
+        "en": "Pronounce the final \"-s\" in \"drinks\" and \"snacks\", and let your lower lip vibrate for the /v/ in \"leave\"."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "ulang",
+      "p": "6",
+      "tanya": "The computers near the windows are reserved for students who need to print.",
+      "bahas": {
+        "id": "Akhiran \"-ed\" di \"reserved\" hanya berbunyi /d/ tanpa suku kata tambahan: /rɪˈzɜːrvd/.",
+        "en": "The \"-ed\" in \"reserved\" is just /d/, with no extra syllable: /rɪˈzɜːrvd/."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "ulang",
+      "p": "7",
+      "tanya": "If the book you want is checked out, the staff can request it from another library.",
+      "bahas": {
+        "id": "\"Checked\" berakhir dengan /kt/ dan menyambung ke \"out\", sehingga terdengar seperti \"check-tout\".",
+        "en": "\"Checked\" ends in /kt/ and links to \"out\", so it sounds like \"check-tout\"."
+      }
+    }
+  ],
+  "audio": {
+    "kb": 127,
+    "sidik": "5669d07765b61317"
+  },
+  "tinjau": {
+    "didengar": "mesin 2026-12-24",
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "8a986a27268c1c9e"
+  }
+}

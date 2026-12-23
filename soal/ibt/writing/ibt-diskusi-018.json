@@ -1,0 +1,41 @@
+{
+  "skema": 1,
+  "id": "ibt-diskusi-018",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Handwriting in School",
+  "tingkat": 2,
+  "menit": 10,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "diskusi",
+      "guru": "Dr. Fitzgerald",
+      "tanya": "Our topic this week is the elementary school curriculum. Because most writing is now done on keyboards, some schools have reduced the time spent on handwriting. Teachers disagree about whether this is progress or a mistake. Should schools still spend time teaching children to write by hand? Why or why not?",
+      "teman": [
+        {
+          "nama": "Rosa",
+          "isi": "Yes, they should. When I write something by hand, I remember it much better than when I type it. I think forming the letters slowly helps children pay attention to words."
+        },
+        {
+          "nama": "Jamal",
+          "isi": "I'd reduce it to the basics. Children have only so many hours in school, and typing is what they will need in college and at work. A few minutes a day on handwriting should be enough."
+        }
+      ],
+      "contoh": "I think schools should continue to teach handwriting seriously, at least in the first few grades. Rosa mentions memory, but I would add that handwriting is the tool that always works. A pencil needs no battery, no password, and no expensive repairs. In my elementary school, thirty students shared eight computers, so a child who could not write comfortably by hand would have spent most of the day waiting.\n\nJamal is right that time is limited. However, handwriting does not have to be a separate lesson with rows of identical letters. Children can practice it while they label a science drawing, write a thank-you card, or keep a short diary. Teachers would lose very little time that way. Typing could then be introduced around fourth grade, when students begin to write longer texts.",
+      "bahas": {
+        "id": "Tambahkan alasan pada pendapat teman dengan \"... mentions ..., but I would add that ...\". Jawab keberatan soal waktu dengan contoh kegiatan nyata di kelas.",
+        "en": "Build on a classmate with \"... mentions ..., but I would add that ....\" Answer the objection about time with real classroom activities."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "b20ef7519fbd8532"
+  }
+}

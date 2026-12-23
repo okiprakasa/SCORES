@@ -1,0 +1,37 @@
+{
+  "skema": 1,
+  "id": "ibt-email-012",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Asking for a Reference",
+  "tingkat": 3,
+  "menit": 7,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "email",
+      "tanya": "You are applying for a summer research program at another university. The application requires a letter of recommendation, and the deadline is in three weeks. You want to ask Professor Adeleke, who taught your environmental science course last year.",
+      "poin": [
+        "Remind the professor who you are",
+        "Explain what the program is and why you are applying",
+        "Make your request and give the practical details"
+      ],
+      "kepada": "Professor Adeleke",
+      "perihal": "Request for a recommendation letter",
+      "contoh": "Dear Professor Adeleke,\n\nI hope your semester is going well. I took your Environmental Science course last spring and wrote my final paper on storm drains in the harbor district. You may remember our conversations about my water samples during office hours.\n\nI am applying to the Coastal Research Program at Bayview University, where students spend eight weeks measuring water quality with a field team. Your course made me curious about this work, and I would like to find out whether I should pursue it in graduate school.\n\nWould you be willing to write a letter of recommendation for me? It must be uploaded by April 20, three weeks from today. I can send you my résumé, my paper, and the program description this afternoon. If your schedule is too full, I will completely understand.\n\nSincerely,\nMariana Duarte",
+      "bahas": {
+        "id": "Sebutkan mata kuliah dan satu hal yang Anda kerjakan agar dosen ingat, lalu cantumkan tanggal batasnya. Gunakan \"Would you be willing to ...?\" dan beri jalan bagi dosen untuk menolak dengan nyaman.",
+        "en": "Name the course and one thing you did in it so the professor can place you, then state the exact deadline. Use \"Would you be willing to ...?\" and leave the professor a comfortable way to say no."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "6f3693fe17cf368c"
+  }
+}

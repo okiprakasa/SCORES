@@ -1,0 +1,32 @@
+{
+  "skema": 1,
+  "id": "ielts-w2-023",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "Funding Local Sport",
+  "tingkat": 2,
+  "menit": 40,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task2",
+      "tipe": "opinion",
+      "tanya": "Some people believe that public money for sport should be spent on facilities for ordinary people and not on training top athletes.\n\nTo what extent do you agree or disagree?",
+      "contoh": "International medals bring a country attention, but the athletes who win them are few, while millions of citizens have nowhere convenient to exercise. I strongly agree that local facilities should have the first claim on public funds, and would leave only a limited role for the state in elite sport.\n\nMy principal reason is health. A swimming pool, a safe running track or an evening badminton hall can be used every day by people of all ages, and regular activity lowers the risk of conditions that are expensive to treat. A gold medal, however thrilling, does not have this effect. Viewers may feel inspired for a week or two, but the feeling soon fades if the nearest court is an hour away or charges more than they can afford.\n\nInvestment at the local level also reaches those who need it most. Wealthier families can pay for private gyms and coaching, whereas a teenager in a poor district may have no option except the street. A well-run sports centre gives such young people somewhere to go after school, along with adults who know them by name.\n\nDefenders of elite funding argue that champions unite the nation and that their training is too costly for individuals to bear. There is some truth in this, especially in less popular sports that attract no sponsors. Yet talented beginners have to be discovered somewhere, and a country with thousands of busy local clubs is more likely to produce champions than one that concentrates its money on a handful of training camps.\n\nIn conclusion, public spending on sport should benefit the public directly. Modest grants for promising athletes who lack private support are reasonable, but they should come after, and not instead of, pools, pitches and courts that everybody can use.",
+      "bahas": {
+        "id": "Sediakan satu paragraf untuk pendapat lawan dengan tiga langkah: sampaikan dengan adil, akui bagian yang benar, lalu balas dengan \"Yet\". Di sini balasannya kuat karena memakai tujuan lawan sendiri: klub lokal justru melahirkan juara. Pastikan paragraf itu tidak mengubah posisi yang sudah Anda tulis di pembuka.",
+        "en": "Give the opposing view one paragraph in three steps: state it fairly, admit what is true in it, then answer it with \"Yet\". The reply works here because it uses the other side's own goal: local clubs are what produce champions. Make sure this paragraph does not shift the position in your introduction."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "a20ae949f05d0d98"
+  }
+}

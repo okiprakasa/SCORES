@@ -1,0 +1,37 @@
+{
+  "skema": 1,
+  "id": "ibt-email-014",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "No Heat at Home",
+  "tingkat": 2,
+  "menit": 7,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "email",
+      "tanya": "For the past three days, the heating in your apartment has not been working properly, and the weather is getting colder. You left a phone message, but nobody has called you back. You decide to write to the building manager, Ms. Kowalski.",
+      "poin": [
+        "Describe the problem and when it started",
+        "Explain how it is affecting you",
+        "Say when someone can come to repair it"
+      ],
+      "kepada": "Ms. Kowalski",
+      "perihal": "Heating problem in Apartment 3C",
+      "contoh": "Dear Ms. Kowalski,\n\nI live in Apartment 3C, and my heating has not worked properly since Sunday evening. The radiator in the living room is barely warm, and the one in the bedroom is completely cold. I have checked the thermostat and changed its batteries, but nothing improved. I also left a phone message on Monday.\n\nThe temperature inside was 57 degrees when I woke up today. I work from home, so I have been typing in a coat and gloves, and my young son now sleeps in the living room beside a borrowed heater.\n\nCould you please send someone this week? I am home all day on Thursday and Friday, and a neighbor can open the door on Saturday. A quick call before the visit would be helpful.\n\nThank you,\nHyun-woo Park",
+      "bahas": {
+        "id": "Tunjukkan bahwa masalahnya mendesak lewat fakta, misalnya suhu ruangan dan apa yang sudah Anda coba, bukan lewat kata \"very bad\". Cantumkan hari yang bisa agar perbaikan langsung dijadwalkan.",
+        "en": "Show urgency through facts, such as the room temperature and what you have already tried, not through words like \"very bad.\" List the days that work so the repair can be scheduled at once."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "2b79d63f24d864c2"
+  }
+}

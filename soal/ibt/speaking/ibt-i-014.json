@@ -1,0 +1,61 @@
+{
+  "skema": 1,
+  "id": "ibt-i-014",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "speaking",
+  "judul": "Animals and People",
+  "tingkat": 2,
+  "menit": 4,
+  "status": "tayang",
+  "pengantar": "You are taking part in a survey about people and animals. The interviewer will ask about your experiences with animals and your opinions about how we live with them.",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "interview",
+      "tanya": "Thanks for your time. To start, do you have a pet now, or did you have one in the past? Tell me about it.",
+      "contoh": "I don't have one now, but I grew up with a cat named Mochi. He wasn't really ours at first. He just showed up during a storm, my grandmother gave him some rice and fish, and that was that. He stayed for eleven years. Mochi had a strict schedule. At five every morning, he'd sit on my chest until I got up and fed him, so I was never late for school. I live in a rented room now, and the owner doesn't allow animals, but I still slow down whenever I see a cat on the street.",
+      "bahas": {
+        "id": "Bila tidak punya hewan sekarang, langsung pindah ke masa lalu atau hewan milik tetangga. Satu kebiasaan lucu cukup untuk menggambarkannya.",
+        "en": "If you have no pet now, move straight to the past or to a neighbor's animal. One funny habit is enough to describe it."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "interview",
+      "tanya": "Tell me about a time when an animal surprised you.",
+      "contoh": "A few years ago, I was visiting my uncle's farm, and he had a goose that hated everyone. It chased me every single time I went near the gate. Then one evening my little cousin wandered off, and we couldn't find her anywhere. We finally heard this goose making a terrible noise behind the barn. When we got there, it was standing between my cousin and a deep ditch, with its wings open. Maybe it was just protecting its own space, I don't know. But my uncle gave it extra corn that night, and I stopped complaining about it.",
+      "bahas": {
+        "id": "Bangun dulu harapan yang berlawanan (angsa galak), lalu sampaikan kejutannya. Kata \"Then one evening\" menandai titik balik.",
+        "en": "Set up the opposite expectation first (a mean goose), then give the surprise. A phrase like \"Then one evening\" marks the turn."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "interview",
+      "tanya": "Do you think apartment buildings should allow residents to keep pets? Why or why not?",
+      "contoh": "I think they should, but with clear rules. For a lot of people who live alone, a pet is the one who greets them at the door, and that really matters. My neighbor is in her seventies, and she talks to her bird all day. Taking that away would be cruel. At the same time, I've lived under a dog that barked from eight to five, so I understand the complaints, too. The building could limit the size or number of animals and charge a small deposit for damage. That seems fairer than saying no to everyone because of a few careless owners.",
+      "bahas": {
+        "id": "Beri satu contoh untuk tiap sisi, lalu usulkan dua aturan yang jelas. Tutup dengan kata \"fairer than\" untuk membandingkan.",
+        "en": "Give one example for each side, then suggest two clear rules. Close with \"fairer than\" to compare the options."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "interview",
+      "tanya": "Some people think zoos should be closed. What is your opinion?",
+      "contoh": "I wouldn't close all of them, but I'd close the bad ones. When I was a kid, I saw a bear in a tiny concrete cage, walking back and forth in the same line. I still think about it. A place like that teaches children nothing good. But some zoos take care of injured animals or help rare species have babies, and they have real space and real experts. So for me, the question is whether the zoo exists for the animals or just for selling tickets. Inspectors should check every year, and any zoo that fails twice should lose its license.",
+      "bahas": {
+        "id": "Hindari jawaban \"semua\" atau \"tidak sama sekali\": bedakan yang baik dan yang buruk, lalu sebut cara menentukannya.",
+        "en": "Avoid an all-or-nothing answer: separate the good from the bad, then say how to decide which is which."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "235161f92179914f"
+  }
+}

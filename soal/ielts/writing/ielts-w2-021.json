@@ -1,0 +1,32 @@
+{
+  "skema": 1,
+  "id": "ielts-w2-021",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "High-Rise Housing",
+  "tingkat": 3,
+  "menit": 40,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task2",
+      "tipe": "advantages",
+      "tanya": "In many cities, tall blocks of flats are being built in place of traditional low-rise housing.\n\nDo the advantages of this outweigh the disadvantages?",
+      "contoh": "As urban populations grow, streets of small houses are increasingly being replaced by residential towers. Living high above the ground has genuine drawbacks, particularly for families, but I believe that they are outweighed by the benefits to the city as a whole, so long as the towers are well managed.\n\nThe main disadvantage is social. In a street of houses, residents meet at the gate or in front of the local shop, and children can play within sight of the kitchen window. In a tower, neighbours may share nothing except a silent lift, and parents on the twentieth floor are understandably reluctant to send a small child down to play alone. Residents also depend on machinery. If the lift breaks down, an elderly person can be trapped at home for days.\n\nAgainst this, building upwards makes far better use of scarce land. A site that once held twenty houses may provide homes for two hundred households, which eases the shortage that pushes up prices and forces workers to live hours from their jobs. The alternative is usually to spread outwards over farmland and forest, with every new suburb adding more cars to the roads.\n\nConcentrating people in one place also makes good services possible. A bus that runs every five minutes, or a clinic within walking distance, can only survive where there are enough users nearby. People in outlying estates, by comparison, often need a car for the simplest errand.\n\nMoreover, the weaknesses of tower living can largely be corrected. Shared gardens, play areas on lower floors and a legal duty to maintain lifts would deal with most of the complaints mentioned above, whereas no regulation can create more land.\n\nFor these reasons, I consider this change beneficial in crowded cities, although it would make little sense in towns where space is plentiful.",
+      "bahas": {
+        "id": "Letakkan sisi yang lebih lemah lebih dulu dan sisi yang Anda dukung sesudahnya, supaya argumen terkuat paling dekat dengan kesimpulan. Untuk membuktikan \"outweigh\", jangan hanya menghitung jumlah butir. Tunjukkan bahwa kerugiannya bisa diperbaiki, sedangkan masalah yang diatasi manfaatnya tidak.",
+        "en": "Put the weaker side first and the side you support after it, so that your strongest argument sits closest to the conclusion. To prove \"outweigh\", do not just count points. Show that the drawbacks can be corrected, while the problem solved by the benefits could not be fixed in another way."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "6f37f7c519e427ed"
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "skema": 1,
+  "id": "ibt-u-002",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "speaking",
+  "judul": "At the Science Museum",
+  "tingkat": 3,
+  "menit": 5,
+  "status": "tayang",
+  "pengantar": "You are training to lead tours at a science museum. Listen and repeat what the guide says.",
+  "teks": [
+    {
+      "p": "1",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "am_michael"
+      },
+      "isi": "Guide: Thanks for visiting us today.",
+      "detik": 2.3,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "2",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "am_michael"
+      },
+      "isi": "Guide: The tour starts right here.",
+      "detik": 2,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "3",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "am_michael"
+      },
+      "isi": "Guide: The first room shows how planets move.",
+      "detik": 2.7,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "4",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "am_michael"
+      },
+      "isi": "Guide: Children love touching the model of the brain.",
+      "detik": 3.1,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "5",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "am_michael"
+      },
+      "isi": "Guide: These fossils were discovered five miles from this building.",
+      "detik": 3.9,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "6",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "am_michael"
+      },
+      "isi": "Guide: On the fourth floor, you can watch the staff clean very old bones.",
+      "detik": 4.4,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "7",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "am_michael"
+      },
+      "isi": "Guide: Before you leave, visit the theater, where a short film starts every thirty minutes.",
+      "detik": 5.6,
+      "waktu": [
+        0
+      ]
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "ulang",
+      "p": "1",
+      "tanya": "Thanks for visiting us today.",
+      "bahas": {
+        "id": "Awali \"thanks\" dengan /θ/ dan akhiri dengan /ŋks/, lalu bedakan /v/ di \"visiting\" dari /f/ di \"for\".",
+        "en": "Begin \"thanks\" with /θ/ and end it with /ŋks/, and keep the /v/ in \"visiting\" different from the /f/ in \"for\"."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "ulang",
+      "p": "2",
+      "tanya": "The tour starts right here.",
+      "bahas": {
+        "id": "\"Starts\" berakhir dengan dua konsonan /ts/, dan keduanya harus terdengar.",
+        "en": "\"Starts\" ends in two consonants, /ts/, and both should be heard."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "ulang",
+      "p": "3",
+      "tanya": "The first room shows how planets move.",
+      "bahas": {
+        "id": "Bunyikan /v/ di akhir \"move\" dengan suara bergetar, bukan /f/.",
+        "en": "Voice the final /v/ in \"move\" instead of saying /f/."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "ulang",
+      "p": "4",
+      "tanya": "Children love touching the model of the brain.",
+      "bahas": {
+        "id": "Tekanan \"model\" ada di suku pertama, MO-del, bukan di suku kedua.",
+        "en": "Stress the first syllable of \"model\": MO-del, not mo-DEL."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "ulang",
+      "p": "5",
+      "tanya": "These fossils were discovered five miles from this building.",
+      "bahas": {
+        "id": "Bedakan \"these\" yang berbunyi panjang /iː/ dari \"this\" yang berbunyi pendek /ɪ/.",
+        "en": "Contrast the long /iː/ in \"these\" with the short /ɪ/ in \"this\"."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "ulang",
+      "p": "6",
+      "tanya": "On the fourth floor, you can watch the staff clean very old bones.",
+      "bahas": {
+        "id": "\"Fourth\" berakhir dengan /θ/, dan \"very\" diawali /v/, bukan /f/.",
+        "en": "\"Fourth\" ends in /θ/, and \"very\" begins with /v/, not /f/."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "ulang",
+      "p": "7",
+      "tanya": "Before you leave, visit the theater, where a short film starts every thirty minutes.",
+      "bahas": {
+        "id": "\"Theater\" dan \"thirty\" diawali /θ/ dan ditekan di suku pertama.",
+        "en": "\"Theater\" and \"thirty\" both begin with /θ/ and are stressed on the first syllable."
+      }
+    }
+  ],
+  "audio": {
+    "kb": 143,
+    "sidik": "7d22ec90fa02c425"
+  },
+  "tinjau": {
+    "didengar": "mesin 2026-12-24",
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "cb2544d8a5b111a0"
+  }
+}

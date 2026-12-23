@@ -1,4 +1,5 @@
 // Menggambar satu soal berkunci, jawabannya, dan pembahasannya. Dipakai Reading, Listening, Structure, dan Buku Kesalahan.
+import { TES } from './format-tes.js';
 import { ikon } from './ikon.js';
 import { nilaiSoal } from './nilai.js';
 import { ISSUE } from './tautan.js';
@@ -9,11 +10,12 @@ const TETAP = { tfng: ['TRUE', 'FALSE', 'NOT GIVEN'], ynng: ['YES', 'NO', 'NOT G
 const ROMAWI = ['i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix', 'x', 'xi', 'xii'];
 const KETIK = { spellcheck: 'false', autocorrect: 'off', autocapitalize: 'off', autocomplete: 'off', lang: 'en' };
 export const kelompokSoal = (paket, s) => paket.kelompok?.find((k) => k.id === s.kelompok);
-/** Nomor tiap soal. Soal "pilih dua" memakai dua nomor, seperti di tes. */
-export function nomorSoal(soal) {
-  let n = 1;
+/** Nomor tiap soal. Soal "pilih dua" memakai dua nomor, seperti di tes. mulai: bagian 2 Listening IELTS dimulai dari 11. */
+export function nomorSoal(soal, mulai = 1) {
+  let n = mulai;
   return new Map(soal.map((s) => { const a = n; n += s.pilih || 1; return [s.id, s.pilih > 1 ? `${a}–${n - 1}` : String(a)]; }));
 }
+export const nomorAwal = (paket) => (paket.ke ? (paket.ke - 1) * TES[paket.tes[0]].bagian[paket.bagian].perBagian + 1 : 1);
 /** Pilihan pendek seperti huruf paragraf tidak perlu ditulis ulang di daftar. */
 const pendek = (pilihan) => pilihan.every((p) => p.length <= 3);
 const label = (jenis, i) => (jenis === 'heading' ? ROMAWI[i] : 'ABCDEFGHIJKL'[i]);
@@ -79,16 +81,16 @@ export function lengkapi({ teks, soal, nomor, jawab = {}, saatUbah = () => {}, h
   return { el, isian: (id) => isian.get(id), kunci: (nilai) => { for (const s of soal) { const i = isian.get(s.id); if (!i) continue; i.disabled = true; i.classList.add(nilai(s).benar ? 'benar' : 'salah'); } } };
 }
 /** Pembahasan setelah diperiksa. lihatBukti: fungsi untuk menunjukkan kutipannya di bacaan, bila bacaannya sedang tampil. */
-export function pembahasan({ paket, s, jawab, hasil = nilaiSoal(s, jawab), lihatBukti = null, tambahan = null }) {
+export function pembahasan({ paket, s, jawab, hasil = nilaiSoal(s, jawab), lihatBukti = null, dengarBukti = null, tambahan = null }) {
   const terlihat = s.pilihan || TETAP[s.jenis];
   const pesan = hasil.benar ? 'umum.benar' : ['ejaan', 'batas', 'sebagian', 'kosong'].includes(hasil.sebab) ? `soal.sebab.${hasil.sebab}` : 'umum.belumTepat';
   return h('div', { class: `umpan ${hasil.benar ? 'baik' : 'buruk'}`, role: 'status' },
     h('p', {}, ikon(hasil.benar ? 'centang' : 'tutup', 20), h('strong', {}, t(pesan, { n: s.batasKata }))),
     !hasil.benar && !terlihat && h('p', {}, t('soal.jawaban'), ' ', h('strong', { lang: 'en' }, s.jenis === 'lengkapi' ? s.jawab[0] : s.jawab.join(' / '))),
     h('p', {}, dwi(s.bahas)),
-    s.bukti?.kutip && h('blockquote', { lang: 'en' }, s.bukti.kutip, paket.teks?.length > 1 && !paket.tahap && h('cite', { lang: bahasa() }, ` (${t('soal.paragraf', { p: s.bukti.p })})`)),
+    s.bukti?.kutip && h('blockquote', { lang: 'en' }, s.bukti.kutip, paket.teks?.length > 1 && !paket.tahap && paket.bagian !== 'listening' && h('cite', { lang: bahasa() }, ` (${t('soal.paragraf', { p: s.bukti.huruf ?? s.bukti.p })})`)),
     tambahan,
-    h('div', { class: 'bungkus' }, lihatBukti && s.bukti && h('button', { class: 'tombol kecil-tombol', onclick: lihatBukti }, ikon('reading', 20), t('soal.lihatBukti')), h('button', { class: 'tombol polos kecil-tombol', onclick: () => laporkan(paket, s) }, t('soal.laporkan'))));
+    h('div', { class: 'bungkus' }, dengarBukti && h('button', { class: 'tombol kecil-tombol', onclick: dengarBukti }, ikon('suara', 20), t('audio.dengarBukti')), lihatBukti && s.bukti && h('button', { class: 'tombol kecil-tombol', onclick: lihatBukti }, ikon('reading', 20), t(paket.bagian === 'listening' ? 'audio.lihatTranskrip' : 'soal.lihatBukti')), h('button', { class: 'tombol polos kecil-tombol', onclick: () => laporkan(paket, s) }, t('soal.laporkan'))));
 }
 /** Pilihan sebab salah dengan satu ketukan. */
 export function pilihSebab(nilai, saatPilih, SEBAB) {
@@ -99,7 +101,7 @@ export function pilihSebab(nilai, saatPilih, SEBAB) {
 }
 function laporkan(paket, s) {
   const catatan = h('textarea', { rows: 3, id: 'laporan' });
-  const judul = `Laporan soal ${paket.id} nomor ${s.id}`;
+  const judul = `Laporan soal ${s.asal?.paket ?? paket.id} nomor ${s.asal?.soal ?? s.id}`;
   const teks = () => `${judul}\n\nJenis: ${s.jenis}\nSoal: ${s.tanya}\nCatatan: ${catatan.value.trim() || '-'}`;
   dialog(t('soal.laporkan'), [h('div', { class: 'isian' }, h('label', { for: 'laporan' }, t('soal.laporJelas')), catatan), h('a', { class: 'tautan', target: '_blank', rel: 'noopener noreferrer', href: `${ISSUE}?title=${encodeURIComponent(judul)}` }, t('soal.laporGithub'))],
     [{ teks: t('umum.batal'), nilai: null }, { teks: t('soal.laporSalin'), nilai: teks, utama: true }]).then(async (v) => { if (v) kabar(t((await salin(v)) ? 'soal.laporTersalin' : 'nilai.gagalSalin')); });

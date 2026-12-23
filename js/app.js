@@ -5,10 +5,10 @@ import { setBahasa, bahasa, t } from './teks.js';
 import { $, ganti, h, tambah } from './util.js';
 import * as sync from './sync.js';
 
-export const APP_VERSION = '0.2.0';
+export const APP_VERSION = '1.0.0';
 const MENU = [['hariIni', 'hari-ini'], ['latihan', 'latihan'], ['kata', 'kata'], ['kemajuan', 'kemajuan'], ['setelan', 'setelan']];
 /** Layar di luar menu bawah dan menu yang disorot saat layar itu terbuka. */
-const LAIN = { mulai: 'hari-ini', tulis: 'latihan', susun: 'latihan', bicara: 'latihan', soal: 'latihan', nilai: 'latihan' };
+const LAIN = { mulai: 'hari-ini', tulis: 'latihan', susun: 'latihan', bicara: 'latihan', soal: 'latihan', ulang: 'latihan', simulasi: 'latihan', nilai: 'latihan', kebiasaan: 'kemajuan' };
 
 let bersih = null; // penutup layar yang sedang tampil: menyimpan dan menghentikan pewaktu
 let urut = 0;
@@ -22,6 +22,7 @@ async function tampil() {
   const ini = ++urut;
   let nama = '', arg = [];
   try { [nama, ...arg] = decodeURIComponent(location.hash.replace(/^#\/?/, '')).split('/'); } catch { /* alamat rusak: buka Hari Ini */ }
+  if (nama === 'kebiasaan' && arg[0]) localStorage.setItem('scores.undangan', arg[0]); // tetap ada setelah isian awal dan login
   if (!setelan().tes && !['mulai', 'setelan'].includes(nama)) nama = 'mulai';
   if (!MENU.some(([, j]) => j === nama) && !LAIN[nama]) nama = 'hari-ini';
   const tutup = bersih;

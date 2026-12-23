@@ -1,0 +1,41 @@
+{
+  "skema": 1,
+  "id": "ibt-diskusi-015",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Products Made to Be Repaired",
+  "tingkat": 3,
+  "menit": 10,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "diskusi",
+      "guru": "Dr. Abebe",
+      "tanya": "We have been talking about why people replace things so quickly. Many phones and appliances are hard to repair because parts are unavailable or the case is sealed. Some lawmakers want to require companies to make products that customers can fix. Do you think this should be required by law? Why or why not?",
+      "teman": [
+        {
+          "nama": "Diego",
+          "isi": "Definitely. My washing machine stopped because of one small broken part, but the company no longer sold it. I had to buy a whole new machine, which was expensive for me and bad for the environment."
+        },
+        {
+          "nama": "Hannah",
+          "isi": "I'm not sure a law is the answer. Sealed phones are thinner and safer around water, and many customers like that. If people really wanted repairable products, companies would already be selling more of them."
+        }
+      ],
+      "contoh": "I think a law makes sense, and Hannah's comment about customers shows why. It is true that shoppers rarely ask for repairable products, but that is because they cannot judge this in a store. The label tells you the size of the screen, not whether the battery can be replaced in four years. We discover the problem only after the money is gone.\n\nFor that reason, I would begin with two simple rules. Companies should print a repair score on the box, and they should sell spare parts for a fixed number of years. Sealed phones could still exist for people who prefer them. These rules would also create work in ordinary neighborhoods. My uncle closed his small repair shop not because customers disappeared but because he could no longer order parts. A law could bring shops like his back.",
+      "bahas": {
+        "id": "Jelaskan mengapa pengamatan teman benar tetapi kesimpulannya belum tentu: \"It is true that ..., but that is because ...\". Lalu ubah kata \"law\" yang luas menjadi dua aturan yang jelas.",
+        "en": "Explain why a classmate's observation is true but the conclusion may not follow: \"It is true that ..., but that is because ....\" Then turn the broad word \"law\" into two clear rules."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "ed790718e4805669"
+  }
+}

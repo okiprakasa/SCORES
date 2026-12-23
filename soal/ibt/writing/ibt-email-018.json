@@ -1,0 +1,37 @@
+{
+  "skema": 1,
+  "id": "ibt-email-018",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Fewer Paper Cups",
+  "tingkat": 3,
+  "menit": 7,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "email",
+      "tanya": "The trash can in the break room at your office is full of paper cups by noon every day. You have an idea for reducing this waste. You decide to write to the office manager, Mr. Truong.",
+      "poin": [
+        "Describe the situation you have noticed",
+        "Present your idea",
+        "Explain how the office would benefit"
+      ],
+      "kepada": "Mr. Truong",
+      "perihal": "An idea for the break room",
+      "contoh": "Hi Mr. Truong,\n\nI have an idea for the break room that I would like to share with you. By noon most days, the trash can is overflowing with paper cups. Last Thursday I counted more than sixty, although only twenty-five of us were in the office.\n\nWhat if we replaced the cups with a shelf of washable mugs? Each person could bring one from home, and we could keep six extras for visitors. The dishwasher already runs every evening, so nobody would have additional work.\n\nThe office would spend less on supplies, and the cleaning staff would have fewer bags to carry downstairs. We could try it for one month and compare the cost with the month before. I would be happy to organize the shelf and write a short note to everyone.\n\nBest,\nFarida Hassan",
+      "bahas": {
+        "id": "Dukung usul dengan satu angka yang Anda amati, lalu jawab keberatan yang mungkin muncul, misalnya siapa yang mencuci. Masa percobaan satu bulan membuat usul lebih mudah disetujui.",
+        "en": "Support the idea with one number you observed, then answer a likely objection, such as who will do the washing. Suggesting a one-month trial makes it easier to say yes."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "5e8611f33c0e4bba"
+  }
+}

@@ -12,6 +12,7 @@ import { bukaPaket } from './konten.js';
 import { bandKriteria, skorTugasIbt } from './konversi.js';
 import { KRITERIA, kriteriaUntuk, promptNilai, promptSuara } from './prompt.js';
 import { Pengenal, akhiran, simpanRekaman } from './rekam.js';
+import { tombolSimulasi } from './simulasi.js';
 import { bahasa, dwi, t } from './teks.js';
 import { dialog, ganti, h, hitungKata, jam, kabar, salin, tambah, tanggal, tglPanjang, unduh } from './util.js';
 
@@ -189,6 +190,8 @@ export async function tampil(isi, [store, ref]) {
   const paket = await bukaPaket(x.paket);
   isi.classList.add('dua');
   tambah(isi, kepala(x.judul, 'hari-ini'));
+  const simulasi = await tombolSimulasi('tombol utama lebar');
+  tambah(isi, simulasi);
   x.hasil ||= [];
   if (store === 'tulisan') { x.versi ||= []; tampilTulisan(isi, x, paket); return null; }
   return tampilBicara(isi, x, paket);

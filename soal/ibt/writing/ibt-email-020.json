@@ -1,0 +1,37 @@
+{
+  "skema": 1,
+  "id": "ibt-email-020",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "The Wrong Pottery Class",
+  "tingkat": 4,
+  "menit": 7,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "email",
+      "tanya": "You signed up for a six-week pottery course at a community arts center. During the first class, you realized that the course is too advanced for you. You want to write to the program director, Mr. Varga.",
+      "poin": [
+        "Explain why the course is not right for you",
+        "Ask to move to a different course",
+        "Ask about the difference in price"
+      ],
+      "kepada": "Mr. Varga",
+      "perihal": "Request to change pottery courses",
+      "contoh": "Dear Mr. Varga,\n\nLast week I began the Tuesday evening pottery course, Wheel Techniques, and I am afraid I chose the wrong level. The website described it as open to everyone, but the other students have used a wheel for years. While they were shaping tall vases, I was still learning to center the clay, and the instructor had to stop several times to help me.\n\nWould it be possible to move to Pottery Basics on Thursday evenings? I understand that it also started last week, but I could come early to make up the first lesson.\n\nI noticed that the beginner course costs $40 less. Could the difference be refunded, or could I use it as credit for clay and firing fees? Either option would be fine with me.\n\nThank you for your time.\n\nSincerely,\nBridget Amoah",
+      "bahas": {
+        "id": "Jelaskan ketidakcocokan dengan perbandingan nyata, bukan menyalahkan pengajar atau situs. Untuk soal uang, sebut jumlahnya dan beri dua pilihan agar permintaan terdengar masuk akal.",
+        "en": "Explain the mismatch with a concrete comparison instead of blaming the instructor or the website. When money is involved, state the amount and offer two options so the request sounds reasonable."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "312b6b2489151f43"
+  }
+}

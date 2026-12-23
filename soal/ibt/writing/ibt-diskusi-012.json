@@ -1,0 +1,41 @@
+{
+  "skema": 1,
+  "id": "ibt-diskusi-012",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Limiting Tourist Numbers",
+  "tingkat": 3,
+  "menit": 10,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "diskusi",
+      "guru": "Dr. Costa",
+      "tanya": "In this week's reading, we saw that tourism brings money to a place but also crowds, noise, and higher rents. A few popular destinations now limit the number of visitors or charge a daily entrance fee. Do you think popular cities should limit how many tourists can visit? Explain your view.",
+      "teman": [
+        {
+          "nama": "Mei",
+          "isi": "Yes, I think limits are necessary. My hometown is near a famous temple, and in the high season residents can barely get on a bus. A city should first be a good place for the people who live there."
+        },
+        {
+          "nama": "Jonas",
+          "isi": "I'm not convinced. Many families depend on tourists for their income, including people who drive taxis or run small cafés. If a city turns visitors away, those workers will suffer first."
+        }
+      ],
+      "contoh": "Jonas is right to worry about workers, but I think sensible limits could actually protect their income. People pay to visit a place because it feels special. When a street is so packed that nobody can stop to look at a building, visitors leave disappointed and tell their friends to go elsewhere. A city that accepts everyone today may have far fewer customers in ten years.\n\nI would not limit the whole city, however. I would set limits only at the busiest sights and only during the busiest hours, using free reservations. Someone who cannot get a morning ticket to the old fortress would have time to explore another neighborhood, where a small café might never have seen that customer otherwise. In this way, the money would be spread more widely, and residents would get some of their space back.",
+      "bahas": {
+        "id": "Ambil kekhawatiran teman yang berbeda pendapat, lalu tunjukkan bahwa usul Anda justru menjawabnya. Batasi usul dengan rincian, misalnya tempat dan jam tertentu, agar tidak terdengar berlebihan.",
+        "en": "Take the worry of the classmate who disagrees and show that your proposal answers it. Narrow the proposal with details, such as certain places and hours, so it does not sound extreme."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "57d4602c9274873f"
+  }
+}

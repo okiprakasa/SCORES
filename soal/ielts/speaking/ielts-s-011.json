@@ -1,0 +1,110 @@
+{
+  "skema": 1,
+  "id": "ielts-s-011",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "speaking",
+  "judul": "A Change of Mind",
+  "tingkat": 3,
+  "menit": 14,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "part1",
+      "tema": "Your free time",
+      "tanya": "How much free time do you have on a normal day?"
+    },
+    {
+      "id": 2,
+      "jenis": "part1",
+      "tema": "Your free time",
+      "tanya": "What do you like to do when you have an hour to yourself?"
+    },
+    {
+      "id": 3,
+      "jenis": "part1",
+      "tema": "Your free time",
+      "tanya": "Do you prefer to spend your free time indoors or outdoors?"
+    },
+    {
+      "id": 4,
+      "jenis": "part1",
+      "tema": "Your free time",
+      "tanya": "Did you have more free time when you were younger?"
+    },
+    {
+      "id": 5,
+      "jenis": "part1",
+      "tema": "Maps",
+      "tanya": "How often do you use a map?"
+    },
+    {
+      "id": 6,
+      "jenis": "part1",
+      "tema": "Maps",
+      "tanya": "Do you prefer paper maps or maps on your phone?"
+    },
+    {
+      "id": 7,
+      "jenis": "part1",
+      "tema": "Maps",
+      "tanya": "Did anyone teach you how to read a map?"
+    },
+    {
+      "id": 8,
+      "jenis": "part1",
+      "tema": "Maps",
+      "tanya": "Have you ever got lost even though you had a map?"
+    },
+    {
+      "id": 9,
+      "jenis": "part2",
+      "tanya": "Describe a time when you changed your opinion about something.",
+      "poin": [
+        "what your opinion was at first",
+        "what made you think again",
+        "what your opinion is now",
+        "and explain how you felt about changing your mind"
+      ],
+      "contoh": "OK, so this is about cycling in the city, which I used to think was a slightly mad thing to do. Where I live the traffic is heavy, there are motorbikes everywhere, and it's hot by eight in the morning. So whenever somebody at work turned up with a helmet, I'd think, rather you than me.\n\nWhat made me think again was a broken motorbike, actually. Mine was at the garage for about ten days last year, and a colleague called Dimas offered to lend me his spare bicycle. I said yes mostly out of politeness. The first morning was awful. I took the main road, I got soaked in sweat, and I arrived in a terrible mood.\n\nBut then Dimas showed me his route, which goes along the canal and through a few back streets, and it was like a different city. There were people watering plants, kids walking to school, a man selling porridge who started waving at me by day four. And the strange thing is, it only took six minutes longer than my usual ride.\n\nSo now I cycle two or three times a week. I still wouldn't tell everyone to do it, because the main roads really are dangerous, but I no longer think it's crazy.\n\nAs for how I felt, well, a bit embarrassed at first, because I'd been so sure of myself. After that I was quite pleased. It made me wonder what else I've been wrong about.",
+      "bahas": {
+        "id": "Dalam 1 menit, buat dua kolom, \"dulu\" dan \"sekarang\", lalu tulis satu kejadian yang menghubungkannya. Pakai \"used to\" dan \"I'd think\" untuk pendapat lama. Butir perasaan mudah habis dalam satu kalimat, jadi siapkan dua perasaan berurutan, misalnya malu lalu senang.",
+        "en": "In one minute, make two columns, \"then\" and \"now\", and note the one event that links them. Use \"used to\" and \"I'd think\" for the old opinion. The point about feelings can run out after one sentence, so prepare two feelings in order, for example embarrassed and then pleased."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "part3",
+      "tanya": "What kinds of things do people often change their minds about?"
+    },
+    {
+      "id": 11,
+      "jenis": "part3",
+      "tanya": "Why do some people find it hard to admit that they were wrong?"
+    },
+    {
+      "id": 12,
+      "jenis": "part3",
+      "tanya": "Are young people more open to new ideas than older people?"
+    },
+    {
+      "id": 13,
+      "jenis": "part3",
+      "tanya": "How far do advertisements and social media influence what people believe?"
+    },
+    {
+      "id": 14,
+      "jenis": "part3",
+      "tanya": "Is it a sign of weakness when political leaders change their opinions?"
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "a793ffa40cf367a3"
+  }
+}

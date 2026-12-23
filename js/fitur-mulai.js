@@ -44,7 +44,7 @@ export function tampil(isi) {
       await ubahSetelan({ nama: data.nama.trim().slice(0, 30) });
       await ubahTes(data.tes, { tanggal: data.tanggal || null, target: data.target ?? TARGET[TES[data.tes].hitung][3], lemah: data.lemah });
       mintaTetap();
-      buka('hari-ini', { ganti: true });
+      buka(sync.tersedia() && localStorage.getItem('scores.undangan') ? 'kebiasaan' : 'hari-ini', { ganti: true });
     } },
     h('div', { class: 'kartu' },
       h('div', { class: 'isian' }, h('label', { for: 'nama' }, t('mulai.nama')), h('input', { id: 'nama', autocomplete: 'given-name', maxlength: 30, value: s.nama, oninput: (e) => { data.nama = e.target.value; } })),

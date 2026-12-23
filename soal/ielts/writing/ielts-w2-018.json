@@ -1,0 +1,32 @@
+{
+  "skema": 1,
+  "id": "ielts-w2-018",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "Overheated Cities",
+  "tingkat": 3,
+  "menit": 40,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task2",
+      "tipe": "problem-solution",
+      "tanya": "Many large cities are becoming uncomfortably hot, and are often several degrees warmer than the countryside around them.\n\nWhat problems does this cause, and what measures could be taken to solve them?",
+      "contoh": "Concrete, asphalt and traffic make large cities considerably warmer than the land around them, and the difference is felt most during a hot spell. The consequences are serious for public health and for energy supplies, but many of them can be reduced by changing the way streets and buildings are designed.\n\nThe gravest problem is the effect on vulnerable residents. Elderly people, babies and those with heart conditions find it difficult to cope when the temperature stays high overnight, because their bodies have no chance to recover. Outdoor workers such as street sweepers and builders are also at risk of exhaustion. The burden is unequal, since poorer districts often have fewer trees and their homes are less likely to be cooled.\n\nHeat also places a strain on the power supply. As temperatures climb, thousands of households switch on air conditioning at the same moment, which can cause power cuts precisely when cooling is most needed. The machines themselves release warm air into the street, so each resident's solution adds slightly to everybody else's discomfort.\n\nThe most valuable long-term measure is to bring back shade. Trees planted along pavements and beside bus stops cool the air as well as the ground, and councils could begin with the neighbourhoods that have the least greenery. Building rules can help too: pale roofs reflect sunlight instead of absorbing it, and good insulation reduces the need for air conditioning in the first place. While these changes take effect, cities need emergency arrangements. Libraries and community halls could stay open late as cool shelters, and employers could be obliged to move heavy outdoor work to the early morning.\n\nTo sum up, excessive heat endangers the weakest citizens and overloads electricity networks. Greener streets and better buildings offer a lasting answer, provided that the people at greatest risk are protected in the meantime.",
+      "bahas": {
+        "id": "Agar paragraf masalah tidak dangkal, jawab dua pertanyaan: siapa yang paling terdampak, dan mengapa mereka. Untuk solusinya, pisahkan yang jangka panjang dari yang bisa dilakukan segera, seperti pohon dan tempat berteduh di contoh ini. Pemisahan itu memberi susunan yang jelas tanpa daftar panjang.",
+        "en": "To give a problem paragraph depth, answer two questions: who is affected most, and why them? For the remedies, separate long-term measures from immediate ones, as the model does with trees and cool shelters. That division gives you a clear structure without a long list."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "9877f060f254a5b6"
+  }
+}

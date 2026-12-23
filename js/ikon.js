@@ -15,7 +15,7 @@ const GARIS = {
   suara: 'M4 10v4h4l5 4V6l-5 4zM16.500 9a4 4 0 0 1 0 6M19 6.500a8 8 0 0 1 0 11', salah: 'M5 4h12a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2zM9.500 9.500l5 5M14.500 9.500l-5 5',
   kembali: 'M15 5l-7 7 7 7', lanjut: 'M9 5l7 7-7 7', tutup: 'M6 6l12 12M18 6L6 18', centang: 'M5 12l5 5 9-10',
   putar: 'M8 5l11 7-11 7z', jeda: 'M8 5v14M16 5v14', rekam: 'M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10z', henti: 'M7 7h10v10H7z',
-  salin: 'M9 9h11v11H9zM5 15H4V4h11v1', bagi: 'M12 15V3M8 7l4-4 4 4M5 12v8h14v-8', unduh: 'M12 4v11M8 11l4 4 4-4M5 20h14',
+  mundur: 'M4 5v5h5M4.500 10a8 8 0 1 1-.3 4', salin: 'M9 9h11v11H9zM5 15H4V4h11v1', bagi: 'M12 15V3M8 7l4-4 4 4M5 12v8h14v-8', unduh: 'M12 4v11M8 11l4 4 4-4M5 20h14',
   api: 'M12 21a6 6 0 0 0 6-6c0-5-5-6-5-12-3 2-4 5-3 8-1 0-2-1-2-2-1 2-2 4-2 6a6 6 0 0 0 6 6z',
   bendera: 'M6 21V4h11l-2 4 2 4H6', tambah: 'M12 5v14M5 12h14', hapus: 'M5 7h14M9 7V4h6v3M7 7l1 13h8l1-13', suara: 'M4 10v4h4l5 4V6L8 10zM16 9a4 4 0 0 1 0 6M18.500 6.500a8 8 0 0 1 0 11',
   jam: 'M12 4a8 8 0 1 1 0 16 8 8 0 0 1 0-16zM12 8v4l3 2', tautan: 'M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1', kelompok: 'M9 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM3 20c0-4 3-6 6-6s6 2 6 6M16 5a3 3 0 0 1 0 6M17 14c2.500.5 4 2.500 4 6',

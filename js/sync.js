@@ -3,7 +3,7 @@
 // Firestore: users/{uid}/{store}/{id} = { j: JSON | null, u, s, h: true bila dihapus }, users/{uid}/meta/setelan = { j, u, s }.
 import { STORE_SINKRON, db, setKait } from './db.js';
 import { FIREBASE_CONFIG } from './firebase-config.js';
-import { muatSetelan, setKaitSetelan } from './setelan.js';
+import { muatSetelan, setKaitSetelan, setelan } from './setelan.js';
 
 const CDN = 'https://www.gstatic.com/firebasejs/13.5.1/firebase-';
 export const tersedia = () => !!FIREBASE_CONFIG;
@@ -26,6 +26,8 @@ const muat = () => (sedangMuat ||= (async () => {
 })().catch((e) => { sedangMuat = null; throw e; }));
 
 export const akun = () => fb?.auth.currentUser || null;
+/** SDK yang sudah dimuat, untuk js/kelompok.js. */
+export const layanan = () => fb;
 /** Siapkan SDK sebelum tombol masuk diketuk: jendela Google harus dibuka langsung dari ketukan (iPhone). */
 export const siapkan = () => (tersedia() ? muat() : Promise.reject(new Error('belum dipasang')));
 export const siap = () => !!fb;
@@ -129,6 +131,7 @@ export function sinkron({ tunggu = false } = {}) {
       setKeadaan('kirim');
       const ada = await ambil(u.uid);
       await kirim(u.uid);
+      if (setelan().kelompok?.length) await (await import('./kelompok.js')).perbarui();
       setKeadaan('diam');
       if (ada) berubah();
       if (await belumTerkirim()) nanti(); // ada yang berubah selama pengiriman
@@ -138,10 +141,11 @@ export function sinkron({ tunggu = false } = {}) {
 }
 const nanti = () => { clearTimeout(jam); jam = setTimeout(sinkron, 5000); };
 
-/** Hapus semua data di server dan akunnya, lalu data di perangkat ini. Butuh masuk ulang dari ketukan. */
-export async function hapusAkun() {
+/** Hapus semua data di server dan akunnya, lalu data di perangkat ini. Butuh masuk ulang dari ketukan. sebelum: keluar dari semua kelompok. */
+export async function hapusAkun(sebelum = async () => {}) {
   const u = akun();
   await fb.A.reauthenticateWithPopup(u, new fb.A.GoogleAuthProvider());
+  await sebelum();
   for (const s of [...STORE_SINKRON, 'meta']) {
     const { docs } = await fb.F.getDocs(fb.F.collection(fb.fs, 'users', u.uid, s));
     for (let i = 0; i < docs.length; i += 400) { const b = fb.F.writeBatch(fb.fs); docs.slice(i, i + 400).forEach((d) => b.delete(d.ref)); await b.commit(); }

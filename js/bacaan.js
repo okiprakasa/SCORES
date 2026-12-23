@@ -66,7 +66,7 @@ export function bacaan({ teks, berhuruf = true, tanda = new Set(), saatTanda = (
       letak += k.length;
       return span;
     });
-    return [x.judul && h('h2', {}, x.judul), h('p', { class: `paragraf ${x.isi.includes('\n') ? 'berbaris' : ''}` }, berhuruf && h('b', { class: 'huruf' }, x.p), bagian)];
+    return [x.judul && h('h2', {}, x.judul), h('p', { class: `paragraf ${x.isi.includes('\n') ? 'berbaris' : ''}` }, berhuruf && h('b', { class: 'huruf' }, x.huruf ?? x.p), bagian)];
   }), bilah);
   /** Sorot kalimat yang memuat bukti, dan kembalikan kalimat pertamanya untuk digulir. */
   const bukti = (b) => {

@@ -113,12 +113,17 @@ export function rencanaDepan(masukan, jumlah = 7) {
     return r;
   });
 }
-/** Hari belajar beruntun sampai hari ini, atau sampai kemarin bila hari ini belum belajar. */
+const senin = (t) => geser(t, -((new Date(`${t}T12:00:00Z`).getUTCDay() + 6) % 7));
+/** Hari belajar beruntun sampai hari ini, atau sampai kemarin bila hari ini belum belajar. Satu hari libur per minggu (Senin sampai Minggu) tidak memutus dan tidak dihitung. */
 export function beruntun(tgl, hari) {
-  const ada = new Set(tgl);
+  const ada = new Set(tgl), libur = new Set();
   let n = 0;
-  for (let t = ada.has(hari) ? hari : geser(hari, -1); ada.has(t); t = geser(t, -1)) n++;
-  return n;
+  for (let t = ada.has(hari) ? hari : geser(hari, -1); ; t = geser(t, -1)) {
+    if (ada.has(t)) { n++; continue; }
+    const m = senin(t);
+    if (libur.has(m)) return n;
+    libur.add(m);
+  }
 }
 /** Bagian yang sebaiknya lebih sering dilatih, dari rata-rata tiga skor terakhir. null bila datanya belum cukup atau sudah sesuai. */
 export function saranLemah({ tes, target, lemah, skor }) {

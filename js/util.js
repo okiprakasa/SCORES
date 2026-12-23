@@ -24,6 +24,15 @@ export const ganti = (el, ...anak) => { el.replaceChildren(...anakSah(anak)); re
 export const tanggal = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 export const geser = (tgl, n) => { const d = new Date(`${tgl}T12:00:00Z`); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
 export const selisih = (a, b) => Math.round((new Date(`${b}T12:00:00Z`) - new Date(`${a}T12:00:00Z`)) / 864e5);
+/** Cegah layar padam selama latihan. Mengembalikan fungsi untuk melepasnya. */
+export function layarNyala() {
+  let kunci = null, lepas = false;
+  const minta = () => { if (!document.hidden && !lepas) navigator.wakeLock?.request('screen').then((k) => { kunci = k; if (lepas) k.release(); }, () => {}); };
+  document.addEventListener('visibilitychange', minta); // browser melepasnya setiap kali aplikasi ditinggalkan
+  minta();
+  return () => { lepas = true; document.removeEventListener('visibilitychange', minta); kunci?.release().catch(() => {}); };
+}
+export const megabyte = (byte) => (byte / 1048576).toLocaleString(document.documentElement.lang === 'en' ? 'en-GB' : 'id-ID', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 export const tglPendek = (tgl, bahasa) => new Date(`${tgl}T12:00:00Z`).toLocaleDateString(bahasa === 'en' ? 'en-GB' : 'id-ID', { day: 'numeric', month: 'short', timeZone: 'UTC' });
 export const tglPanjang = (tgl, bahasa) => new Date(`${tgl}T12:00:00Z`).toLocaleDateString(bahasa === 'en' ? 'en-GB' : 'id-ID', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 

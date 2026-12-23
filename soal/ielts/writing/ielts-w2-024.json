@@ -1,0 +1,32 @@
+{
+  "skema": 1,
+  "id": "ielts-w2-024",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "Returning Online Purchases",
+  "tingkat": 3,
+  "menit": 40,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task2",
+      "tipe": "problem-solution",
+      "tanya": "People who shop online now send back a large proportion of the goods they order.\n\nWhat problems does this cause, and what could be done to reduce the number of returns?",
+      "contoh": "Because sending things back usually costs nothing, online shopping feels free of risk, and some customers now order three sizes of the same shirt with the intention of keeping one. This habit is costly for both the environment and smaller retailers, but it could be reduced considerably if shops gave better information and stopped hiding the true price of a return.\n\nThe environmental damage is the less visible of the two problems. Every rejected parcel makes an extra journey by van, often in new packaging, and it does not always go back on the shelf. Checking, cleaning and repacking a cheap item can cost more than it is worth, so some of these goods are thrown away although nobody has used them.\n\nThe second problem is financial. Large companies can absorb the expense, but a small business that sells handmade shoes may lose its entire profit on an order when half of it comes back. To survive, it has to raise its prices, which means that careful shoppers end up paying for careless ones.\n\nSince many returns happen because a product is not what the buyer expected, the first remedy is clearer description. Retailers could give exact measurements, show clothes on models of different builds and publish comments from earlier customers about fit.\n\nA second step would be to charge a small fee for sending things back, except when an item is faulty or wrongly described. Even a modest amount would make people think before ordering several versions of one product. Because few shops would dare to act alone, governments or trade associations might need to introduce the rule for everybody at once.\n\nIn summary, easy returns waste resources and punish small sellers. Honest product information together with a fair charge would discourage the habit without taking away customers' rights.",
+      "bahas": {
+        "id": "Agar solusi tidak terasa asal sebut, lengkapi masing-masing dengan tiga hal: siapa yang melakukan, apa tepatnya, dan mengapa itu berhasil. Tambahkan pengecualian bila perlu, seperti barang cacat di contoh ini, karena pembaca pasti memikirkannya. Soal meminta cara mengurangi jumlah pengembalian, bukan cara mengolah barang yang sudah kembali.",
+        "en": "To keep a remedy from sounding random, give each one three things: who acts, what exactly they do and why it would work. Add an exception where needed, like faulty goods here, because the reader will think of it. The question asks how to reduce the number of returns, not how to handle goods already sent back."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "da42d0db0c9d6396"
+  }
+}

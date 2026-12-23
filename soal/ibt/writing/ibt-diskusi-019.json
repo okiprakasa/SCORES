@@ -1,0 +1,41 @@
+{
+  "skema": 1,
+  "id": "ibt-diskusi-019",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Keeping Small Languages Alive",
+  "tingkat": 4,
+  "menit": 10,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "diskusi",
+      "guru": "Dr. Kealoha",
+      "tanya": "We have read that many of the world's languages are spoken by only a small number of older people. Some governments pay for schools, dictionaries, and radio programs in these languages. Others say that limited public money should go to more practical needs. Should governments spend money to keep small languages alive? Explain your opinion.",
+      "teman": [
+        {
+          "nama": "Lupe",
+          "isi": "I think they should. My grandmother's language has words for plants and weather that don't exist in Spanish. When a language disappears, that knowledge disappears with it."
+        },
+        {
+          "nama": "Mikael",
+          "isi": "I understand the feeling, but I wouldn't use public money. Languages have always changed and died out. If families value their language, they will speak it at home, and no government program can replace that."
+        }
+      ],
+      "contoh": "I am in favor of public support, partly because Mikael's argument about families overlooks how some languages became small. In many places, children were once punished at school for speaking the language of their parents. Those families did not simply lose interest. If a government helped to silence a language, it seems fair that it should help to restore it.\n\nStill, Mikael is right that a program cannot replace daily conversation, so the money should go where people actually talk. I would pay older speakers to spend mornings in preschools, because young children pick up languages easily and carry them home. A dictionary is valuable, but it can sit on a shelf for decades without creating one new speaker. This plan is also fairly cheap, and it gives older residents a respected role in their community.",
+      "bahas": {
+        "id": "Tunjukkan apa yang terlewat dari alasan teman, lalu ambil bagian yang benar untuk memperbaiki usul Anda. Sebut ke mana uangnya dipakai agar jawaban tidak berhenti di \"yes, it is important\".",
+        "en": "Point out what a classmate's argument leaves out, then use the part that is right to improve your own plan. Say where the money would go so the answer does not stop at \"yes, it is important.\""
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "90e9f07f379520de"
+  }
+}

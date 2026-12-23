@@ -1,0 +1,37 @@
+{
+  "skema": 1,
+  "id": "ibt-email-019",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "A Saturday in Town",
+  "tingkat": 2,
+  "menit": 7,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "email",
+      "tanya": "Your friend Lars is coming to your city for the first time and will be there on Saturday. Lars enjoys art and good food but does not want to spend much money. You have to work that day until 4 p.m.",
+      "poin": [
+        "Suggest things to do during the day",
+        "Give a tip for saving money",
+        "Make a plan to meet later that day"
+      ],
+      "kepada": "Lars",
+      "perihal": "Your visit on Saturday",
+      "contoh": "Hi Lars,\n\nI can't believe you'll finally be here on Saturday! I have to work until four, but you won't be bored without me.\n\nStart at the Riverside Art Center, which opens at ten. The top floor has huge paintings by local artists, and you can see the whole harbor from the windows. After that, walk ten minutes to the covered market on Pine Street. Try the grilled fish sandwich at the blue stall. It's better than most restaurant lunches and costs half as much.\n\nHere's how to save money: buy a day pass at any subway station. It pays for itself after three rides, and it also gets you a discount at the art center.\n\nLet's meet at 5:30 by the fountain in Union Square. I'll take you to a noodle place that my whole family loves. Does that sound good?\n\nSee you soon,\nInes",
+      "bahas": {
+        "id": "Pilih dua tempat saja dan beri alasan yang cocok dengan minat penerima, bukan daftar panjang. Rencana bertemu harus memuat jam dan tempat yang pasti.",
+        "en": "Choose just two places and give reasons that match the reader's interests instead of a long list. A plan to meet needs an exact time and place."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "fc384df0be9f1724"
+  }
+}

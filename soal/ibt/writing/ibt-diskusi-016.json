@@ -1,0 +1,41 @@
+{
+  "skema": 1,
+  "id": "ibt-diskusi-016",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Turning a Hobby into a Job",
+  "tingkat": 2,
+  "menit": 10,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "diskusi",
+      "guru": "Dr. Bergman",
+      "tanya": "Today's question is about work and happiness. With online shops and video channels, it is easier than ever to earn money from something you love, such as baking, drawing, or playing games. Some people say this is the ideal career, while others warn that it can spoil the fun. Is it a good idea to turn a hobby into a job? Why or why not?",
+      "teman": [
+        {
+          "nama": "Nia",
+          "isi": "I think it's a wonderful idea. We spend so many hours at work that we should enjoy them. People who love what they do also work harder and get better at it."
+        },
+        {
+          "nama": "Viktor",
+          "isi": "I would keep the two separate. My cousin started selling handmade bags, and now she worries about orders all weekend. She has a business, but she no longer has a way to relax."
+        }
+      ],
+      "contoh": "I lean toward Viktor's side, because a hobby gives us something that a job cannot: permission to be bad at it. I have played the guitar for six years, and I still make mistakes in almost every song. If someone were paying me, I would play only the five pieces I know well. Since nobody is paying, I can try jazz, fail, and laugh about it.\n\nNia argues that loving an activity makes people work harder. That may be true, but the tasks change when money arrives. A person who loves baking will soon spend much of the day answering messages, buying boxes, and calculating taxes. My advice would be to sell a little on the side for a year before leaving a regular job. If the fun survives the paperwork, the hobby may be ready to become a career.",
+      "bahas": {
+        "id": "Buka dengan satu gagasan yang mudah diingat, lalu buktikan dengan pengalaman sendiri. Tutup dengan saran yang bisa dijalankan, bukan mengulang kalimat pertama.",
+        "en": "Open with one memorable idea and prove it with your own experience. Close with advice someone could follow rather than repeating your first sentence."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "1500418427337115"
+  }
+}

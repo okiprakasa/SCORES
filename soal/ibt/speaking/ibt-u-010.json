@@ -1,0 +1,189 @@
+{
+  "skema": 1,
+  "id": "ibt-u-010",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "speaking",
+  "judul": "At the Bicycle Workshop",
+  "tingkat": 3,
+  "menit": 5,
+  "status": "tayang",
+  "pengantar": "You are learning to help customers at a bicycle workshop. Listen and repeat what the mechanic says.",
+  "teks": [
+    {
+      "p": "1",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "am_puck"
+      },
+      "isi": "Guide: Let's check your bike.",
+      "detik": 1.6,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "2",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "am_puck"
+      },
+      "isi": "Guide: First, squeeze both brakes.",
+      "detik": 1.9,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "3",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "am_puck"
+      },
+      "isi": "Guide: The front tire has lost some air.",
+      "detik": 2.1,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "4",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "am_puck"
+      },
+      "isi": "Guide: Loose chains should be cleaned and tightened.",
+      "detik": 2.2,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "5",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "am_puck"
+      },
+      "isi": "Guide: Turn the pedals slowly while I change the gears.",
+      "detik": 2.8,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "6",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "am_puck"
+      },
+      "isi": "Guide: Riders who travel after sunset are required by law to use bright lights.",
+      "detik": 4.8,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "7",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "am_puck"
+      },
+      "isi": "Guide: I've replaced the old cables, so your brakes should respond much faster than they did before.",
+      "detik": 5.4,
+      "waktu": [
+        0
+      ]
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "ulang",
+      "p": "1",
+      "tanya": "Let's check your bike.",
+      "bahas": {
+        "id": "Akhiri \"check\" dan \"bike\" dengan /k/ yang jelas, bukan berhenti di tenggorokan.",
+        "en": "End \"check\" and \"bike\" with a clear /k/ instead of stopping the sound in your throat."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "ulang",
+      "p": "2",
+      "tanya": "First, squeeze both brakes.",
+      "bahas": {
+        "id": "\"Squeeze\" diawali /skw/ dan berakhir dengan /z/, sedangkan \"brakes\" berakhir dengan /ks/.",
+        "en": "\"Squeeze\" begins with /skw/ and ends in /z/, while \"brakes\" ends in /ks/."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "ulang",
+      "p": "3",
+      "tanya": "The front tire has lost some air.",
+      "bahas": {
+        "id": "Bedakan /f/ di \"front\" dari /p/, dan ucapkan /st/ di akhir \"lost\".",
+        "en": "Keep the /f/ in \"front\" different from /p/, and pronounce the /st/ at the end of \"lost\"."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "ulang",
+      "p": "4",
+      "tanya": "Loose chains should be cleaned and tightened.",
+      "bahas": {
+        "id": "\"Loose\" berakhir dengan /s/, bukan /z/, sedangkan \"cleaned\" dan \"tightened\" berakhir dengan /nd/.",
+        "en": "\"Loose\" ends in /s/, not /z/, while \"cleaned\" and \"tightened\" end in /nd/."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "ulang",
+      "p": "5",
+      "tanya": "Turn the pedals slowly while I change the gears.",
+      "bahas": {
+        "id": "Tekan suku pertama \"PEDals\", dan akhiri \"pedals\" serta \"gears\" dengan /z/.",
+        "en": "Stress the first syllable of \"PEDals\", and end both \"pedals\" and \"gears\" with /z/."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "ulang",
+      "p": "6",
+      "tanya": "Riders who travel after sunset are required by law to use bright lights.",
+      "bahas": {
+        "id": "\"Required\" ditekan di suku kedua dan berakhir dengan /rd/, dan \"travel\" memakai /v/.",
+        "en": "\"Required\" is stressed on the second syllable and ends in /rd/, and \"travel\" has a /v/."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "ulang",
+      "p": "7",
+      "tanya": "I've replaced the old cables, so your brakes should respond much faster than they did before.",
+      "bahas": {
+        "id": "\"Replaced\" berakhir dengan /st/, dan \"than they\" memakai dua bunyi /ð/ berturut-turut.",
+        "en": "\"Replaced\" ends in /st/, and \"than they\" has two /ð/ sounds close together."
+      }
+    }
+  ],
+  "audio": {
+    "kb": 124,
+    "sidik": "99bff0f9eb669ae8"
+  },
+  "tinjau": {
+    "didengar": "mesin 2026-12-24",
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "a228c77df19c53b4"
+  }
+}

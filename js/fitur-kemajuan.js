@@ -8,6 +8,7 @@ import { ikon } from './ikon.js';
 import { angkaSkor, butir, kepala, pilihanSatu } from './komponen.js';
 import { cefr, kombinasiTarget, skorAkhir, skorBagian, skorLama } from './konversi.js';
 import { tesKini } from './setelan.js';
+import { tersedia } from './sync.js';
 import { BUKU, RESMI } from './tautan.js';
 import { bahasa, t } from './teks.js';
 import { dialog, ganti, h, kabar, tambah, tanggal, tglPanjang } from './util.js';
@@ -36,6 +37,7 @@ async function ringkasan(isi) {
     h('div', { class: 'daftar kisi' },
       butir({ href: '#/kemajuan/catat', bagian: 'kata', gambar: 'tambah', judul: t('kemajuan.catat'), ket: t('kemajuan.catatJelas') }),
       butir({ href: '#/kemajuan/target', bagian: 'kata', gambar: 'bendera', judul: t('kemajuan.hitung'), ket: t('kemajuan.hitungJelas') }),
+      butir({ href: '#/kebiasaan', bagian: 'kata', gambar: 'api', judul: t('kebiasaan.judul'), ket: t(tersedia() ? 'kebiasaan.ketKelompok' : 'kebiasaan.ket') }),
       butir({ href: '#/kemajuan/arsip', bagian: 'kata', gambar: 'writing', judul: t('kemajuan.arsip'), ket: t('kemajuan.arsipJelas') }),
       butir({ href: '#/kemajuan/resmi', bagian: 'kata', gambar: 'tautan', judul: t('kemajuan.resmi'), ket: t('kemajuan.resmiJelas') })));
   const ada = SUMBER.filter((s) => semua.some((x) => x.sumber === s));

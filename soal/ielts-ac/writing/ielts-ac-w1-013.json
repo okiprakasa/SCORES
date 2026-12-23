@@ -1,0 +1,86 @@
+{
+  "skema": 1,
+  "id": "ielts-ac-w1-013",
+  "tes": [
+    "ielts-ac"
+  ],
+  "bagian": "writing",
+  "judul": "Income of Two Theatres",
+  "tingkat": 3,
+  "menit": 20,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task1",
+      "tanya": "The two pie charts show where the income of two theatres, the Grand and the Courtyard, came from in one year.\n\nReport the main features in a summary, making comparisons wherever they are relevant. Write at least 150 words.",
+      "data": {
+        "jenis": "pai",
+        "judul": "Sources of income of two theatres in one year",
+        "bagan": [
+          {
+            "judul": "The Grand",
+            "isi": [
+              [
+                "Ticket sales",
+                55
+              ],
+              [
+                "Public grants",
+                10
+              ],
+              [
+                "Donations",
+                8
+              ],
+              [
+                "Café and bar",
+                15
+              ],
+              [
+                "Venue hire",
+                12
+              ]
+            ]
+          },
+          {
+            "judul": "The Courtyard",
+            "isi": [
+              [
+                "Ticket sales",
+                25
+              ],
+              [
+                "Public grants",
+                40
+              ],
+              [
+                "Donations",
+                20
+              ],
+              [
+                "Café and bar",
+                10
+              ],
+              [
+                "Venue hire",
+                5
+              ]
+            ]
+          }
+        ]
+      },
+      "contoh": "The pie charts compare the sources of income of two theatres, the Grand and the Courtyard, over a single year.\n\nOverall, the Grand earned most of its money by selling tickets and other services to the public, whereas the Courtyard relied mainly on grants and gifts.\n\nTicket sales were by far the most important source for the Grand, providing 55% of its income. At the Courtyard, by contrast, they accounted for only a quarter of the total, and the largest share, 40%, came from public grants. The Grand received just 10% of its money in this way.\n\nDonations showed a similar pattern. They made up a fifth of the Courtyard's income but only 8% of the Grand's, where they were the smallest category. Taken together, grants and donations therefore supplied 60% of the Courtyard's funds, compared with 18% at the other theatre.\n\nThe remaining categories were more significant for the Grand. Its café and bar generated 15% of its income, as against 10% at the Courtyard, while hiring out the building brought in 12%, more than double the 5% recorded by its counterpart.",
+      "bahas": {
+        "id": "Gabungkan potongan yang sejenis: hibah dan donasi (60% lawan 18%) memberi perbandingan yang lebih tajam daripada lima angka terpisah. Kedua bagan tidak menyebut jumlah uangnya, jadi tulis \"a larger share of its income\", bukan \"more money\". Tanpa perubahan waktu, pakai \"whereas\", \"by contrast\", dan \"as against\".",
+        "en": "Combine slices of the same kind: grants plus donations (60% against 18%) make a sharper comparison than five separate figures. Neither chart gives an amount of money, so write \"a larger share of its income\" and not \"more money\". With no change over time, use \"whereas\", \"by contrast\" and \"as against\"."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "376e19262a0565d9"
+  }
+}

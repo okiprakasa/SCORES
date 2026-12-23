@@ -13,3 +13,5 @@ Bentuk: `tanggal · yang terjadi · sebabnya · cara menghindarinya`
 2026-12-24 · uji gagal atau lolos tergantung kecepatan · `count()` dibaca tepat setelah ketukan, sebelum layar digambar · tunggu dengan `waitFor()`, baru hitung
 2026-12-24 · penguji buta salah menyalin jawaban di 14 soal · 38 soal dikerjakan sekaligus tanpa memeriksa teksnya · suruh mencari kalimat buktinya dulu, dan baca ulang teks sebelum menyalahkan kunci
 2026-12-24 · uji lolos di komputer, gagal di GitHub lewat tengah malam · zona waktu Node (UTC) berbeda dari browser uji (WIB) · `tests/layar.mjs` mengunci zona waktunya; coba juga dengan `TZ=UTC`
+2026-12-24 · uji buta tertimpa saat audio dibuat · `buat-audio.py` memegang isi berkas soal selama satu menit lalu menuliskannya kembali · jangan jalankan `banding` pada paket yang audionya sedang dibuat
+2026-12-24 · tombol putar mati setelah audio gagal · `audio.paused` tetap `false` setelah galat, dan `load()` mengembalikan posisi ke 0 · pakai tanda gagal sendiri dan simpan posisinya sebelum memuat ulang

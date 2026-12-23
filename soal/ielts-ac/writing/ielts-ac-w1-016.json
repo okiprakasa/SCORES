@@ -1,0 +1,70 @@
+{
+  "skema": 1,
+  "id": "ielts-ac-w1-016",
+  "tes": [
+    "ielts-ac"
+  ],
+  "bagian": "writing",
+  "judul": "Torrvale Export Earnings",
+  "tingkat": 4,
+  "menit": 20,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task1",
+      "tanya": "The bar chart shows how much the country of Torrvale earned from four types of export in 2005, 2015 and 2025.\n\nReport the main features in a summary, making comparisons wherever they are relevant. Write at least 150 words.",
+      "data": {
+        "jenis": "batang",
+        "judul": "Export earnings of Torrvale by product, 2005, 2015 and 2025",
+        "satuan": "million dollars",
+        "x": [
+          "Textiles",
+          "Coffee",
+          "Electronics",
+          "Fruit"
+        ],
+        "seri": [
+          {
+            "nama": "2005",
+            "nilai": [
+              200,
+              120,
+              40,
+              60
+            ]
+          },
+          {
+            "nama": "2015",
+            "nilai": [
+              160,
+              150,
+              140,
+              70
+            ]
+          },
+          {
+            "nama": "2025",
+            "nilai": [
+              90,
+              130,
+              260,
+              110
+            ]
+          }
+        ]
+      },
+      "contoh": "The bar chart compares the earnings of the country of Torrvale from four types of export in 2005, 2015 and 2025.\n\nOverall, electronics changed from the least valuable export to the most valuable, while textiles, the original leader, declined to last place. Earnings from fruit rose, and those from coffee ended only slightly higher than they began.\n\nIn 2005, textiles brought in 200 million dollars, considerably more than coffee, the second largest export, at 120 million. Fruit and electronics contributed much smaller sums, of 60 and 40 million respectively.\n\nTen years later, the gap had narrowed. Textiles were still in first place, but at 160 million dollars they were only slightly ahead of coffee, at 150 million, and electronics, which had more than tripled to 140 million. Fruit, by comparison, had grown by just 10 million.\n\nThe final decade brought the greatest changes. Income from electronics climbed to 260 million dollars, twice as much as coffee, which had slipped back to 130 million. Textiles fell sharply to 90 million, less than half of the 2005 level, and were overtaken even by fruit, which reached 110 million.",
+      "bahas": {
+        "id": "Dua belas angka mudah menjadi daftar, jadi pilih satu susunan dan pegang terus: di sini satu paragraf per tahun, sehingga peringkatnya bisa dibandingkan. Tandai dulu barang yang naik dari terakhir ke pertama dan yang sebaliknya, karena itulah isi ringkasan umum. Tulis satuannya lengkap sekali di tiap paragraf, lalu cukup \"million\".",
+        "en": "Twelve figures easily turn into a list, so choose one structure and keep to it: here one paragraph per year, which lets you compare the rankings. First mark the product that went from last to first and the one that did the reverse, because they form your overview. Give the full unit once in each paragraph, then just \"million\"."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "29752c23c3adde7c"
+  }
+}

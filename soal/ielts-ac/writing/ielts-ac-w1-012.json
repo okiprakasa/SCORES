@@ -1,0 +1,61 @@
+{
+  "skema": 1,
+  "id": "ielts-ac-w1-012",
+  "tes": [
+    "ielts-ac"
+  ],
+  "bagian": "writing",
+  "judul": "Second-Hand Shopping by Age",
+  "tingkat": 3,
+  "menit": 20,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task1",
+      "tanya": "The bar chart shows the percentage of adults in four age groups in the city of Alderby who bought second-hand goods in 2015 and 2025.\n\nReport the main features in a summary, making comparisons wherever they are relevant. Write at least 150 words.",
+      "data": {
+        "jenis": "batang",
+        "judul": "Adults who bought second-hand goods in Alderby, by age group",
+        "satuan": "%",
+        "x": [
+          "18–29",
+          "30–44",
+          "45–59",
+          "60 and over"
+        ],
+        "seri": [
+          {
+            "nama": "2015",
+            "nilai": [
+              15,
+              20,
+              30,
+              35
+            ]
+          },
+          {
+            "nama": "2025",
+            "nilai": [
+              60,
+              45,
+              40,
+              30
+            ]
+          }
+        ]
+      },
+      "contoh": "The bar chart shows what proportion of adults in four age groups in Alderby bought second-hand goods in 2015 and 2025.\n\nOverall, buying used items became more widespread in every age group except the oldest. The most striking feature is that the relationship with age was reversed: older residents had been the most likely to shop in this way, but by the end of the decade it was the youngest who led.\n\nIn 2015, the percentage rose steadily with age. Only 15% of those aged 18 to 29 had bought something second-hand, compared with 20% of people between 30 and 44, 30% of the next group and 35% of residents aged 60 and over.\n\nBy 2025, the figure for the youngest adults had quadrupled to 60%, an increase of 45 percentage points. The 30 to 44 age group also recorded substantial growth, more than doubling to 45%, while the proportion among those aged 45 to 59 went up by a more modest 10 points to 40%. In contrast, the figure for the oldest group slipped by 5 points to 30%, so that it moved from first place to last.",
+      "bahas": {
+        "id": "Baca grafik ini dua arah: naik turunnya antara dua tahun, dan pola dari muda ke tua di dalam satu tahun. Pola kedua sering terlewat, padahal di situ ciri terpentingnya, yaitu urutan usia yang terbalik. Siapkan variasi untuk menyebut kelompok usia: \"those aged 18 to 29\", \"the youngest adults\", \"the next group\".",
+        "en": "Read this chart in two directions: the change between the two years, and the pattern from young to old within one year. The second is often missed, yet it holds the key feature, the reversed order of the age groups. Prepare several ways to name the groups: \"those aged 18 to 29\", \"the youngest adults\", \"the next group\"."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "13f64fb607a30d5c"
+  }
+}

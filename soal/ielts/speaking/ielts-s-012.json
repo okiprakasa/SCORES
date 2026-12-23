@@ -1,0 +1,110 @@
+{
+  "skema": 1,
+  "id": "ielts-s-012",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "speaking",
+  "judul": "A Clear Explainer",
+  "tingkat": 3,
+  "menit": 14,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "part1",
+      "tema": "Your family",
+      "tanya": "Do you come from a large family or a small one?"
+    },
+    {
+      "id": 2,
+      "jenis": "part1",
+      "tema": "Your family",
+      "tanya": "Who are you most similar to in your family?"
+    },
+    {
+      "id": 3,
+      "jenis": "part1",
+      "tema": "Your family",
+      "tanya": "What do you usually do when your family gets together?"
+    },
+    {
+      "id": 4,
+      "jenis": "part1",
+      "tema": "Your family",
+      "tanya": "How often do you see your relatives?"
+    },
+    {
+      "id": 5,
+      "jenis": "part1",
+      "tema": "Reading",
+      "tanya": "Do you enjoy reading?"
+    },
+    {
+      "id": 6,
+      "jenis": "part1",
+      "tema": "Reading",
+      "tanya": "What did you like to read as a child?"
+    },
+    {
+      "id": 7,
+      "jenis": "part1",
+      "tema": "Reading",
+      "tanya": "Do you prefer reading on paper or on a screen?"
+    },
+    {
+      "id": 8,
+      "jenis": "part1",
+      "tema": "Reading",
+      "tanya": "At what time of day do you usually read?"
+    },
+    {
+      "id": 9,
+      "jenis": "part2",
+      "tanya": "Describe someone you know who is good at explaining things.",
+      "poin": [
+        "who this person is",
+        "what kinds of things they explain",
+        "how they explain them",
+        "and explain why you think they are so good at it"
+      ],
+      "contoh": "The person who comes to mind straight away is my cousin Laras. She's a physiotherapist, she's about five years older than me, and in our family she's the one everybody rings when they don't understand something.\n\nIt's mostly medical things, as you'd expect. When my dad came home from hospital with four different kinds of tablets, he was completely lost. But it isn't only that. She explained to me how a home loan works, and she once got my grandmother using video calls in a single afternoon, which the rest of us had been trying to do for months.\n\nWhat she does is, she asks you questions first. With my dad, she didn't read out the leaflet. She said, \"Tell me what you do between getting up and lunchtime,\" and then she matched each tablet to something he already does, so the white one goes with his coffee, and so on. She drew it on the back of an envelope, and that envelope was on our fridge for a year.\n\nAnd then she makes you explain it back to her, which is a bit annoying, to be honest, but it works, because that's when you find out which bit you haven't understood.\n\nI think the reason she's so good is that she never makes you feel slow. Some clever people sort of sigh when you ask them the same thing twice. Laras just tries another way round.",
+      "bahas": {
+        "id": "Kartu tentang orang sering berakhir sebagai daftar sifat. Gantinya, siapkan satu adegan yang menunjukkan kemampuannya, seperti obat dan amplop di contoh ini, lengkap dengan satu kalimat yang ia ucapkan. Untuk butir terakhir, bandingkan ia dengan orang lain yang kurang sabar.",
+        "en": "Cards about a person often end up as a list of qualities. Instead, prepare one scene that shows the skill, like the tablets and the envelope here, including one sentence the person said. For the last point, compare them with other people who are less patient."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "part3",
+      "tanya": "Which jobs require people to explain things clearly?"
+    },
+    {
+      "id": 11,
+      "jenis": "part3",
+      "tanya": "Why are some experts unable to explain their subject to ordinary people?"
+    },
+    {
+      "id": 12,
+      "jenis": "part3",
+      "tanya": "Do children learn better from their parents or from teachers?"
+    },
+    {
+      "id": 13,
+      "jenis": "part3",
+      "tanya": "Has the internet made it easier to understand complicated subjects?"
+    },
+    {
+      "id": 14,
+      "jenis": "part3",
+      "tanya": "Should scientists be responsible for making sure the public understands their work?"
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "b0bc73f9b08ec073"
+  }
+}

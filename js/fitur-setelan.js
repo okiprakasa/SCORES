@@ -1,4 +1,6 @@
 // Setelan: tes dan target, waktu belajar, tampilan, akun, penyimpanan, dan info.
+import { hapusAudio, ukuranAudio } from './audio.js';
+import { keluarSemua } from './kelompok.js';
 import { APP_VERSION, buka, segarkan } from './app.js';
 import { db } from './db.js';
 import { KODE_TES, TES, bagianTes } from './format-tes.js';
@@ -7,7 +9,7 @@ import { RIWAYAT } from './riwayat.js';
 import { setelan, tesKini, ubahSetelan, ubahTes } from './setelan.js';
 import * as sync from './sync.js';
 import { bahasa, setBahasa, t } from './teks.js';
-import { dialog, ganti, h, kabar, tambah, tanggal, tglPanjang, unduh } from './util.js';
+import { dialog, ganti, h, kabar, megabyte, tambah, tanggal, tglPanjang, unduh } from './util.js';
 
 const pilih = (id, label, nilai, isi, onchange) => h('div', { class: 'isian' }, h('label', { for: id }, label), h('select', { id, onchange: (e) => onchange(e.target.value) }, isi.map(([v, teks]) => h('option', { value: String(v), selected: String(v) === String(nilai) }, teks))));
 
@@ -61,6 +63,7 @@ async function kartuAkun() {
         if (!a) return;
         if (await sync.milikAkunLain(a.uid) && !(await dialog(t('setelan.akunLain'), t('setelan.akunLainJelas'), [{ teks: t('umum.batal'), nilai: false }, { teks: t('setelan.gantiAkun'), nilai: true, bahaya: true }]))) { await sync.batalMasuk(); return; }
         await sync.pakaiAkun(a.uid);
+        if (localStorage.getItem('scores.undangan')) history.replaceState(null, '', '#/kebiasaan'); // tanpa menggambar layarnya sekarang, supaya kodenya masih ada setelah dimuat ulang
         location.reload();
       }).catch((e) => kabar(t(sync.pesanGalat(e))));
     } }, t('setelan.masukGoogle'));
@@ -72,14 +75,21 @@ async function kartuAkun() {
 }
 async function kartuData() {
   const pakai = await navigator.storage?.estimate?.().catch(() => null);
+  const kartuAudio = h('div', { class: 'daftar' });
+  const gambarAudio = async () => {
+    const { byte, paket } = await ukuranAudio();
+    ganti(kartuAudio, paket > 0 && h('p', { class: 'redup kecil' }, t('setelan.audio', { n: paket, mb: megabyte(byte) })), paket > 0 && h('button', { class: 'tombol', onclick: async () => { await hapusAudio(); kabar(t('setelan.audioDihapus')); gambarAudio(); } }, t('setelan.hapusAudio')));
+  };
+  await gambarAudio();
   return h('section', { class: 'kartu' }, h('h2', {}, t('setelan.data')),
     pakai && h('p', { class: 'redup kecil' }, t('setelan.pemakaian', { mb: (pakai.usage / 1048576).toFixed(1).replace('.', bahasa() === 'id' ? ',' : '.') })),
+    kartuAudio,
     h('button', { class: 'tombol', onclick: async () => unduh(`scores-${tanggal()}.json`, new Blob([JSON.stringify(await db.ekspor(), null, 1)], { type: 'application/json' })) }, t('setelan.unduhData')),
     h('button', { class: 'tombol bahaya', onclick: async () => {
       const masuk = !!sync.akun();
       const akunTertinggal = !masuk && !!(await db.kv('pemilik'));
       if (!(await dialog(t('setelan.hapusSemua'), t(masuk ? 'setelan.hapusAkunJelas' : akunTertinggal ? 'setelan.hapusPerangkatSaja' : 'setelan.hapusJelas'), [{ teks: t('umum.batal'), nilai: false }, { teks: t('setelan.hapusYa'), nilai: true, bahaya: true }]))) return;
-      try { if (masuk) await sync.hapusAkun(); else await db.kosongkan(); } catch (e) { kabar(t(sync.pesanGalat(e))); return; }
+      try { if (masuk) await sync.hapusAkun(keluarSemua); else await db.kosongkan(); } catch (e) { kabar(t(sync.pesanGalat(e))); return; }
       buka('mulai'); location.reload();
     } }, t('setelan.hapusSemua')));
 }

@@ -1,0 +1,252 @@
+{
+  "skema": 1,
+  "id": "ielts-l-006",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "listening",
+  "ke": 2,
+  "judul": "The Harbour Festival",
+  "tingkat": 2,
+  "menit": 7,
+  "status": "tayang",
+  "teks": [
+    {
+      "p": "1",
+      "judul": "The Harbour Festival",
+      "suara": {
+        "Narrator": "bm_george",
+        "Nick": "bm_fable"
+      },
+      "isi": "Narrator: Part two.\nNarrator: You will hear a radio presenter giving information about a harbour festival.\nNarrator: First, you have some time to look at questions eleven to fourteen.\n(jeda 25)\nNarrator: Now listen carefully and answer questions eleven to fourteen.\n(jeda 2)\nNick: Good morning. You're listening to Coast Radio, and I'm Nick Barton. Now, it's only three weeks until the Selby Bay Harbour Festival, and I know many of you go every year. So let me tell you what's happening, because there have been a few changes.\nNick: First, the dates. It's in the middle of June, as always. But in the past, it's only been on Saturday and Sunday. This year the fun begins on Friday morning, so there's an extra day to enjoy it.\nNick: I've had several calls from people who've heard that you'll have to pay to get in. I'm happy to say that's not true.\nNick: Entry is still free. And there's another rumour that there won't be any fireworks. There will. Ten o'clock on Saturday night, the same as last year.\nNick: What is different is how you can get there. For the first time, there'll be a ferry from Castle Point, every half hour, right into the middle of the harbour. It's a lovely way to arrive, and it only takes fifteen minutes.\nNick: Now, some practical advice. If you're driving, please don't try to leave your car anywhere near the harbour. Those narrow streets get completely blocked. Use the field behind the school on Mill Road, and take the free bus from there.\nNick: People always ask me about money. Last year I told you to bring cash, because so many stalls didn't take cards. Well, you can forget about that now. Everybody takes them.\nNick: As for the evening concerts, you can't reserve a place for those, so just turn up. And if you've got a dog, bring it along, as long as you keep it on a lead.\nNick: But do think about what you put on your feet. The harbour wall gets very wet, and last year two people slipped and hurt themselves. So no sandals, please. Something flat and strong is best.\n(jeda 1)\nNarrator: Before you hear the rest of the programme, you have some time to look at questions fifteen to twenty.\n(jeda 20)\nNarrator: Now listen and answer questions fifteen to twenty.\n(jeda 2)\nNick: Okay, let's look at some of the events themselves. The boat race is on Saturday afternoon. Teams build a boat out of nothing but cardboard, and then try to cross the harbour in it.\nNick: Usually there's a waiting list, but this time only five teams have signed up, and they'd like at least ten. So if you've got some friends and a lot of cardboard, ring the festival office today.\nNick: Next, the cookery demonstrations. These have been held in a big tent on the beach ever since the festival started, but it was always too windy.\nNick: So this year, whatever the weather, they'll be in the old fish market instead. Come hungry, because you'll get to taste everything.\nNick: If you like history, don't miss the lighthouse tours. They run all day, every day, and they're free. But the stairs are narrow, so only eight people can go up at a time.\nNick: That means you have to reserve a place, and you can do that on the festival website. Don't wait until the day, because there'll be nothing left.\nNick: On Sunday morning, it's the sandcastle competition. I know we think of this as something for the children, but adults can enter as well, and frankly, they take it far more seriously.\nNick: It costs two pounds to take part, and all of that goes to the local children's hospital.\nNick: Then there are the storytelling evenings, in the garden of the Anchor Hotel. They'll be outside even if it rains, so take a coat.\nNick: Now, the word storytelling might make you think of bedtime and fairy tales. Not here! These are ghost stories, and some of them are extremely frightening, so nobody under eighteen will be allowed in.\nNick: And finally, the craft market, with jewellery, paintings and pots. A few of the stalls belong to students, but most are run by professional artists. It's along the harbour wall, just as it was last year.\nNick: But nobody wants to buy a wet painting, so if it rains, all the stalls will be set up in the town hall.\nNick: That's all from me for now. Whatever you decide to do, have a wonderful time. And now, some music.\n(jeda 1)\nNarrator: That is the end of part two. You now have thirty seconds to check your answers.\n(jeda 30)",
+      "detik": 317.7,
+      "waktu": [
+        0,
+        1.3,
+        6.8,
+        11.2,
+        36.2,
+        40.8,
+        42.8,
+        55.7,
+        66.7,
+        73.4,
+        82,
+        93.6,
+        105.9,
+        116,
+        124.9,
+        135.3,
+        136.3,
+        142.3,
+        162.3,
+        166.3,
+        168.3,
+        178.5,
+        189,
+        197.6,
+        205.2,
+        214.5,
+        222.5,
+        233.2,
+        239.1,
+        246.6,
+        257.6,
+        269.2,
+        275.6,
+        281.6,
+        282.6,
+        287.3
+      ]
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "petunjuk": "Choose TWO correct answers for each question."
+    },
+    {
+      "id": "b",
+      "judul": "Festival events",
+      "petunjuk": "What does Nick say about each of the following events? Choose the correct answer from the list. There are more answers than questions, so you will not use them all.",
+      "pilihan": [
+        "It is for adults only.",
+        "It is organised by students.",
+        "It raises money for charity.",
+        "It needs more people to take part.",
+        "It must be booked in advance.",
+        "It will take place indoors if the weather is bad.",
+        "It happens twice a day.",
+        "It has been moved to a new location."
+      ]
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "pilihan",
+      "kelompok": "a",
+      "pilih": 2,
+      "tanya": "Which TWO things are new at this year's festival?",
+      "pilihan": [
+        "It lasts longer.",
+        "It is in a different month.",
+        "Visitors have to pay to enter.",
+        "Visitors can travel there by boat.",
+        "There is a firework display."
+      ],
+      "jawab": [
+        "It lasts longer.",
+        "Visitors can travel there by boat."
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "This year the fun begins on Friday morning, so there's an extra day to enjoy it."
+      },
+      "bahas": {
+        "id": "Festival dimulai hari Jumat sehingga bertambah satu hari, dan untuk pertama kalinya ada feri dari Castle Point. Bulannya tetap Juni, masuknya tetap gratis, dan kembang api sudah ada tahun lalu.",
+        "en": "The festival now starts on Friday, so it is a day longer, and there is a ferry from Castle Point for the first time. It is still in June, entry is still free, and there were fireworks last year too."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "pilihan",
+      "kelompok": "a",
+      "pilih": 2,
+      "tanya": "Which TWO pieces of advice does Nick give to visitors?",
+      "pilihan": [
+        "Bring some cash.",
+        "Do not park close to the harbour.",
+        "Reserve seats for the concerts.",
+        "Leave dogs at home.",
+        "Wear suitable shoes."
+      ],
+      "jawab": [
+        "Do not park close to the harbour.",
+        "Wear suitable shoes."
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "please don't try to leave your car anywhere near the harbour"
+      },
+      "bahas": {
+        "id": "Nick meminta orang tidak parkir di dekat pelabuhan, dan memakai alas kaki yang rata dan kuat. Uang tunai adalah nasihat tahun lalu, konser tidak bisa dipesan, dan anjing boleh dibawa.",
+        "en": "He tells drivers not to leave their cars near the harbour, and tells visitors to wear something flat and strong on their feet. Bringing cash was last year's advice, concerts cannot be reserved, and dogs are welcome."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "the boat race",
+      "jawab": [
+        "It needs more people to take part."
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "this time only five teams have signed up, and they'd like at least ten"
+      },
+      "bahas": {
+        "id": "Baru lima tim yang mendaftar, padahal panitia ingin sedikitnya sepuluh. Daftar tunggu hanya terjadi pada tahun-tahun biasa.",
+        "en": "Only five teams have signed up and the organisers want at least ten. The waiting list is what usually happens, not what is happening this year."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "the cookery demonstrations",
+      "jawab": [
+        "It has been moved to a new location."
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "So this year, whatever the weather, they'll be in the old fish market instead."
+      },
+      "bahas": {
+        "id": "Demonstrasi memasak pindah dari tenda di pantai ke bekas pasar ikan. Ini berlaku apa pun cuacanya, jadi bukan hanya bila hujan.",
+        "en": "They have moved from a tent on the beach to the old fish market. This is true whatever the weather, so it is not a plan for bad weather only."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "the lighthouse tours",
+      "jawab": [
+        "It must be booked in advance."
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "That means you have to reserve a place, and you can do that on the festival website."
+      },
+      "bahas": {
+        "id": "Hanya delapan orang yang bisa naik sekaligus, jadi tempat harus dipesan lewat situs web. Turnya berlangsung sepanjang hari, bukan dua kali sehari.",
+        "en": "Only eight people can go up at a time, so places have to be reserved on the website. The tours run all day, not twice a day."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "the sandcastle competition",
+      "jawab": [
+        "It raises money for charity."
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "It costs two pounds to take part, and all of that goes to the local children's hospital."
+      },
+      "bahas": {
+        "id": "Biaya ikut dua pound diserahkan ke rumah sakit anak. Orang dewasa boleh ikut, tetapi lomba ini juga untuk anak-anak.",
+        "en": "The two-pound fee goes to the children's hospital. Adults can enter, but the competition is for children too."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "the storytelling evenings",
+      "jawab": [
+        "It is for adults only."
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "some of them are extremely frightening, so nobody under eighteen will be allowed in"
+      },
+      "bahas": {
+        "id": "Ceritanya sangat menakutkan sehingga hanya untuk usia 18 tahun ke atas. Acaranya tetap di luar ruangan walaupun hujan.",
+        "en": "The ghost stories are so frightening that nobody under eighteen can go in. The event stays outside even if it rains."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "the craft market",
+      "jawab": [
+        "It will take place indoors if the weather is bad."
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "if it rains, all the stalls will be set up in the town hall"
+      },
+      "bahas": {
+        "id": "Bila hujan, semua kios dipindahkan ke balai kota. Letaknya sama dengan tahun lalu, dan mahasiswa hanya memiliki beberapa kios.",
+        "en": "If it rains, the stalls will be in the town hall. The usual place is the same as last year, and students have only a few of the stalls."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "fdd2bb38008558f8",
+    "didengar": "mesin 2026-12-24"
+  },
+  "audio": {
+    "kb": 1862,
+    "sidik": "42465656c980702f"
+  }
+}

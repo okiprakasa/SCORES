@@ -1,11 +1,17 @@
 import { TES, tugas } from '../../js/format-tes.js';
-import { bandKriteria, bandWritingIelts, cefr, kombinasiTarget, skorAkhir, skorBagian, skorButuh, skorLama, skorSpeakingIbt, skorWritingIbt } from '../../js/konversi.js';
+import { bandKriteria, bandWritingIelts, cefr, kombinasiTarget, skorAkhir, skorBagian, skorButuh, skorLama, skorLangkah, skorSpeakingIbt, skorWritingIbt } from '../../js/konversi.js';
 
 export default ({ sama, benar }) => {
   const i = (l, r, w, s) => skorAkhir('ielts-ac', { listening: l, reading: r, writing: w, speaking: s });
   sama('IELTS 7,75 menjadi 8', i(8.5, 8.5, 7, 7), 8);
   sama('IELTS 7,625 menjadi 7,5', i(8.5, 8, 7, 7), 7.5);
   sama('IELTS 6,25 menjadi 6,5', i(6.5, 6.5, 6, 6), 6.5);
+  // skor satu bagian di simulasi
+  const L = (...x) => skorLangkah(x);
+  sama('simulasi: Writing IELTS, Task 2 berbobot dua kali', L({ jenis: 'task1', skor: 6 }, { jenis: 'task2', skor: 7.5 }), 7);
+  sama('simulasi: Writing iBT ikut menghitung Build a Sentence', L({ jenis: 'susun', benar: 2, dari: 10 }, { jenis: 'email', skor: 6, tugas: 5 }, { jenis: 'diskusi', skor: 6, tugas: 5 }), 4);
+  sama('simulasi: Speaking iBT dari wawancara', L({ jenis: 'ulang', benar: 3, dari: 7 }, { jenis: 'interview', skor: 4.5 }), 4.5);
+  sama('simulasi: ada yang belum dinilai', [L({ jenis: 'task1', skor: 6 }, { jenis: 'task2', skor: null }), L({ jenis: 'latihan', skor: null })], [null, null]);
   sama('belum lengkap', skorAkhir('ielts-ac', { listening: 8 }), null);
   sama('iBT 5,25 menjadi 5,5', skorAkhir('ibt', { reading: 5.5, listening: 5.5, writing: 5, speaking: 5 }), 5.5);
   sama('ITP rata-rata kali sepuluh', skorAkhir('itp', { listening: 55, structure: 55, reading: 55 }), 550);

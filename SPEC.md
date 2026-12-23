@@ -203,6 +203,8 @@ Untuk TOEFL iBT 5.5: Reading 6, Listening 6, Writing 5, Speaking 5 menghasilkan 
 - Pertanyaan bisa diperdengarkan, tidak hanya dibaca.
 - **Cadangan bila perekaman gagal:** tombol **Pilih berkas rekaman**, sehingga pengguna bisa merekam dengan perekam bawaan HP. Pewaktu tetap berjalan tanpa rekaman.
 
+**Listen and Repeat:** tujuh kalimat diputar satu kali, langsung direkam sesudahnya. Di akhir, pengguna membandingkan suaranya dengan aslinya dan menilai sendiri: sama persis, ada yang beda, atau banyak terlewat. Rekamannya hanya di memori dan hilang saat layar ditutup. Bila audionya gagal, kalimat dibacakan suara bawaan perangkat.
+
 Empat jalan menuju penilaian. Aplikasi hanya menampilkan yang bisa dipakai di perangkat itu dan mengingat pilihan terakhir:
 
 | Jalan | Cara kerja | Bisa menilai pengucapan |
@@ -254,6 +256,10 @@ salah: <kalimat salah> => <perbaikan> [jenis]
 - **Mode belajar:** pembahasan langsung setelah menjawab, tidak menghitung skor, audio bisa diputar ulang, transkrip bisa dibuka.
 - **Mode tes:** berwaktu, audio diputar sekali, pembahasan di akhir. Tampilannya polos tanpa animasi dan warna ramai.
 - Setiap pembahasan menunjukkan **kalimat bukti** di bacaan atau transkrip dan alasan pilihan lain salah.
+- **Audio:** tombol Unduh untuk offline menyebut ukurannya, dan Setelan menyediakan tombol untuk menghapusnya lagi. Pemutar mode belajar punya jeda, mundur 5 detik, penggeser, dan tiga kecepatan. Pembahasan punya tombol **Dengar buktinya**, yang memutar kalimat buktinya saja.
+- **Mode tes Listening:** IELTS menampilkan soal selama audio dan menyambung sendiri ke bagian berikutnya. TOEFL iBT menampilkan soal setelah audionya selesai dan tidak bisa kembali. Audio yang terputus (telepon masuk, aplikasi ditutup) dilanjutkan dari tempat terakhir.
+- Nomor soal Listening IELTS mengikuti bagiannya: bagian 2 mulai dari 11, sama dengan yang disebut narator.
+- Soal Listening di Buku Kesalahan memutar potongan audio yang memuat jawabannya, tanpa transkrip sebelum dijawab.
 - Penilaian isian singkat IELTS: huruf besar dan kecil diabaikan, ejaan harus benar, batas jumlah kata diperiksa, semua jawaban yang diterima tertulis di berkas soal.
 
 ### 4.8 Kata dan Buku Kesalahan
@@ -278,8 +284,9 @@ salah: <kalimat salah> => <perbaikan> [jenis]
 ### 4.9 Hari beruntun dan kelompok
 
 - Satu hari dihitung bila paling sedikit satu tugas selesai. Batas harinya tengah malam menurut waktu perangkat.
-- Satu hari libur per minggu tidak memutus hitungan.
+- Satu hari libur per minggu (Senin sampai Minggu) tidak memutus hitungan, dan tidak ikut dihitung.
 - Pengguna bisa membuat kelompok dan membagikan kodenya. Anggota hanya melihat **nama panggilan, jumlah hari beruntun, dan apakah hari ini sudah belajar**. Tes, target, dan skor tidak pernah ikut terkirim ke dokumen kelompok.
+- Paling banyak lima kelompok per orang. Undangan berupa tautan dan kode 10 huruf.
 - Bergabung bersifat pilihan dan bisa keluar kapan saja. Catatan di kelompok ikut terhapus saat keluar.
 
 ### 4.10 Kemajuan, buku, dan latihan resmi
@@ -287,7 +294,7 @@ salah: <kalimat salah> => <perbaikan> [jenis]
 - Grafik skor per bagian terhadap target, dengan penanda beda untuk skor resmi, skor buku, skor SCORES, dan perkiraan chatbot.
 - **Catat dari buku:** pilih buku dan nomor tes, lalu isi jumlah benar atau skor. Kunci jawaban buku tidak disimpan di aplikasi.
 - **Latihan resmi:** daftar tautan ke bahan gratis IELTS dan ETS. Setelah kembali, aplikasi menawarkan mencatat skornya. Tautan diperiksa otomatis setiap bulan.
-- **Simulasi:** satu bagian penuh atau seluruh tes, dengan urutan dan waktu seperti aslinya.
+- **Simulasi:** satu bagian penuh atau seluruh tes, dengan urutan dan waktu seperti aslinya. Soalnya diambil dari paket yang paling lama tidak dikerjakan: tiga bacaan IELTS digabung menjadi 40 soal dengan 60 menit bersama, empat bagian Listening disambung. Kemajuannya tersimpan tujuh hari, jadi bagian berikutnya boleh dikerjakan di hari lain. Skor akhir muncul setelah semua bagian punya skor, dengan label perkiraan.
 
 ### 4.11 Offline
 
@@ -365,6 +372,15 @@ Satu paket soal satu berkas JSON: `soal/<tes>/<bagian>/<id>.json`. Daftarnya di 
 - `teks[]`: `{p, isi}` per paragraf untuk IELTS. TOEFL iBT dan Listening: satu entri per teks, `{p, jenis, judul, isi}` dengan jenis `lengkapi`, `harian`, `akademik`, `percakapan`, `pengumuman`, `kuliah`, `tanggapan`, dan setiap soal menunjuk teksnya lewat `p`.
 - TOEFL iBT adaptif: `tahap: {satu: [p…], mudah: [p…], sulit: [p…]}`. Jumlah soal tiap tahap sama dengan `js/format-tes.js`.
 
+**Paket beraudio** (Listening dan Listen and Repeat). Berkasnya di `audio/<id paket>/<p>.mp3`, satu per entri `teks[]`:
+
+- `suara`: `{nama pembicara: kode suara Kokoro}`. Kode yang boleh dipakai ada di `SUARA` di `tests/bentuk-audio.mjs`.
+- `isi`: satu baris per giliran, `Nama: kalimat`. Baris `(jeda 20)` berarti diam 20 detik.
+- `detik`, `waktu[]` (detik mulai tiap baris), serta `audio: {kb, sidik}` di tingkat paket diisi `alat/buat-audio.py`, tidak ditulis tangan. Naskah yang berubah setelah audionya dibuat tertangkap `cek-soal.mjs`.
+- IELTS Listening: satu paket per bagian (`ielts/listening/ielts-l-001`), dengan `ke` 1 sampai 4 dan 10 nomor soal. Satu set berisi empat paket berurutan. Naskahnya memuat narator dan jeda membaca soal seperti di tes. Urutan soal mengikuti urutan jawabannya di audio.
+- TOEFL iBT Listening: satu set adaptif per paket (`ibt/listening/ibt-l-001`), satu entri `teks` per audio. Soal `tanggapan` ber-`tanya` "Choose the best response."
+- `ulang`: `ibt/speaking/ibt-u-001`, 7 soal. `tanya` adalah kalimat yang ditirukan, `p` menunjuk audionya, dan `teks[].isi` memuat kalimat yang sama.
+
 **Paket kata** di `soal/kata/<id>.json`: `{skema, id, judul: {id, en}, tes[], tingkat, status, kata: [{k, jenis, ipa, arti, contoh, pasangan[]}]}`. `k` huruf kecil dan unik di semua paket, `contoh` memuat kata itu, `pasangan` dua sampai empat. Daftarnya di `soal/kata.json`.
 
 - `tinjau` diisi `alat/uji-buta.mjs`, termasuk `sidik` isi soal. Soal yang diubah setelah uji buta harus diuji lagi. Paket beraudio juga butuh `tinjau.didengar` dari pemilik.
@@ -406,6 +422,7 @@ Setiap soal punya tombol **Laporkan soal ini** yang menyiapkan laporan untuk dis
 - MP3 mono 48 kbps, sekitar 0,36 MB per menit.
 - **Batasan:** Kokoro hanya punya aksen Amerika dan Inggris. IELTS juga memakai aksen lain seperti Australia, jadi aplikasi menyarankan latihan resmi untuk melengkapinya.
 - Setiap berkas didengarkan utuh oleh manusia sebelum tayang. Nama, angka, dan ejaan yang dibacakan paling sering salah.
+- **Pengecualian atas izin pemilik (24 Desember 2026):** paket boleh tayang setelah lolos `python3 alat/buat-audio.py cek`, yaitu pengenal suara Whisper mendengar paling banyak 6% kata yang berbeda dengan naskah dan selisihnya sudah dibaca. Hasilnya dicatat jujur sebagai `tinjau.didengar: "mesin <tanggal>"`, dan layar latihannya memberi tahu bahwa audionya baru diperiksa mesin. Pemilik yang sudah mendengarkan mengganti isinya dengan nama dan tanggalnya, lalu keterangan itu hilang.
 
 ---
 
@@ -455,7 +472,8 @@ index.html  privasi.html  manifest.webmanifest  sw.js  firestore.rules
 css/        app.css, tes.css, laptop.css
 js/         app.js, teks-id.js, teks-en.js, format-tes.js, konversi.js,
             rencana.js, ulang.js, nilai.js, prompt.js, baca-hasil.js,
-            rekam.js, audio.js, db.js, sync.js, fitur-*.js
+            rekam.js, audio.js, gabung.js, simulasi.js, kebiasaan.js, kelompok.js,
+            db.js, sync.js, fitur-*.js
 soal/       daftar.json, ielts/, ielts-ac/, ielts-gt/, ibt/, itp/, kata/
 audio/      <id paket>/*.mp3
 alat/       rilis.mjs, status.mjs, peta.mjs, intip.mjs, ukur.mjs, uji-buta.mjs,

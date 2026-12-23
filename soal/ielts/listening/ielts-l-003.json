@@ -1,0 +1,311 @@
+{
+  "skema": 1,
+  "id": "ielts-l-003",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "listening",
+  "ke": 3,
+  "judul": "A Study of a Town Square",
+  "tingkat": 3,
+  "menit": 7,
+  "status": "tayang",
+  "teks": [
+    {
+      "p": "1",
+      "judul": "A Study of a Town Square",
+      "suara": {
+        "Narrator": "bm_george",
+        "Maya": "af_heart",
+        "Daniel": "bm_lewis"
+      },
+      "isi": "Narrator: Part three.\nNarrator: You will hear two geography students, Maya and Daniel, discussing a project about how people use a town square.\nNarrator: First, you have some time to look at questions twenty-one to twenty-five.\n(jeda 25)\nNarrator: Now listen carefully and answer questions twenty-one to twenty-five.\n(jeda 2)\nDaniel: Hi, Maya. Have you got time to talk about the project?\nMaya: Yes, good idea. We have to hand in the plan on Friday. So, we're definitely going to study the Market Square, and not the park?\nDaniel: I think so. I know the park would have been easier, because it's right next to the campus.\nMaya: True, but when I went there, it was nearly all students. In the square you get everyone. Office workers, families, old people, tourists. That's what we need.\nDaniel: Exactly. Doctor Lane suggested the park as well, but when I explained our reasons, she said she was happy with the square.\nMaya: Good. And you did a practice observation there last week, didn't you? How did it go?\nDaniel: It was really interesting. I was there at lunchtime, so I expected it to be busy, and it was. And I thought most people would only stay for a few minutes, which was right too.\nDaniel: What I didn't expect was where they sat. Half the benches were empty, and people were sitting on the steps of the old town hall instead.\nMaya: Really? On cold stone steps?\nDaniel: Yes. I suppose you get a better view from there.\nMaya: That's a bit like something in the article by Carter. Did you finish it?\nDaniel: I did. I thought it was rather old, to be honest. It's from nineteen ninety-eight.\nMaya: I don't mind that. People haven't changed that much. My problem is that he only watched people on warm, sunny days, and then he makes big claims about how squares are used all year.\nDaniel: Oh, I missed that. He did visit a lot of different towns, though.\nMaya: He did, yes. That's the good part.\nDaniel: So, how are we going to record what we see? I tried to write notes last week, and it was hopeless. There was too much going on.\nMaya: What about taking photographs? One every ten minutes, say.\nDaniel: I thought of that, but we'd need permission from everyone in the picture.\nMaya: Oh, of course. Then why don't we print a simple map of the square, and put a mark on it for each person?\nDaniel: Yes, that would work. A circle for someone sitting, and a cross for someone standing. Let's do that.\nMaya: And what about talking to people as well? I'd like to know why they choose a certain place.\nDaniel: Hmm. I'm not sure we've got time for interviews.\nMaya: They don't have to be long. If we only ask two or three questions, it'll take a minute each.\nDaniel: Well, if it's only two or three, then yes, I'm happy with that.\nMaya: Great. And we can ask anybody, not just the people who are sitting down.\n(jeda 1)\nNarrator: Before you hear the rest of the conversation, you have some time to look at questions twenty-six to thirty.\n(jeda 20)\nNarrator: Now listen and answer questions twenty-six to thirty.\n(jeda 2)\nDaniel: Right, let's decide who's doing what. First of all, somebody has to write to the town council, to tell them about the project.\nMaya: I can do that, if you like.\nDaniel: Actually, I've already got the name of the right person there, so leave that one to me.\nMaya: Okay, thanks. Then there's the map. We need that before we can start.\nDaniel: I suppose we could draw it together.\nMaya: No, there's no need for two of us. I did a course on map drawing last year, so it won't take me long.\nDaniel: Great, it's yours. I'm terrible at that sort of thing. Now, the main observation. That's on Saturday, from ten until four.\nMaya: Six hours. That's a long day.\nDaniel: Well, you could do the morning, and I could take over at one o'clock.\nMaya: I think we'd miss too much. One person can't watch the whole square. It's better if we're there together, all day.\nDaniel: Fair enough. We'll do the whole thing side by side.\nMaya: After that, we've got to put all the numbers into the computer and make the graphs. I know you enjoy that.\nDaniel: I do, normally, but I've got an exam that week. Could you possibly take that on?\nMaya: Um, yes, all right. But then I won't have time for the background reading. We need at least five more articles, and somebody has to write a summary of each one.\nDaniel: That's no problem. I can do those after my exam.\nMaya: Are you sure? I've got a list of titles from last term that I can send you. I haven't read any of them, though.\nDaniel: That would be a help. I'll read them, and I'll write the summaries. That seems fair to me.\nMaya: Me too. So, shall we meet on Thursday, and check the plan before we hand it in?\nDaniel: Yes. Thursday, at two, in the library.\n(jeda 1)\nNarrator: That is the end of part three. You now have thirty seconds to check your answers.\n(jeda 30)",
+      "detik": 362.2,
+      "waktu": [
+        0,
+        1.4,
+        9.1,
+        13.7,
+        38.7,
+        43.5,
+        45.5,
+        49.3,
+        57.6,
+        63.2,
+        73.1,
+        81.4,
+        86.4,
+        97.8,
+        106.2,
+        108.6,
+        112,
+        116.2,
+        121.4,
+        132.9,
+        137.4,
+        139.9,
+        148.3,
+        152,
+        156.5,
+        162.7,
+        169.7,
+        174.7,
+        177.9,
+        183.4,
+        187.8,
+        191.7,
+        192.7,
+        199.1,
+        219.1,
+        223.1,
+        225.1,
+        233.3,
+        235.3,
+        240.8,
+        245.2,
+        248.1,
+        254.4,
+        263.1,
+        265.4,
+        269.8,
+        276.6,
+        280.2,
+        286.6,
+        292.3,
+        302.1,
+        306,
+        312.3,
+        318.1,
+        323.2,
+        325.9,
+        326.9,
+        331.8
+      ]
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "petunjuk": "Choose the correct answer."
+    },
+    {
+      "id": "b",
+      "judul": "Tasks for the project",
+      "petunjuk": "Who will do each of the following tasks? Choose the correct answer from the list. You may use any answer more than once.",
+      "pilihan": [
+        "Maya",
+        "Daniel",
+        "both Maya and Daniel"
+      ]
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "pilihan",
+      "kelompok": "a",
+      "tanya": "Why have the students chosen to study the Market Square?",
+      "pilihan": [
+        "It is close to the university.",
+        "Their teacher recommended it.",
+        "Many different kinds of people go there."
+      ],
+      "jawab": [
+        "Many different kinds of people go there."
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "In the square you get everyone."
+      },
+      "bahas": {
+        "id": "Alun-alun didatangi segala macam orang: pekerja, keluarga, lansia, turis. Yang dekat dengan kampus dan yang disarankan Doctor Lane adalah taman.",
+        "en": "The square attracts all kinds of people. It is the park that is next to the campus and that Doctor Lane suggested."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "pilihan",
+      "kelompok": "a",
+      "tanya": "What surprised Daniel when he observed the square?",
+      "pilihan": [
+        "Many people did not use the benches.",
+        "It was busier than he had expected.",
+        "People stayed there for only a short time."
+      ],
+      "jawab": [
+        "Many people did not use the benches."
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "Half the benches were empty, and people were sitting on the steps of the old town hall instead."
+      },
+      "bahas": {
+        "id": "Daniel tidak menyangka separuh bangku kosong karena orang duduk di tangga. Keramaian dan singkatnya kunjungan justru sesuai dengan dugaannya.",
+        "en": "He did not expect to see people on the steps while half the benches were empty. He had predicted correctly that it would be busy and that people would not stay long."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "pilihan",
+      "kelompok": "a",
+      "tanya": "What does Maya criticise about Carter's article?",
+      "pilihan": [
+        "It was written too long ago.",
+        "It is based on observations in good weather only.",
+        "It covers too small a number of towns."
+      ],
+      "jawab": [
+        "It is based on observations in good weather only."
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "My problem is that he only watched people on warm, sunny days"
+      },
+      "bahas": {
+        "id": "Maya mempersoalkan pengamatan yang hanya dilakukan pada hari cerah. Usia artikel adalah keberatan Daniel, dan jumlah kotanya justru banyak.",
+        "en": "Maya's problem is that he watched people only on warm, sunny days. It is Daniel who thinks the article is old, and they agree that Carter visited many towns."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "pilihan",
+      "kelompok": "a",
+      "tanya": "How do the students agree to record what they see?",
+      "pilihan": [
+        "by writing detailed notes",
+        "by taking pictures at regular times",
+        "by marking positions on a plan of the square"
+      ],
+      "jawab": [
+        "by marking positions on a plan of the square"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "Then why don't we print a simple map of the square, and put a mark on it for each person?"
+      },
+      "bahas": {
+        "id": "Keduanya sepakat menandai posisi orang di peta. Catatan tertulis sudah dicoba dan gagal, dan foto membutuhkan izin setiap orang.",
+        "en": "They agree to mark each person on a printed map. Daniel tried written notes and found it hopeless, and photographs would need everyone's permission."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "pilihan",
+      "kelompok": "a",
+      "tanya": "What do the students decide about interviews?",
+      "pilihan": [
+        "They will not do any.",
+        "They will make them very short.",
+        "They will speak only to people who are sitting down."
+      ],
+      "jawab": [
+        "They will make them very short."
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "If we only ask two or three questions, it'll take a minute each."
+      },
+      "bahas": {
+        "id": "Daniel setuju asalkan hanya dua atau tiga pertanyaan. Ia semula ragu karena waktu, tetapi tidak menolak, dan semua orang boleh ditanya.",
+        "en": "Daniel agrees as long as there are only two or three questions. He is doubtful at first but does not refuse, and they will ask anybody, not just people sitting down."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "contacting the town council",
+      "jawab": [
+        "Daniel"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "I've already got the name of the right person there, so leave that one to me."
+      },
+      "bahas": {
+        "id": "Maya menawarkan diri, tetapi Daniel mengambilnya karena sudah tahu siapa yang harus dihubungi.",
+        "en": "Maya offers, but Daniel takes the task because he already knows whom to contact."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "drawing the map",
+      "jawab": [
+        "Maya"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "I did a course on map drawing last year, so it won't take me long."
+      },
+      "bahas": {
+        "id": "Daniel mengusulkan mengerjakannya berdua, tetapi Maya mengerjakannya sendiri karena pernah ikut kursus menggambar peta.",
+        "en": "Daniel suggests doing it together, but Maya says there is no need because she has done a course on map drawing."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "watching the square on Saturday",
+      "jawab": [
+        "both Maya and Daniel"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "It's better if we're there together, all day."
+      },
+      "bahas": {
+        "id": "Usul Daniel untuk bergantian ditolak karena satu orang tidak bisa mengawasi seluruh alun-alun. Keduanya hadir sepanjang hari.",
+        "en": "Daniel suggests taking turns, but they decide that one person would miss too much, so both will be there all day."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "producing the graphs",
+      "jawab": [
+        "Maya"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "I've got an exam that week. Could you possibly take that on?"
+      },
+      "bahas": {
+        "id": "Daniel biasanya suka membuat grafik, tetapi ada ujian minggu itu, jadi Maya menyanggupinya.",
+        "en": "Daniel normally enjoys this, but he has an exam that week, so Maya agrees to do it."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "summarising other research",
+      "jawab": [
+        "Daniel"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "I'll read them, and I'll write the summaries."
+      },
+      "bahas": {
+        "id": "Daniel membaca artikel dan menulis ringkasannya. Maya hanya mengirim daftar judul dan belum membacanya.",
+        "en": "Daniel will read the articles and write the summaries. Maya only sends him a list of titles, which she has not read."
+      }
+    }
+  ],
+  "audio": {
+    "kb": 2123,
+    "sidik": "71b6417e42bf7880"
+  },
+  "tinjau": {
+    "didengar": "mesin 2026-12-24",
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "a969a5e84aaa4572"
+  }
+}

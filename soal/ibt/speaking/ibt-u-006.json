@@ -1,0 +1,189 @@
+{
+  "skema": 1,
+  "id": "ibt-u-006",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "speaking",
+  "judul": "At the Airport",
+  "tingkat": 3,
+  "menit": 5,
+  "status": "tayang",
+  "pengantar": "You are training to help passengers at an airport. Listen and repeat what the agent says.",
+  "teks": [
+    {
+      "p": "1",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "am_puck"
+      },
+      "isi": "Guide: Have your passport ready, please.",
+      "detik": 1.9,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "2",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "am_puck"
+      },
+      "isi": "Guide: Your flight leaves from gate twelve.",
+      "detik": 2,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "3",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "am_puck"
+      },
+      "isi": "Guide: Large suitcases should be checked at this counter.",
+      "detik": 2.8,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "4",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "am_puck"
+      },
+      "isi": "Guide: Laptops and phones go in a separate tray.",
+      "detik": 2.6,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "5",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "am_puck"
+      },
+      "isi": "Guide: The shops past security have snacks and magazines.",
+      "detik": 3.1,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "6",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "am_puck"
+      },
+      "isi": "Guide: Families with small children will be asked to board before the other passengers.",
+      "detik": 4.6,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "7",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "am_puck"
+      },
+      "isi": "Guide: If you've missed your connection, the agent at the next desk can help you rebook.",
+      "detik": 4.6,
+      "waktu": [
+        0
+      ]
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "ulang",
+      "p": "1",
+      "tanya": "Have your passport ready, please.",
+      "bahas": {
+        "id": "Awali \"have\" dengan embusan /h/ dan akhiri dengan /v/, serta tekan suku pertama \"PASSport\".",
+        "en": "Begin \"have\" with a breathy /h/, end it with /v/, and stress the first syllable of \"PASSport\"."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "ulang",
+      "p": "2",
+      "tanya": "Your flight leaves from gate twelve.",
+      "bahas": {
+        "id": "\"Twelve\" berakhir dengan /lv/, dan \"leaves\" berakhir dengan /vz/.",
+        "en": "\"Twelve\" ends in /lv/, and \"leaves\" ends in /vz/."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "ulang",
+      "p": "3",
+      "tanya": "Large suitcases should be checked at this counter.",
+      "bahas": {
+        "id": "\"Suitcases\" punya tiga suku kata, SUIT-ca-ses, dengan akhiran /ɪz/.",
+        "en": "\"Suitcases\" has three syllables, SUIT-ca-ses, with the ending /ɪz/."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "ulang",
+      "p": "4",
+      "tanya": "Laptops and phones go in a separate tray.",
+      "bahas": {
+        "id": "\"Laptops\" berakhir dengan /ps/ tak bersuara, sedangkan \"phones\" berakhir dengan /nz/ yang bergetar.",
+        "en": "\"Laptops\" ends in a voiceless /ps/, while \"phones\" ends in a voiced /nz/."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "ulang",
+      "p": "5",
+      "tanya": "The shops past security have snacks and magazines.",
+      "bahas": {
+        "id": "Tekan suku kedua \"seCUrity\", dan jangan hilangkan \"-s\" di \"shops\" dan \"snacks\".",
+        "en": "Stress the second syllable of \"seCUrity\", and keep the \"-s\" in \"shops\" and \"snacks\"."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "ulang",
+      "p": "6",
+      "tanya": "Families with small children will be asked to board before the other passengers.",
+      "bahas": {
+        "id": "Di \"asked to\", bunyi /k/ sangat lemah, sehingga terdengar seperti \"ast to\".",
+        "en": "In \"asked to\", the /k/ is very weak, so it sounds like \"ast to\"."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "ulang",
+      "p": "7",
+      "tanya": "If you've missed your connection, the agent at the next desk can help you rebook.",
+      "bahas": {
+        "id": "\"Missed\" berakhir dengan /st/, dan \"next desk\" diucapkan tanpa menambah vokal di antara konsonannya.",
+        "en": "\"Missed\" ends in /st/, and \"next desk\" is said without adding a vowel between the consonants."
+      }
+    }
+  ],
+  "audio": {
+    "kb": 130,
+    "sidik": "5fd900b0883336b3"
+  },
+  "tinjau": {
+    "didengar": "mesin 2026-12-24",
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "b452077724c847dd"
+  }
+}

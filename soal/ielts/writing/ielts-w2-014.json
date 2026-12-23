@@ -1,0 +1,32 @@
+{
+  "skema": 1,
+  "id": "ielts-w2-014",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "Banning Short Flights",
+  "tingkat": 4,
+  "menit": 40,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task2",
+      "tipe": "opinion",
+      "tanya": "Some people believe that governments should ban flights between cities that can be reached by train in under four hours.\n\nTo what extent do you agree or disagree?",
+      "contoh": "Flying is among the most polluting ways to cover a short distance, so it is sometimes suggested that planes should be prohibited wherever a train can do the same job in less than four hours. I agree with this proposal in principle, but only on routes where the railway is affordable and has room for the extra passengers.\n\nThe environmental case is strong. An aircraft burns a great deal of fuel simply to take off and climb, which makes a one-hour flight particularly wasteful, while an electric train carrying several hundred people produces far lower emissions per passenger. Voluntary change has been slow because many travellers pick whatever is cheapest on the day. A ban would apply to everyone equally, including business travellers whose employers would pay almost any fare.\n\nPassengers would also lose less time than they might fear. A flight of fifty minutes usually involves a trip to an airport outside the city, a security check and a wait at the gate. Someone who takes a train from one city centre to another in three and a half hours has often spent about the same time travelling, and has been able to read or work for most of it.\n\nNevertheless, a ban introduced too early could be unjust. If trains are already full or cost twice as much as a plane ticket, families on modest incomes would simply travel less. Exceptions would be needed as well for passengers connecting to long-distance flights, since a delayed train could cost them the rest of their journey.\n\nFor these reasons, I would support such a law provided that governments first invest in frequent and reasonably priced rail services. Where that condition is met, there is little justification for flying such short distances.",
+      "bahas": {
+        "id": "Bila Anda setuju dengan syarat, sebutkan syaratnya di paragraf pertama, kembangkan di satu paragraf isi, lalu ulangi di penutup dengan kata lain. Manfaatkan juga angka di soal: contoh ini menguji batas \"empat jam\" dengan menghitung waktu dari pusat kota ke pusat kota.",
+        "en": "If you agree on a condition, name it in the first paragraph, develop it in one body paragraph and repeat it in other words at the end. Use the figure in the question too: the model tests the \"four hours\" limit by counting the time from city centre to city centre."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "f80ff543afe26fe4"
+  }
+}

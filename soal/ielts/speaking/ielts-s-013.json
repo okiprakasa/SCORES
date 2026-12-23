@@ -1,0 +1,110 @@
+{
+  "skema": 1,
+  "id": "ielts-s-013",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "speaking",
+  "judul": "An Interesting Building",
+  "tingkat": 3,
+  "menit": 14,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "part1",
+      "tema": "Your daily journey",
+      "tanya": "How do you usually get to work or college?"
+    },
+    {
+      "id": 2,
+      "jenis": "part1",
+      "tema": "Your daily journey",
+      "tanya": "How long does the journey take?"
+    },
+    {
+      "id": 3,
+      "jenis": "part1",
+      "tema": "Your daily journey",
+      "tanya": "What do you do while you are travelling?"
+    },
+    {
+      "id": 4,
+      "jenis": "part1",
+      "tema": "Your daily journey",
+      "tanya": "Would you like to change anything about your journey?"
+    },
+    {
+      "id": 5,
+      "jenis": "part1",
+      "tema": "Bags",
+      "tanya": "What kind of bag do you use most often?"
+    },
+    {
+      "id": 6,
+      "jenis": "part1",
+      "tema": "Bags",
+      "tanya": "What do you always carry with you?"
+    },
+    {
+      "id": 7,
+      "jenis": "part1",
+      "tema": "Bags",
+      "tanya": "Do you prefer small bags or large ones?"
+    },
+    {
+      "id": 8,
+      "jenis": "part1",
+      "tema": "Bags",
+      "tanya": "Have you ever left a bag somewhere by mistake?"
+    },
+    {
+      "id": 9,
+      "jenis": "part2",
+      "tanya": "Describe a building that you find interesting.",
+      "poin": [
+        "where the building is",
+        "what it looks like",
+        "what it is used for",
+        "and explain why you find it interesting"
+      ],
+      "contoh": "I'd like to tell you about an old cinema in the town where my aunt lives. It's on a corner near the bus station, and you'd probably walk straight past it, because there are so many cables and signs in front.\n\nBut if you stop and look up, it's lovely. It must be from the nineteen fifties or so. It's got a curved front, sort of like the end of a ship, with three long windows and some faded green tiles. The name used to be up there in big metal letters, and you can still see the marks where they were.\n\nThey stopped showing films years ago, and these days it's an indoor market. So you walk in past the old ticket window, which is now a key-cutting stall, and where the seats were there are rows of people selling fabric and kitchen things. The floor still slopes, though! You actually walk slightly downhill to buy a saucepan. And at the far end there's a man selling curtains right where the screen used to hang, which I think is perfect.\n\nWhy do I find it interesting? Well, partly because nobody planned it. People just needed the space and they used what was there. And also my aunt had her first date in that building, so she can point to a stall selling buckets and say, that's where your uncle spilled his drink on me. I love that such an ordinary place can still have all that in it.",
+      "bahas": {
+        "id": "Pilih bangunan yang benar-benar Anda kenal, bukan yang terkenal, supaya rinciannya tidak habis. Untuk \"what it looks like\", bergeraklah seperti kamera: dari jalan, ke depan bangunan, lalu ke dalam. Bila lupa istilah arsitektur, pakai perumpamaan seperti \"sort of like the end of a ship\".",
+        "en": "Choose a building you really know, not a famous one, so that you do not run out of detail. For \"what it looks like\", move like a camera: from the street, to the front, then inside. If you lack an architectural term, use a comparison such as \"sort of like the end of a ship\"."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "part3",
+      "tanya": "What kinds of old buildings can be seen in your area?"
+    },
+    {
+      "id": 11,
+      "jenis": "part3",
+      "tanya": "Should old buildings always be protected, even when this is expensive?"
+    },
+    {
+      "id": 12,
+      "jenis": "part3",
+      "tanya": "How do the buildings around people affect the way they feel?"
+    },
+    {
+      "id": 13,
+      "jenis": "part3",
+      "tanya": "Why do many modern cities look alike?"
+    },
+    {
+      "id": 14,
+      "jenis": "part3",
+      "tanya": "Who should decide what new buildings in a city look like?"
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "891547f13fd1ef9f"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "skema": 1,
+  "id": "ibt-i-016",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "speaking",
+  "judul": "Taking Trips",
+  "tingkat": 3,
+  "menit": 4,
+  "status": "tayang",
+  "pengantar": "A travel magazine is interviewing people about vacations. You will answer questions about trips you have taken and give your opinions about travel.",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "interview",
+      "tanya": "Let's begin with a simple question. What do you usually do when you have a few days off?",
+      "contoh": "Usually I go to my aunt's place in the mountains. It's only about three hours away, so I don't need much planning or much money. She has a small vegetable garden, and she puts me to work the minute I arrive. I pick chilies, I carry water, and by evening I'm exhausted in a good way. There's hardly any phone signal, so I sleep early. If I can't go there, I stay home and clean my room, which is less exciting. I know some people like to pack five cities into three days, but for me, a break should feel slow.",
+      "bahas": {
+        "id": "Sebut satu tempat dan dua atau tiga kegiatan nyata di sana. Tutup dengan arti liburan bagi Anda.",
+        "en": "Name one place and two or three real activities there. End with what a break means to you."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "interview",
+      "tanya": "Tell me about a place you visited that was different from what you expected.",
+      "contoh": "I'd always heard that Singapore was just shopping malls and tall buildings, so I wasn't that excited when my sister invited me. But on the second day, we took a bus to a nature reserve, and before long we were watching monkeys and a huge lizard by the water. I couldn't believe we were still in the same city. We also ate breakfast at a food center, where an old man explained how to order coffee the local way. So I came home with completely different stories from the ones I'd planned to tell. Now I try not to judge a place before I've walked around it.",
+      "bahas": {
+        "id": "Mulai dengan harapan Anda (\"I'd always heard that ...\"), lalu tunjukkan kenyataannya dengan dua hal yang Anda lihat sendiri.",
+        "en": "Start with your expectation (\"I'd always heard that ...\"), then show the reality with two things you saw yourself."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "interview",
+      "tanya": "Do you think it's better to plan every detail of a trip or to decide things along the way?",
+      "contoh": "I like something in the middle, but closer to planning. I always book the first night and the way home, and I choose one thing per day that I really want to see. Everything else stays open. I learned this with a friend who'd made a schedule with fifteen-minute blocks. We ran through a beautiful old town checking our watches, and we were both in a bad mood by lunch. But having no plan can be stressful, too, especially when it's raining and every hotel is full. So plan the parts that can ruin the trip, and leave the rest to luck.",
+      "bahas": {
+        "id": "Jawaban tengah boleh, asalkan jelas condong ke mana. Sebutkan apa yang direncanakan dan apa yang dibiarkan bebas.",
+        "en": "A middle position is fine if you show which way you lean. Say what you plan and what you leave open."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "interview",
+      "tanya": "Some people say that traveling abroad is the best way to learn about other cultures. Do you agree?",
+      "contoh": "Only partly. Going abroad can teach you a lot, but it depends on what you do there. If you stay in an international hotel and ride a tour bus, you mostly learn about hotels. Meanwhile, I learned a great deal about Japan without leaving my city, because I had a Japanese classmate for two years. We cooked together, we argued about movies, and she told me which of my ideas about her country were wrong. That was deeper than a one-week vacation. So I'd say the best way is having real conversations with people, and travel is just one way to get them.",
+      "bahas": {
+        "id": "Uji kata \"the best\" di pertanyaan: cari satu keadaan yang membuatnya tidak benar, lalu usulkan cara yang lebih baik.",
+        "en": "Test the words \"the best\" in the question: find one situation where the claim fails, then suggest something better."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "e0ddd1ec0434298e"
+  }
+}

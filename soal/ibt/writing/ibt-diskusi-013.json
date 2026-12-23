@@ -1,0 +1,41 @@
+{
+  "skema": 1,
+  "id": "ibt-diskusi-013",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Public Money for Space",
+  "tingkat": 4,
+  "menit": 10,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "diskusi",
+      "guru": "Dr. Iyer",
+      "tanya": "Next class, we will debate how governments set priorities. Space programs cost a great deal of money, and their results may take decades to appear. Some citizens feel proud of these programs, while others would prefer to spend the money on problems closer to home. Should governments continue to spend public money on exploring space? Why or why not?",
+      "teman": [
+        {
+          "nama": "Esra",
+          "isi": "I believe they should. Space missions push engineers to invent things that we later use in daily life, and they inspire children to study science. A country that stops exploring will slowly fall behind."
+        },
+        {
+          "nama": "Caleb",
+          "isi": "I would spend the money on hospitals and housing first. People who are waiting for medical treatment today can't wait for a discovery that might arrive in thirty years. Private companies can pay for rockets if they want to."
+        }
+      ],
+      "contoh": "I support public spending on space, mainly because of a benefit that Esra did not mention: looking down is as useful as looking up. Satellites help forecasters track storms, and they show farmers and fire crews what is happening across huge areas. For a fishing village, a storm warning that arrives a day early is not a luxury.\n\nCaleb suggests leaving rockets to private companies, but companies need a profit. They will gladly launch satellites for television or internet service, yet few would pay to measure melting ice and then share the data for free. That work needs public money. Caleb's concern about hospitals is still fair, so I would ask space agencies to publish what each mission costs and to put projects that help people on Earth ahead of those that mainly bring prestige.",
+      "bahas": {
+        "id": "Cari manfaat yang belum disebut siapa pun, lalu nyatakan terang-terangan: \"a benefit that ... did not mention\". Satu contoh kecil, seperti desa nelayan, membuat topik besar terasa nyata.",
+        "en": "Look for a benefit nobody has mentioned and say so openly: \"a benefit that ... did not mention.\" One small example, such as a fishing village, makes a big topic feel real."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "325290726b52a5de"
+  }
+}

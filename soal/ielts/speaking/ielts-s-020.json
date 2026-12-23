@@ -1,0 +1,110 @@
+{
+  "skema": 1,
+  "id": "ielts-s-020",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "speaking",
+  "judul": "A Useful Rule",
+  "tingkat": 4,
+  "menit": 14,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "part1",
+      "tema": "Eating out",
+      "tanya": "How often do you eat in restaurants or cafés?"
+    },
+    {
+      "id": 2,
+      "jenis": "part1",
+      "tema": "Eating out",
+      "tanya": "What kind of place do you like to eat at?"
+    },
+    {
+      "id": 3,
+      "jenis": "part1",
+      "tema": "Eating out",
+      "tanya": "Do you usually order the same thing?"
+    },
+    {
+      "id": 4,
+      "jenis": "part1",
+      "tema": "Eating out",
+      "tanya": "Who do you usually go out to eat with?"
+    },
+    {
+      "id": 5,
+      "jenis": "part1",
+      "tema": "Numbers",
+      "tanya": "Are you good at remembering numbers?"
+    },
+    {
+      "id": 6,
+      "jenis": "part1",
+      "tema": "Numbers",
+      "tanya": "Do you have a favourite number?"
+    },
+    {
+      "id": 7,
+      "jenis": "part1",
+      "tema": "Numbers",
+      "tanya": "Did you enjoy mathematics at school?"
+    },
+    {
+      "id": 8,
+      "jenis": "part1",
+      "tema": "Numbers",
+      "tanya": "What do you use numbers for in your daily life?"
+    },
+    {
+      "id": 9,
+      "jenis": "part2",
+      "tanya": "Describe a rule in a public place that you think is a good one.",
+      "poin": [
+        "what the rule is",
+        "where it applies",
+        "how people react to it",
+        "and explain why you think it is a good rule"
+      ],
+      "contoh": "The rule I've chosen is from a small beach near my uncle's village, and it's very short. There's a wooden sign at the entrance that says, whatever you bring in, you take out. And there are no bins at all, not one.\n\nThe first time I saw it, I thought it was a mistake. I mean, normally you'd ask for more bins, wouldn't you? But my uncle explained that they used to have six or seven. They were always overflowing by Sunday afternoon, and the wind blew everything into the sea. So the villagers took them away and put a man at the gate who gives everybody a cloth bag. You pay a small deposit, and you get it back when you show him the bag on your way out.\n\nPeople react in different ways. Some visitors grumble, especially if they've brought a big picnic, and I've heard one or two say it's not their job. But most of them end up making a joke of it. Children love it, because they run around looking for extra things to put in the bag.\n\nI think it's a good rule for two reasons. One is that it works, simply. The sand's cleaner than at the big beach down the road, which has bins everywhere. The other is that it makes you think before you leave home. Last time I went, I packed the food in boxes instead of plastic, just because I knew I'd be carrying it back.",
+      "bahas": {
+        "id": "Pilih aturan yang agak tidak biasa, karena \"no smoking\" cepat habis dibahas. Untuk \"how people react\", siapkan dua kelompok dengan reaksi berbeda: \"Some visitors grumble... But most of them...\". Di butir terakhir, umumkan jumlah alasannya dulu (\"for two reasons. One is... The other is...\") agar Anda sendiri tidak kehilangan arah.",
+        "en": "Choose a slightly unusual rule, because \"no smoking\" is soon exhausted. For \"how people react\", prepare two groups with different reactions: \"Some visitors grumble... But most of them...\". In the last point, announce the number of reasons first (\"for two reasons. One is... The other is...\") so that you do not lose your own thread."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "part3",
+      "tanya": "What rules do people often break in public places?"
+    },
+    {
+      "id": 11,
+      "jenis": "part3",
+      "tanya": "Why do some people obey rules even when nobody is watching?"
+    },
+    {
+      "id": 12,
+      "jenis": "part3",
+      "tanya": "Are fines the best way to make people follow rules?"
+    },
+    {
+      "id": 13,
+      "jenis": "part3",
+      "tanya": "Should children help to make the rules at their school?"
+    },
+    {
+      "id": 14,
+      "jenis": "part3",
+      "tanya": "Can a society have too many rules?"
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "0ab167de4571184f"
+  }
+}

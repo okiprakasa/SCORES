@@ -1,0 +1,110 @@
+{
+  "skema": 1,
+  "id": "ielts-s-014",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "speaking",
+  "judul": "A Team Effort",
+  "tingkat": 3,
+  "menit": 14,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "part1",
+      "tema": "Your weekends",
+      "tanya": "What did you do last weekend?"
+    },
+    {
+      "id": 2,
+      "jenis": "part1",
+      "tema": "Your weekends",
+      "tanya": "Do you usually plan your weekends?"
+    },
+    {
+      "id": 3,
+      "jenis": "part1",
+      "tema": "Your weekends",
+      "tanya": "Do you prefer busy weekends or quiet ones?"
+    },
+    {
+      "id": 4,
+      "jenis": "part1",
+      "tema": "Your weekends",
+      "tanya": "Has the way you spend weekends changed in recent years?"
+    },
+    {
+      "id": 5,
+      "jenis": "part1",
+      "tema": "Laughter",
+      "tanya": "What kinds of things make you laugh?"
+    },
+    {
+      "id": 6,
+      "jenis": "part1",
+      "tema": "Laughter",
+      "tanya": "Who makes you laugh the most?"
+    },
+    {
+      "id": 7,
+      "jenis": "part1",
+      "tema": "Laughter",
+      "tanya": "Do you like watching comedy programmes?"
+    },
+    {
+      "id": 8,
+      "jenis": "part1",
+      "tema": "Laughter",
+      "tanya": "Is it easy for you to make other people laugh?"
+    },
+    {
+      "id": 9,
+      "jenis": "part2",
+      "tanya": "Describe a time when you worked with other people to get something done.",
+      "poin": [
+        "what you had to do",
+        "who you worked with",
+        "what difficulties you had",
+        "and explain what you learned from working together"
+      ],
+      "contoh": "This was about three years ago, when I was a volunteer at a community library. It's tiny, really, just one room, and the owner of the building suddenly needed it back. So we had one weekend to move everything, roughly three thousand books, to a place four streets away.\n\nThere were nine of us, and I knew maybe three of them properly. There was a retired bus driver, a couple of students, a mother with her two teenagers, and so on. And nobody was in charge, which turned out to be the problem.\n\nOn the Saturday morning, everyone just grabbed whatever was nearest. By eleven o'clock we had boxes all over the pavement, nobody had labelled anything, and children's books were mixed up with car manuals. Then the bus driver, Pak Hendra, who'd hardly said a word, suggested we stop for ten minutes and have some tea. And while we were drinking it, he simply asked each person what they'd be happy doing. The teenagers wanted to push the trolleys, I like lists, so I did the labels, and it went on like that.\n\nWe finished at about four on the Sunday. My arms hurt for days.\n\nI suppose what I learned is that willing people aren't automatically a team. We all wanted to help from the start, but it only worked once somebody had asked a few simple questions. I also learned that the person worth listening to isn't always the loudest one, and I try to remember that in meetings now.",
+      "bahas": {
+        "id": "Catat ceritanya sebagai masalah, titik balik, lalu hasil. Titik balik, di sini istirahat minum teh, membuat cerita punya arah dan mudah mengisi satu menit. Beri angka kecil (sembilan orang, satu akhir pekan) agar pendengar cepat membayangkan, lalu tutup dengan pelajaran yang masih Anda pakai.",
+        "en": "Note the story as problem, turning point and result. A turning point, here the tea break, gives the story direction and easily fills a minute. Add small numbers (nine people, one weekend) so the listener can picture it quickly, then close with a lesson you still use."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "part3",
+      "tanya": "What kinds of tasks are better done by a group than by one person?"
+    },
+    {
+      "id": 11,
+      "jenis": "part3",
+      "tanya": "What qualities does a good team leader need?"
+    },
+    {
+      "id": 12,
+      "jenis": "part3",
+      "tanya": "Should school students receive marks as a group or as individuals?"
+    },
+    {
+      "id": 13,
+      "jenis": "part3",
+      "tanya": "How has working online changed the way teams cooperate?"
+    },
+    {
+      "id": 14,
+      "jenis": "part3",
+      "tanya": "Does competition between team members help or harm the results?"
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "df373b357983465a"
+  }
+}

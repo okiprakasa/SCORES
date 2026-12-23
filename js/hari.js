@@ -36,6 +36,7 @@ export function jalurTugas(x) {
   if (x.jenis === 'kata' || x.jenis === 'salah') return x.jenis === 'kata' ? 'kata/ulang' : 'kata/salah';
   if (x.jenis === 'buku') return `kemajuan/catat/${x.bagian}`;
   if (x.jenis === 'susun') return `susun/${x.paket}`;
+  if (x.jenis === 'ulang') return `ulang/${x.paket}`;
   if (x.bagian === 'speaking') return `bicara/${x.paket}`;
   if (x.bagian === 'writing') return `tulis/${x.paket}/${x.langkah || 'penuh'}${x.ref ? `/${x.ref}` : ''}`;
   return `soal/${x.paket}${x.tes ? '/tes' : ''}`; // dua minggu terakhir langsung seperti tes

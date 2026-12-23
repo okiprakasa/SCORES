@@ -1,0 +1,37 @@
+{
+  "skema": 1,
+  "id": "ibt-email-016",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "The Broken Camera",
+  "tingkat": 3,
+  "menit": 7,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "email",
+      "tanya": "Your friend Mateo lent you a camera for a family wedding. During the party it fell off a table, and now the lens does not focus. Mateo does not know about it yet. You want to write before you return the camera.",
+      "poin": [
+        "Explain what happened to the camera",
+        "Apologize for the damage",
+        "Offer a way to make things right"
+      ],
+      "kepada": "Mateo",
+      "perihal": "Something happened to your camera",
+      "contoh": "Hi Mateo,\n\nI have some bad news about your camera, and I wanted to tell you before I bring it back. At my cousin's wedding on Saturday, I set it on the edge of a table while I helped my grandmother to her seat. Someone bumped the table, and the camera fell. It still turns on, but the lens no longer focuses.\n\nI'm really sorry. You trusted me with something you use every weekend, and I should have kept the strap around my neck.\n\nI'd like to pay for the repair. The shop on Fifth Street can look at it tomorrow and have it ready in about a week. If they can't fix the lens, I'll buy you the same one. Or would you rather choose the shop yourself? If you need a camera this weekend, I'll rent one for you.\n\nSorry again,\nChloe",
+      "bahas": {
+        "id": "Sampaikan kabar buruk di kalimat pertama, akui bagian kesalahan Anda dengan \"I should have ...\", lalu tawarkan pilihan yang jelas. Untuk teman, pakai bentuk singkat seperti I'm dan can't.",
+        "en": "Give the bad news in the first sentence, admit your part with \"I should have ...,\" and then offer clear choices. With a friend, use contractions such as I'm and can't."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "b5a5823487b4592e"
+  }
+}

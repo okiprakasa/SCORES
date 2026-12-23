@@ -7,11 +7,12 @@ import { TES } from './format-tes.js';
 import { soalSusun } from './fitur-susun.js';
 import { ikon } from './ikon.js';
 import { bilah, butir, kepala, lencana } from './komponen.js';
+import { pemutar, potonganBukti, siapkanSumber } from './audio.js';
 import { bukaSoal, paketKata, semuaKata } from './konten.js';
 import { nilaiSoal } from './nilai.js';
 import { pewaktu } from './pewaktu.js';
 import { tesKini } from './setelan.js';
-import { kartuSoal, kelompokSoal, kepalaKelompok, lengkapi, nomorSoal, pembahasan, pilihSebab } from './soal-tampil.js';
+import { kartuSoal, kelompokSoal, kepalaKelompok, lengkapi, nomorAwal, nomorSoal, pembahasan, pilihSebab } from './soal-tampil.js';
 import { berhentiBicara, bicara, bisaBicara } from './suara.js';
 import { bahasa, t } from './teks.js';
 import { SEBAB, antreanKata, jawabKata, jawabSalah, jumlahKata, sebabTerbanyak, siapSalah, sudahHafal } from './ulang.js';
@@ -112,12 +113,13 @@ async function sesiKata(isi) {
 
 // ---- Buku Kesalahan
 /** Soal yang salah ditanyakan lagi dengan bagian bacaannya saja, supaya muat lima menit. */
+let tutupAudio = null; // pemutar potongan Listening yang sedang tampil
 async function ulangSoal(x, saatJawab) {
   const isi = await bukaSoal(x.paket, x.soal);
   if (!isi) return null;
   const { paket, s } = isi;
   if (s.jenis === 'susun') return soalSusun(s, (benar) => saatJawab(benar));
-  const nomor = nomorSoal(paket.soal), k = kelompokSoal(paket, s);
+  const nomor = nomorSoal(paket.soal, nomorAwal(paket)), k = kelompokSoal(paket, s);
   let jawab = null;
   const aksi = h('div', { class: 'daftar' }), umpan = h('div');
   const beri = (el, kunci) => {
@@ -128,6 +130,15 @@ async function ulangSoal(x, saatJawab) {
   if (s.jenis === 'lengkapi') {
     const l = lengkapi({ teks: paket.teks.find((y) => y.p === s.p), soal: paket.soal.filter((y) => y.p === s.p), nomor, hanya: s.id, saatUbah: (_, v) => { jawab = v; } });
     return h('div', { class: 'daftar' }, beri(l.el, (hasil) => l.kunci(() => hasil)));
+  }
+  if (paket.bagian === 'listening') { // cukup potongan audio yang memuat jawabannya, boleh diputar berulang
+    const y = paket.teks.find((z) => z.p === s.bukti.p), potong = potonganBukti(y, s.bukti, y.isi.split('\n').length > 12 ? 3 : 99), sumber = await siapkanSumber(paket), alamat = sumber.url(y);
+    if (!alamat.startsWith('blob:') && !(await fetch(alamat, { method: 'HEAD' }).then((r) => r.ok, () => false))) throw new Error('audionya tidak bisa dimuat'); // ditunda, supaya tidak ditebak tanpa mendengar
+    const P = pemutar({});
+    P.muat({ kunci: y.p, url: alamat, detik: y.detik, ...potong });
+    tutupAudio = () => { P.lepas(); sumber.lepas(); };
+    const kartu = kartuSoal({ s, nomor: nomor.get(s.id), kelompok: k, saatUbah: (v) => { jawab = v; } });
+    return h('div', { class: 'daftar' }, P.el, kepalaKelompok(k || { petunjuk: s.pilih > 1 ? 'Choose TWO answers.' : 'Choose the correct answer.' }, [s], nomor), beri(kartu.el, (hasil) => kartu.kunci(hasil)));
   }
   // Mencari paragraf yang tepat butuh seluruh bacaan. Soal lain cukup dengan paragraf buktinya
   const cariParagraf = k?.pilihan?.every((p) => paket.teks?.some((y) => y.p === p));
@@ -155,6 +166,7 @@ async function sesiSalah(isi) {
   let ke = 0, benar = 0, dari = 0, tertunda = 0, catat = Promise.resolve();
   const satu = async () => {
     const x = antre[ke];
+    tutupAudio?.(); tutupAudio = null;
     if (!x) { await selesai(); return; }
     const dijawab = (b) => {
       dari++; if (b) benar++;
@@ -176,7 +188,7 @@ async function sesiSalah(isi) {
   }
   tambah(isi, bilah(t('salah.judul'), 'kata', maju), badan);
   await satu();
-  return { fokus: true, bersih: async () => { w.henti(); await catat; } };
+  return { fokus: true, bersih: async () => { tutupAudio?.(); tutupAudio = null; w.henti(); await catat; } };
 }
 
 // ---- daftar

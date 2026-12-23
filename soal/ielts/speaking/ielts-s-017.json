@@ -1,0 +1,110 @@
+{
+  "skema": 1,
+  "id": "ielts-s-017",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "speaking",
+  "judul": "Difficult Technology",
+  "tingkat": 3,
+  "menit": 14,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "part1",
+      "tema": "Your evenings",
+      "tanya": "What do you usually do after dinner?"
+    },
+    {
+      "id": 2,
+      "jenis": "part1",
+      "tema": "Your evenings",
+      "tanya": "Do you prefer to spend your evenings alone or with other people?"
+    },
+    {
+      "id": 3,
+      "jenis": "part1",
+      "tema": "Your evenings",
+      "tanya": "What time do you normally go to bed?"
+    },
+    {
+      "id": 4,
+      "jenis": "part1",
+      "tema": "Your evenings",
+      "tanya": "Were your evenings different when you were a child?"
+    },
+    {
+      "id": 5,
+      "jenis": "part1",
+      "tema": "Being on time",
+      "tanya": "Are you usually early or late when you meet people?"
+    },
+    {
+      "id": 6,
+      "jenis": "part1",
+      "tema": "Being on time",
+      "tanya": "What do you do when someone keeps you waiting?"
+    },
+    {
+      "id": 7,
+      "jenis": "part1",
+      "tema": "Being on time",
+      "tanya": "Do you wear a watch?"
+    },
+    {
+      "id": 8,
+      "jenis": "part1",
+      "tema": "Being on time",
+      "tanya": "Is it important to be on time in your culture?"
+    },
+    {
+      "id": 9,
+      "jenis": "part2",
+      "tanya": "Describe a piece of technology that you found difficult to use at first.",
+      "poin": [
+        "what it was",
+        "why you needed to use it",
+        "what was difficult about it",
+        "and explain how you feel about using it now"
+      ],
+      "contoh": "I'm going to describe a coffee machine, which sounds simple, but this was one of those big silver ones you see in cafés, with two handles and about six different dials.\n\nI'd got a weekend job in a café when I was at university, and on the application I'd said I was a fast learner. So on my first Saturday the manager showed me everything in about five minutes and then went off to deal with a delivery.\n\nThe trouble was that everything depended on everything else. If the coffee was too fine, the water wouldn't go through, and if it was too coarse, it came out like brown tea. And the milk was worse. You have to hold the jug at a certain angle and listen to it. It should sound like paper tearing, apparently. Mine sounded like a small aeroplane. I burnt the first three jugs, and there was a queue out of the door.\n\nWhat helped in the end was a colleague who told me to change just one thing at a time and write down what happened. So I had this sticky little notebook behind the counter, and after about a month I could do it without thinking.\n\nThese days I work in an office, but whenever I'm back in that town I help out for an hour, and I really enjoy it. I feel quite fond of that machine now. And when I get new software at work and it makes no sense, I do the same thing: one change, write it down, try again.",
+      "bahas": {
+        "id": "\"Technology\" tidak harus ponsel atau komputer. Alat yang jarang dibahas memberi Anda kosakata yang lebih segar. Jelaskan kesulitannya dengan pola \"If... too..., it...\", lalu ceritakan bagaimana Anda mengatasinya. Butir terakhir meminta perasaan sekarang, jadi pindah ke bentuk present dengan \"These days\".",
+        "en": "\"Technology\" does not have to mean a phone or a computer. A less common machine gives you fresher vocabulary. Explain the difficulty with the pattern \"If... too..., it...\", then say how you got past it. The last point asks about now, so switch to the present with \"These days\"."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "part3",
+      "tanya": "What kinds of technology do older people find difficult to use?"
+    },
+    {
+      "id": 11,
+      "jenis": "part3",
+      "tanya": "Why are some devices much easier to use than others?"
+    },
+    {
+      "id": 12,
+      "jenis": "part3",
+      "tanya": "Should companies do more to help customers who are not confident with technology?"
+    },
+    {
+      "id": 13,
+      "jenis": "part3",
+      "tanya": "What are the disadvantages of replacing staff with machines in shops and banks?"
+    },
+    {
+      "id": 14,
+      "jenis": "part3",
+      "tanya": "Could people become too dependent on technology to manage without it?"
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "5247269c89f040ef"
+  }
+}

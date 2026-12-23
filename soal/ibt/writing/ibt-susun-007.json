@@ -1,0 +1,225 @@
+{
+  "skema": 1,
+  "id": "ibt-susun-007",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "On the Road",
+  "tingkat": 3,
+  "menit": 6,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "susun",
+      "tanya": "Did you stay at the hotel near the beach?",
+      "potongan": [
+        "booked,",
+        "one downtown",
+        "full",
+        "it was",
+        "chose",
+        "so we",
+        "fully"
+      ],
+      "jawab": [
+        "It was fully booked, so we chose one downtown."
+      ],
+      "bahas": {
+        "id": "Kata keterangan fully menerangkan booked; full adalah kata sifat.",
+        "en": "The adverb fully modifies booked; full is an adjective."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "susun",
+      "tanya": "How was the food on your trip?",
+      "potongan": [
+        "better than",
+        "we",
+        "were",
+        "every dish",
+        "the last",
+        "tried was"
+      ],
+      "jawab": [
+        "Every dish we tried was better than the last."
+      ],
+      "bahas": {
+        "id": "Every diikuti kata benda tunggal dan kata kerja tunggal, jadi was, bukan were.",
+        "en": "Every takes a singular noun and a singular verb, so use was, not were."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "susun",
+      "tanya": "Do I need a visa to go there?",
+      "potongan": [
+        "are you",
+        "on",
+        "planning",
+        "it depends",
+        "to stay",
+        "how long",
+        "you're"
+      ],
+      "jawab": [
+        "It depends on how long you're planning to stay."
+      ],
+      "bahas": {
+        "id": "Setelah depends on how long, subjek mendahului kata kerja: you're planning.",
+        "en": "After depends on how long, the subject comes before the verb: you're planning."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "susun",
+      "tanya": "I'm thinking of driving along the coast.",
+      "potongan": [
+        "the road",
+        "is",
+        "whether",
+        "have you",
+        "does",
+        "open",
+        "checked"
+      ],
+      "jawab": [
+        "Have you checked whether the road is open?"
+      ],
+      "bahas": {
+        "id": "Hanya bagian awal yang berurutan pertanyaan. Setelah whether, urutannya the road is open.",
+        "en": "Only the first part has question order. After whether, the order is the road is open."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "susun",
+      "tanya": "Is your passport still valid?",
+      "potongan": [
+        "travel again",
+        "to be",
+        "needs",
+        "I",
+        "being",
+        "renewed before",
+        "it"
+      ],
+      "jawab": [
+        "It needs to be renewed before I travel again."
+      ],
+      "bahas": {
+        "id": "Need diikuti to be + past participle untuk makna pasif.",
+        "en": "Need is followed by to be plus a past participle for a passive meaning."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "susun",
+      "tanya": "Have you ever been to Canada?",
+      "potongan": [
+        "wanted",
+        "the mountains there",
+        "no, but",
+        "want",
+        "I've always",
+        "to see"
+      ],
+      "jawab": [
+        "No, but I've always wanted to see the mountains there."
+      ],
+      "bahas": {
+        "id": "Present perfect memerlukan past participle (wanted), dan always terletak di antara have dan kata kerjanya.",
+        "en": "The present perfect needs a past participle (wanted), and always goes between have and the verb."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "susun",
+      "tanya": "Why did you take the train instead of flying?",
+      "potongan": [
+        "a chance",
+        "gave us",
+        "see the countryside",
+        "for",
+        "it",
+        "to"
+      ],
+      "jawab": [
+        "It gave us a chance to see the countryside."
+      ],
+      "bahas": {
+        "id": "Chance diikuti to + kata kerja dasar, bukan for + kata kerja.",
+        "en": "Chance is followed by to plus a base verb, not for plus a verb."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "susun",
+      "tanya": "Let's leave our bags at the hotel.",
+      "potongan": [
+        "won't have",
+        "carry",
+        "that way we",
+        "them around",
+        "to"
+      ],
+      "jawab": [
+        "That way we won't have to carry them around."
+      ],
+      "bahas": {
+        "id": "Won't have to berarti tidak perlu. Kata ganti them diletakkan di antara carry dan around.",
+        "en": "Won't have to means it will not be necessary. The pronoun them goes between carry and around."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "susun",
+      "tanya": "Which trail should we take tomorrow?",
+      "potongan": [
+        "less",
+        "the river is",
+        "fewer",
+        "the one",
+        "crowded",
+        "goes along",
+        "that"
+      ],
+      "jawab": [
+        "The one that goes along the river is less crowded."
+      ],
+      "bahas": {
+        "id": "Less dipakai dengan kata sifat, sedangkan fewer hanya dengan kata benda yang bisa dihitung.",
+        "en": "Less is used with adjectives, while fewer is used only with countable nouns."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "susun",
+      "tanya": "What did the guide say about the castle?",
+      "potongan": [
+        "who",
+        "built",
+        "never lived there",
+        "it was",
+        "which",
+        "a king",
+        "by"
+      ],
+      "jawab": [
+        "It was built by a king who never lived there."
+      ],
+      "bahas": {
+        "id": "Untuk orang dipakai who, bukan which.",
+        "en": "Use who, not which, for a person."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "7c0cdf5e559196df"
+  }
+}

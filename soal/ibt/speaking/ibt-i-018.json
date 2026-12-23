@@ -1,0 +1,61 @@
+{
+  "skema": 1,
+  "id": "ibt-i-018",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "speaking",
+  "judul": "Movies and Shows",
+  "tingkat": 2,
+  "menit": 4,
+  "status": "tayang",
+  "pengantar": "A film studies class is collecting opinions about movies and television. You will be asked what you like to watch and what you think about it.",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "interview",
+      "tanya": "To start, what kinds of movies or shows do you enjoy, and how do you usually watch them?",
+      "contoh": "I love detective stories, especially the ones where you can guess the answer if you pay attention. I usually watch them on my laptop, one episode after dinner. My roommate and I have a game. We pause about ten minutes before the end, and we each have to name the criminal. The loser washes the dishes. I'm losing at the moment, so I've washed a lot of dishes this month. When I visit my family, it's different, because we all watch comedies together on the big television. My father laughs before the joke is finished, which is honestly funnier than the show.",
+      "bahas": {
+        "id": "Sebut jenis tontonan beserta alasannya, bukan daftar judul. Penguji mungkin tidak mengenal judulnya, tetapi paham alasannya.",
+        "en": "Name a type of show and why you like it rather than a list of titles. The listener may not know the titles but will follow the reason."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "interview",
+      "tanya": "Tell me about a movie or show that stayed in your mind for a long time. Why did it affect you?",
+      "contoh": "There was a documentary about an old man who repairs clocks in a small village. Almost nothing happens in it. He opens a clock, he cleans it, he talks about his wife. But near the end, he says that he's training a teenager because he wants the clocks to keep running after he's gone. I was nineteen, and I was in a hurry about everything, so that really hit me. The next week, I asked my grandfather to show me how he makes his fishing nets. I'm still slow at it, but I wouldn't have asked without that film.",
+      "bahas": {
+        "id": "Ceritakan isi film dalam present tense dan paling banyak tiga kalimat. Sisanya untuk akibatnya pada diri Anda.",
+        "en": "Tell the plot in the present tense and in no more than a few sentences. Use the rest of the time for its effect on you."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "interview",
+      "tanya": "Some people say movie theaters will disappear because we can watch everything at home. Do you agree?",
+      "contoh": "I don't think they'll disappear, but there'll probably be fewer of them. At home it's cheaper, and you can pause when you need a snack. But last month I saw a scary movie in a full theater, and when two hundred people scream at the same second, you can't get that on your couch. It's more like going to a concert. So I think theaters will survive if they make it feel like an event, with good sound and maybe a talk afterward. The ones that just show a film on an average screen with sticky floors, those are in trouble.",
+      "bahas": {
+        "id": "Untuk pertanyaan tentang masa depan, pakai will probably dan if. Jelaskan siapa yang bertahan dan siapa yang tidak.",
+        "en": "For a question about the future, use will probably and if. Explain which ones survive and which ones do not."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "interview",
+      "tanya": "Do you think watching films from other countries should be part of school education? Why or why not?",
+      "contoh": "Yes, I'd like students to see one foreign film every month or so. When you read about a country in a textbook, you get the population and the main exports. When you watch a film, you see what people eat for breakfast and what they argue about with their parents. In high school, our teacher showed us an Iranian movie about children, and the whole class was surprised that their problems were so similar to ours. Some parents might say it's a waste of class time. But if students discuss it and write about it afterward, that's language, history, and geography in one lesson.",
+      "bahas": {
+        "id": "Bandingkan dengan pola yang sama, \"When you read ... When you watch ...\". Sebut satu keberatan dan jawab dalam satu kalimat.",
+        "en": "Compare with a repeated pattern, \"When you read ... When you watch ....\" Raise one objection and answer it in a sentence."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "598d5a83f141bd69"
+  }
+}

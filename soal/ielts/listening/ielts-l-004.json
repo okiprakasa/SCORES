@@ -1,0 +1,274 @@
+{
+  "skema": 1,
+  "id": "ielts-l-004",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "listening",
+  "ke": 4,
+  "judul": "Moss: A Small Plant with Many Uses",
+  "tingkat": 4,
+  "menit": 7,
+  "status": "tayang",
+  "sumber": [
+    "https://en.wikipedia.org/wiki/Moss",
+    "https://en.wikipedia.org/wiki/Sphagnum",
+    "https://theconversation.com/war-and-peat-how-bog-moss-helped-save-thousands-of-lives-in-world-war-i-106630",
+    "https://library.some.ox.ac.uk/2024/06/25/september-1916-medical-advances-and-traditional-remedies/",
+    "https://redcross.org.uk/stories/our-movement/our-history/remarkable-volunteers-from-world-war-i"
+  ],
+  "teks": [
+    {
+      "p": "1",
+      "judul": "Moss: A Small Plant with Many Uses",
+      "suara": {
+        "Narrator": "bm_george",
+        "Lecturer": "bm_fable"
+      },
+      "isi": "Narrator: Part four.\nNarrator: You will hear part of a lecture about moss and the ways in which people have used it.\nNarrator: First, you have some time to look at questions thirty-one to forty.\n(jeda 40)\nNarrator: Now listen carefully and answer questions thirty-one to forty.\n(jeda 2)\nLecturer: Good morning, everyone. In this series we've been looking at plants that have changed human history, and so far we've covered wheat, cotton and rubber. Today's plant is rather less impressive to look at. It's moss.\nLecturer: There are about twelve thousand species of moss, and they grow in almost every part of the world, including Antarctica. But they're easy to ignore, because most of them are so small.\nLecturer: Let's begin with some basic biology. A moss has tiny threads at the bottom, which look very much like roots. Their main job, however, is simply to hold the plant in place.\nLecturer: Most of the water that a moss needs is taken in through its leaves, straight from the rain or the damp air.\nLecturer: This means that a moss can't really control how much water it holds, so it dries out very easily. For most plants, that would be the end. But many mosses simply stop, and wait.\nLecturer: They can stay in that dry condition not just for a few days, but in some cases for months. Then, when it rains, they're green and active again within a few hours.\nLecturer: You may also have heard that if you're lost in a forest, moss will show you which way is north. Well, in cool, cloudy places, it can grow on every side of a tree, so please don't depend on it.\nLecturer: I'd like to concentrate now on one group, called sphagnum, or bog moss, because it's the one that has mattered most to people.\nLecturer: It's unusual in several ways. Most mosses depend on the wind to spread their spores, which are the tiny cells that new plants grow from.\nLecturer: But bog moss has its own solution. The spores are kept in a small round container.\nLecturer: As this dries in the sun, it gets narrower, and the air inside is squeezed more and more tightly, until the top flies off, like a cork from a bottle. The spores can shoot up to twenty centimetres high.\nLecturer: Bog moss also makes the water around it acidic, and over thousands of years it forms deep, wet bogs, where almost nothing rots.\nLecturer: Several ancient human bodies have been discovered in these bogs, and their skin, their hair and even their clothes can be in remarkable condition.\nLecturer: You'd expect the hardest parts of the body to last longest of all, but in fact it's the bones that disappear, because the acid slowly dissolves them.\nLecturer: People have found many uses for moss. In Russia and the Nordic countries, it was pushed into the walls of wooden houses to keep the cold out.\nLecturer: And in Finland, when the harvest failed and people were starving, they even ate it. Not as a vegetable, as you might imagine, but mixed into their bread.\nLecturer: The greatest moment in the story of moss, though, came with the First World War. Hospitals needed enormous quantities of dressings to cover wounds, and these were normally made of cotton.\nLecturer: But cotton was getting hard to find. It had to be brought in by ship, and besides, the army wanted it. Not so much for uniforms, which were mostly made of wool, but for explosives.\nLecturer: Meanwhile, in the mud of the battlefields, wounds became infected very easily, and many soldiers were dying as a result.\nLecturer: So another material was needed, and the man who suggested moss was Charles Cathcart. You might expect him to be an expert on plants, but he was a surgeon from Edinburgh.\nLecturer: He knew that people had put moss on wounds in ancient times, and he wanted to test it.\nLecturer: The results were excellent. Some kinds of bog moss can hold about twenty times their own weight in water.\nLecturer: As a dressing, it took in more than twice as much liquid as cotton did, and because it was mildly antiseptic, it also helped to prevent infection.\nLecturer: In February nineteen sixteen, the army gave its approval, and soon volunteers of all ages, including children, were walking into cold, wet bogs to look for it. In Ireland alone, there was enough for almost a million dressings.\nLecturer: So why don't we find moss in hospitals today? It isn't that it stopped working.\nLecturer: The most likely reason is that harvesting it was such slow, heavy work, and all of it had to be done in the wild. When peace came, cotton was simply easier.\nLecturer: Finally, what about the future? Bogs hold huge amounts of carbon, and when they're damaged, that carbon goes back into the air. In England, more than ninety per cent of them have been damaged or destroyed, and many were turned into farmland.\nLecturer: Some researchers are now trying a different approach. They make old farmland wet again, and they plant moss on it.\nLecturer: The aim isn't only to bring nature back. They want moss to become a crop, something that farmers can grow and sell, for example to gardeners.\nLecturer: Next week, we'll move on to something a good deal taller, and that's bamboo.\n(jeda 1)\nNarrator: That is the end of part four, and the end of the listening test.\n(jeda 2)",
+      "detik": 328.5,
+      "waktu": [
+        0,
+        1.4,
+        6.7,
+        11,
+        51,
+        55.4,
+        57.4,
+        69.4,
+        79.4,
+        89.8,
+        96.1,
+        106.5,
+        115.7,
+        126.4,
+        133.9,
+        142.4,
+        148.1,
+        159.3,
+        167.5,
+        175.9,
+        184.6,
+        193,
+        201.9,
+        212.3,
+        222.7,
+        230.1,
+        240.2,
+        245.7,
+        252.3,
+        261.2,
+        274.1,
+        279.3,
+        288.4,
+        301.1,
+        308.1,
+        316.3,
+        320.8,
+        321.8,
+        326.1
+      ]
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "judul": "Moss and its uses",
+      "petunjuk": "Complete the notes. Write ONE WORD ONLY for each answer."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Biology: a moss absorbs most of its water through its ___.",
+      "batasKata": 1,
+      "jawab": [
+        "leaves"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "Most of the water that a moss needs is taken in through its leaves"
+      },
+      "bahas": {
+        "id": "Sebagian besar air masuk lewat daun (leaves). Bagian yang mirip akar (roots) terutama hanya menahan tumbuhan di tempatnya.",
+        "en": "Most of the water enters through the leaves. The threads that look like roots mainly hold the plant in place."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Biology: some mosses can survive for ___ in a dry state.",
+      "batasKata": 1,
+      "jawab": [
+        "months"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "They can stay in that dry condition not just for a few days, but in some cases for months."
+      },
+      "bahas": {
+        "id": "Sebagian lumut bertahan kering selama berbulan-bulan (months). \"Days\" ditolak dengan \"not just\", dan \"hours\" adalah waktu untuk pulih.",
+        "en": "Some can stay dry for months. The lecturer rejects \"a few days\", and \"a few hours\" is the time they need to recover."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Bog moss: its spores are shot upwards by the pressure of ___ in a container.",
+      "batasKata": 1,
+      "jawab": [
+        "air"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "the air inside is squeezed more and more tightly, until the top flies off"
+      },
+      "bahas": {
+        "id": "Spora terlontar karena udara (air) di dalam wadahnya terjepit. Angin (wind) dipakai oleh kebanyakan lumut lain, bukan lumut rawa ini.",
+        "en": "The spores are fired by air that is squeezed inside the container. Wind is what most other mosses depend on."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Bog moss: in acidic bogs, a body may keep its skin and hair but lose its ___.",
+      "batasKata": 1,
+      "jawab": [
+        "bones"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "in fact it's the bones that disappear, because the acid slowly dissolves them"
+      },
+      "bahas": {
+        "id": "Asam melarutkan tulang (bones), walaupun bagian itu yang paling keras. Kulit, rambut, dan pakaian (clothes) justru awet.",
+        "en": "The acid dissolves the bones, although they are the hardest part. Skin, hair and even clothes are preserved."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Traditional uses: in Finland, moss was added to ___ when there was a shortage of food.",
+      "batasKata": 1,
+      "jawab": [
+        "bread"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "Not as a vegetable, as you might imagine, but mixed into their bread."
+      },
+      "bahas": {
+        "id": "Lumut dicampurkan ke dalam roti (bread). Penutur menolak dugaan bahwa lumut dimakan sebagai sayur (vegetable).",
+        "en": "Moss was mixed into bread. The lecturer rejects the idea that it was eaten as a vegetable."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "First World War: cotton was scarce, partly because the army needed it for ___.",
+      "batasKata": 1,
+      "jawab": [
+        "explosives"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "Not so much for uniforms, which were mostly made of wool, but for explosives."
+      },
+      "bahas": {
+        "id": "Kapas dibutuhkan untuk bahan peledak (explosives). Seragam (uniforms) kebanyakan dibuat dari wol.",
+        "en": "The army wanted cotton for explosives. Uniforms are rejected because most of them were made of wool."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "First World War: the use of moss was suggested by Charles Cathcart, who was a ___.",
+      "batasKata": 1,
+      "jawab": [
+        "surgeon"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "You might expect him to be an expert on plants, but he was a surgeon from Edinburgh."
+      },
+      "bahas": {
+        "id": "Cathcart adalah ahli bedah (surgeon) dari Edinburgh, bukan ahli tumbuhan seperti yang mungkin diduga.",
+        "en": "Cathcart was a surgeon from Edinburgh, not an expert on plants, as one might expect."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "First World War: a moss dressing held over ___ as much liquid as a cotton one.",
+      "batasKata": 1,
+      "jawab": [
+        "twice"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "it took in more than twice as much liquid as cotton did"
+      },
+      "bahas": {
+        "id": "Pembalut lumut menyerap lebih dari dua kali lipat (twice) dibandingkan kapas. Angka dua puluh adalah perbandingan dengan berat lumut itu sendiri.",
+        "en": "Moss took in more than twice as much liquid as cotton. The figure of twenty compares the water with the moss's own weight."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "First World War: moss went out of use later, probably because ___ it was hard work.",
+      "batasKata": 1,
+      "jawab": [
+        "harvesting"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "The most likely reason is that harvesting it was such slow, heavy work"
+      },
+      "bahas": {
+        "id": "Memanen (harvesting) lumut di alam liar lambat dan berat. Penutur menegaskan alasannya bukan karena lumut tidak lagi manjur.",
+        "en": "Harvesting moss in the wild was slow and heavy work. The lecturer says it was not because the moss stopped working."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "The future: moss may be grown as a ___ on farmland that has been made wet again.",
+      "batasKata": 1,
+      "jawab": [
+        "crop"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "They want moss to become a crop, something that farmers can grow and sell"
+      },
+      "bahas": {
+        "id": "Peneliti ingin lumut menjadi tanaman budidaya (crop) yang bisa dijual petani, bukan sekadar mengembalikan alam.",
+        "en": "Researchers want moss to become a crop that farmers can sell. Bringing nature back is mentioned, but it is not the only aim."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "134932dd40fc369d",
+    "didengar": "mesin 2026-12-24"
+  },
+  "audio": {
+    "kb": 1925,
+    "sidik": "c0bc128fd3469ad5"
+  }
+}

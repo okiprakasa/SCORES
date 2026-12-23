@@ -1,0 +1,302 @@
+{
+  "skema": 1,
+  "id": "ielts-l-005",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "listening",
+  "ke": 1,
+  "judul": "A Lost Backpack",
+  "tingkat": 2,
+  "menit": 6,
+  "status": "tayang",
+  "teks": [
+    {
+      "p": "1",
+      "judul": "A Lost Backpack",
+      "suara": {
+        "Narrator": "bm_george",
+        "Martin": "bm_lewis",
+        "Julia": "af_sarah"
+      },
+      "isi": "Narrator: Part one.\nNarrator: You will hear a woman telephoning a railway lost property office about a bag.\nNarrator: First, you have some time to look at questions one to six.\n(jeda 25)\nNarrator: Now listen carefully and answer questions one to six.\n(jeda 2)\nMartin: Good morning, Northline Railways, lost property. Martin speaking.\nJulia: Hi. I left a backpack on one of your trains, and I'm hoping somebody has handed it in.\nMartin: Let's see if we can find it. I'll take some details first. What's your surname, please?\nJulia: Well, my husband bought the tickets, so the booking is under Foster. But I use my own name, and that's Delaney.\nMartin: I only need the name of the person who owns the bag. Could you spell that for me?\nJulia: Of course.\nJulia: That's D, E, L, A, N, E, Y.\nMartin: Thank you. And when did you travel?\nJulia: Let me think. We left home on the fourteenth of May, but I still had the bag then. I lost it on the way back, and that was the sixteenth.\nMartin: So, the sixteenth. And which train were you on?\nJulia: The one that gets into Castleton at about six in the evening.\nMartin: Do you remember where you left the bag? On the luggage rack, perhaps?\nJulia: No, that's where I put my suitcase, and I remembered that. The backpack was on the floor, under the table. I just didn't see it when we got up.\nMartin: It happens every day, believe me. Now, can you describe it? What colour is it?\nJulia: It's dark green. It looks almost black in some lights, so people often get that wrong.\nMartin: Dark green. Okay. Is there anything on it that would help us to recognise it? A name label, perhaps?\nJulia: There was a label, but it came off months ago. There's a key ring on the front pocket, though, in the shape of a guitar. My daughter gave it to me.\nMartin: That's very helpful. And was there anything valuable inside?\nJulia: Well, luckily I was using my laptop on the train, so I put that in my suitcase. But my camera was in there, and it has all our vacation pictures on it.\nMartin: Oh dear. Anything else?\nJulia: Just an old sweater, and I don't really care about that.\n(jeda 1)\nNarrator: Before you hear the rest of the conversation, you have some time to look at questions seven to ten.\n(jeda 20)\nNarrator: Now listen and answer questions seven to ten.\n(jeda 2)\nMartin: Right, just give me a moment while I look at the list. Dark green, dark green. Ah, I've got good news. One was handed in at Castleton the next morning, and it says here that there's a guitar on the front.\nJulia: Oh, that's wonderful! Where do I go to get it?\nMartin: Our office is in Castleton station, on the ground floor. We used to be beside the ticket hall, but we moved in January. You'll find us next to the bookshop now.\nJulia: Next to the bookshop. Got it. And do I have to pay anything?\nMartin: There is a small charge, yes. It's eight pounds for a suitcase, or anything large, but for a bag like yours it's six.\nJulia: That's fine. And what do I need to bring? My train ticket?\nMartin: No, we don't need that. We need some identification, so a passport or a driving licence. And because there's a camera in the bag, we need something to show that it's yours. Do you have the receipt?\nJulia: I don't think so. I bought it years ago. I do have the charger at home, though.\nMartin: Perfect. Bring that with you, and if it fits the camera, we'll be happy.\nJulia: Okay. And when are you open? I work during the week, so I could only come on Saturday.\nMartin: Well, on weekdays we're here until seven, but on Saturdays we close at four, so please come before then. And we aren't open on Sundays at all.\nJulia: Okay, that's no problem.\nMartin: And don't leave it too long. We keep everything for thirty days, and after that it goes to a charity.\nJulia: Don't worry. I'll be there this weekend. Thank you so much for your help.\n(jeda 1)\nNarrator: That is the end of part one. You now have thirty seconds to check your answers.\n(jeda 30)",
+      "detik": 310.7,
+      "waktu": [
+        0,
+        1.3,
+        6.9,
+        10.4,
+        35.4,
+        39.3,
+        41.3,
+        45.9,
+        51.2,
+        57,
+        63.6,
+        69.1,
+        70.2,
+        72.6,
+        75.1,
+        83.2,
+        86.6,
+        90.3,
+        94.8,
+        103.2,
+        108.6,
+        114.1,
+        121.4,
+        129.7,
+        134.1,
+        143.6,
+        145.7,
+        148.7,
+        149.7,
+        155.7,
+        175.7,
+        179.3,
+        181.3,
+        194.6,
+        197.4,
+        207.9,
+        212,
+        220,
+        223.7,
+        236.7,
+        241.4,
+        246.4,
+        251.7,
+        261.6,
+        263.8,
+        270.5,
+        274.3,
+        275.3,
+        280.3
+      ]
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "judul": "Lost property report",
+      "petunjuk": "Complete the form. Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    {
+      "id": "b",
+      "judul": "Collecting the bag",
+      "petunjuk": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Name of owner: Julia ___",
+      "batasKata": 1,
+      "angka": true,
+      "jawab": [
+        "Delaney"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "That's D, E, L, A, N, E, Y."
+      },
+      "bahas": {
+        "id": "Julia mengeja namanya D, E, L, A, N, E, Y. Foster adalah nama suaminya yang dipakai saat memesan tiket.",
+        "en": "Julia spells her name D, E, L, A, N, E, Y. Foster is the name on the booking, because her husband bought the tickets."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Date of loss: ___ May",
+      "batasKata": 1,
+      "angka": true,
+      "jawab": [
+        "16",
+        "16th",
+        "sixteenth"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "I lost it on the way back, and that was the sixteenth."
+      },
+      "bahas": {
+        "id": "Tas itu hilang dalam perjalanan pulang tanggal 16. Tanggal 14 adalah hari berangkat, dan saat itu tasnya masih ada.",
+        "en": "The bag was lost on the way back, on the sixteenth. On the fourteenth, when they left home, she still had it."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Place where the bag was left: under the ___",
+      "batasKata": 1,
+      "angka": true,
+      "jawab": [
+        "table"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "The backpack was on the floor, under the table."
+      },
+      "bahas": {
+        "id": "Ranselnya ada di lantai di bawah meja (table). Rak bagasi adalah tempat kopernya, dan koper itu tidak tertinggal.",
+        "en": "The backpack was on the floor under the table. The luggage rack is where she put her suitcase, which she remembered."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Colour: dark ___",
+      "batasKata": 1,
+      "angka": true,
+      "jawab": [
+        "green"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "It's dark green."
+      },
+      "bahas": {
+        "id": "Warnanya hijau tua (dark green). Hitam (black) hanya kesan orang dalam cahaya tertentu.",
+        "en": "The bag is dark green. It only looks almost black in some lights."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "On the front pocket: a key ring shaped like a ___",
+      "batasKata": 1,
+      "angka": true,
+      "jawab": [
+        "guitar"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "There's a key ring on the front pocket, though, in the shape of a guitar."
+      },
+      "bahas": {
+        "id": "Gantungan kuncinya berbentuk gitar (guitar). Label nama sudah lepas berbulan-bulan yang lalu.",
+        "en": "The key ring is in the shape of a guitar. The name label came off months ago."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Valuable item inside: a ___",
+      "batasKata": 1,
+      "angka": true,
+      "jawab": [
+        "camera"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "But my camera was in there, and it has all our vacation pictures on it."
+      },
+      "bahas": {
+        "id": "Barang berharga di dalamnya adalah kamera (camera). Laptop dipindahkan ke koper, dan sweternya tidak berharga.",
+        "en": "The camera was in the bag. She had put the laptop in her suitcase, and she does not care about the old sweater."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Location of the office: next to the ___",
+      "batasKata": 1,
+      "angka": true,
+      "jawab": [
+        "bookshop"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "You'll find us next to the bookshop now."
+      },
+      "bahas": {
+        "id": "Kantornya sekarang di sebelah toko buku (bookshop). Letak di samping loket tiket adalah tempat lama sebelum pindah pada Januari.",
+        "en": "The office is now next to the bookshop. It was beside the ticket hall until it moved in January."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Amount to pay: £ ___",
+      "batasKata": 1,
+      "angka": true,
+      "jawab": [
+        "6",
+        "£6",
+        "6.00",
+        "£6.00",
+        "six"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "but for a bag like yours it's six"
+      },
+      "bahas": {
+        "id": "Untuk tas seukuran itu biayanya 6 pound. Delapan pound berlaku untuk koper atau barang besar.",
+        "en": "The charge for a bag like hers is six pounds. Eight pounds is for suitcases and other large items."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Things to bring: identification and the camera's ___",
+      "batasKata": 1,
+      "angka": true,
+      "jawab": [
+        "charger"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "I do have the charger at home, though."
+      },
+      "bahas": {
+        "id": "Julia akan membawa pengisi daya (charger) sebagai bukti. Struknya (receipt) sudah tidak ada, dan tiket kereta tidak diperlukan.",
+        "en": "She will bring the charger to show that the camera is hers. She no longer has the receipt, and the train ticket is not needed."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Office closes on Saturday at: ___ p.m.",
+      "batasKata": 1,
+      "angka": true,
+      "jawab": [
+        "4",
+        "4.00",
+        "4:00",
+        "four"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "on Saturdays we close at four, so please come before then"
+      },
+      "bahas": {
+        "id": "Hari Sabtu kantor tutup pukul empat. Pukul tujuh hanya berlaku pada hari kerja.",
+        "en": "On Saturdays the office closes at four. Seven is the closing time on weekdays."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "328230cf8950946b",
+    "didengar": "mesin 2026-12-24"
+  },
+  "audio": {
+    "kb": 1821,
+    "sidik": "f66be920273c48d0"
+  }
+}

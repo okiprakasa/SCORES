@@ -73,3 +73,13 @@ input:disabled, select:disabled { opacity: 1; color: var(--teks); -webkit-text-f
 .kotak-kata { display: inline-flex; gap: 4px; } .kotak-kata i { width: 12px; height: 12px; border-radius: 4px; background: var(--garis); } .kotak-kata .isi-kotak { background: var(--aksen); }
 .j-tfng > .daftar, .j-ynng > .daftar { grid-template-columns: .85fr .9fr 1.35fr; gap: 6px; }
 .j-tfng .pilihan, .j-ynng .pilihan { gap: 6px; padding: 8px; font-size: 15px; font-weight: 600; }
+
+/* pemutar audio Listening */
+.pemutar { position: sticky; top: calc(61px + var(--atas)); z-index: 3; display: grid; gap: 4px; padding: 10px 12px; border: 1px solid var(--garis); border-radius: var(--bulat); background: var(--kartu); }
+.pemutar .baris { gap: 8px; } .pemutar p:empty { display: none; }
+.pemutar input[type="range"] { flex: 1; min-width: 40px; height: 44px; margin: 0; padding: 0; border: 0; background: none; appearance: none; cursor: pointer; }
+.pemutar input[type="range"]::-webkit-slider-runnable-track { height: 6px; border-radius: 3px; background: linear-gradient(to right, var(--aksen) var(--maju, 0%), var(--garis) var(--maju, 0%)); }
+.pemutar input[type="range"]::-webkit-slider-thumb { appearance: none; width: 20px; height: 20px; margin-top: -7px; border: 0; border-radius: 50%; background: var(--teks); }
+.pemutar input[type="range"]:disabled { cursor: default; } .pemutar input[type="range"]:disabled::-webkit-slider-thumb { visibility: hidden; }
+.pemutar .putar { background: var(--aksen); color: var(--di-aksen); } .pemutar .putar:disabled { background: var(--lembut); color: var(--redup); }
+.pemutar + .panel-tanya .soal { scroll-margin-top: 190px; }

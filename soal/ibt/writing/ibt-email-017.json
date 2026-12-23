@@ -1,0 +1,37 @@
+{
+  "skema": 1,
+  "id": "ibt-email-017",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Internship Start Date",
+  "tingkat": 4,
+  "menit": 7,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "email",
+      "tanya": "You have accepted a summer internship at an architecture firm. You have just found out that your last final exam is three days after the internship is supposed to begin. You need to write to the program coordinator, Ms. Delacroix.",
+      "poin": [
+        "Explain the conflict with the start date",
+        "Propose a solution",
+        "Show that you are still committed to the internship"
+      ],
+      "kepada": "Ms. Delacroix",
+      "perihal": "Question about the June 1 start date",
+      "contoh": "Dear Ms. Delacroix,\n\nThank you again for offering me a place in the summer internship program. I am writing about a conflict with the start date that I have only just discovered. Orientation begins on Monday, June 1, but my university has moved two of my final exams to June 3 and June 4, and neither can be rescheduled.\n\nWould it be possible for me to begin on Friday, June 5? I could read the training materials in advance and complete any online forms this month. If the orientation sessions cannot be missed, I would gladly watch recordings or stay late during my first week to catch up.\n\nI remain very excited about joining the design team, especially the library renovation you described in my interview. Please let me know which arrangement would cause the least trouble.\n\nSincerely,\nSamuel Otieno",
+      "bahas": {
+        "id": "Jangan hanya menyampaikan masalah: ajukan tanggal pengganti beserta cara menutup ketinggalan. Tunjukkan kesungguhan dengan menyebut satu bagian pekerjaan yang Anda nantikan, bukan dengan \"I am very serious\".",
+        "en": "Do more than report a problem: propose a new date and a way to make up what you miss. Show commitment by naming one part of the job you look forward to, not by saying \"I am very serious.\""
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "c79a431eb682cd36"
+  }
+}

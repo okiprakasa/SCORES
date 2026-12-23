@@ -1,0 +1,110 @@
+{
+  "skema": 1,
+  "id": "ielts-s-015",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "speaking",
+  "judul": "A Carefully Chosen Gift",
+  "tingkat": 2,
+  "menit": 14,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "part1",
+      "tema": "Your friends",
+      "tanya": "Do you have many close friends?"
+    },
+    {
+      "id": 2,
+      "jenis": "part1",
+      "tema": "Your friends",
+      "tanya": "How did you meet your best friend?"
+    },
+    {
+      "id": 3,
+      "jenis": "part1",
+      "tema": "Your friends",
+      "tanya": "What do you and your friends like to do together?"
+    },
+    {
+      "id": 4,
+      "jenis": "part1",
+      "tema": "Your friends",
+      "tanya": "Do you prefer to meet your friends at home or to go out?"
+    },
+    {
+      "id": 5,
+      "jenis": "part1",
+      "tema": "The night sky",
+      "tanya": "Do you ever look at the stars?"
+    },
+    {
+      "id": 6,
+      "jenis": "part1",
+      "tema": "The night sky",
+      "tanya": "Can you see the stars clearly where you live?"
+    },
+    {
+      "id": 7,
+      "jenis": "part1",
+      "tema": "The night sky",
+      "tanya": "Did you learn about stars and planets at school?"
+    },
+    {
+      "id": 8,
+      "jenis": "part1",
+      "tema": "The night sky",
+      "tanya": "Would you like to travel into space one day?"
+    },
+    {
+      "id": 9,
+      "jenis": "part2",
+      "tanya": "Describe a present that you spent a long time choosing for someone.",
+      "poin": [
+        "who the present was for",
+        "what the present was",
+        "how you chose it",
+        "and explain how you felt when you gave it to them"
+      ],
+      "contoh": "It was a present for my dad when he retired. He'd worked for the same printing company for thirty-one years, so I felt it had to be something good, and that's exactly what made it so difficult.\n\nMy dad is one of those people who say they don't need anything. If you ask him, he says, \"Just come home for dinner.\" So for about a month I was looking at watches and pens, all the things you're supposed to give, and I kept thinking, he'll say thank you, put it in a drawer and never touch it again.\n\nThen one day my mum mentioned that he used to draw when they first met. I had no idea! He'd done little sketches of boats and street corners, and he stopped when my brother was born, because there just wasn't time. So I went to a proper art shop, and I was in there for nearly two hours, asking the poor assistant about pencils. In the end I bought a small wooden box of drawing pencils and a sketchbook that fits in a jacket pocket.\n\nWhen I gave it to him I was really nervous. He opened the box, he didn't say anything for a bit, and then he asked who'd told me. And my mum was just smiling at the ceiling.\n\nI felt relieved, and quite moved, to be honest, because it was like meeting a part of him I hadn't known about. He's on his fourth sketchbook now, and most of the drawings are of our cat.",
+      "bahas": {
+        "id": "Kata kuncinya \"a long time choosing\", jadi bagian terpanjang harus tentang proses memilih, bukan tentang barangnya. Sebut dulu pilihan yang Anda tolak, karena itu menambah isi dan menunjukkan tata bahasa seperti \"I kept thinking, he'll...\". Simpan reaksi penerimanya untuk 30 detik terakhir.",
+        "en": "The key words are \"a long time choosing\", so the longest part should be the process and not the object. Mention the options you rejected first, because they add content and let you use grammar such as \"I kept thinking, he'll...\". Save the person's reaction for the last 30 seconds."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "part3",
+      "tanya": "On what occasions do people in your country give presents?"
+    },
+    {
+      "id": 11,
+      "jenis": "part3",
+      "tanya": "Is it better to give money than to choose a present?"
+    },
+    {
+      "id": 12,
+      "jenis": "part3",
+      "tanya": "Why do some people find buying presents stressful?"
+    },
+    {
+      "id": 13,
+      "jenis": "part3",
+      "tanya": "Do children today receive too many presents?"
+    },
+    {
+      "id": 14,
+      "jenis": "part3",
+      "tanya": "Is it ever acceptable to give expensive gifts in business?"
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "d809f6ee46979828"
+  }
+}

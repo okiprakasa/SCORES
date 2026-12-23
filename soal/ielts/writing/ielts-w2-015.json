@@ -1,0 +1,32 @@
+{
+  "skema": 1,
+  "id": "ielts-w2-015",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "Adults Sleeping Too Little",
+  "tingkat": 3,
+  "menit": 40,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task2",
+      "tipe": "problem-solution",
+      "tanya": "In many countries, a large number of adults regularly sleep less than they need.\n\nWhat are the reasons for this, and what could be done to help people sleep more?",
+      "contoh": "Sleep is as necessary to health as food, yet many adults treat it as the part of the day that can be shortened. The main reasons are long working hours and the constant presence of screens, and the remedies must therefore involve employers as well as individuals.\n\nWork is the most obvious cause. People who finish late and then face a long journey reach their front door with the cooking and housework still to do, so their only free time begins when they ought to be in bed. Many stay up deliberately, because an hour with a television series feels like the one part of the day that belongs to them. Those on changing shifts are in an even harder position, since their bodies never settle into a rhythm.\n\nTechnology makes matters worse. A phone beside the bed offers an endless supply of videos and messages, and there is no natural point at which to stop. It also brings the office into the bedroom: an employee who reads a worrying email at eleven o'clock is unlikely to fall asleep soon afterwards.\n\nEmployers can do a good deal about the first problem. They could publish shift timetables several weeks ahead, avoid giving anyone a late shift followed by an early one, and make it clear that evening messages need no reply until the next day. If companies are unwilling, such rules could be written into labour law. As far as screens are concerned, the most effective steps are small and personal. Charging the phone in another room and using a cheap alarm clock removes the temptation altogether, and doctors could suggest this before prescribing sleeping tablets.\n\nIn short, adults sleep too little because work and entertainment have both spread into the night. Firmer limits on the former and simple household habits for the latter would give many people back the rest they need.",
+      "bahas": {
+        "id": "Yang diminta adalah alasan dan jalan keluar. Akibat kurang tidur, misalnya sulit berkonsentrasi, tidak ditanyakan. Saat merencanakan, tulis dua alasan, lalu isi satu solusi di sebelah masing-masing sebelum mulai menulis. Bahas solusinya dengan urutan yang sama agar pembaca mudah mengikuti.",
+        "en": "You are asked for reasons and remedies. The effects of poor sleep, such as weak concentration, are not part of the question. When planning, write down two reasons and put one remedy beside each before you start. Present the remedies in the same order so the reader can follow easily."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "88ef87c3c9eb89c8"
+  }
+}

@@ -104,15 +104,19 @@ Pemakaian sungguhan tiga hari digabung dengan masa coba setelah Tahap 3, atas pe
 
 ## Tahap 3: v1.0, Listening dan simulasi
 
-- [ ] `alat/buat-audio.py`. Buat satu contoh, dengarkan, setujui mutunya, baru buat sisanya.
-- [ ] Mesin Listening IELTS dan TOEFL iBT, unduh audio per paket.
-- [ ] Listen and Repeat.
-- [ ] Alur adaptif dua tahap untuk TOEFL iBT.
-- [ ] Simulasi per bagian dan simulasi penuh.
-- [ ] Kelompok dan hari beruntun, lencana, pengingat kalender.
-- [ ] Sisa soal sesuai kolom v1.0 di SPEC bagian 5.4.
+- [x] `alat/buat-audio.py`. Satu contoh dibuat dan diperiksa dulu, baru sisanya.
+- [x] Mesin Listening IELTS dan TOEFL iBT, unduh audio per paket.
+- [x] Listen and Repeat.
+- [x] Alur adaptif dua tahap untuk TOEFL iBT.
+- [x] Simulasi per bagian dan simulasi penuh.
+- [x] Kelompok dan hari beruntun, lencana, pengingat kalender.
+- [x] Sisa soal sesuai kolom v1.0 di SPEC bagian 5.4.
 
 **Lulus bila** semua butir SPEC bagian 8 terpenuhi. Rekan kantor baru diundang setelah ini.
+
+- [ ] Mendengarkan semua MP3. *(Menunggu pemilik. Audionya baru diperiksa mesin, lihat SPEC 5.5. Setelah didengar, ganti `tinjau.didengar` di berkas soalnya dengan nama dan tanggal.)*
+- [ ] SPEC bagian 8 butir 1, terpasang dan terbuka tanpa internet di iPhone dan Android asli. *(Menunggu pemilik.)*
+- [ ] Kelompok dan sinkron dicoba dengan dua akun Google sungguhan. *(Menunggu pemilik, setelah proyek Firebase ada. Sudah lolos dengan Firebase tiruan dan emulator aturan.)*
 
 ## 15 Februari sampai hari tes
 

@@ -1,0 +1,61 @@
+{
+  "skema": 1,
+  "id": "ibt-i-015",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "speaking",
+  "judul": "Photos and Memories",
+  "tingkat": 2,
+  "menit": 4,
+  "status": "tayang",
+  "pengantar": "A museum is preparing an exhibit about photography and memory. You will be asked about the pictures you take and your views on recording our lives.",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "interview",
+      "tanya": "First, how often do you take pictures, and what do you usually photograph?",
+      "contoh": "I probably take five or six pictures a day, but most of them are really practical. I photograph the whiteboard after class, bus schedules, price tags, things like that. My phone is basically a notebook. When I take pictures for fun, it's usually the sky or food my mother has cooked, because she arranges it so nicely. I don't take many selfies. I always close my eyes at the wrong moment. Once a month, I try to delete the useless ones, and it's funny to see that a whole month of my life is mostly whiteboards and fried rice.",
+      "bahas": {
+        "id": "Jawab \"seberapa sering\" dengan perkiraan angka, lalu kelompokkan isinya: yang berguna dan yang untuk kesenangan.",
+        "en": "Answer \"how often\" with a rough number, then group what you photograph: the useful and the fun."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "interview",
+      "tanya": "Tell me about a photograph that is important to you.",
+      "contoh": "There's a picture of my grandparents standing in front of their first shop. It's black and white, and one corner is torn. My grandfather looks very serious, but if you look closely, my grandmother is trying not to laugh. She told me that a chicken had just run between the photographer's legs. I love that, because without her story, I'd only see two strict people in nice clothes. I scanned it last year so that everyone in the family could have a copy. Now, whenever I look at an old photo, I ask somebody what was happening just outside the picture.",
+      "bahas": {
+        "id": "Gambarkan foto dalam dua kalimat, lalu ceritakan hal yang tidak terlihat di dalamnya. Di situlah letak maknanya.",
+        "en": "Describe the photo in two sentences, then tell what it does not show. That is where the meaning is."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "interview",
+      "tanya": "Some people take photos of everything during trips and events. Do you think this makes the experience better or worse?",
+      "contoh": "I think it makes it worse if you do it the whole time. I went to a friend's graduation and filmed almost all of it. When I got home, I realized I'd watched the ceremony through a screen the size of my hand, and I've never opened that video again. On the other hand, having no pictures at all would be sad, too. So now I have a little rule. I take a few photos in the first five minutes, and then the phone goes in my bag. That way I have something to look at later, but I was also actually there.",
+      "bahas": {
+        "id": "Pilih \"better\" atau \"worse\" lebih dulu, lalu tambahkan syarat dengan \"if\". Kebiasaan pribadi bisa menjadi jalan tengah.",
+        "en": "Choose \"better\" or \"worse\" first, then add a condition with \"if.\" A personal rule can serve as the middle ground."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "interview",
+      "tanya": "Do you think parents should share pictures of their young children online? Why or why not?",
+      "contoh": "I think they should be very careful, and I'd keep it to a private family group. A small child can't say yes or no, but that child will be a teenager someday, and teenagers get embarrassed easily. At my high school, some students found an old picture of a classmate dressed as a carrot, and they joked about it for weeks. His mother had only meant to be sweet. I understand that grandparents who live far away want to see the kids. So send them the pictures directly. The family gets the same joy, and strangers don't get a copy.",
+      "bahas": {
+        "id": "Beri alasan dari sudut pandang orang yang tidak bisa memilih, yaitu si anak. Lalu tawarkan cara lain yang memenuhi kebutuhan orang tua.",
+        "en": "Reason from the side of the person who cannot choose, the child. Then offer another way to meet the parents' need."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "6b4ed044cd8d6842"
+  }
+}

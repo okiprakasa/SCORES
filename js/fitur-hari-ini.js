@@ -35,7 +35,7 @@ export async function tampil(isi) {
   const sudah = tugas.filter((x) => x.selesai).length;
   isi.classList.add('dua');
   tambah(isi,
-    h('div', { class: 'kepala' }, h('h1', {}, t('hariIni.salam', { nama: setelan().nama })), beruntun > 0 && h('span', { class: 'label kuning' }, ikon('api', 18), t('hariIni.beruntun', { n: beruntun }))),
+    h('div', { class: 'kepala' }, h('h1', {}, t('hariIni.salam', { nama: setelan().nama })), beruntun > 0 && h('a', { class: 'label kuning', href: '#/kebiasaan' }, ikon('api', 18), t('hariIni.beruntun', { n: beruntun }))),
     h('div', { class: 'daftar' },
       h('section', { class: 'sorot' },
         h('div', { class: 'hitung' }, rencana.sisa > 0 ? [h('b', {}, String(rencana.sisa)), h('span', {}, t('hariIni.sisa', { tes: TES[tes].nama }))] : h('span', {}, h('strong', {}, TES[tes].nama), h('br'), rencana.sisa === null && h('a', { class: 'tautan', href: '#/setelan' }, t('hariIni.isiTanggal')))),

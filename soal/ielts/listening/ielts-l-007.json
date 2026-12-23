@@ -1,0 +1,307 @@
+{
+  "skema": 1,
+  "id": "ielts-l-007",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "listening",
+  "ke": 3,
+  "judul": "Feedback on a Psychology Report",
+  "tingkat": 3,
+  "menit": 7,
+  "status": "tayang",
+  "teks": [
+    {
+      "p": "1",
+      "judul": "Feedback on a Psychology Report",
+      "suara": {
+        "Narrator": "bm_george",
+        "Doctor Shaw": "bf_isabella",
+        "Leo": "am_puck"
+      },
+      "isi": "Narrator: Part three.\nNarrator: You will hear a psychology student called Leo talking to his tutor, Doctor Shaw, about the first draft of his report on note-taking.\nNarrator: First, you have some time to look at questions twenty-one to twenty-six.\n(jeda 25)\nNarrator: Now listen carefully and answer questions twenty-one to twenty-six.\n(jeda 2)\nDoctor Shaw: Come in, Leo. Sit down. I've read your draft, the one comparing notes made by hand with notes made on a laptop.\nLeo: Thanks. I'm a bit nervous, to be honest. I know it's too long.\nDoctor Shaw: It is a little long, and we'll come to that. But there's a lot here that I liked. Your summary of the earlier research, for example.\nDoctor Shaw: You didn't just list the studies, you explained how each one led to the next. That's rare in a first draft.\nLeo: Oh, that's good to hear. That part took me ages.\nDoctor Shaw: It shows. Now, your title, Pen or Keyboard. Did you choose that yourself?\nLeo: Yes. I'm quite pleased with it, actually.\nDoctor Shaw: Hmm. It's easy to remember, but it doesn't tell the reader what you measured, so think about that one again. The other thing that worked really well was the graphs. They're simple, they're clearly labelled, and I understood them at once.\nLeo: Great. I thought maybe they looked too basic.\nDoctor Shaw: Not at all. And the people you tested? How did you find them?\nLeo: They were mostly my friends, I'm afraid.\nDoctor Shaw: Yes, I thought so. That's a common weakness, and you need to admit it in the report.\nLeo: Okay. Could I ask you about the results? I expected people who wrote by hand to remember more facts, but there was no real difference. I even thought about starting again with a new group.\nDoctor Shaw: Please don't! A result like that is just as useful. What interests me is that the two groups were different on the harder questions, the ones about ideas.\nDoctor Shaw: You only mention it in one sentence, and I think it's the best thing in the whole report.\nLeo: Really? So I should say a lot more about it.\nDoctor Shaw: Definitely. And how do you explain it?\nLeo: Well, I thought it was because writing by hand is slower, so they had more time to think.\nDoctor Shaw: But both groups had exactly the same amount of time, remember.\nLeo: Oh, yes, of course. So maybe it's because you can't write down every word by hand. You have to choose what matters, and put it in your own words.\nDoctor Shaw: That's much more convincing. I also wondered if the laptop users were looking at other things, like their messages.\nLeo: They couldn't. I turned off the internet connection.\nDoctor Shaw: Good. That's ruled out, then. Now, on your last page, you say that laptops should be banned from all lectures.\nLeo: Is that too strong?\nDoctor Shaw: I think so. You tested thirty people, for one hour. And some students can't manage without a laptop, because of a disability, for instance.\nLeo: Right. So should I take that part out completely?\nDoctor Shaw: No, readers will expect some advice. But you could suggest that students try both ways, and see what suits them.\nLeo: Yes, that sounds more sensible. I'll do that.\nDoctor Shaw: Good. And how are you feeling about the rest of the term?\nLeo: Not too bad. The statistics scared me at first, but I've got used to them. And I'm sure I can finish the report in time. It's the talk that keeps me awake at night. Fifteen minutes, in front of the whole year!\nDoctor Shaw: You'll be fine. We'll practise it together next month.\n(jeda 1)\nNarrator: Before you hear the rest of the conversation, you have some time to look at questions twenty-seven to thirty.\n(jeda 20)\nNarrator: Now listen and answer questions twenty-seven to thirty.\n(jeda 2)\nDoctor Shaw: Right, let's go through the report page by page. First, the introduction.\nLeo: I was going to cut that down. It's nearly two pages.\nDoctor Shaw: Actually, the length is fine. The problem is the vocabulary. Some of those sentences are very hard work. Imagine that you're explaining it to a friend, and use everyday words.\nLeo: Okay, I can do that.\nDoctor Shaw: Next, the method. Now, this is where you do need to cut. You describe the room, the chairs, even the colour of the pens. Nobody needs to know all that. Half a page would be plenty.\nLeo: Half a page? That'll be hard, but all right.\nDoctor Shaw: Then we come to the table with everybody's scores.\nLeo: Yes, I was wondering if I'd got some of the numbers wrong.\nDoctor Shaw: I checked them, and they're all correct. But it's a huge table, and it comes right in the middle of your discussion. I'd put it at the very end, after the list of books.\nLeo: That makes sense. Then people can look at it if they want to.\nDoctor Shaw: Exactly. And the last thing is the test itself. You say that people answered questions about ideas, but I couldn't picture what they were actually asked.\nLeo: Oh. Should I describe it in more detail?\nDoctor Shaw: No, just choose one of the questions, and print it there, so that the reader can see what you mean.\nLeo: Good idea. Thank you, that's really helpful. When would you like to see the next version?\nDoctor Shaw: By the end of the month, if you can manage it.\n(jeda 1)\nNarrator: That is the end of part three. You now have thirty seconds to check your answers.\n(jeda 30)",
+      "detik": 356.3,
+      "waktu": [
+        0,
+        1.4,
+        10.7,
+        15.4,
+        40.4,
+        45.2,
+        47.2,
+        53.9,
+        57.4,
+        64.7,
+        71,
+        73.9,
+        78.7,
+        81,
+        93.4,
+        95.9,
+        99.7,
+        102,
+        106.9,
+        117.7,
+        126.6,
+        131.7,
+        134.4,
+        137,
+        142.1,
+        145.9,
+        154.3,
+        160.9,
+        163.8,
+        169.7,
+        171.3,
+        179.7,
+        182.3,
+        189,
+        191.7,
+        194.8,
+        206.8,
+        209.6,
+        210.6,
+        217.3,
+        237.3,
+        241.5,
+        243.5,
+        248.2,
+        251.4,
+        262,
+        263.7,
+        274.2,
+        276.8,
+        279.9,
+        283.3,
+        292.4,
+        295.7,
+        304.9,
+        307.2,
+        312.5,
+        317.6,
+        320,
+        321,
+        325.9
+      ]
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "petunjuk": "Choose TWO correct answers."
+    },
+    {
+      "id": "b",
+      "petunjuk": "Choose the correct answer."
+    },
+    {
+      "id": "c",
+      "judul": "Parts of the report",
+      "petunjuk": "What does Doctor Shaw advise Leo to do with each of the following parts of his report? Choose the correct answer from the list. There are more answers than questions, so you will not use them all.",
+      "pilihan": [
+        "add an example",
+        "correct some figures",
+        "leave it as it is",
+        "make it shorter",
+        "move it to another place",
+        "use simpler language"
+      ]
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "pilihan",
+      "kelompok": "a",
+      "pilih": 2,
+      "tanya": "Which TWO things does Doctor Shaw praise in Leo's draft?",
+      "pilihan": [
+        "the title",
+        "the review of previous studies",
+        "the length of the report",
+        "the graphs",
+        "the choice of people to test"
+      ],
+      "jawab": [
+        "the review of previous studies",
+        "the graphs"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "Your summary of the earlier research, for example."
+      },
+      "bahas": {
+        "id": "Doctor Shaw memuji ringkasan penelitian terdahulu dan grafiknya. Judulnya harus dipikirkan lagi, laporannya agak panjang, dan memilih teman sendiri sebagai peserta adalah kelemahan.",
+        "en": "She praises the summary of earlier research and the graphs. The title needs more thought, the report is a little long, and testing mostly friends is a weakness."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "pilihan",
+      "kelompok": "b",
+      "tanya": "What does Doctor Shaw want Leo to do about his results?",
+      "pilihan": [
+        "say more about one of them",
+        "repeat the test with other people",
+        "explain why he expected something else"
+      ],
+      "jawab": [
+        "say more about one of them"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "You only mention it in one sentence, and I think it's the best thing in the whole report."
+      },
+      "bahas": {
+        "id": "Perbedaan pada pertanyaan sulit baru disebut dalam satu kalimat, jadi harus dibahas lebih banyak. Mengulang dengan kelompok baru adalah pikiran Leo, dan Doctor Shaw melarangnya.",
+        "en": "The difference on the harder questions gets only one sentence and should get more. Starting again with a new group was Leo's idea, and Doctor Shaw tells him not to."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "pilihan",
+      "kelompok": "b",
+      "tanya": "Which explanation for the difference between the groups do they both accept?",
+      "pilihan": [
+        "Writing by hand gives people more time to think.",
+        "People with laptops were looking at other things.",
+        "Writing by hand forces people to select information."
+      ],
+      "jawab": [
+        "Writing by hand forces people to select information."
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "You have to choose what matters, and put it in your own words."
+      },
+      "bahas": {
+        "id": "Menulis dengan tangan memaksa orang memilih yang penting. Waktu kedua kelompok sama, dan gangguan dari laptop tidak mungkin karena internet dimatikan.",
+        "en": "People who write by hand have to choose what matters. Both groups had the same amount of time, and the internet was turned off, so the other two explanations are rejected."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "pilihan",
+      "kelompok": "b",
+      "tanya": "What will Leo do with the advice on his last page?",
+      "pilihan": [
+        "remove it",
+        "make it less extreme",
+        "support it with more evidence"
+      ],
+      "jawab": [
+        "make it less extreme"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "But you could suggest that students try both ways, and see what suits them."
+      },
+      "bahas": {
+        "id": "Larangan laptop diganti saran mencoba kedua cara, yang lebih lunak. Leo sempat bertanya apakah bagian itu dihapus, tetapi Doctor Shaw berkata tidak.",
+        "en": "The ban on laptops becomes a suggestion that students try both ways. Leo asks whether to take the part out, but Doctor Shaw says no."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "pilihan",
+      "kelompok": "b",
+      "tanya": "What is Leo most worried about?",
+      "pilihan": [
+        "speaking to a large group",
+        "using statistics",
+        "meeting the deadline"
+      ],
+      "jawab": [
+        "speaking to a large group"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "It's the talk that keeps me awake at night."
+      },
+      "bahas": {
+        "id": "Yang membuatnya sulit tidur adalah presentasi di depan seluruh angkatan. Statistik kini sudah biasa baginya, dan ia yakin selesai tepat waktu.",
+        "en": "The talk in front of the whole year keeps him awake. He has got used to the statistics, and he is sure that he can finish in time."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "cocok",
+      "kelompok": "c",
+      "tanya": "the introduction",
+      "jawab": [
+        "use simpler language"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "Imagine that you're explaining it to a friend, and use everyday words."
+      },
+      "bahas": {
+        "id": "Yang bermasalah adalah kosakatanya, jadi pakai kata sehari-hari. Leo ingin memendekkannya, tetapi panjangnya sudah pas.",
+        "en": "The vocabulary is the problem, so he should use everyday words. Leo planned to cut it, but Doctor Shaw says the length is fine."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "cocok",
+      "kelompok": "c",
+      "tanya": "the method",
+      "jawab": [
+        "make it shorter"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "Nobody needs to know all that. Half a page would be plenty."
+      },
+      "bahas": {
+        "id": "Bagian metode memuat rincian yang tidak perlu dan cukup setengah halaman. Pendapat bahwa panjangnya pas berlaku untuk pendahuluan.",
+        "en": "The method has too much unnecessary detail and should be half a page. The comment that the length is fine was about the introduction."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "cocok",
+      "kelompok": "c",
+      "tanya": "the table of scores",
+      "jawab": [
+        "move it to another place"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "I'd put it at the very end, after the list of books."
+      },
+      "bahas": {
+        "id": "Tabel dipindahkan ke akhir laporan. Leo khawatir angkanya salah, tetapi Doctor Shaw sudah memeriksanya dan semuanya benar.",
+        "en": "The table should go to the very end. Leo is worried about the numbers, but Doctor Shaw has checked them and they are all correct."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "cocok",
+      "kelompok": "c",
+      "tanya": "the description of the test",
+      "jawab": [
+        "add an example"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "No, just choose one of the questions, and print it there"
+      },
+      "bahas": {
+        "id": "Cukup menampilkan satu pertanyaan sebagai contoh. Leo bertanya apakah perlu uraian yang lebih rinci, dan jawabannya tidak.",
+        "en": "He should show one of the questions as an example. He asks whether to describe the test in more detail, and Doctor Shaw says no."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "a377d2195bbe7c9e",
+    "didengar": "mesin 2026-12-24"
+  },
+  "audio": {
+    "kb": 2088,
+    "sidik": "52aaf09648e23dfd"
+  }
+}

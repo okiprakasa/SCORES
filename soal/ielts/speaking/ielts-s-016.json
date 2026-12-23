@@ -1,0 +1,110 @@
+{
+  "skema": 1,
+  "id": "ielts-s-016",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "speaking",
+  "judul": "A Programme That Inspired Me",
+  "tingkat": 3,
+  "menit": 14,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "part1",
+      "tema": "Your school days",
+      "tanya": "What do you remember best about your first school?"
+    },
+    {
+      "id": 2,
+      "jenis": "part1",
+      "tema": "Your school days",
+      "tanya": "Which subject did you find easiest at school?"
+    },
+    {
+      "id": 3,
+      "jenis": "part1",
+      "tema": "Your school days",
+      "tanya": "What did you usually do in the breaks between lessons?"
+    },
+    {
+      "id": 4,
+      "jenis": "part1",
+      "tema": "Your school days",
+      "tanya": "Are you still in touch with anyone from your school?"
+    },
+    {
+      "id": 5,
+      "jenis": "part1",
+      "tema": "Snacks",
+      "tanya": "What do you like to eat between meals?"
+    },
+    {
+      "id": 6,
+      "jenis": "part1",
+      "tema": "Snacks",
+      "tanya": "Were you allowed to have snacks when you were a child?"
+    },
+    {
+      "id": 7,
+      "jenis": "part1",
+      "tema": "Snacks",
+      "tanya": "Are there any snacks that your area is known for?"
+    },
+    {
+      "id": 8,
+      "jenis": "part1",
+      "tema": "Snacks",
+      "tanya": "Do you ever make your own snacks?"
+    },
+    {
+      "id": 9,
+      "jenis": "part2",
+      "tanya": "Describe a film or television programme that made you want to learn more about a subject.",
+      "poin": [
+        "what the film or programme was about",
+        "when and where you watched it",
+        "what you wanted to learn more about",
+        "and explain why it had this effect on you"
+      ],
+      "contoh": "It was a documentary about bees, and I'm afraid I can't remember the exact title, because I only found it by accident. I was staying at my sister's flat with a bad cold, maybe two years ago, and I couldn't find the remote control. So I just lay there and watched whatever came on.\n\nIt followed a woman who keeps bees on the roof of a hospital. I'd always thought of bees as, you know, honey and getting stung, and that was about it. But the programme showed how a bee that's found good flowers comes back to the hive and does a sort of dance, and the direction of the dance tells the others where to go. I actually sat up at that point. I thought, hang on, how did anybody ever work that out?\n\nSo that's what I wanted to know more about. Not so much the honey, but how scientists discovered it. I went online that same evening and read about a researcher who'd marked bees with tiny dots of paint, just to tell them apart. The patience of that really impressed me.\n\nSince then I've read two books on the subject, and I've got some flowering plants on my balcony, which the bees seem to approve of.\n\nI think it had that effect because I wasn't expecting anything. Nobody told me it was important or good for me. I was just lying there with a cold, and it surprised me, and that's when I learn best.",
+      "bahas": {
+        "id": "Tidak ingat judulnya bukan masalah: katakan saja, lalu ceritakan isinya. Cukup gambarkan satu adegan yang membuat Anda tertarik, jangan meringkas seluruh acara. Lanjutkan dengan tindakan nyata sesudah menonton (mencari di internet, membaca buku), karena itu bukti bahwa Anda memang ingin belajar lebih jauh.",
+        "en": "Forgetting the title is not a problem: say so and describe the content. Describe just the one scene that caught your interest and do not summarise the whole programme. Go on to what you actually did afterwards (searching online, reading books), because that proves you wanted to learn more."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "part3",
+      "tanya": "What types of programmes are popular in your country?"
+    },
+    {
+      "id": 11,
+      "jenis": "part3",
+      "tanya": "Can people learn as much from television as from books?"
+    },
+    {
+      "id": 12,
+      "jenis": "part3",
+      "tanya": "Should films about real events always be accurate?"
+    },
+    {
+      "id": 13,
+      "jenis": "part3",
+      "tanya": "Why do some people watch the same film again and again?"
+    },
+    {
+      "id": 14,
+      "jenis": "part3",
+      "tanya": "How might the way people watch films change in the future?"
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "7f8eb09a98ca5aa7"
+  }
+}

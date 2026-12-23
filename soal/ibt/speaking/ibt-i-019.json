@@ -1,0 +1,61 @@
+{
+  "skema": 1,
+  "id": "ibt-i-019",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "speaking",
+  "judul": "Giving Gifts",
+  "tingkat": 3,
+  "menit": 4,
+  "status": "tayang",
+  "pengantar": "A researcher is studying how people give and receive gifts. You will be asked about your own experiences and your opinions about gifts.",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "interview",
+      "tanya": "Let's start. When do you usually give gifts, and how do you choose them?",
+      "contoh": "Mostly for birthdays and for holidays with my family. I'm not great at shopping at the last minute, so I keep a list on my phone. Whenever somebody says something like, oh, my umbrella just broke, I write it down. Then, months later, I give them an umbrella, and they think I'm a genius. I try to choose useful things that people wouldn't buy for themselves, and I usually set a limit for how much I'll spend. The wrapping is the weak part. My presents always look like they've been in an accident, but at least everybody knows which one is mine.",
+      "bahas": {
+        "id": "Bagian \"how\" lebih menarik daripada \"when\". Jelaskan cara Anda memilih sebagai langkah yang bisa ditiru orang lain.",
+        "en": "The \"how\" is more interesting than the \"when.\" Explain your method as steps someone else could copy."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "interview",
+      "tanya": "Tell me about a gift you received that you still remember. What made it special?",
+      "contoh": "When I finished high school, my older brother gave me a small notebook. I was a little disappointed at first, because I thought it was empty. Then I opened it, and he'd written one piece of advice on every tenth page. Some of it was serious, like how to ask a teacher for help. Some of it was ridiculous, like never trust a cheap phone charger. So as I used the notebook during my first year away, I kept finding these messages. It must have cost him almost nothing, but he'd clearly spent hours on it. I still have it in my desk.",
+      "bahas": {
+        "id": "Bagian kedua pertanyaan meminta alasan. Tunjukkan lewat perubahan perasaan: kecewa dulu, lalu terharu.",
+        "en": "The second part of the question asks for a reason. Show it through a change of feeling, from disappointed to touched."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "interview",
+      "tanya": "Some people think giving money is better than choosing a present. What's your opinion?",
+      "contoh": "It depends on the situation, but I usually prefer a real present. Money is practical, and for a wedding it's probably the kindest thing, because a new couple has a lot of bills. In my culture, giving an envelope at a wedding is completely normal. But with close friends, an envelope feels like I didn't think about them. A friend once gave me a used book with her notes in the margins, and no amount of money could do that. So my rule is simple. If I know the person well, I choose something. If I don't, I give money.",
+      "bahas": {
+        "id": "Bila menjawab \"it depends\", segera sebut pilihan Anda dan tutup dengan aturan yang jelas: \"If ..., I ... If not, I ...\".",
+        "en": "If you say \"it depends,\" name your preference right away and finish with a clear rule: \"If ..., I ... If not, I ....\""
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "interview",
+      "tanya": "Do you think holidays have become too focused on buying things? Why or why not?",
+      "contoh": "Yes, I think so, and it puts pressure on people who can't afford it. Weeks before a big holiday, the advertisements start telling you that a good parent buys this and a good child buys that. My neighbor borrowed money one year just to get new clothes for all the kids, and it took months to pay it back. What I remember from holidays isn't what I was wearing. It's my cousins sleeping all over the living room floor. I'm not against presents, but my family now draws names, so each person buys only one. It's cheaper, and it's a lot calmer.",
+      "bahas": {
+        "id": "Jelaskan siapa yang dirugikan, bukan hanya bahwa hal itu buruk. Tutup dengan satu cara yang sudah dicoba.",
+        "en": "Explain who is hurt by it, not just that it is bad. Close with one solution you have actually tried."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "f8b27990f652493b"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "skema": 1,
+  "id": "ibt-i-012",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "speaking",
+  "judul": "The Place You Live",
+  "tingkat": 2,
+  "menit": 4,
+  "status": "tayang",
+  "pengantar": "A city planning team is studying how people feel about their homes. You will answer questions about where you live and give your views on housing.",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "interview",
+      "tanya": "Let's start with your home. What kind of place do you live in now, and what do you like about it?",
+      "contoh": "I live in a small two-bedroom house with my parents and my younger sister. It's on a narrow street, so it's pretty quiet, except for the rooster next door. What I like most is the front porch. It's tiny, just big enough for two chairs, but that's where everything happens. My dad drinks his coffee there, neighbors stop to talk, and I do my reading there when it rains because I like the sound. The kitchen is honestly too small for four people, but I've gotten used to it. Somehow, we always end up cooking together anyway.",
+      "bahas": {
+        "id": "Pilih satu sudut rumah dan ceritakan apa yang terjadi di sana. Itu lebih hidup daripada menyebut semua ruangan.",
+        "en": "Pick one corner of your home and say what happens there. That is livelier than listing every room."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "interview",
+      "tanya": "Tell me about a time when you changed something in your room or your home. Why did you do it?",
+      "contoh": "About a year ago, I turned my desk around. That sounds like nothing, right? But before that, I sat facing the wall, with my bed right behind me, and every evening I'd turn around, see the pillow, and give up on my homework. So one Saturday I moved the desk under the window. I had to take the closet door off to make it fit, which my mother wasn't happy about. But now I get daylight, and I can't see the bed when I'm working. I finish things earlier, and it didn't cost me any money at all.",
+      "bahas": {
+        "id": "Perubahan kecil sudah cukup. Susun ceritanya: masalah sebelum, tindakan Anda, dan bedanya sekarang.",
+        "en": "A small change is enough. Build the story as the problem before, what you did, and what is different now."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "interview",
+      "tanya": "Many young adults today live with their parents instead of renting their own place. Do you think that's a good idea?",
+      "contoh": "I think it can be a good idea, as long as everyone agrees on the rules. Rent takes a huge part of a first salary, so living at home for two or three years lets you save something. My cousin did that and had enough for a motorcycle and a deposit on an apartment. But he also paid the electricity bill and cooked twice a week. That's the important part, I think. If your parents still wash your clothes when you're twenty-six, you're not really saving money, you're just delaying growing up. So yes, but with real responsibilities.",
+      "bahas": {
+        "id": "Pakai \"as long as ...\" untuk memberi syarat, lalu beri contoh orang yang memenuhi syarat itu.",
+        "en": "Use \"as long as ...\" to set a condition, then give an example of someone who meets it."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "interview",
+      "tanya": "If your city could improve housing in one way, what should it do first?",
+      "contoh": "I'd ask the city to build affordable apartments close to train and bus lines, not at the edge of town. Right now, the cheap places are really far away. A friend of mine pays very little rent, but she spends almost three hours a day traveling and a lot of money on fares. So her home isn't actually cheap when you add everything up. If there were modest apartments near the stations, people would get their time back, and there'd be fewer motorcycles on the road. Parks and nice buildings are great, but I'd start with location.",
+      "bahas": {
+        "id": "Pertanyaannya meminta satu hal, jadi sebutkan satu saja dan jelaskan mengapa itu didahulukan dari yang lain.",
+        "en": "The question asks for one thing, so name only one and explain why it comes before the others."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "7d748644fd0160be"
+  }
+}

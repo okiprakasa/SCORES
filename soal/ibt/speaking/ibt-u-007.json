@@ -1,0 +1,189 @@
+{
+  "skema": 1,
+  "id": "ibt-u-007",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "speaking",
+  "judul": "At the Pottery Studio",
+  "tingkat": 3,
+  "menit": 5,
+  "status": "tayang",
+  "pengantar": "You are assisting a teacher in a pottery class for beginners. Listen and repeat what the teacher says.",
+  "teks": [
+    {
+      "p": "1",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_bella"
+      },
+      "isi": "Guide: Every beginner starts with clay.",
+      "detik": 2.1,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "2",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_bella"
+      },
+      "isi": "Guide: Keep both of your hands wet.",
+      "detik": 2,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "3",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_bella"
+      },
+      "isi": "Guide: Press your thumbs gently into the center.",
+      "detik": 2.8,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "4",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_bella"
+      },
+      "isi": "Guide: The wheel spins faster when you push this pedal.",
+      "detik": 2.9,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "5",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_bella"
+      },
+      "isi": "Guide: Finished cups are placed on the shelf to dry.",
+      "detik": 2.7,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "6",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_bella"
+      },
+      "isi": "Guide: After three days, we'll fire the pieces in a kiln that reaches very high temperatures.",
+      "detik": 5.5,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "7",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_bella"
+      },
+      "isi": "Guide: Choose your colors carefully, because the glaze changes quite a bit once it's been fired.",
+      "detik": 5.4,
+      "waktu": [
+        0
+      ]
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "ulang",
+      "p": "1",
+      "tanya": "Every beginner starts with clay.",
+      "bahas": {
+        "id": "Ucapkan \"every\" dengan dua suku kata, EV-ry, dan pakai /v/ yang bergetar.",
+        "en": "Say \"every\" with two syllables, EV-ry, and use a voiced /v/."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "ulang",
+      "p": "2",
+      "tanya": "Keep both of your hands wet.",
+      "bahas": {
+        "id": "\"Both\" berakhir dengan /θ/, dan \"hands\" berakhir dengan bunyi /z/.",
+        "en": "\"Both\" ends in /θ/, and \"hands\" ends with a /z/ sound."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "ulang",
+      "p": "3",
+      "tanya": "Press your thumbs gently into the center.",
+      "bahas": {
+        "id": "Huruf \"b\" di \"thumbs\" tidak dibunyikan: /θʌmz/.",
+        "en": "The \"b\" in \"thumbs\" is silent: /θʌmz/."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "ulang",
+      "p": "4",
+      "tanya": "The wheel spins faster when you push this pedal.",
+      "bahas": {
+        "id": "\"Spins\" diawali /sp/ tanpa vokal di depannya, jadi bukan \"espins\", dan berakhir dengan /nz/.",
+        "en": "\"Spins\" starts directly with /sp/, not \"espins\", and ends in /nz/."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "ulang",
+      "p": "5",
+      "tanya": "Finished cups are placed on the shelf to dry.",
+      "bahas": {
+        "id": "\"Finished\" berakhir dengan /ʃt/ dan \"placed\" dengan /st/, karena \"-ed\" setelah bunyi tak bersuara menjadi /t/.",
+        "en": "\"Finished\" ends in /ʃt/ and \"placed\" in /st/, because \"-ed\" after a voiceless sound becomes /t/."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "ulang",
+      "p": "6",
+      "tanya": "After three days, we'll fire the pieces in a kiln that reaches very high temperatures.",
+      "bahas": {
+        "id": "\"Pieces\" dan \"reaches\" mendapat suku kata tambahan /ɪz/. \"Kiln\" hanya satu suku kata: /kɪln/.",
+        "en": "\"Pieces\" and \"reaches\" have the extra syllable /ɪz/. \"Kiln\" is just one syllable: /kɪln/."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "ulang",
+      "p": "7",
+      "tanya": "Choose your colors carefully, because the glaze changes quite a bit once it's been fired.",
+      "bahas": {
+        "id": "Tekan suku pertama \"CAREfully\", dan akhiri \"fired\" dengan /d/ yang terdengar.",
+        "en": "Stress the first syllable of \"CAREfully\", and end \"fired\" with a clear /d/."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "34d16901d0f8d663",
+    "didengar": "mesin 2026-12-24"
+  },
+  "audio": {
+    "kb": 139,
+    "sidik": "734a415af1acaaf2"
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "skema": 1,
+  "id": "ibt-u-011",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "speaking",
+  "judul": "At the Farmers Market",
+  "tingkat": 3,
+  "menit": 5,
+  "status": "tayang",
+  "pengantar": "You are helping at a stand in a farmers market. Listen and repeat what the seller says.",
+  "teks": [
+    {
+      "p": "1",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_bella"
+      },
+      "isi": "Guide: Everything here is grown locally.",
+      "detik": 2.3,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "2",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_bella"
+      },
+      "isi": "Guide: Try a slice of peach.",
+      "detik": 1.7,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "3",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_bella"
+      },
+      "isi": "Guide: These eggs were collected early this morning.",
+      "detik": 2.8,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "4",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_bella"
+      },
+      "isi": "Guide: The baker on the corner sells fresh bread.",
+      "detik": 2.7,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "5",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_bella"
+      },
+      "isi": "Guide: Most farmers accept cards, but some prefer cash.",
+      "detik": 3.6,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "6",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_bella"
+      },
+      "isi": "Guide: The prices drop during the last half hour, so smart shoppers often arrive late.",
+      "detik": 5.3,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "7",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_bella"
+      },
+      "isi": "Guide: Strawberries spoil fast, so keep them in the fridge and wash them just before eating.",
+      "detik": 5.4,
+      "waktu": [
+        0
+      ]
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "ulang",
+      "p": "1",
+      "tanya": "Everything here is grown locally.",
+      "bahas": {
+        "id": "\"Everything\" memuat /v/ dan /θ/, dan tekanannya di suku pertama.",
+        "en": "\"Everything\" contains both /v/ and /θ/, and its stress is on the first syllable."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "ulang",
+      "p": "2",
+      "tanya": "Try a slice of peach.",
+      "bahas": {
+        "id": "Di \"slice of\", \"of\" berbunyi /əv/ dengan /v/, bukan /f/.",
+        "en": "In \"slice of\", the word \"of\" is /əv/, with a /v/ rather than an /f/."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "ulang",
+      "p": "3",
+      "tanya": "These eggs were collected early this morning.",
+      "bahas": {
+        "id": "\"Collected\" punya tiga suku kata karena \"-ed\" setelah \"t\" berbunyi /ɪd/.",
+        "en": "\"Collected\" has three syllables, because \"-ed\" after \"t\" is pronounced /ɪd/."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "ulang",
+      "p": "4",
+      "tanya": "The baker on the corner sells fresh bread.",
+      "bahas": {
+        "id": "\"Sells\" berakhir dengan /lz/, dan \"fresh\" berakhir dengan /ʃ/, bukan /s/.",
+        "en": "\"Sells\" ends in /lz/, and \"fresh\" ends in /ʃ/, not /s/."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "ulang",
+      "p": "5",
+      "tanya": "Most farmers accept cards, but some prefer cash.",
+      "bahas": {
+        "id": "Tekan suku kedua \"acCEPT\" dan \"preFER\", dan bunyikan /z/ di akhir \"cards\".",
+        "en": "Stress the second syllable of \"acCEPT\" and \"preFER\", and pronounce the /z/ at the end of \"cards\"."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "ulang",
+      "p": "6",
+      "tanya": "The prices drop during the last half hour, so smart shoppers often arrive late.",
+      "bahas": {
+        "id": "Huruf \"l\" di \"half\" dan \"h\" di \"hour\" tidak dibunyikan.",
+        "en": "The \"l\" in \"half\" and the \"h\" in \"hour\" are silent."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "ulang",
+      "p": "7",
+      "tanya": "Strawberries spoil fast, so keep them in the fridge and wash them just before eating.",
+      "bahas": {
+        "id": "\"Strawberries\" diawali /str/ dan ditekan di suku pertama, sedangkan \"spoil\" diawali langsung dengan /sp/.",
+        "en": "\"Strawberries\" begins with /str/ and is stressed on the first syllable, while \"spoil\" starts directly with /sp/."
+      }
+    }
+  ],
+  "audio": {
+    "kb": 142,
+    "sidik": "6513c75db612e4da"
+  },
+  "tinjau": {
+    "didengar": "mesin 2026-12-24",
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "1b24224572b41624"
+  }
+}

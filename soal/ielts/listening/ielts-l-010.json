@@ -1,0 +1,298 @@
+{
+  "skema": 1,
+  "id": "ielts-l-010",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "listening",
+  "ke": 2,
+  "judul": "How the Tool Library Works",
+  "tingkat": 3,
+  "menit": 7,
+  "status": "tayang",
+  "teks": [
+    {
+      "p": "1",
+      "judul": "How the Tool Library Works",
+      "suara": {
+        "Narrator": "bm_george",
+        "Peter": "bm_lewis"
+      },
+      "isi": "Narrator: Part two.\nNarrator: You will hear a man talking to new members of a tool library, where people can borrow tools for the home and garden.\nNarrator: First, you have some time to look at questions eleven to sixteen.\n(jeda 25)\nNarrator: Now listen carefully and answer questions eleven to sixteen.\n(jeda 2)\nPeter: Good evening, and thank you all for coming. I'm Peter, and I'm one of the people who started this tool library, five years ago.\nPeter: I'm often asked where the idea came from. There are other tool libraries around the country, of course, but I'd never heard of them then. And we weren't trying to save the planet, either, although that's a nice result.\nPeter: The truth is that I'd bought an expensive drill, used it for ten minutes, and then put it in a cupboard for three years. And I thought, that's silly. My neighbours could be using this.\nPeter: At first, we had thirty tools in my garage. Now we have more than nine hundred, and this building. You might wonder how we pay for it all. We did get some money from the council to begin with, but that stopped after two years.\nPeter: People kindly give us their old tools, too, but those don't pay the electricity bill. What keeps us going is the twenty-five pounds a year that all of you have just paid to join. So, thank you!\nPeter: Let me explain how borrowing works. You can take up to five things at a time, and you can keep them for one week. That's the same for everything, from a hammer to a ladder.\nPeter: It used to be two weeks, but then there was never anything left on the shelves. If you do need something for longer, you can renew it once, on our website, as long as nobody else is waiting for it.\nPeter: Now, what happens if something breaks? Please don't worry. Tools get old, and we never charge you for that. And please don't try to mend it yourself, even if you're good at that sort of thing, because we have to check that it's safe.\nPeter: All I ask is that you tell us when you bring it back. The worst thing you can do is put a broken saw on the shelf and say nothing.\nPeter: Before you borrow anything with a motor, you have to come to a short training session. It's on the first Saturday of every month.\nPeter: I know that some of you have been using these machines all your lives. And we've never had an accident here, I'm happy to say.\nPeter: But I'm afraid we can't let anybody miss it, because our insurance company insists on it.\nPeter: A question I always get is, what do people borrow most? Everyone guesses the drills, and they were number one for our first four years.\nPeter: But last year, the carpet cleaner took over, and it's still at the top. And in the spring, of course, everybody suddenly wants a lawn mower.\n(jeda 1)\nNarrator: Before you hear the rest of the talk, you have some time to look at questions seventeen to twenty.\n(jeda 20)\nNarrator: Now listen and answer questions seventeen to twenty.\n(jeda 2)\nPeter: Now, we don't only lend tools. There are a few other things that I'd like you to know about.\nPeter: On Wednesdays, we have our repair evenings. You bring a broken lamp, or a chair, and one of our volunteers helps you to mend it. They don't do it for a living, but they're very good.\nPeter: And you don't have to come alone. If you've got a friend who isn't a member, bring them along too. That's how a lot of people discover us.\nPeter: Through that door is the workshop. It's got two large benches, and you can use it whenever we're open, if you haven't got enough space at home.\nPeter: The only thing is, your membership doesn't include it. We ask for three pounds an hour, which goes towards the heating.\nPeter: Some of you were asking me about the woodwork course. That was extremely popular last year, but then our teacher moved away, and we had to stop.\nPeter: The good news is that we've found somebody new. She's a retired nurse, who makes the most beautiful tables in her free time, and she'll be starting classes in October. As before, there's nothing to pay.\nPeter: And finally, there's the delivery service. If you don't have a car, we can bring heavy things to your home, free of charge. We've got a good van, but we've only got two drivers, and they're both over seventy.\nPeter: So if you have a driving licence and a free afternoon now and then, we'd really love to hear from you.\nPeter: Right, that's enough from me. Have a look round, and please ask if there's anything you can't find.\n(jeda 1)\nNarrator: That is the end of part two. You now have thirty seconds to check your answers.\n(jeda 30)",
+      "detik": 344.7,
+      "waktu": [
+        0,
+        1.3,
+        9,
+        13.4,
+        38.4,
+        43,
+        45,
+        53.2,
+        65.9,
+        77.3,
+        91.5,
+        104.3,
+        114.8,
+        126.8,
+        140.7,
+        148.7,
+        156.5,
+        163.8,
+        169.5,
+        178.5,
+        187.1,
+        188.1,
+        194.1,
+        214.1,
+        218.2,
+        220.2,
+        225.7,
+        236.9,
+        245.1,
+        253.8,
+        261.3,
+        270.4,
+        283.4,
+        296.4,
+        302.8,
+        308.5,
+        309.5,
+        314.3
+      ]
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "petunjuk": "Choose the correct answer."
+    },
+    {
+      "id": "b",
+      "judul": "Other services",
+      "petunjuk": "What does Peter say about each of the following services? Choose the correct answer from the list. There are more answers than questions, so you will not use them all.",
+      "pilihan": [
+        "It is taught by a professional.",
+        "It takes place only at weekends.",
+        "Members have to pay extra for it.",
+        "It needs more helpers.",
+        "People who are not members can come.",
+        "It will begin again soon."
+      ]
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "pilihan",
+      "kelompok": "a",
+      "tanya": "What gave Peter the idea for the tool library?",
+      "pilihan": [
+        "a visit to a similar project",
+        "his concern for the environment",
+        "something he owned but rarely used"
+      ],
+      "jawab": [
+        "something he owned but rarely used"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "I'd bought an expensive drill, used it for ten minutes, and then put it in a cupboard for three years"
+      },
+      "bahas": {
+        "id": "Idenya datang dari bor mahal yang hanya dipakai sepuluh menit. Ia belum pernah mendengar perpustakaan alat lain, dan manfaat bagi lingkungan bukan tujuannya.",
+        "en": "The idea came from an expensive drill that he hardly used. He had never heard of other tool libraries, and helping the planet was a result, not the aim."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "pilihan",
+      "kelompok": "a",
+      "tanya": "Where does most of the tool library's money come from now?",
+      "pilihan": [
+        "the yearly payments of its members",
+        "a grant from the local council",
+        "the sale of old tools"
+      ],
+      "jawab": [
+        "the yearly payments of its members"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "What keeps us going is the twenty-five pounds a year that all of you have just paid to join."
+      },
+      "bahas": {
+        "id": "Yang membiayai adalah iuran 25 pound per tahun. Uang dari dewan kota berhenti setelah dua tahun, dan alat sumbangan tidak menghasilkan uang.",
+        "en": "The yearly fee of twenty-five pounds keeps it going. The council's money stopped after two years, and the old tools that people give do not pay the bills."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "pilihan",
+      "kelompok": "a",
+      "tanya": "What does Peter say about how long members can keep tools?",
+      "pilihan": [
+        "It depends on the type of tool.",
+        "It is shorter than it was in the past.",
+        "It cannot be made any longer."
+      ],
+      "jawab": [
+        "It is shorter than it was in the past."
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "It used to be two weeks, but then there was never anything left on the shelves."
+      },
+      "bahas": {
+        "id": "Dulu dua minggu, sekarang satu minggu. Aturannya sama untuk semua alat, dan pinjaman boleh diperpanjang satu kali.",
+        "en": "It used to be two weeks and is now one. The rule is the same for every tool, and a loan can be renewed once."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "pilihan",
+      "kelompok": "a",
+      "tanya": "What should members do if a tool breaks?",
+      "pilihan": [
+        "pay part of the cost",
+        "repair it before they return it",
+        "report it to the library"
+      ],
+      "jawab": [
+        "report it to the library"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "All I ask is that you tell us when you bring it back."
+      },
+      "bahas": {
+        "id": "Anggota cukup memberi tahu saat mengembalikannya. Tidak ada biaya, dan memperbaikinya sendiri justru dilarang demi keamanan.",
+        "en": "Members only have to tell the staff when they bring it back. There is no charge, and they are asked not to mend it themselves, for safety reasons."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "pilihan",
+      "kelompok": "a",
+      "tanya": "Why must every member attend training before borrowing a machine with a motor?",
+      "pilihan": [
+        "There have been some accidents.",
+        "It is a condition of the insurance.",
+        "The machines are different from ordinary ones."
+      ],
+      "jawab": [
+        "It is a condition of the insurance."
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "we can't let anybody miss it, because our insurance company insists on it"
+      },
+      "bahas": {
+        "id": "Perusahaan asuransi mewajibkannya. Belum pernah ada kecelakaan, dan sebagian anggota sudah lama memakai mesin seperti itu.",
+        "en": "The insurance company insists on it. There has never been an accident, and some members have used these machines all their lives."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "pilihan",
+      "kelompok": "a",
+      "tanya": "Which of these is borrowed most often now?",
+      "pilihan": [
+        "the carpet cleaner",
+        "the drills",
+        "the lawn mowers"
+      ],
+      "jawab": [
+        "the carpet cleaner"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "But last year, the carpet cleaner took over, and it's still at the top."
+      },
+      "bahas": {
+        "id": "Sejak tahun lalu pembersih karpet paling sering dipinjam. Bor nomor satu hanya selama empat tahun pertama, dan mesin pemotong rumput dicari pada musim semi saja.",
+        "en": "The carpet cleaner has been at the top since last year. The drills were first only for the first four years, and lawn mowers are wanted mainly in the spring."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "the repair evenings",
+      "jawab": [
+        "People who are not members can come."
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "If you've got a friend who isn't a member, bring them along too."
+      },
+      "bahas": {
+        "id": "Teman yang bukan anggota boleh ikut. Yang membantu adalah relawan, bukan tenaga profesional, dan acaranya hari Rabu, bukan akhir pekan.",
+        "en": "Friends who are not members are welcome. The helpers are volunteers, not professionals, and it is held on Wednesdays, not at weekends."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "the workshop",
+      "jawab": [
+        "Members have to pay extra for it."
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "We ask for three pounds an hour, which goes towards the heating."
+      },
+      "bahas": {
+        "id": "Bengkel tidak termasuk iuran, jadi ada biaya tiga pound per jam. Ruangnya bisa dipakai kapan saja selama jam buka.",
+        "en": "The workshop is not included in the membership and costs three pounds an hour. It can be used whenever the library is open."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "the woodwork course",
+      "jawab": [
+        "It will begin again soon."
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "she'll be starting classes in October"
+      },
+      "bahas": {
+        "id": "Kursus yang terhenti akan mulai lagi pada Oktober. Pengajar barunya pensiunan perawat yang membuat meja sebagai hobi, dan kursusnya tetap gratis.",
+        "en": "The course stopped, and classes will start again in October. The new teacher is a retired nurse who makes tables as a hobby, and there is nothing to pay."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "the delivery service",
+      "jawab": [
+        "It needs more helpers."
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "we've only got two drivers, and they're both over seventy"
+      },
+      "bahas": {
+        "id": "Hanya ada dua pengemudi, jadi Peter meminta tambahan relawan. Layanannya sendiri gratis bagi anggota.",
+        "en": "There are only two drivers, and Peter asks for people with a licence to come forward. The service itself is free."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "7f554058843d259e",
+    "didengar": "mesin 2026-12-24"
+  },
+  "audio": {
+    "kb": 2020,
+    "sidik": "2239905acc530a46"
+  }
+}

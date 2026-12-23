@@ -1,0 +1,224 @@
+{
+  "skema": 1,
+  "id": "ibt-susun-008",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Apartment Life",
+  "tingkat": 4,
+  "menit": 6,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "susun",
+      "tanya": "Was the leak under the sink hard to find?",
+      "potongan": [
+        "we",
+        "moving",
+        "noticed it",
+        "only after",
+        "notice it",
+        "the cabinet did"
+      ],
+      "jawab": [
+        "Only after moving the cabinet did we notice it."
+      ],
+      "bahas": {
+        "id": "Bila kalimat dibuka dengan only after, subjek dan kata kerja bantu dibalik: did we notice.",
+        "en": "When a sentence opens with only after, the auxiliary comes before the subject: did we notice."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "susun",
+      "tanya": "The landlord says the heat will be fixed next week.",
+      "potongan": [
+        "took",
+        "care of",
+        "him",
+        "I'd rather",
+        "it today",
+        "he"
+      ],
+      "jawab": [
+        "I'd rather he took care of it today."
+      ],
+      "bahas": {
+        "id": "I'd rather + orang lain diikuti bentuk lampau walaupun maknanya sekarang.",
+        "en": "I'd rather plus another person takes a past form even though the meaning is present."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "susun",
+      "tanya": "Did you put the bookshelf together by yourself?",
+      "potongan": [
+        "did",
+        "it was",
+        "the work",
+        "whom",
+        "most of",
+        "my roommate",
+        "who"
+      ],
+      "jawab": [
+        "It was my roommate who did most of the work."
+      ],
+      "bahas": {
+        "id": "It was ... who menekankan pelakunya. Who menjadi subjek dari did, jadi whom salah.",
+        "en": "It was ... who puts the focus on the person. Who is the subject of did, so whom is wrong."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "susun",
+      "tanya": "The people upstairs are playing loud music again.",
+      "potongan": [
+        "down no matter",
+        "how",
+        "they never",
+        "asking",
+        "politely we",
+        "turn it",
+        "ask"
+      ],
+      "jawab": [
+        "They never turn it down no matter how politely we ask."
+      ],
+      "bahas": {
+        "id": "No matter how diikuti kata keterangan, lalu subjek dan kata kerja: how politely we ask.",
+        "en": "No matter how is followed by an adverb and then subject and verb: how politely we ask."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "susun",
+      "tanya": "Are you going to keep that old sofa?",
+      "potongan": [
+        "it cleaned",
+        "paying",
+        "it's not",
+        "to pay",
+        "to have",
+        "worth"
+      ],
+      "jawab": [
+        "It's not worth paying to have it cleaned."
+      ],
+      "bahas": {
+        "id": "Worth diikuti verb-ing, dan have + benda + past participle berarti menyuruh orang mengerjakannya.",
+        "en": "Worth is followed by an -ing form, and have + object + past participle means paying someone to do it."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "susun",
+      "tanya": "The washing machine is making a strange noise.",
+      "potongan": [
+        "gets worse",
+        "look at",
+        "shouldn't we",
+        "it",
+        "looks at",
+        "have someone",
+        "it before"
+      ],
+      "jawab": [
+        "Shouldn't we have someone look at it before it gets worse?"
+      ],
+      "bahas": {
+        "id": "Have + orang diikuti kata kerja dasar: have someone look, bukan looks.",
+        "en": "Have plus a person takes a base verb: have someone look, not looks."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "susun",
+      "tanya": "Did the new tenants like the apartment?",
+      "potongan": [
+        "the view",
+        "impressed them",
+        "that",
+        "most was",
+        "from the balcony",
+        "what"
+      ],
+      "jawab": [
+        "What impressed them most was the view from the balcony."
+      ],
+      "bahas": {
+        "id": "What di sini berarti hal yang, dan seluruh klausanya menjadi subjek dari was.",
+        "en": "What here means the thing that, and the whole clause is the subject of was."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "susun",
+      "tanya": "Why didn't you tell me the rent was going up?",
+      "potongan": [
+        "sooner had",
+        "I would",
+        "I known",
+        "if",
+        "called you",
+        "have"
+      ],
+      "jawab": [
+        "I would have called you sooner had I known."
+      ],
+      "bahas": {
+        "id": "Had I known adalah bentuk lain dari if I had known. If tidak dipakai lagi bila had sudah di depan.",
+        "en": "Had I known is another way to say if I had known. Do not use if when had comes first."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "susun",
+      "tanya": "Is the elevator working yet?",
+      "potongan": [
+        "it would",
+        "longer",
+        "the repair",
+        "thought",
+        "long",
+        "than anyone",
+        "has taken"
+      ],
+      "jawab": [
+        "The repair has taken longer than anyone thought it would."
+      ],
+      "bahas": {
+        "id": "Than memerlukan bentuk perbandingan longer, dan it would mewakili it would take.",
+        "en": "Than requires the comparative longer, and it would stands for it would take."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "susun",
+      "tanya": "How did you end up with two coffee makers?",
+      "potongan": [
+        "came with",
+        "other",
+        "one was",
+        "the apartment",
+        "and the",
+        "a gift,"
+      ],
+      "jawab": [
+        "One was a gift, and the other came with the apartment."
+      ],
+      "bahas": {
+        "id": "Dari dua benda, sebut yang pertama one dan yang tersisa the other.",
+        "en": "With two things, use one for the first and the other for the one that remains."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "2cc8570fd2f294fa"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "skema": 1,
+  "id": "ielts-w2-020",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "Avoiding the News",
+  "tingkat": 3,
+  "menit": 40,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task2",
+      "tipe": "two-part",
+      "tanya": "Some people now deliberately avoid reading, watching or listening to the news.\n\nWhy do they do this? Do you think it is a positive or a negative development?",
+      "contoh": "Following the news was once considered a normal part of being a responsible adult, but a noticeable number of people now choose not to. They do so chiefly to protect their mood and because they feel powerless, and although I sympathise with them, I regard the trend as harmful overall.\n\nThe first reason is emotional. News organisations tend to concentrate on wars, crimes and disasters, and smartphones deliver these stories from the moment we wake up. A person who has read about an earthquake, a murder and an economic crisis before breakfast may well feel anxious all day. Switching off the alerts is a simple form of self-defence.\n\nA second explanation is the sense that nothing can be done. Readers may care deeply about a conflict thousands of kilometres away, yet they cannot influence it, and political coverage often seems to repeat the same arguments for months. When information leads to no action, it begins to look like a waste of time.\n\nDespite this, I believe that society suffers when many citizens stop paying attention. Voters who know little about current issues are more easily persuaded by slogans, and local decisions, such as the closure of a clinic, can pass without protest simply because nobody noticed in time. There is a personal cost too, since people who avoid the news may miss a change in the law or a health warning that affects them directly.\n\nThe sensible response, in my view, is to limit the news and not to abandon it. Reading one reliable summary a day, with some attention to local matters where an individual really can make a difference, keeps people informed without overwhelming them. Complete avoidance may bring short-term calm, but it leaves important decisions to others.",
+      "bahas": {
+        "id": "Ada dua pertanyaan, dan keduanya harus terjawab di paragraf pembuka: alasannya, lalu penilaian Anda. Bagi isi secara seimbang, di sini dua paragraf alasan lalu dua paragraf penilaian. Kata \"deliberately\" penting: jangan menulis tentang orang yang sekadar tidak sempat membaca berita.",
+        "en": "There are two questions, and your introduction should answer both: the reasons, then your judgement. Share the space evenly, here two paragraphs of reasons and then two of evaluation. The word \"deliberately\" matters: do not write about people who simply have no time for the news."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "e0010db06ce50975"
+  }
+}

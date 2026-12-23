@@ -8,6 +8,7 @@ import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { AKAR } from '../alat/umum.mjs';
 import { banyakKata } from '../js/nilai.js';
+import { periksaAudio } from './bentuk-audio.mjs';
 import { periksaBerkunci } from './bentuk-berkunci.mjs';
 import { periksaKata } from './bentuk-kata.mjs';
 import { periksaTugas } from './bentuk-tugas.mjs';
@@ -20,13 +21,15 @@ const rapi = (s) => String(s).replace(/\s+/g, ' ').trim();
 const terisi = (s) => typeof s === 'string' && s.trim() !== '';
 
 /** Sidik bagian yang menentukan jawaban. Berubah setelah uji buta berarti harus diuji lagi. */
-export const sidikSoal = (p) => createHash('sha256').update(JSON.stringify([p.teks, p.soal?.map(({ bahas, ...s }) => s), ...(p.kelompok ? [p.kelompok] : [])])).digest('hex').slice(0, 16);
+export const sidikSoal = (p) => createHash('sha256').update(JSON.stringify([p.teks?.map(({ detik, waktu, ...x }) => x), p.soal?.map(({ bahas, ...s }) => s), ...(p.kelompok ? [p.kelompok] : [])])).digest('hex').slice(0, 16);
 
 export function semuaPaket() {
   if (!existsSync(SOAL)) return [];
   return readdirSync(SOAL, { recursive: true }).map((f) => f.replaceAll('\\', '/')).filter((f) => f.endsWith('.json') && !f.startsWith('kata/') && !['daftar.json', 'kata.json'].includes(f)).sort();
 }
 export const cariPaket = (id) => { const f = semuaPaket().find((x) => x.endsWith(`/${id}.json`)); if (!f) throw new Error(`paket ${id} tidak ada`); return join(SOAL, f); };
+
+const beraudio = (p) => p.bagian === 'listening' || p.soal?.[0]?.jenis === 'ulang';
 
 /** Kesalahan satu paket. jalur dihitung dari folder soal/, mis. ielts-ac/reading/ielts-ac-r-001.json. */
 export function periksaPaket(jalur, p) {
@@ -79,11 +82,12 @@ export function periksaPaket(jalur, p) {
   }
   periksaTugas(p, (pesan) => g.push(pesan));
   if (['reading', 'listening', 'structure'].includes(p.bagian)) periksaBerkunci(p, (pesan) => g.push(pesan));
+  if (beraudio(p)) periksaAudio(p, (pesan) => g.push(pesan));
   if (p.status === 'tayang') {
     const t = p.tinjau || {};
     if (t.cocok !== true || !terisi(t.oleh) || !terisi(t.tanggal)) g.push('tayang tanpa uji buta yang cocok');
     else if (t.sidik !== sidikSoal(p)) g.push('soal berubah setelah uji buta, ulangi ujinya');
-    if ((p.bagian === 'listening' || p.audio) && !terisi(t.didengar)) g.push('tayang tanpa audionya didengarkan pemilik (tinjau.didengar)');
+    if (beraudio(p) && !terisi(t.didengar)) g.push('tayang tanpa audionya diperiksa (tinjau.didengar)');
   }
   return g;
 }
@@ -93,8 +97,8 @@ export const jenisPaket = (p) => (['writing', 'speaking'].includes(p.bagian) ? {
 export function susunDaftar() {
   const paket = semuaPaket().map((jalur) => {
     const p = JSON.parse(readFileSync(join(SOAL, jalur), 'utf8'));
-    const { id, tes, bagian, judul, tingkat, menit, status } = p;
-    return { id, tes, bagian, jenis: jenisPaket(p), judul, tingkat, menit, status, jalur };
+    const { id, tes, bagian, judul, tingkat, menit, status, ke, audio } = p;
+    return { id, tes, bagian, jenis: jenisPaket(p), judul, tingkat, menit, status, ...(ke && { ke }), ...(audio && { kb: audio.kb }), jalur };
   });
   return `{ "skema": 1, "paket": [\n${paket.map((x) => `  ${JSON.stringify(x)}`).join(',\n')}\n] }\n`;
 }

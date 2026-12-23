@@ -1,0 +1,219 @@
+{
+  "skema": 1,
+  "id": "ibt-susun-005",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "writing",
+  "judul": "Joining a Club",
+  "tingkat": 2,
+  "menit": 6,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "susun",
+      "tanya": "What did the leader of the photography club want to know?",
+      "potongan": [
+        "any experience",
+        "she asked me",
+        "had",
+        "whether",
+        "with cameras",
+        "did I",
+        "I"
+      ],
+      "jawab": [
+        "She asked me whether I had any experience with cameras."
+      ],
+      "bahas": {
+        "id": "Setelah whether, urutannya seperti kalimat berita (I had), bukan urutan pertanyaan (did I).",
+        "en": "After whether, use statement order (I had), not question order (did I)."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "susun",
+      "tanya": "Why is the debate club meeting outside today?",
+      "potongan": [
+        "is",
+        "painted this week",
+        "been",
+        "our usual",
+        "being",
+        "room"
+      ],
+      "jawab": [
+        "Our usual room is being painted this week."
+      ],
+      "bahas": {
+        "id": "Pasif yang sedang berlangsung memakai is being + past participle; been hanya dipakai setelah has atau have.",
+        "en": "The present continuous passive uses is being plus a past participle; been needs has or have before it."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "susun",
+      "tanya": "Are you going to try out for the chess team?",
+      "potongan": [
+        "to",
+        "enough",
+        "for",
+        "I'm not",
+        "compete with the others",
+        "experienced"
+      ],
+      "jawab": [
+        "I'm not experienced enough to compete with the others."
+      ],
+      "bahas": {
+        "id": "Enough diletakkan setelah kata sifat dan diikuti to + kata kerja dasar.",
+        "en": "Enough comes after the adjective and is followed by to plus a base verb."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "susun",
+      "tanya": "The dance team practices every single day.",
+      "potongan": [
+        "much free time",
+        "I have",
+        "as they do",
+        "I wish",
+        "as",
+        "I had"
+      ],
+      "jawab": [
+        "I wish I had as much free time as they do."
+      ],
+      "bahas": {
+        "id": "Wish tentang keadaan sekarang memakai bentuk lampau: I wish I had.",
+        "en": "A wish about the present takes a past form: I wish I had."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "susun",
+      "tanya": "Who designed the posters for the drama club?",
+      "potongan": [
+        "sits",
+        "biology made them",
+        "who",
+        "behind me in",
+        "the student"
+      ],
+      "jawab": [
+        "The student who sits behind me in biology made them."
+      ],
+      "bahas": {
+        "id": "Klausa who sits behind me in biology menerangkan the student; kata kerja utamanya adalah made.",
+        "en": "The clause who sits behind me in biology describes the student; the main verb is made."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "susun",
+      "tanya": "You know a lot about chess.",
+      "potongan": [
+        "to",
+        "my grandfather",
+        "used",
+        "play it with",
+        "I"
+      ],
+      "jawab": [
+        "I used to play it with my grandfather."
+      ],
+      "bahas": {
+        "id": "Used to + kata kerja dasar menyatakan kebiasaan di masa lalu.",
+        "en": "Used to plus a base verb describes a past habit."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "susun",
+      "tanya": "The robotics club won first place!",
+      "potongan": [
+        "they",
+        "looks",
+        "so",
+        "no wonder",
+        "happy this morning",
+        "looked"
+      ],
+      "jawab": [
+        "No wonder they looked so happy this morning."
+      ],
+      "bahas": {
+        "id": "No wonder diikuti kalimat biasa, dan looks tidak cocok dengan subjek they.",
+        "en": "No wonder is followed by a normal clause, and looks does not agree with they."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "susun",
+      "tanya": "What should I bring on the hiking club's first trip?",
+      "potongan": [
+        "extra",
+        "don't forget",
+        "socks",
+        "to pack an",
+        "pair of"
+      ],
+      "jawab": [
+        "Don't forget to pack an extra pair of socks."
+      ],
+      "bahas": {
+        "id": "Forget + to dipakai untuk hal yang harus dilakukan, dan pair of diikuti kata benda jamak.",
+        "en": "Forget plus to refers to something you need to do, and pair of is followed by a plural noun."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "susun",
+      "tanya": "What did you think of the art club's exhibit?",
+      "potongan": [
+        "ever been",
+        "the best",
+        "to",
+        "it's",
+        "better",
+        "I've",
+        "one"
+      ],
+      "jawab": [
+        "It's the best one I've ever been to."
+      ],
+      "bahas": {
+        "id": "Superlatif the best sering diikuti present perfect dengan ever. Kata to tetap di akhir karena berasal dari been to.",
+        "en": "The superlative the best is often followed by the present perfect with ever. To stays at the end because it belongs to been to."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "susun",
+      "tanya": "The film club is looking for new volunteers.",
+      "potongan": [
+        "need someone",
+        "if",
+        "needs",
+        "do you know",
+        "with experience",
+        "they"
+      ],
+      "jawab": [
+        "Do you know if they need someone with experience?"
+      ],
+      "bahas": {
+        "id": "Setelah Do you know if, pakai urutan kalimat berita, dan subjek they memakai need.",
+        "en": "After Do you know if, use statement order, and they takes need."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "0a865fe651d10fec"
+  }
+}

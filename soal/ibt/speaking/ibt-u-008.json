@@ -1,0 +1,189 @@
+{
+  "skema": 1,
+  "id": "ibt-u-008",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "speaking",
+  "judul": "At the Animal Shelter",
+  "tingkat": 2,
+  "menit": 5,
+  "status": "tayang",
+  "pengantar": "You are learning to greet visitors at an animal shelter. Listen and repeat what the volunteer says.",
+  "teks": [
+    {
+      "p": "1",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_heart"
+      },
+      "isi": "Guide: These dogs need homes.",
+      "detik": 1.8,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "2",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_heart"
+      },
+      "isi": "Guide: Some cats are quite shy.",
+      "detik": 1.8,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "3",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_heart"
+      },
+      "isi": "Guide: The puppies get fed three times a day.",
+      "detik": 2.5,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "4",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_heart"
+      },
+      "isi": "Guide: Volunteers walk the dogs every single morning.",
+      "detik": 3.3,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "5",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_heart"
+      },
+      "isi": "Guide: Let the animal smell your hand before you touch it.",
+      "detik": 2.9,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "6",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_heart"
+      },
+      "isi": "Guide: The vet has already checked the cats that are wearing yellow collars.",
+      "detik": 3.8,
+      "waktu": [
+        0
+      ]
+    },
+    {
+      "p": "7",
+      "jenis": "ulang",
+      "judul": "Sentence",
+      "suara": {
+        "Guide": "af_heart"
+      },
+      "isi": "Guide: If you'd like to adopt one, we'll ask you a few questions about where you live.",
+      "detik": 4.4,
+      "waktu": [
+        0
+      ]
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "ulang",
+      "p": "1",
+      "tanya": "These dogs need homes.",
+      "bahas": {
+        "id": "\"Dogs\" dan \"homes\" sama-sama berakhir dengan bunyi /z/, bukan /s/.",
+        "en": "\"Dogs\" and \"homes\" both end with a /z/ sound, not /s/."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "ulang",
+      "p": "2",
+      "tanya": "Some cats are quite shy.",
+      "bahas": {
+        "id": "Bedakan \"quite\" /kwaɪt/ yang satu suku kata dari \"quiet\" yang dua suku kata.",
+        "en": "Keep \"quite\" /kwaɪt/, one syllable, different from \"quiet\", which has two."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "ulang",
+      "p": "3",
+      "tanya": "The puppies get fed three times a day.",
+      "bahas": {
+        "id": "Bedakan /f/ di \"fed\", /θ/ di \"three\", dan /t/ di \"times\".",
+        "en": "Keep the /f/ in \"fed\", the /θ/ in \"three\", and the /t/ in \"times\" apart."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "ulang",
+      "p": "4",
+      "tanya": "Volunteers walk the dogs every single morning.",
+      "bahas": {
+        "id": "\"Volunteers\" ditekan di suku terakhir, vol-un-TEERS, dan huruf \"l\" di \"walk\" tidak dibunyikan.",
+        "en": "\"Volunteers\" is stressed on the last syllable, vol-un-TEERS, and the \"l\" in \"walk\" is silent."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "ulang",
+      "p": "5",
+      "tanya": "Let the animal smell your hand before you touch it.",
+      "bahas": {
+        "id": "Awali \"smell\" langsung dengan /sm/ dan tekan suku pertama \"ANimal\".",
+        "en": "Start \"smell\" directly with /sm/, and stress the first syllable of \"ANimal\"."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "ulang",
+      "p": "6",
+      "tanya": "The vet has already checked the cats that are wearing yellow collars.",
+      "bahas": {
+        "id": "Awali \"vet\" dengan /v/, bukan /f/, dan akhiri \"checked\" dengan /kt/.",
+        "en": "Start \"vet\" with /v/, not /f/, and end \"checked\" with /kt/."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "ulang",
+      "p": "7",
+      "tanya": "If you'd like to adopt one, we'll ask you a few questions about where you live.",
+      "bahas": {
+        "id": "\"Adopt\" ditekan di suku kedua dan berakhir dengan /pt/, sedangkan \"live\" memakai vokal pendek /ɪ/.",
+        "en": "\"Adopt\" is stressed on the second syllable and ends in /pt/, while \"live\" has the short vowel /ɪ/."
+      }
+    }
+  ],
+  "audio": {
+    "kb": 123,
+    "sidik": "deb2804a6e2a8842"
+  },
+  "tinjau": {
+    "didengar": "mesin 2026-12-24",
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "e2b3aef593cefdb0"
+  }
+}

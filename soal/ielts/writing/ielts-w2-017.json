@@ -1,0 +1,32 @@
+{
+  "skema": 1,
+  "id": "ielts-w2-017",
+  "tes": [
+    "ielts-ac",
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "Art in Public Buildings",
+  "tingkat": 4,
+  "menit": 40,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "task2",
+      "tipe": "opinion",
+      "tanya": "Some people argue that a fixed share of the cost of every new public building, such as a hospital or a school, should be spent on works of art.\n\nTo what extent do you agree or disagree?",
+      "contoh": "Hospitals, schools and government offices are often plain places, and it has been proposed that part of the budget for every new one should be reserved for art. Although I value art in such buildings, I disagree with a fixed rule, because needs differ too widely from one project to another.\n\nIt is true that art can improve the way a building works. A mural in a children's ward gives frightened patients something to look at, and a distinctive sculpture at an entrance helps visitors to find their way. Commissions of this kind also provide income for local artists and allow people who never enter a gallery to see original work.\n\nThe difficulty lies in making the expense automatic. Suppose that a rural district has just enough money for a small clinic. Two per cent of the cost might pay for medical equipment or another consulting room, and few residents would choose a statue instead. On a very large project such as an airport terminal, by contrast, the same percentage would produce an enormous sum, which officials might feel obliged to use up on pieces that nobody had asked for.\n\nA compulsory share could also lead to poor art. When money must be spent before a deadline, the safest choice is usually something bland that will not upset anyone. Works that communities come to love tend to be the result of a genuine wish for them, as when pupils help to design the tiles for their own school corridor.\n\nI would therefore leave the decision to those responsible for each building, while requiring them to consult future users and explain their choice. Art belongs in public places, but it should be there because it serves the people who use them and not because a formula demands it.",
+      "bahas": {
+        "id": "Cari kata mutlak di soal, di sini \"fixed\" dan \"every\", lalu uji dengan dua kasus yang bertolak belakang. Contoh ini memakai klinik kecil dan terminal bandara untuk menunjukkan bahwa satu aturan tidak cocok untuk semuanya. Dengan cara itu Anda bisa menolak usulannya tanpa harus menolak seni.",
+        "en": "Look for absolute words in the question, here \"fixed\" and \"every\", and test them with two opposite cases. The model uses a small clinic and an airport terminal to show that one rule does not suit all. This lets you reject the proposal without having to reject art."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "36923d668b4a3395"
+  }
+}
