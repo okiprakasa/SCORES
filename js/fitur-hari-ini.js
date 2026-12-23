@@ -47,7 +47,7 @@ export async function tampil(isi) {
       kosong && h('p', { class: 'catatan' }, t('hariIni.pertama'))),
     h('div', { class: 'daftar' },
       tugas.length > 0 && h('div', { class: 'baris' }, h('h2', { class: 'tumbuh' }, t('hariIni.tugas')), h('span', { class: 'kecil redup angka' }, t('umum.menit', { n: total }))),
-      h('div', { class: 'daftar' }, tugas.map((x) => butir({ href: `#/${jalurTugas(x)}`, bagian: x.bagian || x.jenis, gambar: x.bagian || 'kata', judul: namaTugas(t, x), ket: x.jenis === 'buku' ? t(`bagian.${x.bagian}`) : judul[x.paket] || '', kanan: t('umum.menit', { n: x.menit }), selesai: x.selesai }))),
+      h('div', { class: 'daftar' }, tugas.map((x) => butir({ href: `#/${jalurTugas(x)}`, bagian: x.bagian || x.jenis, gambar: x.bagian || x.jenis, judul: namaTugas(t, x), ket: x.jenis === 'buku' ? t(`bagian.${x.bagian}`) : judul[x.paket] || '', kanan: t('umum.menit', { n: x.menit }), selesai: x.selesai }))),
       !berikut && tugas.length > 0 && h('a', { class: 'tombol', href: '#/latihan' }, t('hariIni.tambah')),
       saran && h('section', { class: 'kartu' }, h('h2', {}, t('hariIni.saran')), h('p', {}, t('hariIni.saranJelas', { bagian: saran.map((b) => t(`bagian.${b}`)).join(', ') })),
         h('div', { class: 'bungkus' }, h('button', { class: 'tombol utama', onclick: async () => { await ubahTes(tes, { lemah: saran }); segarkan(); } }, t('hariIni.pakaiSaran')), h('button', { class: 'tombol', onclick: async () => { await ubahSetelan({ saranDitolak: tanggal().slice(0, 7) }); segarkan(); } }, t('hariIni.tolakSaran')))),

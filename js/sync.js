@@ -67,7 +67,9 @@ export async function belumTerkirim() {
   return n + (setelan && setelan._u !== (await db.kv('setelanTerkirim')) ? 1 : 0);
 }
 
-const ref = (uid, s, id) => fb.F.doc(fb.fs, 'users', uid, s, id);
+// Nama dokumen Firestore tidak boleh memuat "/" (mis. kata "and/or"), jadi diganti huruf mirip yang tidak pernah diketik
+const keAwan = (id) => id.replaceAll('/', '\u2215'), dariAwan = (id) => id.replaceAll('\u2215', '/');
+const ref = (uid, s, id) => fb.F.doc(fb.fs, 'users', uid, s, keAwan(id));
 async function kirim(uid) {
   const antre = [];
   for (const s of STORE_SINKRON) for (const r of await db.mentah(s)) if (r._u !== r._k) antre.push([s, r]);
@@ -95,10 +97,10 @@ async function ambil(uid) {
     const lokal = new Map((await db.mentah(s)).map((r) => [r.id, r]));
     const tulis = [];
     for (const d of docs) {
-      const { j, u, h } = d.data();
-      if ((lokal.get(d.id)?._u || 0) >= u) continue; // yang di perangkat ini lebih baru
-      if (h) { if (lokal.has(d.id)) tulis.push({ id: d.id, _buang: true }); continue; }
-      try { tulis.push({ ...JSON.parse(j), id: d.id, _u: u, _k: u }); } catch { /* baris rusak dilewati */ }
+      const { j, u, h } = d.data(), id = dariAwan(d.id);
+      if ((lokal.get(id)?._u || 0) >= u) continue; // yang di perangkat ini lebih baru
+      if (h) { if (lokal.has(id)) tulis.push({ id, _buang: true }); continue; }
+      try { tulis.push({ ...JSON.parse(j), id, _u: u, _k: u }); } catch { /* baris rusak dilewati */ }
     }
     if (tulis.length) { await db.taruh(s, tulis); ada += tulis.length; }
     await db.setKv(kunci, docs.at(-1).data().s.toMillis() - 1);

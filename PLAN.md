@@ -89,18 +89,18 @@ Pemakaian sungguhan tiga hari digabung dengan masa coba setelah Tahap 3, atas pe
 
 ## Tahap 2: v0.5, Reading dan pengulangan
 
-- [ ] `ulang.js` (lima kotak) dan layar Kata.
-- [ ] Buku Kesalahan, termasuk baris `salah` dari penilaian chatbot.
-- [ ] Mesin Reading: semua jenis soal IELTS Academic dan tiga jenis soal TOEFL iBT, mode belajar dan mode tes.
-- [ ] `nilai.js` untuk pilihan ganda dan isian singkat.
-- [ ] `tests/cek-soal.mjs` lengkap dan jalur uji buta.
-- [ ] 8 bacaan IELTS Academic, 1 set Reading TOEFL iBT, 200 kata.
+- [x] `ulang.js` (lima kotak) dan layar Kata.
+- [x] Buku Kesalahan, termasuk baris `salah` dari penilaian chatbot.
+- [x] Mesin Reading: semua jenis soal IELTS Academic dan tiga jenis soal TOEFL iBT, mode belajar dan mode tes.
+- [x] `nilai.js` untuk pilihan ganda dan isian singkat.
+- [x] `tests/cek-soal.mjs` lengkap dan jalur uji buta.
+- [x] 8 bacaan IELTS Academic, 1 set Reading TOEFL iBT, 200 kata. *(Jadi: 12 bacaan, 2 set, 400 kata. Semuanya lolos uji buta.)*
 
 **Lulus bila**
 
-- [ ] Satu paket yang sengaja diberi kunci salah tertangkap uji mesin atau uji buta.
-- [ ] Soal yang dijawab salah muncul lagi pada hari yang benar.
-- [ ] Hari biasa dengan rencana penuh selesai dalam sekitar 30 menit, diukur dengan pemakaian sungguhan.
+- [x] Satu paket yang sengaja diberi kunci salah tertangkap uji mesin atau uji buta. *(`tests/alat.mjs`.)*
+- [x] Soal yang dijawab salah muncul lagi pada hari yang benar. *(`tests/alur/5-kata.mjs`.)*
+- [ ] Hari biasa dengan rencana penuh selesai dalam sekitar 30 menit, diukur dengan pemakaian sungguhan. *(Menunggu pemakaian. Rencana untuk hari 30 menit paling lama 34 menit, `tests/logika/rencana.mjs`.)*
 
 ## Tahap 3: v1.0, Listening dan simulasi
 

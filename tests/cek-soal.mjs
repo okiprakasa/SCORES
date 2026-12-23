@@ -7,6 +7,9 @@ import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { AKAR } from '../alat/umum.mjs';
+import { banyakKata } from '../js/nilai.js';
+import { periksaBerkunci } from './bentuk-berkunci.mjs';
+import { periksaKata } from './bentuk-kata.mjs';
 import { periksaTugas } from './bentuk-tugas.mjs';
 
 const TES = ['ielts-ac', 'ielts-gt', 'ibt', 'itp'];
@@ -17,11 +20,11 @@ const rapi = (s) => String(s).replace(/\s+/g, ' ').trim();
 const terisi = (s) => typeof s === 'string' && s.trim() !== '';
 
 /** Sidik bagian yang menentukan jawaban. Berubah setelah uji buta berarti harus diuji lagi. */
-export const sidikSoal = (p) => createHash('sha256').update(JSON.stringify([p.teks, p.soal?.map(({ bahas, ...s }) => s)])).digest('hex').slice(0, 16);
+export const sidikSoal = (p) => createHash('sha256').update(JSON.stringify([p.teks, p.soal?.map(({ bahas, ...s }) => s), ...(p.kelompok ? [p.kelompok] : [])])).digest('hex').slice(0, 16);
 
 export function semuaPaket() {
   if (!existsSync(SOAL)) return [];
-  return readdirSync(SOAL, { recursive: true }).map((f) => f.replaceAll('\\', '/')).filter((f) => f.endsWith('.json') && f !== 'daftar.json' && !f.startsWith('kata/')).sort();
+  return readdirSync(SOAL, { recursive: true }).map((f) => f.replaceAll('\\', '/')).filter((f) => f.endsWith('.json') && !f.startsWith('kata/') && !['daftar.json', 'kata.json'].includes(f)).sort();
 }
 export const cariPaket = (id) => { const f = semuaPaket().find((x) => x.endsWith(`/${id}.json`)); if (!f) throw new Error(`paket ${id} tidak ada`); return join(SOAL, f); };
 
@@ -58,23 +61,24 @@ export function periksaPaket(jalur, p) {
       continue;
     }
     if (!Array.isArray(s.jawab) || !s.jawab.length || !s.jawab.every(terisi)) { salah('jawab harus daftar teks yang terisi'); continue; }
-    const pilihan = s.pilihan ?? TETAP[s.jenis];
+    const pilihan = s.pilihan ?? TETAP[s.jenis] ?? p.kelompok?.find((k) => k.id === s.kelompok)?.pilihan;
     if (pilihan) {
       if (pilihan.length < 2 || new Set(pilihan.map(rapi)).size !== pilihan.length) salah('pilihan kurang dari dua atau ada yang sama');
       for (const j of s.jawab) if (!pilihan.includes(j)) salah(`kunci "${j}" tidak ada di pilihan`);
       if (s.jawab.length !== (s.pilih ?? 1)) salah(`jumlah kunci ${s.jawab.length}, seharusnya ${s.pilih ?? 1} (kolom pilih)`);
     }
     if (s.batasKata) {
-      for (const j of s.jawab) if (rapi(j).split(' ').length > s.batasKata) salah(`kunci "${j}" melebihi ${s.batasKata} kata`);
+      for (const j of s.jawab) if (banyakKata(j, s.angka) > s.batasKata) salah(`kunci "${j}" melebihi ${s.batasKata} kata`);
       if (teks.size && !s.jawab.some((j) => semua.includes(rapi(j).toLowerCase()))) salah('tidak satu pun kunci isian ada di teks');
     }
-    if (teks.size) {
+    if (teks.size && s.jenis !== 'lengkapi') {
       if (!terisi(s.bukti?.kutip)) salah('kutipan bukti kosong');
       else if (!teks.get(s.bukti.p)?.includes(rapi(s.bukti.kutip))) salah(`kutipan bukti tidak ada di paragraf ${s.bukti.p}`);
     }
     for (const b of ['id', 'en']) if (!terisi(s.bahas?.[b])) salah(`pembahasan ${b} kosong`);
   }
   periksaTugas(p, (pesan) => g.push(pesan));
+  if (['reading', 'listening', 'structure'].includes(p.bagian)) periksaBerkunci(p, (pesan) => g.push(pesan));
   if (p.status === 'tayang') {
     const t = p.tinjau || {};
     if (t.cocok !== true || !terisi(t.oleh) || !terisi(t.tanggal)) g.push('tayang tanpa uji buta yang cocok');
@@ -115,6 +119,7 @@ if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {
     const daftar = join(SOAL, 'daftar.json');
     if (!existsSync(daftar) || readFileSync(daftar, 'utf8') !== susunDaftar()) galat.push('soal/daftar.json tidak sesuai isi folder. Jalankan: node tests/cek-soal.mjs --daftar');
   }
+  galat.push(...periksaKata({ tulis: arg.includes('--daftar') }));
   if (galat.length) { console.error(galat.map((x) => `✗ ${x}`).join('\n')); process.exit(1); }
   console.log(`OK: ${id.size} paket (${hitung.tayang} tayang, ${hitung.draf} draf).`);
 }

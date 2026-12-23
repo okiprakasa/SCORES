@@ -6,10 +6,11 @@
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { cariPaket, periksaPaket, sidikSoal, tulisDaftar } from '../tests/cek-soal.mjs';
+import { nilaiSoal } from '../js/nilai.js';
 import { AKAR, hariIni } from './umum.mjs';
 
 const BUTA = join(AKAR, '.buta');
-const KOLOM = ['id', 'jenis', 'tanya', 'pilihan', 'pilih', 'batasKata', 'petunjuk', 'potongan', 'kelompok', 'data', 'gambar', 'poin', 'tema', 'kepada', 'perihal', 'guru', 'teman', 'nama']; // selain ini tidak ikut
+const KOLOM = ['id', 'jenis', 'tanya', 'pilihan', 'pilih', 'batasKata', 'petunjuk', 'potongan', 'kelompok', 'data', 'gambar', 'poin', 'tema', 'kepada', 'perihal', 'guru', 'teman', 'nama', 'p', 'awal', 'angka']; // selain ini tidak ikut
 const TAHU = [...KOLOM, 'jawab', 'bukti', 'bahas', 'contoh', 'tipe', 'periksa'];
 const [mode, ...id] = process.argv.slice(2);
 if (!['siapkan', 'banding', 'tayang'].includes(mode) || !id.length) { console.error('Pemakaian: node alat/uji-buta.mjs siapkan|banding|tayang <id…>'); process.exit(2); }
@@ -19,6 +20,7 @@ const simpan = (f, p) => writeFileSync(f, `${JSON.stringify(p, null, 2)}\n`);
 const samakan = (s) => String(s).replace(/[’‘]/g, "'").replace(/\s+/g, ' ').trim().toLowerCase();
 /** jawab berisi semua jawaban yang diterima, kecuali pilih > 1: semuanya harus dipilih. */
 const benar = (s, j) => {
+  if (['isian', 'lengkapi'].includes(s.jenis)) return [j].flat().every((x) => nilaiSoal(s, x).benar); // penilai yang sama dengan aplikasi. Beberapa jawaban berarti semuanya harus diterima
   const isi = [j].flat().map(samakan);
   const kunci = s.jawab.map(samakan);
   return s.pilih > 1 ? isi.length === kunci.length && kunci.every((k) => isi.includes(k)) : isi.length === 1 && kunci.includes(isi[0]);
@@ -32,7 +34,7 @@ for (const i of id) {
   const jawaban = join(BUTA, `${i}.jawaban.json`);
   if (mode === 'siapkan') {
     const asing = [...new Set(p.soal.flatMap((s) => Object.keys(s)))].filter((k) => !TAHU.includes(k));
-    simpan(salinan, { id: p.id, tes: p.tes, bagian: p.bagian, judul: p.judul, pengantar: p.pengantar, teks: p.teks, soal: p.soal.map((s) => Object.fromEntries(KOLOM.filter((k) => s[k] !== undefined).map((k) => [k, s[k]]))) });
+    simpan(salinan, { id: p.id, tes: p.tes, bagian: p.bagian, judul: p.judul, pengantar: p.pengantar, kelompok: p.kelompok, teks: p.teks, soal: p.soal.map((s) => Object.fromEntries(KOLOM.filter((k) => s[k] !== undefined).map((k) => [k, s[k]]))) });
     rmSync(jawaban, { force: true });
     console.log(`${salinan}${asing.length ? ` (kolom tidak diikutkan: ${asing.join(', ')})` : ''}`);
   } else if (mode === 'banding') {

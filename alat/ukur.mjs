@@ -1,7 +1,7 @@
 // Ukuran mutu (agen/MUTU.md): meluber, sasaran ketuk, kontras, unduhan awal, waktu buka, dan galat di semua layar.
 //   node alat/ukur.mjs           semua layar, 360 dan 1366 px, terang dan gelap
 //   node alat/ukur.mjs --singkat hanya angkanya
-import { bukaBrowser, mulaiServer, siapkan } from '../tests/layar.mjs';
+import { bukaBrowser, bukaLayar, mulaiServer, siapkan } from '../tests/layar.mjs';
 import { contoh } from '../tests/contoh.mjs';
 import { LAYAR } from '../tests/daftar-layar.mjs';
 
@@ -49,8 +49,7 @@ await Promise.all(Array.from({ length: 5 }, async () => {
     await siapkan(pg, server.alamat, { tes: k.tes, ...contoh(k.tes) });
     for (const jalur of LAYAR[k.tes]) {
       di = `${jalur} ${k.lebar} ${k.tema} ${k.tes}`;
-      await pg.goto(`${server.alamat}#/${jalur}`);
-      await pg.waitForTimeout(350);
+      await bukaLayar(pg, server.alamat, jalur).catch((e) => catat('galat', e.message.split('\n')[0], di));
       const h = await pg.evaluate(periksa);
       jumlah++;
       for (const j of ['luber', 'ketuk', 'kontras']) h[j].forEach((x) => catat(j, x, di));

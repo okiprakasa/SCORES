@@ -1,0 +1,326 @@
+{
+  "skema": 1,
+  "id": "ielts-ac-r-002",
+  "tes": [
+    "ielts-ac"
+  ],
+  "bagian": "reading",
+  "judul": "The Hidden Life of Sourdough",
+  "tingkat": 3,
+  "menit": 20,
+  "status": "tayang",
+  "sumber": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7837699/",
+    "https://news.ncsu.edu/2021/01/the-sourdough-map/",
+    "https://ideas.ted.com/inside-the-fascinating-and-delicious-science-of-sourdough-bread/",
+    "https://en.wikipedia.org/wiki/Sourdough"
+  ],
+  "teks": [
+    {
+      "p": "A",
+      "isi": "Mix flour with water, leave the bowl in a warm place, and within a week or two something remarkable happens. The paste begins to bubble, smells sour and grows in size. It has become a sourdough starter: a living community of microbes which, if it is regularly given fresh flour and water, can be used to raise bread for years. For most of human history this was the normal way of making a loaf rise. Only in the late nineteenth century did factory-made baker's yeast begin to take over. Sourdough never vanished, however, and during the Covid-19 pandemic, when shops ran short of yeast, many people discovered it for themselves. Scientists have been paying attention too, and some of their findings contradict what bakers have long believed."
+    },
+    {
+      "p": "B",
+      "isi": "Two kinds of organism do most of the work. Yeasts give off carbon dioxide, which is caught in the stretchy dough and makes it swell. Lactic acid bacteria, relatives of those found in yoghurt, are responsible for much of the sour taste. The two are not simply neighbours. The bacteria can digest certain sugars that the yeasts cannot, and the yeasts in turn live on substances that the bacteria leave behind. The acids released in the process also make the mixture an unwelcoming environment for the organisms that spoil food, which helps to explain how some starters stay healthy for decades. Despite this, the community is usually a small one. A typical starter contains just one type of yeast and about three types of bacteria."
+    },
+    {
+      "p": "C",
+      "isi": "Which types these are varies greatly from jar to jar, and bakers have traditionally had a ready explanation: geography. Bread, on this view, is like wine, and takes its character from the air and climate of the region where it is made. The best-known example is San Francisco, where French bakers introduced their methods during the Gold Rush and where the local loaf is famous for its sharp flavour. When a bacterium common in sourdough was identified there, it was even named after the city, although it has since proved to be widespread elsewhere. Producers in many other places also advertise their bread as something that could not be copied anywhere else."
+    },
+    {
+      "p": "D",
+      "isi": "In a study published in 2021, a team led by researchers in the United States put this claim to the test. They collected 500 starters from four continents, most of them supplied by home bakers, and used DNA to identify the microbes inside. If geography were decisive, starters from the same area should have resembled one another. They did not. Within the United States, where most samples originated, the distance between two starters gave no clue to how similar their contents would be. One likely reason is that sourdough travels. Starters are passed between friends or sold by companies, and flour, which is itself a source of microbes, is moved over great distances, so any local differences are soon blurred."
+    },
+    {
+      "p": "E",
+      "isi": "If place is not the answer, what is? The team examined 33 other factors, including the age of the starter, where in the home it was kept and how often it was fed. Even when combined, these accounted for less than a tenth of the variation. No single habit stood out; there were simply a great many influences, each of them slight. The microbes themselves offered a further clue. When eight common species were grown in the laboratory two at a time, the combinations that lasted were nearly always the ones that occur together in people's kitchens. What lives in a jar, in other words, depends partly on which species can tolerate each other."
+    },
+    {
+      "p": "F",
+      "isi": "The biggest surprise concerned acetic acid bacteria, the microbes that produce the acid found in vinegar. Earlier reviews of sourdough had scarcely mentioned them, yet they were present in 29.4 per cent of the samples. To find out what they do, the researchers chose 40 starters for closer study. They photographed the dough as it rose, while a panel of trained experts described its aroma. Where acetic acid bacteria were plentiful, the dough tended to rise more slowly and to smell of vinegar. The scientists were careful to add that this was not true in every case, and that a survey of this kind reveals connections without proving causes. Even so, they argue that this group deserves far more attention than it has received."
+    },
+    {
+      "p": "G",
+      "isi": "Meanwhile, some of the same scientists had been looking at the people who make the bread. Fifteen bakers from different countries were sent identical ingredients and asked to make a starter, so that the only things that differed were the bakers and their surroundings. The results were far from uniform, and the finished loaves varied in taste. Most of the microbes could be traced to the flour, but each starter also had something in common with the hands of the person who had made it. The hands themselves were extraordinary. On average, a quarter of the bacteria on them were lactic acid bacteria and their relatives, which are rare on most people's skin. It seems that the traffic goes in both directions: bakers leave traces of themselves in the dough, and the dough leaves its mark on them."
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "petunjuk": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–G from the list of headings. There are more headings than paragraphs, so you will not use them all.",
+      "pilihan": [
+        "A bacterium that takes its name from a city",
+        "Many minor influences instead of one main cause",
+        "How flour is transported around the world",
+        "An exchange between bakers and their dough",
+        "Partners that divide the work of fermentation",
+        "A popular belief that fails a large-scale test",
+        "Why washing does not remove microbes from the skin",
+        "The powerful effects of a neglected group",
+        "The idea that every loaf reflects its place of origin"
+      ]
+    },
+    {
+      "id": "b",
+      "petunjuk": "Complete the summary. Use NO MORE THAN TWO WORDS from the passage for each answer.",
+      "judul": "The survey of 500 starters"
+    },
+    {
+      "id": "c",
+      "petunjuk": "Choose the correct answer."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph B",
+      "jawab": [
+        "Partners that divide the work of fermentation"
+      ],
+      "bukti": {
+        "p": "B",
+        "kutip": "The bacteria can digest certain sugars that the yeasts cannot, and the yeasts in turn live on substances that the bacteria leave behind."
+      },
+      "bahas": {
+        "id": "Paragraf B menjelaskan pembagian kerja antara ragi dan bakteri asam laktat. Tidak ada judul lain yang mencakup keduanya.",
+        "en": "Paragraph B explains how yeasts and lactic acid bacteria share the work and feed each other. No other heading covers both."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph C",
+      "jawab": [
+        "The idea that every loaf reflects its place of origin"
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "takes its character from the air and climate of the region where it is made"
+      },
+      "bahas": {
+        "id": "Gagasan utama C adalah keyakinan bahwa roti mencerminkan daerah asalnya. Bakteri yang dinamai menurut kota hanyalah satu contoh di dalamnya.",
+        "en": "The main idea of C is the belief that bread takes its character from its region. The bacterium named after a city is only one detail used to illustrate this."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph D",
+      "jawab": [
+        "A popular belief that fails a large-scale test"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "If geography were decisive, starters from the same area should have resembled one another. They did not."
+      },
+      "bahas": {
+        "id": "Paragraf D melaporkan penelitian atas 500 biang yang membantah keyakinan tentang geografi. Pengangkutan tepung hanya disebut sebagai salah satu alasannya.",
+        "en": "Paragraph D reports a study of 500 starters that contradicted the belief about geography. The movement of flour is mentioned only as one possible reason."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph E",
+      "jawab": [
+        "Many minor influences instead of one main cause"
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "No single habit stood out; there were simply a great many influences, each of them slight."
+      },
+      "bahas": {
+        "id": "Paragraf E menyimpulkan bahwa tidak ada satu penyebab utama, melainkan banyak pengaruh kecil.",
+        "en": "Paragraph E concludes that there was no single main cause but a large number of slight influences."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph F",
+      "jawab": [
+        "The powerful effects of a neglected group"
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "they argue that this group deserves far more attention than it has received"
+      },
+      "bahas": {
+        "id": "Paragraf F membahas bakteri asam asetat yang jarang disebut dalam penelitian lama, padahal berkaitan dengan aroma dan kecepatan mengembang.",
+        "en": "Paragraph F is about acetic acid bacteria, which earlier reviews had scarcely mentioned although they are linked to smell and rising speed."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph G",
+      "jawab": [
+        "An exchange between bakers and their dough"
+      ],
+      "bukti": {
+        "p": "G",
+        "kutip": "bakers leave traces of themselves in the dough, and the dough leaves its mark on them"
+      },
+      "bahas": {
+        "id": "Paragraf G menunjukkan mikrob berpindah dua arah antara tangan pembuat roti dan adonan. Soal mencuci tangan tidak dibahas sama sekali.",
+        "en": "Paragraph G shows microbes moving in both directions between bakers' hands and dough. Washing is not discussed there."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Researchers gathered samples from four continents, the majority of which were provided by ___.",
+      "batasKata": 2,
+      "jawab": [
+        "home bakers",
+        "bakers"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "They collected 500 starters from four continents, most of them supplied by home bakers"
+      },
+      "bahas": {
+        "id": "Sebagian besar dari 500 sampel dikirim oleh pembuat roti rumahan (home bakers).",
+        "en": "Most of the 500 samples were supplied by home bakers."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "The location of a starter turned out to matter little, perhaps because both starters and ___ are often carried a long way.",
+      "batasKata": 2,
+      "jawab": [
+        "flour"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "flour, which is itself a source of microbes, is moved over great distances"
+      },
+      "bahas": {
+        "id": "Selain biangnya, tepung (flour) juga diangkut jauh sehingga perbedaan daerah menjadi kabur.",
+        "en": "Like the starters themselves, flour is moved over great distances, which blurs local differences."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "In a closer study of 40 starters, the rising dough was photographed and specialists described its ___.",
+      "batasKata": 2,
+      "jawab": [
+        "aroma"
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "a panel of trained experts described its aroma"
+      },
+      "bahas": {
+        "id": "Panel ahli menggambarkan aroma adonan (aroma), sementara proses mengembangnya difoto.",
+        "en": "The panel of experts described the aroma of the dough while its rise was photographed."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Dough containing large numbers of acetic acid bacteria was often slower to rise and had a smell like that of ___.",
+      "batasKata": 2,
+      "jawab": [
+        "vinegar"
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "the dough tended to rise more slowly and to smell of vinegar"
+      },
+      "bahas": {
+        "id": "Adonan dengan banyak bakteri asam asetat cenderung lambat mengembang dan berbau cuka (vinegar).",
+        "en": "Dough rich in acetic acid bacteria tended to rise slowly and to smell of vinegar."
+      }
+    },
+    {
+      "id": 11,
+      "jenis": "pilihan",
+      "kelompok": "c",
+      "tanya": "According to the writer, what is one effect of the acids in a starter?",
+      "pilihan": [
+        "They speed up the release of carbon dioxide.",
+        "They limit the number of times it can be used.",
+        "They protect it from unwanted organisms.",
+        "They allow yeasts to digest a wider range of sugars."
+      ],
+      "jawab": [
+        "They protect it from unwanted organisms."
+      ],
+      "bukti": {
+        "p": "B",
+        "kutip": "make the mixture an unwelcoming environment for the organisms that spoil food"
+      },
+      "bahas": {
+        "id": "Asam membuat campuran itu tidak ramah bagi organisme perusak makanan. Pilihan tentang gula salah karena bakterilah yang mencerna gula yang tidak bisa dicerna ragi.",
+        "en": "The acids make the mixture unwelcoming to organisms that spoil food. The option about sugars is wrong because it is the bacteria, not the yeasts, that digest the additional sugars."
+      }
+    },
+    {
+      "id": 12,
+      "jenis": "pilihan",
+      "kelompok": "c",
+      "tanya": "What did the laboratory work with pairs of species suggest?",
+      "pilihan": [
+        "Relationships between microbes help to determine what a starter contains.",
+        "Species that are common in kitchens rarely survive in a laboratory.",
+        "The age of a starter affects how many species it can support.",
+        "Most species grow better alone than in the company of others."
+      ],
+      "jawab": [
+        "Relationships between microbes help to determine what a starter contains."
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "What lives in a jar, in other words, depends partly on which species can tolerate each other."
+      },
+      "bahas": {
+        "id": "Pasangan yang bertahan di laboratorium hampir selalu sama dengan yang ditemukan di dapur, jadi hubungan antarspesies ikut menentukan isi biang. Usia biang diteliti lewat survei, bukan lewat percobaan ini.",
+        "en": "The pairs that lasted in the laboratory were nearly always those found in kitchens, so the way species get along shapes a starter. Age was one of the factors in the survey, not in this experiment."
+      }
+    },
+    {
+      "id": 13,
+      "jenis": "pilihan",
+      "kelompok": "c",
+      "tanya": "Why were the fifteen bakers all given the same ingredients?",
+      "pilihan": [
+        "To check whether the flour contained any harmful microbes",
+        "To make sure that all the loaves would have the same flavour",
+        "To find out which country produced the most skilful bakers",
+        "To make it possible to see the influence of each baker and workplace"
+      ],
+      "jawab": [
+        "To make it possible to see the influence of each baker and workplace"
+      ],
+      "bukti": {
+        "p": "G",
+        "kutip": "so that the only things that differed were the bakers and their surroundings"
+      },
+      "bahas": {
+        "id": "Bahan disamakan agar perbedaan yang muncul hanya bisa berasal dari pembuat roti dan lingkungannya. Rasa yang sama bukan tujuannya, dan kenyataannya rasa rotinya berbeda-beda.",
+        "en": "With identical ingredients, any differences had to come from the bakers and their surroundings. Producing the same flavour was not the aim, and the loaves in fact varied."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "02b9a55406986f29"
+  }
+}

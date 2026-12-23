@@ -1,0 +1,335 @@
+{
+  "skema": 1,
+  "id": "ielts-ac-r-012",
+  "tes": [
+    "ielts-ac"
+  ],
+  "bagian": "reading",
+  "judul": "A Science That Checks Itself",
+  "tingkat": 4,
+  "menit": 20,
+  "status": "tayang",
+  "sumber": [
+    "https://en.wikipedia.org/wiki/Replication_crisis",
+    "https://news.harvard.edu/gazette/story/2016/03/study-that-undercut-psych-research-got-it-wrong",
+    "https://bps.org.uk/research-digest/what-happened-when-psychologists-tried-replicate-100-previously-published-findings",
+    "https://en.wikipedia.org/wiki/Preregistration_(science)"
+  ],
+  "teks": [
+    {
+      "p": "A",
+      "isi": "For well over a decade, psychology has been described as a science in crisis. The phrase is dramatic, and headline writers are fond of it, but it hides as much as it reveals. A crisis suggests a sudden collapse. What psychology has been going through is closer to a slow and uncomfortable audit, and one that had been put off for far too long. There was no lack of warnings. As early as 1962 it was pointed out that most psychological studies were too small to detect reliably the effects they were looking for, and the complaint was repeated, with little result, for the next fifty years."
+    },
+    {
+      "p": "B",
+      "isi": "Two episodes in the early 2010s made the problem impossible to ignore. In 2011 the social psychologist Daryl Bem published experiments that appeared to show that people could sense events before they happened. Critics soon took his analysis apart. Yet what really disturbed his colleagues was not the claim itself but the fact that many of Bem's methods were the ones they used every day. If ordinary practice could produce evidence for the impossible, what else had it produced? At about the same time, attempts to repeat a much-cited study published in 1996 by John Bargh and his colleagues, long a standard item in university courses, ended in failure and set off a fierce argument between the original authors and those who had tested their work."
+    },
+    {
+      "p": "C",
+      "isi": "The most famous test came in 2015. A group of 270 researchers calling itself the Open Science Collaboration, coordinated by Brian Nosek, repeated 100 studies that had appeared in three leading journals. Of the originals, 97 per cent had reported statistically significant results; of the replications, only 36 per cent did so, and the effects were on average about half as large. Cognitive psychology fared better than social psychology. The expertise of the teams involved, on the other hand, turned out to be unrelated to success. Newspapers drew the conclusion that most of psychology was simply wrong. That was careless. When a second study disagrees with a first, either of them may be at fault."
+    },
+    {
+      "p": "D",
+      "isi": "This was, in essence, the reply of four critics, among them Daniel Gilbert and Gary King of Harvard University, in 2016. Many of the replications, they argued, had strayed so far from the originals that they hardly deserved the name. In one of the original studies, students at Stanford University had watched a video of other Stanford students discussing admissions policy there; the replication showed the same video to students in Amsterdam. Before the project began, the original authors had been asked whether they approved of the new versions, and those that they had not endorsed were about four times as likely to fail. Besides, since each study had been repeated only once, a number of failures were to be expected by chance alone. The data, the critics concluded, gave no grounds for pessimism. The Collaboration answered that this was far too optimistic."
+    },
+    {
+      "p": "E",
+      "isi": "The critics, in my view, were right about several details and wrong about the larger picture, because later work has tested their main point directly. In a project published in 2018, 186 researchers from 60 laboratories repeated 28 findings using large samples in many different settings. Half of the findings still failed. More tellingly, those that failed did so consistently, wherever they were tried, which is not what one would expect if the trouble lay in differences of place or population. The comforting idea that the original effects are real but delicate may hold in particular cases. It can no longer explain the general pattern."
+    },
+    {
+      "p": "F",
+      "isi": "Where, then, does the fault lie? Seldom, I believe, in dishonesty. Journals have long preferred positive results, so studies that find nothing tend to end up in a drawer. Careers depend on publication, and a researcher with unclear data has many innocent-looking ways of improving them. In one survey of some 2,000 psychologists, more than half admitted that they had gathered additional data after looking at what they already had, and 63 per cent that they had failed to report everything they had measured. Hardly any of them, I suspect, thought of this as cheating. Each decision seems reasonable at the time; together, they fill the journals with findings that look stronger than they are."
+    },
+    {
+      "p": "G",
+      "isi": "It is the response to all this that deserves more attention. Many researchers now record their hypotheses and methods publicly before gathering any data, which makes it harder to change the question once the answer is known. The registered report goes further: a journal examines the plan of a study and agrees in principle to publish the outcome, whatever it turns out to be. The difference is striking. According to an early analysis, 61 per cent of studies accepted without knowledge of their results found no effect, compared with an estimated 5 to 20 per cent in earlier research. This does not mean that studies have become worse. It is far more likely to be a glimpse of what the drawers had been hiding all along."
+    },
+    {
+      "p": "H",
+      "isi": "Nor is psychology alone. In a survey carried out by the journal Nature in 2016, more than 70 per cent of researchers said that they had tried and failed to reproduce another scientist's experiment, and the figure for chemists was higher still. What sets psychology apart is not that it has a problem but that it chose to investigate the problem in public. A discipline that tests its own foundations, and prints the embarrassing answers, is behaving as a science should. The time to worry about a field is when nobody in it is asking."
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "petunjuk": "Do the following statements agree with the claims of the writer? Choose YES if the statement agrees with the claims of the writer, NO if it contradicts them, or NOT GIVEN if it is impossible to say what the writer thinks about this."
+    },
+    {
+      "id": "b",
+      "petunjuk": "Complete each sentence with the correct ending from the list. There are more endings than sentences, so you will not use all of them.",
+      "pilihan": [
+        "can be accepted by a journal before any data have been collected.",
+        "had a greater effect in social psychology than in cognitive psychology.",
+        "proved to be about four times as likely to be unsuccessful.",
+        "led the critics to admit that the 2015 project had been right.",
+        "had no connection with whether a result was confirmed.",
+        "became less common once the methods had been made public.",
+        "tended to do so in all the places where they were tested."
+      ]
+    },
+    {
+      "id": "c",
+      "petunjuk": "Choose TWO correct answers."
+    },
+    {
+      "id": "d",
+      "petunjuk": "Choose the correct answer."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "ynng",
+      "kelompok": "a",
+      "tanya": "The word \"crisis\" gives an accurate impression of what has happened in psychology.",
+      "jawab": [
+        "NO"
+      ],
+      "bukti": {
+        "p": "A",
+        "kutip": "The phrase is dramatic, and headline writers are fond of it, but it hides as much as it reveals."
+      },
+      "bahas": {
+        "id": "Penulis menilai kata \"crisis\" menyesatkan karena memberi kesan runtuh mendadak, padahal yang terjadi lebih mirip pemeriksaan yang lambat.",
+        "en": "The writer finds the word misleading: it suggests a sudden collapse, whereas what has happened is more like a slow audit."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "ynng",
+      "kelompok": "a",
+      "tanya": "Bem's work was troubling mainly because of what it suggested about normal research practice.",
+      "jawab": [
+        "YES"
+      ],
+      "bukti": {
+        "p": "B",
+        "kutip": "what really disturbed his colleagues was not the claim itself but the fact that many of Bem's methods were the ones they used every day"
+      },
+      "bahas": {
+        "id": "Yang meresahkan bukan klaim Bem, melainkan bahwa caranya sama dengan cara kerja sehari-hari para peneliti lain.",
+        "en": "What was disturbing was not Bem's claim but the fact that his methods were the ones other researchers used every day."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "ynng",
+      "kelompok": "a",
+      "tanya": "The Open Science Collaboration should have selected its studies from a larger number of journals.",
+      "jawab": [
+        "NOT GIVEN"
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "repeated 100 studies that had appeared in three leading journals"
+      },
+      "bahas": {
+        "id": "Penulis hanya menyebut bahwa penelitiannya berasal dari tiga jurnal terkemuka, tanpa menilai apakah jumlah itu cukup.",
+        "en": "The writer only states that the studies came from three leading journals and gives no opinion on whether that was enough."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "ynng",
+      "kelompok": "a",
+      "tanya": "The objections raised by Gilbert, King and their colleagues were entirely without foundation.",
+      "jawab": [
+        "NO"
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "The critics, in my view, were right about several details and wrong about the larger picture"
+      },
+      "bahas": {
+        "id": "Penulis mengakui para pengkritik benar dalam beberapa hal, jadi keberatan mereka tidak sepenuhnya tanpa dasar.",
+        "en": "The writer accepts that the critics were right about several details, so their objections were not entirely without foundation."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "ynng",
+      "kelompok": "a",
+      "tanya": "Most psychologists who used questionable methods did not feel that they were doing anything wrong.",
+      "jawab": [
+        "YES"
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "Hardly any of them, I suspect, thought of this as cheating."
+      },
+      "bahas": {
+        "id": "\"Hardly any\" berarti hampir tidak ada yang menganggapnya curang, jadi sebagian besar merasa tidak berbuat salah.",
+        "en": "\"Hardly any\" means almost none of them saw it as cheating, so most did not feel they were doing wrong."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "The expertise of the research teams",
+      "jawab": [
+        "had no connection with whether a result was confirmed."
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "The expertise of the teams involved, on the other hand, turned out to be unrelated to success."
+      },
+      "bahas": {
+        "id": "\"Unrelated to success\" sama dengan tidak berhubungan dengan terbukti atau tidaknya suatu hasil. Perbedaan psikologi sosial dan kognitif adalah hal lain.",
+        "en": "\"Unrelated to success\" means that expertise had no connection with whether a result was confirmed. The contrast between social and cognitive psychology is a separate point."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "Replications that the original authors had not approved",
+      "jawab": [
+        "proved to be about four times as likely to be unsuccessful."
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "those that they had not endorsed were about four times as likely to fail"
+      },
+      "bahas": {
+        "id": "\"Not endorsed\" berarti tidak disetujui. Replikasi seperti itu sekitar empat kali lebih mungkin gagal.",
+        "en": "\"Not endorsed\" means not approved, and these replications were about four times as likely to fail."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "The findings that failed in the 2018 project",
+      "jawab": [
+        "tended to do so in all the places where they were tested."
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "those that failed did so consistently, wherever they were tried"
+      },
+      "bahas": {
+        "id": "Temuan yang gagal ternyata gagal di mana pun dicoba. Karena itu perbedaan tempat bukan penjelasan yang baik.",
+        "en": "The findings that failed did so wherever they were tried, which is why differences of place are not a good explanation."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "Registered reports",
+      "jawab": [
+        "can be accepted by a journal before any data have been collected."
+      ],
+      "bukti": {
+        "p": "G",
+        "kutip": "a journal examines the plan of a study and agrees in principle to publish the outcome, whatever it turns out to be"
+      },
+      "bahas": {
+        "id": "Jurnal menilai rencananya dan setuju menerbitkan hasilnya apa pun nanti, jadi persetujuan datang sebelum data dikumpulkan.",
+        "en": "The journal judges the plan and agrees to publish whatever the result, so acceptance comes before the data are collected."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "pilihan",
+      "kelompok": "c",
+      "pilih": 2,
+      "tanya": "Which TWO causes of unreliable findings does the writer describe in paragraph F?",
+      "pilihan": [
+        "Some researchers deliberately invent their results.",
+        "Studies with negative results are less likely to be published.",
+        "Psychologists gather more data than they are able to examine.",
+        "Publishing has little influence on the careers of researchers.",
+        "Researchers do not always mention everything they measured."
+      ],
+      "jawab": [
+        "Studies with negative results are less likely to be published.",
+        "Researchers do not always mention everything they measured."
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "Journals have long preferred positive results, so studies that find nothing tend to end up in a drawer."
+      },
+      "bahas": {
+        "id": "Paragraf F menyebut jurnal lebih suka hasil positif, dan 63 persen responden tidak melaporkan semua yang diukur. Kecurangan disebut jarang, dan karier justru bergantung pada publikasi.",
+        "en": "Paragraph F says that journals prefer positive results and that 63 per cent of those surveyed had not reported everything they measured. Dishonesty is said to be rare, and careers do depend on publication."
+      }
+    },
+    {
+      "id": 11,
+      "jenis": "pilihan",
+      "kelompok": "d",
+      "tanya": "Why do the critics mention the study that was repeated in Amsterdam?",
+      "pilihan": [
+        "to show that students in different countries hold similar opinions",
+        "to give an example of a replication that differed too much from the original",
+        "to explain why the original authors had refused to take part",
+        "to prove that the original study at Stanford had been badly designed"
+      ],
+      "jawab": [
+        "to give an example of a replication that differed too much from the original"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "Many of the replications, they argued, had strayed so far from the originals that they hardly deserved the name."
+      },
+      "bahas": {
+        "id": "Contoh itu mendukung pendapat bahwa banyak replikasi terlalu berbeda dari aslinya: mahasiswa Belanda menonton pembahasan aturan di universitas lain. Rancangan penelitian aslinya tidak dikritik.",
+        "en": "The example supports the claim that many replications were too different from the originals: students in Amsterdam watched a discussion about the rules of another university. The design of the original is not criticised."
+      }
+    },
+    {
+      "id": 12,
+      "jenis": "pilihan",
+      "kelompok": "d",
+      "tanya": "How does the writer explain the high proportion of studies that found no effect in the early analysis?",
+      "pilihan": [
+        "Journals have begun to favour studies that find nothing.",
+        "Researchers have become less careful in planning their work.",
+        "The analysis included too few studies to be trusted.",
+        "Results of this kind used to remain unpublished."
+      ],
+      "jawab": [
+        "Results of this kind used to remain unpublished."
+      ],
+      "bukti": {
+        "p": "G",
+        "kutip": "It is far more likely to be a glimpse of what the drawers had been hiding all along."
+      },
+      "bahas": {
+        "id": "Dahulu hasil nihil tersimpan di laci dan tidak terbit. Penulis menolak anggapan bahwa mutu penelitian menurun, dan jurnal tidak memilih hasil nihil, melainkan menerima apa pun hasilnya.",
+        "en": "Null results used to stay in the drawer. The writer rejects the idea that studies have become worse, and journals do not favour null results; they accept whatever the outcome is."
+      }
+    },
+    {
+      "id": 13,
+      "jenis": "pilihan",
+      "kelompok": "d",
+      "tanya": "What is the writer's main point in the final paragraph?",
+      "pilihan": [
+        "Psychology deserves credit for examining its own weaknesses openly.",
+        "Chemistry is in greater need of reform than psychology.",
+        "Scientists in most fields are unwilling to repeat experiments.",
+        "The public should be cautious about trusting psychology."
+      ],
+      "jawab": [
+        "Psychology deserves credit for examining its own weaknesses openly."
+      ],
+      "bukti": {
+        "p": "H",
+        "kutip": "What sets psychology apart is not that it has a problem but that it chose to investigate the problem in public."
+      },
+      "bahas": {
+        "id": "Penulis memuji psikologi karena berani menyelidiki masalahnya di depan umum. Angka ahli kimia hanya menunjukkan bahwa masalah ini juga ada di bidang lain.",
+        "en": "The writer praises psychology for investigating its problem in public. The figure for chemists only shows that other fields share the difficulty."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "c3b6685543de87de"
+  }
+}

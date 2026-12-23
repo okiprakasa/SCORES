@@ -1,0 +1,331 @@
+{
+  "skema": 1,
+  "id": "ielts-ac-r-006",
+  "tes": [
+    "ielts-ac"
+  ],
+  "bagian": "reading",
+  "judul": "What an Address Is For",
+  "tingkat": 4,
+  "menit": 20,
+  "status": "tayang",
+  "sumber": [
+    "https://en.wikipedia.org/wiki/House_numbering",
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0252869",
+    "https://carc.extension.harvard.edu/files/2022/11/CARC-Podcast-with-Deirdre-Mask.pdf",
+    "https://www.cbc.ca/radio/tapestry/what-s-the-connection-between-knowing-where-you-are-and-knowing-who-you-are-1.5884041/more-than-just-a-number-what-street-addresses-say-about-you-1.5884050"
+  ],
+  "teks": [
+    {
+      "p": "A",
+      "isi": "Few facts about a person seem duller than an address. We copy it onto forms and forget about it until we move. When we do think about it, we tend to assume that the system was designed for our own convenience, so that friends, parcels and ambulances could reach us. Yet house numbers, at least in any systematic form, are a surprisingly recent invention. Although a few appeared in Paris and Augsburg centuries earlier, it was only in the middle of the eighteenth century that European cities began to number their buildings on a large scale. The people who ordered this to be done were rarely thinking about the comfort of those inside. An address was, first of all, a tool for whoever was doing the looking."
+    },
+    {
+      "p": "B",
+      "isi": "What they were looking for, very often, was soldiers. In the Habsburg Empire, which was ruled from Vienna, houses were numbered as part of an effort to discover which men could be called up to fight. Prussian officials were told to put numbers on the houses of small villages the day before troops marched in. In 1768, Louis XV of France ordered that every house outside Paris should carry a number, chiefly so that the army could keep track of men who had been given beds in private homes. Better postal services and simpler administration would follow, and these are the advantages usually mentioned today, but they do not explain why governments were in such a hurry."
+    },
+    {
+      "p": "C",
+      "isi": "Those on the receiving end understood perfectly well what was happening. In Litomyšl, in central Europe, new numbers were smeared with dung or hacked out with an iron bar in 1770, and in Geneva in 1782 almost 150 were wiped away. It is easy to smile at such behaviour, just as outsiders smiled more recently at residents of rural West Virginia who objected when their roads were finally to be named and their homes numbered. The writer Deirdre Mask, who reported on that project, was told that these people were simply ignorant. Mask came to a different conclusion, and rightly so. A household without an address is known to its neighbours but almost invisible to strangers, including those who come to tax, arrest or recruit. To give up that protection is a real loss, and only someone who has never needed it would call the objectors foolish."
+    },
+    {
+      "p": "D",
+      "isi": "Nor is there anything inevitable about the form that an address takes. Europeans are used to streets with odd numbers on one side and even numbers on the other, rising steadily from one end. In Japan, by contrast, it is generally the block that matters and not the street. A city is divided into small numbered zones, and the buildings within each one are numbered clockwise or in the order in which they were built, so that number 3 need not stand beside number 4. South Korea once had a similar arrangement, but in 2011 it adopted a format based on streets. In parts of the Australian countryside, a number is really a measurement: a farm labelled 230 lies 2,300 metres from the beginning of the road. Each of these systems seems perfectly logical to those who grew up with it."
+    },
+    {
+      "p": "E",
+      "isi": "If numbers tell us what governments wanted to know, names tell us what they wanted to be remembered. London's oldest street names merely described what went on there, as Market Street and Church Street still do. Later the habit arose of naming streets after admired individuals. A study published in 2021 examined 4,932 such streets in Paris, Vienna, London and New York. Almost 45 per cent of those in Vienna honoured foreigners, compared with about 3 per cent in New York. Artists, scientists and writers were popular in every period, while military figures fell out of favour. Women were poorly represented in all four cities, although the balance has begun to shift in recent decades. Such figures should be read with care. A street name reveals the taste of the small group with the power to choose it, which is not the same as the taste of everyone who lives there."
+    },
+    {
+      "p": "F",
+      "isi": "This is why changing a name can cause such anger. In Hollywood, Florida, three streets commemorated Confederate commanders from the American Civil War. The dispute over them lasted for years before they became Hope, Liberty and Freedom streets. Mask points out that a street name is unlike other memorials, since nobody can refuse to use it: residents must write it on every form, whatever they think of the person concerned. It might seem that a quarrel of this kind can only harm a town. Mask argues, however, that it also gives people a rare occasion to talk seriously about their shared past, and I find this persuasive. A community that has argued about its street signs has at least looked at them."
+    },
+    {
+      "p": "G",
+      "isi": "The strongest case for addresses comes from places that have none. In the slums of Kolkata, Mask followed a charity that was assigning them to homes that had never appeared in any official system. The practical arguments were clear enough. Without an address it is difficult to open a bank account, obtain a passport or vote, and World Bank experts have described addressing as a remarkably cheap way to help people out of poverty. But one woman, whose home was among the poorest that Mask saw, came to find the team herself. A bank account would have been of little use to her. What she wanted was to be included, like everybody else in her community. The number that once exposed people to the state can also be a sign that somebody considers them worth finding."
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "petunjuk": "The passage has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list. There are more headings than paragraphs.",
+      "pilihan": [
+        "Good reasons for not wanting to be found",
+        "How numbering improved the postal service",
+        "What a city shows by the people it honours",
+        "Numbers that served armies",
+        "The advantages of odd and even numbers",
+        "Being counted as a form of belonging",
+        "An ordinary detail with an unexpected purpose",
+        "Why foreigners are rarely honoured",
+        "The benefits of a bitter disagreement",
+        "Evidence that no single method is natural"
+      ]
+    },
+    {
+      "id": "b",
+      "petunjuk": "Do the following statements agree with the views of the writer? Choose YES if the statement agrees with the views of the writer, NO if the statement contradicts them, or NOT GIVEN if it is impossible to say what the writer thinks about this."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph A",
+      "jawab": [
+        "An ordinary detail with an unexpected purpose"
+      ],
+      "bukti": {
+        "p": "A",
+        "kutip": "An address was, first of all, a tool for whoever was doing the looking."
+      },
+      "bahas": {
+        "id": "Paragraf A membahas alamat yang tampak biasa saja, tetapi ternyata dibuat untuk pihak yang mencari, bukan untuk penghuninya. Layanan pos dan tentara baru dibahas di paragraf B.",
+        "en": "Paragraph A presents the address as something ordinary that was in fact created for the people doing the searching. The army and the post are not discussed until paragraph B."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph B",
+      "jawab": [
+        "Numbers that served armies"
+      ],
+      "bukti": {
+        "p": "B",
+        "kutip": "What they were looking for, very often, was soldiers."
+      },
+      "bahas": {
+        "id": "Semua contoh di paragraf B (Habsburg, Prusia, Prancis) berkaitan dengan tentara. Layanan pos hanya disebut sebagai manfaat yang datang kemudian.",
+        "en": "Every example in paragraph B (the Habsburg Empire, Prussia, France) is about soldiers. The post is mentioned only as an advantage that came later."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph C",
+      "jawab": [
+        "Good reasons for not wanting to be found"
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "To give up that protection is a real loss, and only someone who has never needed it would call the objectors foolish."
+      },
+      "bahas": {
+        "id": "Gagasan utama paragraf C: penolakan terhadap nomor rumah masuk akal karena tanpa alamat orang terlindung dari pihak luar.",
+        "en": "The main idea of paragraph C is that resistance to house numbers made sense, because having no address protected people from outsiders."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph D",
+      "jawab": [
+        "Evidence that no single method is natural"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "Nor is there anything inevitable about the form that an address takes."
+      },
+      "bahas": {
+        "id": "Paragraf D membandingkan sistem Eropa, Jepang, Korea Selatan, dan Australia untuk menunjukkan bahwa tidak ada satu cara yang alami. Nomor ganjil dan genap hanya satu contoh, dan keunggulannya tidak dibahas.",
+        "en": "Paragraph D compares several systems to show that none is the only natural one. Odd and even numbers are just one example, and their advantages are not discussed."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph E",
+      "jawab": [
+        "What a city shows by the people it honours"
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "names tell us what they wanted to be remembered"
+      },
+      "bahas": {
+        "id": "Paragraf E membahas apa yang terungkap dari tokoh yang dijadikan nama jalan. Orang asing hanya satu rincian, dan di Wina mereka justru sering dihormati.",
+        "en": "Paragraph E is about what we can learn from the people streets are named after. Foreigners are only one detail, and in Vienna they were often honoured."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph F",
+      "jawab": [
+        "The benefits of a bitter disagreement"
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "it also gives people a rare occasion to talk seriously about their shared past"
+      },
+      "bahas": {
+        "id": "Paragraf F menceritakan perselisihan panjang tentang nama jalan, lalu berpendapat bahwa perselisihan itu ada gunanya.",
+        "en": "Paragraph F describes a long dispute over street names and then argues that such disputes can do some good."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph G",
+      "jawab": [
+        "Being counted as a form of belonging"
+      ],
+      "bukti": {
+        "p": "G",
+        "kutip": "What she wanted was to be included, like everybody else in her community."
+      },
+      "bahas": {
+        "id": "Paragraf G berpuncak pada gagasan bahwa alamat membuat orang merasa diakui dan menjadi bagian dari masyarakat, lebih dari sekadar manfaat praktisnya.",
+        "en": "Paragraph G leads up to the idea that an address makes people feel recognised and included, which goes beyond its practical uses."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "ynng",
+      "kelompok": "b",
+      "tanya": "When European cities first numbered their houses on a large scale, the main aim was to help the people who lived in them.",
+      "jawab": [
+        "NO"
+      ],
+      "bukti": {
+        "p": "A",
+        "kutip": "The people who ordered this to be done were rarely thinking about the comfort of those inside."
+      },
+      "bahas": {
+        "id": "Penulis menyatakan bahwa pihak yang memerintahkan penomoran jarang memikirkan kenyamanan penghuni. Ini bertentangan dengan pernyataan soal.",
+        "en": "The writer says that those who ordered the numbering were rarely thinking about the residents, which contradicts the statement."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "ynng",
+      "kelompok": "b",
+      "tanya": "The people in West Virginia who were against having addresses had a reasonable point.",
+      "jawab": [
+        "YES"
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "Mask came to a different conclusion, and rightly so."
+      },
+      "bahas": {
+        "id": "Penulis setuju dengan Mask bahwa para penentang itu tidak bodoh, karena mereka memang kehilangan perlindungan yang nyata.",
+        "en": "The writer agrees with Mask that the objectors were not ignorant, since they were losing a real form of protection."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "ynng",
+      "kelompok": "b",
+      "tanya": "South Korea should have kept its earlier way of numbering buildings.",
+      "jawab": [
+        "NOT GIVEN"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "South Korea once had a similar arrangement, but in 2011 it adopted a format based on streets."
+      },
+      "bahas": {
+        "id": "Penulis hanya melaporkan bahwa Korea Selatan mengganti sistemnya. Tidak ada pendapat tentang apakah perubahan itu baik atau buruk.",
+        "en": "The writer only reports that South Korea changed its system and gives no opinion on whether this was a good or a bad decision."
+      }
+    },
+    {
+      "id": 11,
+      "jenis": "ynng",
+      "kelompok": "b",
+      "tanya": "The names of the streets in a city are a reliable guide to what all of its inhabitants admire.",
+      "jawab": [
+        "NO"
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "A street name reveals the taste of the small group with the power to choose it, which is not the same as the taste of everyone who lives there."
+      },
+      "bahas": {
+        "id": "Menurut penulis, nama jalan hanya menunjukkan selera kelompok kecil yang berwenang memilih, bukan selera semua warga.",
+        "en": "According to the writer, street names show only the taste of the small group that chooses them, not that of everyone in the city."
+      }
+    },
+    {
+      "id": 12,
+      "jenis": "pilihan",
+      "tanya": "What does the writer say about the order given by Louis XV in 1768?",
+      "pilihan": [
+        "It applied to the capital before the rest of the country.",
+        "It was a response to complaints about the postal service.",
+        "It was mainly intended to help the army find its own men.",
+        "It led householders to damage the new numbers."
+      ],
+      "jawab": [
+        "It was mainly intended to help the army find its own men."
+      ],
+      "bukti": {
+        "p": "B",
+        "kutip": "chiefly so that the army could keep track of men who had been given beds in private homes"
+      },
+      "bahas": {
+        "id": "Perintah itu terutama bertujuan melacak tentara yang menginap di rumah warga. Paris justru dikecualikan, dan perlawanan yang disebut di paragraf C terjadi di Litomyšl dan Jenewa.",
+        "en": "The order was mainly meant to keep track of soldiers staying in private homes. Paris was excluded, and the resistance in paragraph C took place in Litomyšl and Geneva."
+      }
+    },
+    {
+      "id": 13,
+      "jenis": "pilihan",
+      "tanya": "According to Mask, how do street names differ from other memorials?",
+      "pilihan": [
+        "People have to use them even if they disapprove of them.",
+        "They take many years to be changed.",
+        "They usually honour people who fought in wars.",
+        "Residents are consulted before they are chosen."
+      ],
+      "jawab": [
+        "People have to use them even if they disapprove of them."
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "nobody can refuse to use it: residents must write it on every form, whatever they think of the person concerned"
+      },
+      "bahas": {
+        "id": "Mask menekankan bahwa nama jalan tidak bisa dihindari oleh penghuninya. Lamanya perselisihan di Hollywood, Florida, bukan ciri yang membedakan nama jalan dari tugu peringatan lain.",
+        "en": "Mask stresses that residents cannot avoid using a street name. The length of the dispute in Florida is not given as a way in which street names differ from other memorials."
+      }
+    },
+    {
+      "id": 14,
+      "jenis": "pilihan",
+      "tanya": "The writer describes the woman in Kolkata in order to show that",
+      "pilihan": [
+        "the charity had overlooked the poorest homes.",
+        "a bank account is the main benefit of having an address.",
+        "many people do not understand what an address is for.",
+        "an address can matter for reasons that are not practical."
+      ],
+      "jawab": [
+        "an address can matter for reasons that are not practical."
+      ],
+      "bukti": {
+        "p": "G",
+        "kutip": "A bank account would have been of little use to her. What she wanted was to be included, like everybody else in her community."
+      },
+      "bahas": {
+        "id": "Perempuan itu tidak membutuhkan rekening bank. Ia ingin diakui sebagai bagian dari masyarakat, jadi alasannya bukan alasan praktis.",
+        "en": "The woman had little use for a bank account. She wanted to be included in her community, so her reason was not a practical one."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "fba21611c9b4f571"
+  }
+}

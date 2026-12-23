@@ -1,0 +1,342 @@
+{
+  "skema": 1,
+  "id": "ielts-ac-r-003",
+  "tes": [
+    "ielts-ac"
+  ],
+  "bagian": "reading",
+  "judul": "Can We Have Too Much Choice?",
+  "tingkat": 4,
+  "menit": 20,
+  "status": "tayang",
+  "sumber": [
+    "https://faculty.washington.edu/jdb/345/345%20Articles/Iyengar%20%26%20Lepper%20(2000).pdf",
+    "https://ideas.repec.org/a/oup/jconrs/v37y2010i3p409-425.html",
+    "https://www.csmonitor.com/layout/set/amphtml/Business/Donald-Marron/2012/0719/The-Paradox-of-Choice-A-theory-loses-favor",
+    "https://insight.kellogg.northwestern.edu/article/what-predicts-consumer-choice-overload"
+  ],
+  "teks": [
+    {
+      "p": "A",
+      "isi": "Traditional economics has a simple answer to the question of how many options people should be given: as many as possible. Extra items on a shelf can do no harm, the argument goes, because a rational shopper will pass over those that are of no interest, and each addition improves the chance of finding something suitable. Over the past quarter of a century, however, the opposite idea has become one of the best-known claims in popular psychology. Faced with too much choice, we are told, people grow anxious, give up, or regret whatever they finally pick. The claim deserves more careful handling than it usually receives."
+    },
+    {
+      "p": "B",
+      "isi": "Its fame rests largely on a supermarket in California. In an experiment published in 2000, the psychologists Sheena Iyengar and Mark Lepper set up a tasting table that offered passing customers either 24 kinds of jam or just six, the two displays changing places every hour. Strawberry and raspberry were deliberately left out, so that people would not simply reach for an old favourite. The larger display was better at drawing a crowd: 60 per cent of those who passed it stopped, compared with 40 per cent for the smaller one. Yet only 3 per cent of those who stopped at the large display went on to buy a jar, against 30 per cent of those who had seen six. The contrast is all the more striking because the jam was not sold at the table. Whichever display they had visited, those who wanted a jar had to fetch it from the usual shelf, where every flavour was on show."
+    },
+    {
+      "p": "C",
+      "isi": "The pair then ran two further studies, which seemed to confirm the pattern. When university students were invited to write an optional essay, 74 per cent of those given six topics did so, but only 60 per cent of those given thirty, and the essays of the first group were also judged to be better. In the other study, people picked a chocolate from a display of either six or thirty. Those with thirty to choose from enjoyed the process more, although they also found it harder and more frustrating. After eating, however, they were less satisfied than the others, and far fewer of them agreed to take a box of chocolates instead of cash as payment for their time. The researchers suggested that a wide choice leaves people feeling responsible for the outcome, and therefore more inclined to regret it."
+    },
+    {
+      "p": "D",
+      "isi": "It is not hard to see why the story spread. It is unexpected, it is easy to retell, and most of us can remember standing helplessly in front of a crowded shelf. There was, though, an awkward fact that should have made people pause. If variety really drove customers away, shops would have noticed long ago and cut their ranges, and they have done nothing of the kind. Benjamin Scheibehenne, a psychologist at the University of Basel, did not set out with his colleagues to attack the idea; they wanted to establish the circumstances in which choice turns into a burden. They began by repeating the jam and chocolate experiments, and the effect failed to appear. Ten experiments of their own produced very little sign of it."
+    },
+    {
+      "p": "E",
+      "isi": "The team then gathered all the studies they could find. Their review, published in 2010, combined fifty experiments involving more than 5,000 people, and the average effect of adding options turned out to be close to zero. This did not mean that nothing ever happened. In some experiments extra choice did harm, while in others it actually helped, and the two largely cancelled each other out. The review included experiments that had never appeared in print, and this was surely the right decision. Journals find a paradox hard to resist, whereas a study that reports no effect has little appeal until the paradox has become famous enough to be worth contradicting. Anyone who relies on published work alone is likely to get a distorted picture."
+    },
+    {
+      "p": "F",
+      "isi": "Should the whole idea be abandoned, then? A group at the Kellogg School of Management in the United States thinks not. In their view, there is little point in asking whether choice overload exists; what matters is when it occurs. Looking again at the earlier research, they identified four conditions that make it more likely: the options are complicated to compare; the decision is difficult in itself, for example because time is short; people are unsure what they want; and they intend to make a final decision rather than merely gather information. The sheer number of options may matter less than it appears to. Five pension plans described by fifty facts each are likely to cause more trouble than fifty plans described by a single figure. The effect, the group concluded, is real, but it depends on the situation."
+    },
+    {
+      "p": "G",
+      "isi": "The practical lesson is therefore less dramatic than the jam story suggests. A shop that responds by throwing out half its stock has misunderstood the research, since people do like variety. It would do better to help customers to work out what they want, to make products easier to compare, and to allow time for thought. As for the original experiment, neither it nor the studies that failed to repeat it need have been badly done. A result can be perfectly sound for one group of shoppers on one occasion without being a law of human nature."
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "petunjuk": "Choose the correct answer."
+    },
+    {
+      "id": "b",
+      "petunjuk": "Complete each sentence with the correct ending from the list. There are more endings than sentences, so you will not use them all.",
+      "pilihan": [
+        "was to prove that the original study contained a mistake.",
+        "produced work of a higher standard.",
+        "concealed effects that ran in opposite directions.",
+        "were asked to explain their choice to the researchers.",
+        "was to discover when having more options becomes a problem.",
+        "believed that researchers had been asking the wrong question.",
+        "showed that variety improves most decisions.",
+        "were less likely to accept goods in place of money."
+      ]
+    },
+    {
+      "id": "c",
+      "petunjuk": "Do the following statements agree with the claims of the writer in the passage? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "pilihan",
+      "kelompok": "a",
+      "tanya": "According to the first paragraph, what does traditional economics assume about shoppers?",
+      "pilihan": [
+        "They become anxious if a shelf is too full.",
+        "They can disregard products that they do not want.",
+        "They usually know what they want before they enter a shop.",
+        "They prefer shops that regularly change their products."
+      ],
+      "jawab": [
+        "They can disregard products that they do not want."
+      ],
+      "bukti": {
+        "p": "A",
+        "kutip": "a rational shopper will pass over those that are of no interest"
+      },
+      "bahas": {
+        "id": "Ekonomi tradisional menganggap pembeli yang rasional cukup melewati barang yang tidak menarik. Rasa cemas adalah klaim psikologi populer, bukan pandangan ekonomi.",
+        "en": "Traditional economics assumes that a rational shopper simply passes over items of no interest. Anxiety belongs to the opposite claim from popular psychology."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "pilihan",
+      "kelompok": "a",
+      "tanya": "Why were strawberry and raspberry jam not offered at the tasting table?",
+      "pilihan": [
+        "They were more expensive than the other flavours.",
+        "They had already sold out in the supermarket.",
+        "The researchers wanted the two displays to look alike.",
+        "The researchers wanted to avoid the effect of existing preferences."
+      ],
+      "jawab": [
+        "The researchers wanted to avoid the effect of existing preferences."
+      ],
+      "bukti": {
+        "p": "B",
+        "kutip": "so that people would not simply reach for an old favourite"
+      },
+      "bahas": {
+        "id": "Kedua rasa itu ditiadakan agar orang tidak langsung mengambil rasa yang sudah mereka sukai. Harga dan persediaan tidak disebut.",
+        "en": "The two flavours were left out so that people would not just take one they already liked. Price and stock are not mentioned."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "pilihan",
+      "kelompok": "a",
+      "tanya": "What was true of all the shoppers who bought the jam?",
+      "pilihan": [
+        "They made their final choice from the complete range.",
+        "They had tasted at least six different flavours.",
+        "They paid for it at the tasting table.",
+        "They returned to the supermarket on another day."
+      ],
+      "jawab": [
+        "They made their final choice from the complete range."
+      ],
+      "bukti": {
+        "p": "B",
+        "kutip": "those who wanted a jar had to fetch it from the usual shelf, where every flavour was on show"
+      },
+      "bahas": {
+        "id": "Semua pembeli harus mengambil selai dari rak biasa yang memuat semua rasa, apa pun meja yang mereka kunjungi. Selai tidak dijual di meja cicip.",
+        "en": "Every buyer had to take the jar from the usual shelf, which held every flavour, whichever display they had seen. The jam was not sold at the table."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "pilihan",
+      "kelompok": "a",
+      "tanya": "How did Iyengar and Lepper explain the dissatisfaction of people who had many options?",
+      "pilihan": [
+        "Those people had not been given enough time to choose.",
+        "Those people had found the process of choosing dull.",
+        "Those people felt that the result depended on them.",
+        "Those people suspected that better options had been hidden."
+      ],
+      "jawab": [
+        "Those people felt that the result depended on them."
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "a wide choice leaves people feeling responsible for the outcome, and therefore more inclined to regret it"
+      },
+      "bahas": {
+        "id": "Menurut para peneliti, pilihan yang luas membuat orang merasa bertanggung jawab atas hasilnya sehingga lebih mudah menyesal. Proses memilihnya justru lebih mereka nikmati, jadi \"dull\" salah.",
+        "en": "The researchers suggested that a wide choice makes people feel responsible for the outcome and so more likely to regret it. They actually enjoyed choosing more, so \"dull\" is wrong."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "Students who received a list of only six essay topics",
+      "jawab": [
+        "produced work of a higher standard."
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "the essays of the first group were also judged to be better"
+      },
+      "bahas": {
+        "id": "Kelompok dengan enam topik lebih banyak yang menulis, dan esainya juga dinilai lebih baik.",
+        "en": "The group with six topics was more likely to write an essay, and its essays were judged to be better."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "People who had chosen from a display of thirty chocolates",
+      "jawab": [
+        "were less likely to accept goods in place of money."
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "far fewer of them agreed to take a box of chocolates instead of cash as payment for their time"
+      },
+      "bahas": {
+        "id": "Orang yang memilih dari tiga puluh cokelat lebih jarang mau menerima sekotak cokelat (barang) sebagai pengganti uang tunai.",
+        "en": "Those who chose from thirty were much less willing to take a box of chocolates (goods) instead of cash."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "The original aim of the team from Basel",
+      "jawab": [
+        "was to discover when having more options becomes a problem."
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "they wanted to establish the circumstances in which choice turns into a burden"
+      },
+      "bahas": {
+        "id": "Tim Basel ingin mengetahui kapan pilihan menjadi beban. Bacaan menegaskan bahwa mereka tidak bermaksud menyerang gagasan itu.",
+        "en": "The Basel team wanted to find out when choice becomes a burden. The passage says that they did not set out to attack the idea."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "The average result reported in the 2010 review",
+      "jawab": [
+        "concealed effects that ran in opposite directions."
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "In some experiments extra choice did harm, while in others it actually helped, and the two largely cancelled each other out."
+      },
+      "bahas": {
+        "id": "Rata-rata mendekati nol karena pengaruh buruk dan pengaruh baik saling meniadakan. Jadi, angka itu tidak menunjukkan bahwa pilihan yang banyak selalu membantu.",
+        "en": "The average was close to zero because harmful and helpful effects cancelled each other out. It therefore did not show that variety generally helps."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "The group from the Kellogg School",
+      "jawab": [
+        "believed that researchers had been asking the wrong question."
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "there is little point in asking whether choice overload exists; what matters is when it occurs"
+      },
+      "bahas": {
+        "id": "Kelompok Kellogg menilai yang perlu ditanyakan adalah kapan pengaruh itu muncul, bukan apakah pengaruh itu ada.",
+        "en": "The Kellogg group argued that the useful question is when the effect occurs, not whether it exists."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "ynng",
+      "kelompok": "c",
+      "tanya": "It is difficult to understand why the jam study became so widely known.",
+      "jawab": [
+        "NO"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "It is not hard to see why the story spread."
+      },
+      "bahas": {
+        "id": "Tidak: penulis mengatakan mudah memahami mengapa kisah itu menyebar, lalu menyebut alasannya.",
+        "en": "No: the writer says it is not hard to see why the story spread and gives the reasons."
+      }
+    },
+    {
+      "id": 11,
+      "jenis": "ynng",
+      "kelompok": "c",
+      "tanya": "The behaviour of shops was a reason to doubt that variety discourages customers.",
+      "jawab": [
+        "YES"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "If variety really drove customers away, shops would have noticed long ago and cut their ranges, and they have done nothing of the kind."
+      },
+      "bahas": {
+        "id": "Ya: menurut penulis, toko tidak mengurangi ragam barangnya, dan fakta itu seharusnya membuat orang ragu.",
+        "en": "Yes: the writer points out that shops have not cut their ranges and says this should have made people pause."
+      }
+    },
+    {
+      "id": 12,
+      "jenis": "ynng",
+      "kelompok": "c",
+      "tanya": "It was sensible to include unpublished experiments in the 2010 review.",
+      "jawab": [
+        "YES"
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "The review included experiments that had never appeared in print, and this was surely the right decision."
+      },
+      "bahas": {
+        "id": "Ya: penulis menyebutnya keputusan yang tepat karena penelitian yang terbit saja memberi gambaran yang menyimpang.",
+        "en": "Yes: the writer calls it the right decision, because published work alone gives a distorted picture."
+      }
+    },
+    {
+      "id": 13,
+      "jenis": "ynng",
+      "kelompok": "c",
+      "tanya": "Choosing a pension plan is more stressful than most other financial decisions.",
+      "jawab": [
+        "NOT GIVEN"
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "Five pension plans described by fifty facts each are likely to cause more trouble than fifty plans described by a single figure."
+      },
+      "bahas": {
+        "id": "Penulis hanya membandingkan dua cara menyajikan rencana pensiun. Keputusan keuangan lain tidak dibandingkan.",
+        "en": "The writer only compares two ways of presenting pension plans. There is no comparison with other financial decisions."
+      }
+    },
+    {
+      "id": 14,
+      "jenis": "ynng",
+      "kelompok": "c",
+      "tanya": "The research shows that shops ought to stock fewer products.",
+      "jawab": [
+        "NO"
+      ],
+      "bukti": {
+        "p": "G",
+        "kutip": "A shop that responds by throwing out half its stock has misunderstood the research"
+      },
+      "bahas": {
+        "id": "Tidak: penulis berpendapat toko yang membuang separuh barangnya salah memahami penelitian. Lebih baik pembeli dibantu memilih.",
+        "en": "No: the writer says that a shop which throws out half its stock has misunderstood the research and should help customers to choose instead."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "346a6602bdb58e07"
+  }
+}

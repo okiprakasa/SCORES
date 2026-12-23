@@ -53,3 +53,28 @@ export async function siapkan(pg, alamat, { tes = 'ielts-ac', nama = 'Oki', tang
   await pg.goto(alamat);
   await pg.locator('.menu').waitFor({ state: 'attached' });
 }
+/** Semua paket di folder soal dianggap tayang, untuk melihat draf dan paket uji. tambahan: { 'ibt/reading/x.json': paket }. */
+export async function bukaDraf(pg, tambahan = {}) {
+  const { jenisPaket, susunDaftar } = await import('./cek-soal.mjs');
+  const paket = [...JSON.parse(susunDaftar()).paket, ...Object.entries(tambahan).map(([jalur, p]) => ({ id: p.id, tes: p.tes, bagian: p.bagian, jenis: jenisPaket(p), judul: p.judul, tingkat: p.tingkat, menit: p.menit, jalur }))];
+  await pg.route('**/soal/daftar.json', (r) => r.fulfill({ json: { skema: 1, paket: paket.map((p) => ({ ...p, status: 'tayang' })) } }));
+  for (const [jalur, p] of Object.entries(tambahan)) await pg.route(`**/soal/${jalur}`, (r) => r.fulfill({ json: p }));
+}
+/**
+ * Buka layar dan ketuk langkahnya: "soal/x>.tombol.utama>Periksa" (tanpa spasi di sekitar ">", supaya pemilih "a > b" tetap utuh). Langkah berupa tulisan, atau pemilih CSS (#x, .y).
+ * Awalan ? berarti dilewati bila tidak tampil, mis. tab yang hanya ada di HP.
+ */
+export async function bukaLayar(pg, alamat, tujuan, jeda = 350) {
+  const [jalur, ...langkah] = tujuan.split(/(?<! )>(?! )/).map((x) => x.trim());
+  if (pg.url() === `${alamat}#/${jalur}`) { await pg.goto(`${alamat}#/latihan`); await pg.waitForTimeout(jeda); } // alamat yang sama tidak membuka ulang layarnya
+  await pg.goto(`${alamat}#/${jalur}`);
+  await pg.waitForTimeout(jeda);
+  for (const x of langkah) {
+    const l = x.replace(/^\?/, '');
+    const calon = /^[#.[]/.test(l) ? [pg.locator(l)] : [pg.locator('dialog, main').getByRole('button', { name: l }), pg.locator('dialog, main').getByRole('link', { name: l }), pg.locator('dialog, main').getByText(l)];
+    let kena = false;
+    for (const c of calon) { const y = c.filter({ visible: true }).first(); if (await y.count()) { await y.click(); kena = true; break; } }
+    if (!kena && x === l) throw new Error(`"${l}" tidak ditemukan`);
+    await pg.waitForTimeout(jeda);
+  }
+}

@@ -31,7 +31,7 @@ await Promise.all(Array.from({ length: 6 }, async () => {
       console.log(`  ✓ ${u.nama}`);
     } catch (e) {
       gagal++;
-      console.log(`  ✗ ${u.nama}: ${e.message.split('\n').slice(0, 3).join(' ').slice(0, 280)}`);
+      console.log(`  ✗ ${u.nama}: ${e.message.split("\n").slice(0, +process.env.BARIS || 3).join(' ').slice(0, 280)}`);
     } finally { await ctx.close(); server.tutup(); }
   }
 }));

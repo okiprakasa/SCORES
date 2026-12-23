@@ -1,0 +1,305 @@
+{
+  "skema": 1,
+  "id": "ielts-ac-r-004",
+  "tes": [
+    "ielts-ac"
+  ],
+  "bagian": "reading",
+  "judul": "Africa's Great Green Wall",
+  "tingkat": 2,
+  "menit": 20,
+  "status": "tayang",
+  "sumber": [
+    "https://en.wikipedia.org/wiki/Great_Green_Wall_(Africa)",
+    "https://www.nationalgeographic.com/environment/article/how-farmers-in-earths-least-developed-country-grew-200-million-trees",
+    "https://www.usgs.gov/centers/eros/science/landscape-restoration-and-re-greening",
+    "https://www.unccd.int/news-stories/stories/five-years-great-green-wall-accelerator-shows-promise-despite-challenges"
+  ],
+  "teks": [
+    {
+      "p": "A",
+      "isi": "In 2007 the African Union gave its support to an extraordinary plan. A belt of trees 15 kilometres wide and more than 7,700 kilometres long would be planted right across the continent, from Senegal in the west to Djibouti in the east. It would run through the Sahel, the dry region that lies along the southern edge of the Sahara, and its purpose was to hold back the desert. The idea itself was not new. In the 1950s the British explorer Richard St. Barbe Baker had travelled through the Sahara and proposed a similar barrier, 50 kilometres deep. Half a century later, African governments took up the challenge and gave it a memorable name: the Great Green Wall."
+    },
+    {
+      "p": "B",
+      "isi": "Many scientists were doubtful from the start. The plan seemed to assume that the desert was moving south like an army, in a single line that could be stopped. In reality, land in the Sahel becomes bare in separate patches, here and there, and the limits of the desert shift with the rainfall. Planting trees is also a risky business. The wrong kinds may be chosen, goats may dig them up, and local people who gain nothing from them may pull them out and sell the wood. Niger, in the heart of the Sahel, had already learned this lesson. In the 1970s it planted 60 million trees, of which fewer than one in five survived."
+    },
+    {
+      "p": "C",
+      "isi": "Yet Niger had not always been short of trees. For generations its farmers had grown their crops around them, cutting branches for firewood and allowing the trees to sprout again. This changed early in the twentieth century. The French colonial government wanted peanuts for export, and its experts told farmers to remove the trees from their land so that ploughs pulled by animals could move in straight lines. Later the population grew rapidly, and from the late 1960s the country suffered a series of terrible droughts. Desperate families cut down the trees that remained and sold them in the cities as cooking fuel. By the middle of the 1980s, the countryside was close to collapse."
+    },
+    {
+      "p": "D",
+      "isi": "The recovery began almost by accident. In 1983 a group of men who had been working abroad came home too late to clear the young trees from their fields before the rains. They had to sow around them, and they noticed that the crops nearest the trees grew best. At about the same time Tony Rinaudo, an Australian missionary who had been trying to plant trees in the area without much success, saw a fresh shoot growing out of an old stump. The roots of the lost woodland were still alive under the ground. There was no need to plant anything; farmers simply had to let the trees grow back. Rinaudo offered food to families who were willing to try. Few were interested at first, and thieves stole some of the wood, but those who continued had better harvests, and the method spread from one farmer to the next."
+    },
+    {
+      "p": "E",
+      "isi": "For twenty years the outside world knew almost nothing about this. The satellite images of the time were not sharp enough to show small trees scattered over farmland. Then in 2004 the Dutch forest scientist Chris Reij returned to Maradi, a region that he remembered as a desolate place, and found young trees wherever he looked. He contacted Gray Tappan, a geographer at the United States Geological Survey, who flew over the area with a camera and compared the results with aerial photographs from 1957 and 1975. The scale of the change was astonishing. Trees had returned to about five million hectares, and it is now thought that at least 200 million have grown back."
+    },
+    {
+      "p": "F",
+      "isi": "The effects on daily life have been considerable. Fallen leaves feed the soil and keep it damp, and the trees break the force of the wind, which used to bury newly sown fields in sand. As a result, Niger's farms produce around half a million extra tonnes of grain a year. Women who once walked for hours to find firewood can use the time to make oils, soap and medicines from the trees and sell them. Niger is still one of the hungriest countries in the world, and nobody claims that trees alone will solve the problem. Even so, when the rains failed in 2005 and 2011, crowded districts that had brought back their trees still managed to grow more food than they needed."
+    },
+    {
+      "p": "G",
+      "isi": "Lessons like these have changed the Great Green Wall itself. It is no longer imagined as a line of trees but as a patchwork of farms, woods, ponds and grassland, and helping farmers to regrow trees has become part of the programme. The target is to restore 100 million hectares by 2030 and to create ten million jobs. A report in 2020 found that only four per cent of the planned area had been covered. Later estimates have been higher, but they are hard to check: of more than 380 projects now being followed, fewer than 90 supply information in the agreed form. Money has often arrived late, and fighting has made work dangerous in some areas. Some critics would like to see the project ended. Its supporters answer that damaged land may take decades to recover. Niger, at least, has already shown what is possible."
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "petunjuk": "Do the following statements agree with the information in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this."
+    },
+    {
+      "id": "b",
+      "petunjuk": "The passage has seven paragraphs, A–G. Which paragraph contains the following information?",
+      "pilihan": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ]
+    },
+    {
+      "id": "c",
+      "petunjuk": "Complete the sentences. Use NO MORE THAN TWO WORDS from the passage for each answer."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "The idea of using a barrier of trees against the Sahara was first put forward in the twenty-first century.",
+      "jawab": [
+        "FALSE"
+      ],
+      "bukti": {
+        "p": "A",
+        "kutip": "In the 1950s the British explorer Richard St. Barbe Baker had travelled through the Sahara and proposed a similar barrier"
+      },
+      "bahas": {
+        "id": "Salah: gagasan serupa sudah diusulkan pada 1950-an. Tahun 2007 adalah saat Uni Afrika mendukung rencana itu.",
+        "en": "False: a similar barrier had been proposed in the 1950s. The African Union gave its support to the plan in 2007."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "Most of the trees planted in Niger in the 1970s died.",
+      "jawab": [
+        "TRUE"
+      ],
+      "bukti": {
+        "p": "B",
+        "kutip": "In the 1970s it planted 60 million trees, of which fewer than one in five survived."
+      },
+      "bahas": {
+        "id": "Benar: kurang dari satu di antara lima pohon yang bertahan, jadi sebagian besar mati.",
+        "en": "True: fewer than one tree in five survived, so most of them died."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "French experts encouraged farmers in Niger to grow crops among the trees.",
+      "jawab": [
+        "FALSE"
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "its experts told farmers to remove the trees from their land"
+      },
+      "bahas": {
+        "id": "Salah: para ahli Prancis justru menyuruh petani menyingkirkan pohon. Menanam di antara pohon adalah kebiasaan petani sebelum itu.",
+        "en": "False: the French experts told farmers to remove their trees. Growing crops around trees was the older local practice."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "Before moving to Niger, Tony Rinaudo had worked in other parts of Africa.",
+      "jawab": [
+        "NOT GIVEN"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "an Australian missionary who had been trying to plant trees in the area without much success"
+      },
+      "bahas": {
+        "id": "Bacaan hanya menyebut asal dan pekerjaan Rinaudo di Niger, bukan tempat kerjanya sebelum itu.",
+        "en": "The passage mentions where Rinaudo came from and the work in Niger, but nothing about earlier work elsewhere."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "Families were given food if they agreed to test Rinaudo's method.",
+      "jawab": [
+        "TRUE"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "Rinaudo offered food to families who were willing to try."
+      },
+      "bahas": {
+        "id": "Benar: Rinaudo menawarkan makanan kepada keluarga yang bersedia mencoba cara itu.",
+        "en": "True: Rinaudo offered food to families who were willing to try letting the trees grow back."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "The government of Niger paid for Gray Tappan's flights over the country.",
+      "jawab": [
+        "NOT GIVEN"
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "who flew over the area with a camera and compared the results with aerial photographs from 1957 and 1975"
+      },
+      "bahas": {
+        "id": "Bacaan mengatakan Tappan memotret dari udara, tetapi tidak menyebut siapa yang membiayainya.",
+        "en": "The passage says that Tappan flew over the area with a camera but does not say who paid for this."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "an example of how some people have found a new way to earn money",
+      "jawab": [
+        "F"
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "can use the time to make oils, soap and medicines from the trees and sell them"
+      },
+      "bahas": {
+        "id": "Paragraf F menyebut perempuan yang kini membuat dan menjual minyak, sabun, dan obat. Penjualan kayu di paragraf C terjadi karena keadaan terdesak pada masa lalu, dan bukan cara baru yang bertahan.",
+        "en": "Paragraph F describes women who now make and sell oils, soap and medicines. The sale of wood in paragraph C was a desperate measure in the past, not a new way of earning a living."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "a mistaken belief about the way in which the desert grows",
+      "jawab": [
+        "B"
+      ],
+      "bukti": {
+        "p": "B",
+        "kutip": "The plan seemed to assume that the desert was moving south like an army, in a single line that could be stopped."
+      },
+      "bahas": {
+        "id": "Paragraf B membantah anggapan bahwa gurun maju dalam satu garis. Kenyataannya, lahan menjadi gundul di petak-petak terpisah.",
+        "en": "Paragraph B corrects the idea that the desert advances in a single line. In fact, land becomes bare in separate patches."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "the reason why an important change was not noticed for a long time",
+      "jawab": [
+        "E"
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "The satellite images of the time were not sharp enough to show small trees scattered over farmland."
+      },
+      "bahas": {
+        "id": "Paragraf E menjelaskan bahwa citra satelit saat itu kurang tajam untuk memperlihatkan pohon kecil yang tersebar.",
+        "en": "Paragraph E explains that the satellite images of the time could not show small, scattered trees."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "a reference to the difficulty of measuring progress",
+      "jawab": [
+        "G"
+      ],
+      "bukti": {
+        "p": "G",
+        "kutip": "Later estimates have been higher, but they are hard to check"
+      },
+      "bahas": {
+        "id": "Paragraf G menyebut angka kemajuan sulit diperiksa karena kurang dari 90 di antara 380 lebih proyek memberi data dalam bentuk yang disepakati.",
+        "en": "Paragraph G says that estimates of progress are hard to check because fewer than 90 of more than 380 projects supply information in the agreed form."
+      }
+    },
+    {
+      "id": 11,
+      "jenis": "isian",
+      "kelompok": "c",
+      "tanya": "Rinaudo understood that trees could return after noticing new growth on the ___ of a tree.",
+      "batasKata": 2,
+      "jawab": [
+        "stump",
+        "old stump"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "saw a fresh shoot growing out of an old stump"
+      },
+      "bahas": {
+        "id": "Rinaudo melihat tunas baru tumbuh dari tunggul tua (stump), tanda bahwa akarnya masih hidup.",
+        "en": "Rinaudo saw a fresh shoot growing out of an old stump, which showed that the roots were still alive."
+      }
+    },
+    {
+      "id": 12,
+      "jenis": "isian",
+      "kelompok": "c",
+      "tanya": "The soil is made richer and stays moist because of ___ from the trees.",
+      "batasKata": 2,
+      "jawab": [
+        "leaves",
+        "fallen leaves"
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "Fallen leaves feed the soil and keep it damp"
+      },
+      "bahas": {
+        "id": "Daun yang gugur (leaves) menyuburkan tanah dan menjaganya tetap lembap.",
+        "en": "Fallen leaves feed the soil and keep it damp."
+      }
+    },
+    {
+      "id": 13,
+      "jenis": "isian",
+      "kelompok": "c",
+      "tanya": "The Great Green Wall is now seen as a ___ made up of different types of land.",
+      "batasKata": 2,
+      "jawab": [
+        "patchwork"
+      ],
+      "bukti": {
+        "p": "G",
+        "kutip": "It is no longer imagined as a line of trees but as a patchwork of farms, woods, ponds and grassland"
+      },
+      "bahas": {
+        "id": "Proyek ini kini dibayangkan sebagai gabungan berbagai jenis lahan (patchwork), bukan lagi sebagai satu garis pohon.",
+        "en": "The project is now imagined as a patchwork of farms, woods, ponds and grassland, not as a line of trees."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "a4be4bd5c5d05174"
+  }
+}

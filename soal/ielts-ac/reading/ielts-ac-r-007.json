@@ -1,0 +1,307 @@
+{
+  "skema": 1,
+  "id": "ielts-ac-r-007",
+  "tes": [
+    "ielts-ac"
+  ],
+  "bagian": "reading",
+  "judul": "Running Short of Sand",
+  "tingkat": 2,
+  "menit": 20,
+  "status": "tayang",
+  "sumber": [
+    "https://news.un.org/en/story/2022/04/1116972",
+    "https://theconversation.com/the-world-is-facing-a-global-sand-crisis-83557",
+    "https://99percentinvisible.org/episode/built-on-sand/",
+    "https://www.greenbuildingadvisor.com/article/sand-for-construction-is-vanishing"
+  ],
+  "teks": [
+    {
+      "p": "A",
+      "isi": "Look around any modern city and you are looking at sand. It is mixed with cement, water and small stones to make concrete. It is melted to produce the glass in windows, and it is found in the asphalt that covers roads and even in the silicon chips inside telephones. According to a United Nations report published in 2022, the world uses about 50 billion tonnes of sand and gravel every year. That would be enough to build a wall 27 metres high and 27 metres wide all the way around the planet. No other solid material is taken from the earth in such large amounts, and it is being used faster than nature can replace it."
+    },
+    {
+      "p": "B",
+      "isi": "At first, the idea of a shortage sounds like a joke. After all, deserts are full of sand. The problem is that desert sand is of little use to builders. For thousands of years, its grains have been blown about and rubbed against each other by the wind, and this has made them round and smooth. Concrete needs grains with rough edges, which hold together firmly, and sand that has been shaped by water is much better in this respect. For this reason, the construction industry takes most of its sand from riverbeds, beaches and the flat land beside rivers that is regularly flooded."
+    },
+    {
+      "p": "C",
+      "isi": "Demand has risen because cities have grown. In 1950, about 750 million people lived in urban areas. Today the figure is more than four billion, and the writer Vince Beiser has calculated that the world adds the equivalent of eight New Yorks every year. All these people need homes, offices, roads and bridges, and since the twentieth century many of these have been made with concrete. The speed of building in China shows what this can mean: between 2011 and 2013 the country used more cement than the United States did in the whole of the twentieth century. Cities in Africa and Asia are still expanding quickly, so the need for sand is not going to disappear soon."
+    },
+    {
+      "p": "D",
+      "isi": "Taking so much sand from rivers and coasts changes them. Banks collapse, the water becomes cloudy, and animals lose their homes. The gharial, an Asian crocodile that is already in danger of dying out, needs sand banks on which to lie in the sun, and mining is destroying them. People suffer too. In the Mekong Delta, sand mining is reducing the supply of the material that the river carries down to build up the land. It is probably also allowing more salt water to enter the area in the dry season, which threatens both drinking water and crops. Beaches and wetlands normally protect people on the coast from storms and high seas, and when they are worn away, that protection is lost. One report found that sand mining had made the effects of the 2004 tsunami worse in Sri Lanka."
+    },
+    {
+      "p": "E",
+      "isi": "Sand was once a local product. Now that some regions have run short and some countries have banned mining, it is sold around the world, and the value of this international trade has increased almost six times in 25 years. Where there is money, there is often crime. In India, Italy and other places, criminal gangs dig up sand and sell it illegally, and people who tried to stop them have been killed. Such trouble is not entirely new. In the early 1900s, fighting over sand was so serious in Hong Kong that the government took control and turned the business into a state monopoly. This lasted until 1981."
+    },
+    {
+      "p": "F",
+      "isi": "Will the world really run out? Beiser does not think so, at least not in the near future, and he compares sand with oil. There is still plenty of oil in the ground, but the easiest supplies have been used, and companies must go deeper and do more damage to reach the rest. The same thing is now happening with sand. It is hard to say exactly how serious the situation is, since many countries keep poor records and official figures are usually too low. Scientists also point out that, although there are global agreements to protect wildlife, there is no international agreement on how sand should be mined, used or traded."
+    },
+    {
+      "p": "G",
+      "isi": "There are ways to use less. Old buildings can be broken up and recycled, and the waste from some mines contains a useful material known as ore-sand. Sand can also be made by crushing rock, but this costs more, and the result is not suitable for every purpose. Some architects are returning to one of the oldest building materials of all. Wood stores carbon instead of releasing it, and small pieces can be joined to make beams so thick that they resist fire surprisingly well. The United Nations report adds two further suggestions: people should stop taking sand from beaches, and the price of sand should reflect its real value to nature and society. For a long time sand has been treated as if it were free and endless. It is neither."
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "petunjuk": "Do the following statements agree with the information in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts it, or NOT GIVEN if there is no information on this."
+    },
+    {
+      "id": "b",
+      "petunjuk": "Complete the notes. Use NO MORE THAN TWO WORDS from the passage for each answer.",
+      "judul": "Problems caused by sand mining"
+    },
+    {
+      "id": "c",
+      "petunjuk": "Answer the questions. Use NO MORE THAN THREE WORDS from the passage for each answer."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "People take more sand and gravel from the earth than any other solid material.",
+      "jawab": [
+        "TRUE"
+      ],
+      "bukti": {
+        "p": "A",
+        "kutip": "No other solid material is taken from the earth in such large amounts"
+      },
+      "bahas": {
+        "id": "Bacaan menyatakan tidak ada bahan padat lain yang diambil dari bumi sebanyak itu. Artinya, pasir dan kerikil ada di urutan pertama.",
+        "en": "The passage says that no other solid material is taken in such large amounts, so sand and gravel come first."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "The wind gives grains of sand rougher edges than water does.",
+      "jawab": [
+        "FALSE"
+      ],
+      "bukti": {
+        "p": "B",
+        "kutip": "its grains have been blown about and rubbed against each other by the wind, and this has made them round and smooth"
+      },
+      "bahas": {
+        "id": "Angin membuat butiran pasir bulat dan halus. Pasir yang dibentuk air justru lebih cocok untuk beton, yang membutuhkan tepi kasar.",
+        "en": "The wind makes grains round and smooth. Sand shaped by water is better for concrete, which needs rough edges."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "Sand from riverbeds makes stronger concrete than sand from beaches.",
+      "jawab": [
+        "NOT GIVEN"
+      ],
+      "bukti": {
+        "p": "B",
+        "kutip": "the construction industry takes most of its sand from riverbeds, beaches and the flat land beside rivers that is regularly flooded"
+      },
+      "bahas": {
+        "id": "Bacaan menyebut dasar sungai dan pantai sebagai sumber pasir, tetapi tidak membandingkan mutu beton dari keduanya.",
+        "en": "The passage names riverbeds and beaches as sources of sand but does not compare the concrete made from them."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "In three years, China used more cement than the United States used in a hundred years.",
+      "jawab": [
+        "TRUE"
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "between 2011 and 2013 the country used more cement than the United States did in the whole of the twentieth century"
+      },
+      "bahas": {
+        "id": "Tahun 2011 sampai 2013 adalah tiga tahun, dan \"the whole of the twentieth century\" adalah seratus tahun.",
+        "en": "From 2011 to 2013 is three years, and the whole of the twentieth century is a hundred years."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "The need for sand in Africa and Asia is expected to fall in the near future.",
+      "jawab": [
+        "FALSE"
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "Cities in Africa and Asia are still expanding quickly, so the need for sand is not going to disappear soon."
+      },
+      "bahas": {
+        "id": "Kota-kota di Afrika dan Asia masih tumbuh cepat, jadi kebutuhan pasir tetap tinggi, bukan menurun.",
+        "en": "Cities in Africa and Asia are still growing quickly, so the need for sand will continue and not fall."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "The gharial, a type of ___ found in Asia, is losing the places where it lies in the sun.",
+      "batasKata": 2,
+      "jawab": [
+        "crocodile",
+        "Asian crocodile"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "The gharial, an Asian crocodile that is already in danger of dying out, needs sand banks on which to lie in the sun"
+      },
+      "bahas": {
+        "id": "Gharial adalah sejenis buaya (\"crocodile\") dari Asia.",
+        "en": "The passage describes the gharial as an Asian crocodile."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "In the Mekong Delta, farming and drinking water are threatened when ___ comes in during the dry season.",
+      "batasKata": 2,
+      "jawab": [
+        "salt water",
+        "saltwater"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "It is probably also allowing more salt water to enter the area in the dry season, which threatens both drinking water and crops."
+      },
+      "bahas": {
+        "id": "Yang masuk ke delta pada musim kemarau adalah air asin (\"salt water\").",
+        "en": "It is salt water that enters the delta in the dry season."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "People on the coast are in more danger from storms when wetlands and ___ disappear.",
+      "batasKata": 2,
+      "jawab": [
+        "beaches"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "Beaches and wetlands normally protect people on the coast from storms and high seas, and when they are worn away, that protection is lost."
+      },
+      "bahas": {
+        "id": "Pantai dan lahan basah melindungi penduduk pesisir dari badai. \"Wetlands\" sudah disebut di soal, jadi jawabannya \"beaches\".",
+        "en": "Beaches and wetlands protect people from storms. Wetlands are already in the sentence, so the missing word is beaches."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "In countries such as India and Italy, ___ make money by selling sand illegally.",
+      "batasKata": 2,
+      "jawab": [
+        "criminal gangs",
+        "gangs"
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "In India, Italy and other places, criminal gangs dig up sand and sell it illegally"
+      },
+      "bahas": {
+        "id": "Yang menjual pasir secara ilegal adalah kelompok penjahat (\"criminal gangs\").",
+        "en": "The passage says that criminal gangs dig up the sand and sell it illegally."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Because of violence, sand mining in Hong Kong was run as a ___ until 1981.",
+      "batasKata": 2,
+      "jawab": [
+        "state monopoly",
+        "monopoly"
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "the government took control and turned the business into a state monopoly"
+      },
+      "bahas": {
+        "id": "Pemerintah Hong Kong mengambil alih usaha pasir dan menjadikannya monopoli negara.",
+        "en": "The Hong Kong government took over the business and made it a state monopoly."
+      }
+    },
+    {
+      "id": 11,
+      "jenis": "isian",
+      "kelompok": "c",
+      "tanya": "Which other natural resource does Vince Beiser use to explain the situation with sand? ___",
+      "batasKata": 3,
+      "jawab": [
+        "oil"
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "he compares sand with oil"
+      },
+      "bahas": {
+        "id": "Beiser membandingkan pasir dengan minyak: masih banyak, tetapi makin sulit diambil.",
+        "en": "Beiser compares sand with oil: there is still plenty, but it is becoming harder to reach."
+      }
+    },
+    {
+      "id": 12,
+      "jenis": "isian",
+      "kelompok": "c",
+      "tanya": "What do scientists say is missing that could control the mining, use and trade of sand? ___",
+      "batasKata": 3,
+      "jawab": [
+        "international agreement",
+        "an international agreement",
+        "any international agreement",
+        "international agreements"
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "there is no international agreement on how sand should be mined, used or traded"
+      },
+      "bahas": {
+        "id": "Belum ada kesepakatan internasional tentang penambangan, pemakaian, dan perdagangan pasir. \"Global agreements\" yang disebut di bacaan adalah untuk melindungi satwa liar.",
+        "en": "There is no international agreement about mining, using or trading sand. The global agreements in the passage are about wildlife."
+      }
+    },
+    {
+      "id": 13,
+      "jenis": "isian",
+      "kelompok": "c",
+      "tanya": "Which building material helps to keep carbon out of the air? ___",
+      "batasKata": 3,
+      "jawab": [
+        "wood"
+      ],
+      "bukti": {
+        "p": "G",
+        "kutip": "Wood stores carbon instead of releasing it"
+      },
+      "bahas": {
+        "id": "Kayu menyimpan karbon dan tidak melepaskannya.",
+        "en": "Wood stores carbon and does not release it."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "df00a05a8206fb84"
+  }
+}

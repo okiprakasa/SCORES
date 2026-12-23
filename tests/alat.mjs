@@ -5,6 +5,7 @@ import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { AKAR, berkasRepo } from '../alat/umum.mjs';
 import { periksa } from './cek-larangan.mjs';
+import { periksaPaketKata } from './bentuk-kata.mjs';
 import { periksaPaket, sidikSoal } from './cek-soal.mjs';
 
 let gagal = 0, jumlah = 0;
@@ -44,10 +45,11 @@ for (const [nama, f, isi] of [
 // ---- soal
 const paket = () => ({
   skema: 1, id: 'ibt-r-900', tes: ['ibt'], bagian: 'reading', judul: 'Contoh', tingkat: 2, menit: 5, status: 'draf',
+  kelompok: [{ id: 'a', petunjuk: 'Write ONE WORD.' }],
   teks: [{ p: 'A', isi: 'The library opens at nine.\nMembers may borrow four books.' }],
   soal: [
     { id: 1, jenis: 'pilihan', tanya: 'When does it open?', pilihan: ['Eight', 'Nine', 'Ten'], jawab: ['Nine'], bukti: { p: 'A', kutip: 'opens at nine' }, bahas: { id: 'x', en: 'x' } },
-    { id: 2, jenis: 'isian', tanya: 'Borrow ___ books', batasKata: 1, jawab: ['four', '4'], bukti: { p: 'A', kutip: 'borrow four books' }, bahas: { id: 'x', en: 'x' } },
+    { id: 2, jenis: 'isian', kelompok: 'a', tanya: 'Borrow ___ books', batasKata: 1, jawab: ['four', '4'], bukti: { p: 'A', kutip: 'borrow four books' }, bahas: { id: 'x', en: 'x' } },
   ],
 });
 const J = 'ibt/reading/ibt-r-900.json';
@@ -59,6 +61,12 @@ rusak('id ganda', (p) => { p.soal[1].id = 1; });
 rusak('pembahasan satu bahasa', (p) => { p.soal[0].bahas.en = ''; });
 rusak('isian melebihi batas kata', (p) => { p.soal[1].jawab = ['four books']; });
 rusak('isian tidak ada di teks', (p) => { p.soal[1].jawab = ['five']; });
+rusak('isian tanpa tempat kosong', (p) => { p.soal[1].tanya = 'Borrow books'; });
+rusak('kelompok tidak ada', (p) => { p.soal[1].kelompok = 'z'; });
+rusak('Complete the Words salah garis bawah', (p) => { p.teks = [{ p: '1', jenis: 'lengkapi', isi: 'x {1}' }]; p.kelompok = []; p.soal = [{ id: 1, jenis: 'lengkapi', p: '1', tanya: 'set___', awal: 'set', jawab: ['settled'], bahas: { id: 'x', en: 'x' } }]; });
+const kata = (n = 20) => ({ skema: 1, id: 'k-1', judul: { id: 'x', en: 'x' }, tes: ['ibt'], tingkat: 2, status: 'draf', kata: Array.from({ length: n }, (_, i) => ({ k: `wor${'abcdefghijklmnopqrst'[i % 20]}d`, jenis: 'n', ipa: '/x/', arti: 'x', contoh: `A wor${'abcdefghijklmnopqrst'[i % 20]}d here.`, pasangan: [`good wor${'abcdefghijklmnopqrst'[i % 20]}d`, `wor${'abcdefghijklmnopqrst'[i % 20]}d list`] })) });
+uji('paket kata yang benar diterima', !periksaPaketKata('k-1.json', kata()).length, periksaPaketKata('k-1.json', kata()).join('\n'));
+for (const [nama, ubah] of [['kata ganda', (p) => { p.kata[1] = p.kata[0]; }], ['contoh tanpa katanya', (p) => { p.kata[0].contoh = 'Nothing here.'; }], ['pasangan kurang', (p) => { p.kata[0].pasangan = ['good worad']; }]]) { const p = kata(); ubah(p); uji(`cek-soal menangkap: ${nama}`, periksaPaketKata('k-1.json', p).length > 0); }
 rusak('tayang tanpa uji buta', (p) => { p.status = 'tayang'; });
 rusak('soal berubah setelah uji buta', (p) => { p.status = 'tayang'; p.tinjau = { oleh: 'x', tanggal: 'x', cocok: true, sidik: sidikSoal(p) }; p.soal[0].jawab = ['Ten']; });
 rusak('listening tayang tanpa didengar', (p) => { p.bagian = 'listening'; p.status = 'tayang'; p.tinjau = { oleh: 'x', tanggal: 'x', cocok: true, sidik: sidikSoal(p) }; });
@@ -85,7 +93,7 @@ const rilis = (data, a = [], e = {}) => jalan(process.execPath, ['alat/rilis.mjs
 try {
   writeFileSync(env.GIT_CONFIG_GLOBAL, '[user]\n\tname = uji\n\temail = uji@example.com\n[init]\n\tdefaultBranch = main\n');
   mkdirSync(R);
-  for (const f of berkasRepo().filter((x) => /^(alat|tests|agen|\.claude|\.githooks)\/|\.md$|^\.gitignore$|^js\/util\.js$/.test(x) && x !== 'tests/e2e.mjs')) cpSync(join(AKAR, f), join(R, f));
+  for (const f of berkasRepo().filter((x) => /^(alat|tests|agen|\.claude|\.githooks)\/|\.md$|^\.gitignore$|^js\/(?:util|nilai|format-tes)\.js$/.test(x) && !['tests/e2e.mjs', 'tests/logika.mjs'].includes(x))) cpSync(join(AKAR, f), join(R, f));
   // aplikasi terkecil yang memenuhi cek-modul
   tulis('js/app.js', "import { t } from './teks.js';\nexport const APP_VERSION = '0.1.0';\nexport const judul = () => t('judul');\n");
   tulis('js/teks.js', "import id from './teks-id.js';\nimport en from './teks-en.js';\nexport const t = (k, b = 'id') => (b === 'id' ? id : en)[k];\n");
@@ -93,7 +101,7 @@ try {
   tulis('js/teks-en.js', "export default { judul: 'Today' };\n");
   tulis('js/riwayat.js', 'export const RIWAYAT = [\n];\n');
   tulis('sw.js', "const VERSION = 'v0.1.0';\nconst ASSETS = ['./js/app.js', './js/teks.js', './js/teks-id.js', './js/teks-en.js', './js/riwayat.js'];\nexport { VERSION, ASSETS };\n");
-  tulis('tests/e2e.mjs', "console.log('OK');\n");
+  tulis('tests/e2e.mjs', "console.log('OK');\n"); tulis('tests/logika.mjs', "console.log('OK');\n");
   if (existsSync(join(AKAR, 'tests/node_modules'))) symlinkSync(join(AKAR, 'tests/node_modules'), join(R, 'tests/node_modules'));
   execFileSync('git', ['init', '-q', '--bare', '-b', 'main', join(T, 'pusat.git')], { env });
   g('init', '-q'); g('remote', 'add', 'origin', join(T, 'pusat.git')); g('config', 'core.hooksPath', '.githooks');
@@ -173,6 +181,8 @@ try {
   r = buta('banding');
   uji('banding menangkap kunci yang berbeda', r.kode === 1 && /1\/2/.test(r.teks) && /soal 1/.test(r.teks), r.teks);
   uji('tayang ditolak sebelum cocok', buta('tayang').kode === 1);
+  tulis('.buta/ibt-r-900.jawaban.json', '{"jawab":{"1":"nine","2":["four","five"]},"catatan":{}}');
+  uji('jawaban lain yang belum diterima kunci tertangkap', buta('banding').kode === 1);
   tulis('.buta/ibt-r-900.jawaban.json', '{"jawab":{"1":"nine","2":"four"},"catatan":{"2":"bisa dua jawaban"}}');
   uji('catatan penguji menahan paket', buta('banding').kode === 1);
   tulis('.buta/ibt-r-900.jawaban.json', '{"jawab":{"1":"nine","2":"four"},"catatan":{}}');

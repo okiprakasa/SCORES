@@ -1,0 +1,10 @@
+{ "skema": 1, "paket": [
+  {"id":"kata-01","judul":{"id":"Kata kerja sebab, akibat, dan perubahan","en":"Verbs for cause, effect and change"},"tes":["ielts-ac","ielts-gt","ibt","itp"],"tingkat":3,"status":"tayang","jumlah":50},
+  {"id":"kata-02","judul":{"id":"Menilai dan membatasi pernyataan","en":"Evaluating and qualifying claims"},"tes":["ielts-ac","ielts-gt","ibt","itp"],"tingkat":4,"status":"tayang","jumlah":50},
+  {"id":"kata-03","judul":{"id":"Kata benda akademik umum","en":"General academic nouns"},"tes":["ielts-ac","ielts-gt","ibt","itp"],"tingkat":3,"status":"tayang","jumlah":50},
+  {"id":"kata-04","judul":{"id":"Grafik, data, dan perbandingan","en":"Graphs, data and comparison"},"tes":["ielts-ac","ielts-gt","ibt","itp"],"tingkat":3,"status":"tayang","jumlah":50},
+  {"id":"kata-05","judul":{"id":"Pendidikan dan dunia kerja","en":"Education and work"},"tes":["ielts-ac","ielts-gt","ibt","itp"],"tingkat":3,"status":"tayang","jumlah":50},
+  {"id":"kata-06","judul":{"id":"Lingkungan, kesehatan, dan ilmu alam","en":"Environment, health and natural science"},"tes":["ielts-ac","ielts-gt","ibt","itp"],"tingkat":3,"status":"tayang","jumlah":50},
+  {"id":"kata-07","judul":{"id":"Masyarakat, pemerintahan, dan teknologi","en":"Society, government and technology"},"tes":["ielts-ac","ielts-gt","ibt","itp"],"tingkat":4,"status":"tayang","jumlah":50},
+  {"id":"kata-08","judul":{"id":"Speaking: orang, tempat, pengalaman, dan perasaan","en":"Speaking: people, places, experiences and feelings"},"tes":["ielts-ac","ielts-gt","ibt","itp"],"tingkat":3,"status":"tayang","jumlah":50}
+] }

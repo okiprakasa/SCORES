@@ -9,7 +9,7 @@
   "judul": "A Repaired Object",
   "tingkat": 3,
   "menit": 14,
-  "status": "draf",
+  "status": "tayang",
   "soal": [
     {
       "id": 1,
@@ -103,8 +103,8 @@
   ],
   "tinjau": {
     "oleh": "penguji-buta",
-    "tanggal": "2026-12-23",
-    "cocok": false,
-    "sidik": "8b3ad219081fc6a1"
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "e444c15b6e510e2b"
   }
 }

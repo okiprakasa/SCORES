@@ -1,8 +1,9 @@
 // Menghubungkan rencana.js dengan data di perangkat: rencana hari ini, tugas yang selesai, dan alamat layarnya.
 import { db } from './db.js';
-import { paketTes } from './konten.js';
+import { paketKata, paketTes } from './konten.js';
 import { beruntun, kunciTugas, rencanaDepan, rencanaHari, saranLemah } from './rencana.js';
 import { setelan, tesKini } from './setelan.js';
+import { jumlahKata, siapSalah } from './ulang.js';
 import { geser, tanggal } from './util.js';
 
 /** Tulisan yang sudah dinilai sebelum hari ini dan belum ditulis ulang. */
@@ -13,8 +14,11 @@ export function perluUlang(tulisan, tes, hari) {
 }
 export async function hariIni() {
   const hari = tanggal(), s = setelan(), t = tesKini();
-  const [kerja, tulisan, skor, paket] = await Promise.all([db.semua('kerja'), db.semua('tulisan'), db.semua('skor'), paketTes(t.tes).catch(() => [])]);
-  const masukan = { hari, ...t, menit: s.menit, hariPanjang: s.hariPanjang, menitPanjang: s.menitPanjang, kerja, paket, ulang: perluUlang(tulisan, t.tes, hari) };
+  const [kerja, tulisan, skor, kata, salah, paket, daftarKata] = await Promise.all([...['kerja', 'tulisan', 'skor', 'kata', 'salah'].map(db.semua), paketTes(t.tes).catch(() => []), paketKata(t.tes).catch(() => [])]);
+  // Blok yang sudah selesai hari ini tetap tercantum, supaya jatah tugas lainnya tidak berubah di tengah hari
+  const sudah = (jenis) => +kerja.some((k) => k.tes === t.tes && k.tgl === hari && k.jenis === jenis);
+  const n = jumlahKata({ kata, total: daftarKata.reduce((a, p) => a + p.jumlah, 0), hari });
+  const masukan = { hari, ...t, menit: s.menit, hariPanjang: s.hariPanjang, menitPanjang: s.menitPanjang, kerja, paket, ulang: perluUlang(tulisan, t.tes, hari), kata: n.ulang + n.baru || sudah('kata'), salah: siapSalah(salah.filter((s) => s.tes === t.tes), hari).length || sudah('salah') };
   const rencana = rencanaHari(masukan);
   const beres = kerja.filter((k) => k.tes === t.tes && k.tgl === hari);
   const selesai = new Set(beres.map(kunciTugas));
@@ -34,7 +38,7 @@ export function jalurTugas(x) {
   if (x.jenis === 'susun') return `susun/${x.paket}`;
   if (x.bagian === 'speaking') return `bicara/${x.paket}`;
   if (x.bagian === 'writing') return `tulis/${x.paket}/${x.langkah || 'penuh'}${x.ref ? `/${x.ref}` : ''}`;
-  return `soal/${x.paket}`;
+  return `soal/${x.paket}${x.tes ? '/tes' : ''}`; // dua minggu terakhir langsung seperti tes
 }
 /** Nama tugas untuk layar, mis. "Task 2: kerangka dan pembuka". Kuncinya di teks: jenis.* dan langkah.*. */
 export const namaTugas = (t, x) => `${t(`jenis.${x.jenis}`)}${x.langkah ? `: ${t(`langkah.${x.langkah}`)}` : ''}`;

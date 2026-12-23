@@ -21,7 +21,8 @@ const kirim = (x) => window.__fs(JSON.stringify(x)).then((r) => { const h = JSON
 const jadiTs = (d) => d && Object.fromEntries(Object.entries(d).map(([k, v]) => [k, v && v.__ts ? new Timestamp(v.__ts) : v]));
 export class Timestamp { constructor(m) { this.m = m; } toMillis() { return this.m; } static fromMillis(m) { return new Timestamp(m); } toJSON() { return { __ts: this.m }; } }
 export const getFirestore = () => ({});
-export const doc = (a, ...p) => ({ jalur: [a.jalur, ...p].filter(Boolean).join('/'), id: p.at(-1) });
+export const doc = (a, ...p) => { if (p.some((x) => x.includes('/')) || p.includes('.') || p.includes('..')) throw new Error('nama dokumen tidak sah: ' + p.join(' ')); return dok(a, ...p); };
+const dok = (a, ...p) => ({ jalur: [a.jalur, ...p].filter(Boolean).join('/'), id: p.at(-1) });
 export const collection = (a, ...p) => ({ jalur: [a.jalur, ...p].filter(Boolean).join('/') });
 export const where = (k, op, v) => ({ k, op, v }); export const orderBy = (k) => ({ urut: k }); export const limit = (n) => ({ n });
 export const query = (c, ...s) => ({ ...c, s });

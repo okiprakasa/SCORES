@@ -41,6 +41,23 @@ export default ({ uji, pastikan, siapkan }) => {
     await lain.ctx.close();
   }, { server });
 
+  uji('kata yang memuat garis miring tetap tersinkron, juga saat dihapus', async ({ pg, ctx, browser, alamat }) => {
+    const awan = buatFirestore();
+    await pasangFirebase(ctx, awan);
+    await siapkan(pg, alamat);
+    const kata = (x) => x.evaluate(async () => { const { db } = await import('./js/db.js'); return (await db.semua('kata')).map((k) => k.id).sort().join(); });
+    pastikan(await pg.evaluate(async () => { const { catatKataSendiri } = await import('./js/catat.js'); return [await catatKataSendiri({ k: ' And/Or.', arti: 'dan atau' }), await catatKataSendiri({ k: '...', arti: '' })].join(); }) === 'true,false', 'kata harus dirapikan, dan yang tanpa huruf ditolak');
+    await masuk(pg, alamat, 'oki'); await sudahMasuk(pg, 'oki'); await samakan(pg);
+    const lain = await perangkatLain(browser, awan);
+    await siapkan(lain.pg, alamat);
+    await masuk(lain.pg, alamat, 'oki'); await sudahMasuk(lain.pg, 'oki'); await samakan(lain.pg);
+    pastikan(await kata(lain.pg) === 'and/or', `perangkat kedua berisi "${await kata(lain.pg)}"`);
+    await lain.pg.evaluate(async () => { const { db } = await import('./js/db.js'); await db.hapus('kata', 'and/or'); });
+    await samakan(lain.pg); await samakan(pg);
+    pastikan(await kata(pg) === '', 'kata yang dihapus masih ada di perangkat pertama');
+    await lain.ctx.close();
+  }, { server });
+
   uji('perangkat kedua yang sudah diisi: setelan akun yang dipakai', async ({ pg, ctx, browser, alamat }) => {
     const awan = buatFirestore();
     await pasangFirebase(ctx, awan);

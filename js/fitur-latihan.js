@@ -23,7 +23,7 @@ export async function tampil(isi, [bagian]) {
   for (const jenis of new Set(milik.map((p) => p.jenis))) {
     tambah(isi, h('section', { class: 'daftar' }, milik.some((p) => p.jenis !== jenis) && h('h2', {}, t(`jenis.${jenis}`)), h('div', { class: 'daftar kisi' }, milik.filter((p) => p.jenis === jenis).map((p) => {
       const lalu = kerja.filter((k) => k.paket === p.id && k.langkah !== 'kerangka').sort((a, b) => (a.tgl < b.tgl ? 1 : -1))[0];
-      return butir({ href: `#/${jalurTugas({ ...p, paket: p.id })}`, bagian, judul: p.judul, ket: lalu ? t('latihan.terakhir', { tgl: tglPanjang(lalu.tgl, bahasa()) }) : t('umum.menit', { n: p.menit }), kanan: lalu?.dari ? `${lalu.benar}/${lalu.dari}` : '', selesai: !!lalu });
+      return butir({ href: `#/${jalurTugas({ ...p, paket: p.id })}`, bagian, judul: p.judul, ket: lalu ? t('latihan.terakhir', { tgl: tglPanjang(lalu.tgl, bahasa()) }) : `${t('umum.menit', { n: p.menit })} · ${t(`latihan.tingkat.${p.tingkat}`)}`, kanan: lalu?.dari ? `${lalu.benar}/${lalu.dari}` : '', selesai: !!lalu });
     }))));
   }
 }

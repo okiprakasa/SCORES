@@ -1,0 +1,299 @@
+{
+  "skema": 1,
+  "id": "ielts-ac-r-001",
+  "tes": [
+    "ielts-ac"
+  ],
+  "bagian": "reading",
+  "judul": "Steps of Glass: The Fresnel Lens",
+  "tingkat": 2,
+  "menit": 20,
+  "status": "tayang",
+  "sumber": [
+    "https://en.wikipedia.org/wiki/Fresnel_lens",
+    "https://www.nps.gov/articles/fresnel-lens.htm",
+    "https://spectrum.ieee.org/fresnel-lens-milestone",
+    "https://en.wikipedia.org/wiki/Stephen_Pleasonton"
+  ],
+  "teks": [
+    {
+      "p": "A",
+      "isi": "At the beginning of the nineteenth century, a ship's captain approaching land at night had good reason to be nervous. Lighthouses existed, but the beams they sent out were disappointing. A typical tower relied on oil lamps backed by curved metal mirrors, and much of the light was lost before it ever reached the sea, because the mirrors of the day returned only about half of what fell on them. Even on a clear night the glow could be hard to make out from a distance, and in fog or a storm it was worse. In 1811, amid growing complaints from fishermen and captains, France set up a commission to look for something better."
+    },
+    {
+      "p": "B",
+      "isi": "Glass lenses seemed an obvious answer, and they had already been tried. In 1788 a London glass-cutter, Thomas Rogers, proposed using them in English lighthouses, and the first were installed the following year at Portland Bill. Each measured 53 centimetres across and was 14 centimetres thick at its centre. That thickness was the problem: the more glass the light had to cross, the more of it was absorbed on the way. In France, the Comte de Buffon had seen a way round this as early as 1748. He divided the curved surface of a lens into a series of rings, cut like shallow steps, so that it kept its power to bend light but lost much of its weight. His idea, however, had nothing to do with ships. It was meant for burning glasses, which concentrate the sun's rays in order to produce heat."
+    },
+    {
+      "p": "C",
+      "isi": "The man who brought stepped lenses to the coast was Augustin-Jean Fresnel, a civil engineer in the French roads and bridges service who had just won a major prize for his work on light. In June 1819 he was lent to the lighthouse commission. By the end of August he had recommended replacing its mirrors with what he called 'lenses by steps'. Fresnel believed that the scheme was entirely his own, and he was embarrassed when a member of the commission recalled Buffon's earlier suggestion. There was, nevertheless, an important difference between the two. Buffon had imagined a single solid piece of glass, whereas Fresnel planned to build his lens from many separate prisms, which made it far easier to construct."
+    },
+    {
+      "p": "D",
+      "isi": "Turning the plan into an object was less straightforward. The official budget was only 500 francs, and Fresnel had to approach three manufacturers before one of them, François Soleil, discovered that faults in the glass could be removed by heating and shaping it a second time. Holding the lens together raised another difficulty, since any adhesive would have to survive the warmth of the lamp. The solution came by accident, when Fresnel's colleague François Arago noticed that fish glue was not affected by heat. A trial panel of 97 prisms was ready in March 1820, and in April 1821 a larger version was shown to the public at night beside the best mirrors available. The comparison made the mirrors look out of date at once."
+    },
+    {
+      "p": "E",
+      "isi": "In August 1822 a still more ambitious lens was tested on the unfinished Arc de Triomphe in Paris, while the commission and King Louis XVIII watched from 32 kilometres away. The apparatus was later moved to the Cordouan lighthouse in south-western France, where Fresnel put part of it together with his own hands, and on 25 July 1823 it was lit for the first time. Eight large panels turned around the lamp, so that sailors saw a flash each time one of them passed. Fresnel went on to plan a chain of 51 lighthouses for the French coast. He did not see it finished: he died in 1827, aged 39, and the last part of the scheme was completed by others in 1854."
+    },
+    {
+      "p": "F",
+      "isi": "The timing of the flash mattered almost as much as its strength. The revolving panels were driven by a mechanism like that of a clock, which the keeper had to wind up every few hours. One lighthouse might flash every five seconds; another might show three seconds of light followed by ten of darkness. A captain who timed the pattern could look it up on a sea chart or in an official list, and so discover not just that land was near but which piece of land it was. Lenses were also made in several sizes, known as orders. Large first-order lenses stood on major sea coasts, where the beam might carry for 21 miles, whereas the smaller orders served bays and rivers."
+    },
+    {
+      "p": "G",
+      "isi": "Not every country was convinced. In the United States, lighthouses were controlled from 1820 by Stephen Pleasonton, a Treasury official with little knowledge of the sea. Pleasonton spent public money as sparingly as possible and refused to approve the French lenses, which seemed too expensive. Many historians have been critical, although the decision has also been defended: some American towers were so low that the curve of the Earth would have hidden even a stronger beam from distant ships. In the end, Congress ordered an investigation, and in 1852 a new Lighthouse Board took charge. It moved quickly, and by the 1860s Fresnel lenses had been fitted throughout the country."
+    },
+    {
+      "p": "H",
+      "isi": "Today satellite navigation has made lighthouses far less important for safety, and many of the great glass lenses have been taken down and replaced by modern lights that are more economical to run. Some of the originals can now be admired at close range in museums. Yet the principle behind them has spread far beyond the coast. Thin, stepped lenses are found in solar panels, in photographic lighting and even on the side mirrors of trucks."
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "petunjuk": "Do the following statements agree with the information in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this."
+    },
+    {
+      "id": "b",
+      "petunjuk": "Complete the notes. Use ONE WORD ONLY from the passage for each answer.",
+      "judul": "Fresnel lenses: from workshop to museum"
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "The mirrors used in lighthouses in the early nineteenth century reflected nearly all of the light that reached them.",
+      "jawab": [
+        "FALSE"
+      ],
+      "bukti": {
+        "p": "A",
+        "kutip": "the mirrors of the day returned only about half of what fell on them"
+      },
+      "bahas": {
+        "id": "Salah: cermin pada masa itu hanya memantulkan sekitar separuh cahaya, bukan hampir semuanya.",
+        "en": "False: the mirrors returned only about half of the light, which is far from nearly all of it."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "The lenses made by Thomas Rogers cost more than the mirrors they replaced.",
+      "jawab": [
+        "NOT GIVEN"
+      ],
+      "bukti": {
+        "p": "B",
+        "kutip": "Each measured 53 centimetres across and was 14 centimetres thick at its centre."
+      },
+      "bahas": {
+        "id": "Bacaan menyebut ukuran, tebal, dan kelemahan lensa Rogers, tetapi tidak pernah menyebut harganya.",
+        "en": "The passage gives the size, thickness and weakness of Rogers's lenses but says nothing about what they cost."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "Buffon developed his stepped lens in order to improve lighthouses.",
+      "jawab": [
+        "FALSE"
+      ],
+      "bukti": {
+        "p": "B",
+        "kutip": "His idea, however, had nothing to do with ships. It was meant for burning glasses"
+      },
+      "bahas": {
+        "id": "Salah: gagasan Buffon ditujukan untuk kaca pembakar yang memusatkan sinar matahari, bukan untuk mercusuar.",
+        "en": "False: Buffon's idea was intended for burning glasses that concentrate the sun's rays, not for lighthouses."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "When Fresnel recommended stepped lenses to the commission, he was unaware of Buffon's idea.",
+      "jawab": [
+        "TRUE"
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "Fresnel believed that the scheme was entirely his own, and he was embarrassed when a member of the commission recalled Buffon's earlier suggestion."
+      },
+      "bahas": {
+        "id": "Benar: Fresnel mengira gagasan itu sepenuhnya miliknya sampai seorang anggota komisi mengingatkan usulan Buffon.",
+        "en": "True: Fresnel thought the scheme was entirely his own until a commission member mentioned Buffon's suggestion."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "After the test in Paris, Louis XVIII offered to pay for more lenses.",
+      "jawab": [
+        "NOT GIVEN"
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "the commission and King Louis XVIII watched from 32 kilometres away"
+      },
+      "bahas": {
+        "id": "Bacaan hanya mengatakan raja ikut menyaksikan uji itu. Tidak ada keterangan tentang tawaran uang.",
+        "en": "The passage says only that the king watched the test. It does not mention any offer of money."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "Fresnel personally helped to assemble the lens at Cordouan.",
+      "jawab": [
+        "TRUE"
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "where Fresnel put part of it together with his own hands"
+      },
+      "bahas": {
+        "id": "Benar: Fresnel merakit sebagian lensa itu dengan tangannya sendiri di Cordouan.",
+        "en": "True: he put part of the apparatus together himself at the Cordouan lighthouse."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Making the lens: the glass was held together with a glue made from ___, which could stand the heat of the lamp.",
+      "batasKata": 1,
+      "jawab": [
+        "fish"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "François Arago noticed that fish glue was not affected by heat"
+      },
+      "bahas": {
+        "id": "Arago menemukan bahwa lem ikan (fish glue) tahan panas, sehingga cocok untuk merekatkan lensa.",
+        "en": "Arago noticed that fish glue was not affected by heat, which solved the problem of the adhesive."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Making the lens: the trial panel finished in 1820 contained 97 ___.",
+      "batasKata": 1,
+      "jawab": [
+        "prisms"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "A trial panel of 97 prisms was ready in March 1820"
+      },
+      "bahas": {
+        "id": "Panel percobaan yang selesai pada Maret 1820 terdiri atas 97 prisma (prisms).",
+        "en": "The trial panel completed in March 1820 was made up of 97 prisms."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Using the lens: the mechanism that turned the panels had to be wound regularly by the ___.",
+      "batasKata": 1,
+      "jawab": [
+        "keeper"
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "which the keeper had to wind up every few hours"
+      },
+      "bahas": {
+        "id": "Penjaga mercusuar (keeper) harus memutar mekanisme itu setiap beberapa jam.",
+        "en": "The keeper had to wind up the clock-like mechanism every few hours."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Using the lens: captains could identify a lighthouse by checking its pattern on a sea chart or in an official ___.",
+      "batasKata": 1,
+      "jawab": [
+        "list"
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "could look it up on a sea chart or in an official list"
+      },
+      "bahas": {
+        "id": "Kapten mencocokkan pola kilatan dengan peta laut atau daftar resmi (list).",
+        "en": "Captains matched the pattern of flashes with a sea chart or an official list."
+      }
+    },
+    {
+      "id": 11,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Using the lens: lenses of the smaller orders were placed near bays and ___.",
+      "batasKata": 1,
+      "jawab": [
+        "rivers"
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "the smaller orders served bays and rivers"
+      },
+      "bahas": {
+        "id": "Lensa berukuran kecil dipakai di teluk dan sungai (rivers), sedangkan yang besar di pantai laut utama.",
+        "en": "The smaller orders served bays and rivers, while first-order lenses stood on major sea coasts."
+      }
+    },
+    {
+      "id": 12,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "In the United States: Pleasonton rejected the French lenses because they appeared to be too ___.",
+      "batasKata": 1,
+      "jawab": [
+        "expensive"
+      ],
+      "bukti": {
+        "p": "G",
+        "kutip": "refused to approve the French lenses, which seemed too expensive"
+      },
+      "bahas": {
+        "id": "Pleasonton menolak lensa Prancis karena dianggap terlalu mahal (expensive). Kata \"low\" di paragraf ini menerangkan menara, bukan lensa.",
+        "en": "Pleasonton refused the French lenses because they seemed too expensive. The word \"low\" in this paragraph describes the towers, not the lenses."
+      }
+    },
+    {
+      "id": 13,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Today: some of the original lenses are on display in ___.",
+      "batasKata": 1,
+      "jawab": [
+        "museums"
+      ],
+      "bukti": {
+        "p": "H",
+        "kutip": "Some of the originals can now be admired at close range in museums."
+      },
+      "bahas": {
+        "id": "Sebagian lensa asli kini dapat dilihat dari dekat di museum (museums).",
+        "en": "Some of the original lenses can now be seen at close range in museums."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "040110a34c9819ef"
+  }
+}

@@ -2,24 +2,25 @@
 //   node alat/intip.mjs hari-ini setelan                       HP 360 px, tema terang
 //   node alat/intip.mjs latihan --lebar=360,1366 --tema=terang,gelap --bahasa=id,en --tes=ibt
 //   node alat/intip.mjs "latihan>Writing>Mulai menulis"        setelah ">" ketuk tulisan itu, atau pemilih CSS (#x, .y)
-// --teks hanya tulisannya (paling hemat), --penuh seluruh panjang halaman, --contoh isi riwayat belajar contoh, --ke=folder
+// --teks hanya tulisannya (paling hemat), --penuh seluruh panjang halaman, --contoh isi riwayat belajar contoh, --draf buka juga paket soal draf, --ke=folder
 import { mkdirSync, mkdtempSync, readFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
-import { bukaBrowser, mulaiServer, siapkan } from '../tests/layar.mjs';
+import { bukaBrowser, bukaDraf, bukaLayar, mulaiServer, siapkan } from '../tests/layar.mjs';
 import { contoh } from '../tests/contoh.mjs';
 
 const pilihan = { lebar: ['360'], tema: ['terang'], bahasa: ['id'], tes: ['ielts-ac'] };
 const layar = [];
-let teks = false, penuh = false, pakaiContoh = false, ke = '';
+let teks = false, penuh = false, pakaiContoh = false, draf = false, ke = '';
 for (const a of process.argv.slice(2)) {
   const [, k, v] = /^--(\w+)(?:=(.+))?$/.exec(a) || [];
   if (k === 'teks') teks = true;
   else if (k === 'penuh') penuh = true;
   else if (k === 'contoh') pakaiContoh = true;
+  else if (k === 'draf') draf = true;
   else if (k === 'ke' && v) ke = resolve(v);
   else if (pilihan[k] && v) pilihan[k] = v.split(',');
-  else if (a.startsWith('--')) { console.error(`Pilihan tidak dikenal: ${a}`); process.exit(2); } else layar.push(a.split('>').map((x) => x.trim()));
+  else if (a.startsWith('--')) { console.error(`Pilihan tidak dikenal: ${a}`); process.exit(2); } else layar.push(a);
 }
 if (!layar.length) { console.error('Sebutkan layarnya, mis. node alat/intip.mjs hari-ini "latihan>Writing"'); process.exit(2); }
 if (ke) mkdirSync(ke, { recursive: true }); else ke = mkdtempSync(join(tmpdir(), 'scores-layar-'));
@@ -30,23 +31,14 @@ const hasil = (await Promise.all(kerja.map(async (k, n) => {
   const ctx = await browser.newContext({ viewport: { width: k.lebar, height: k.lebar < 768 ? 740 : 768 }, colorScheme: k.tema === 'gelap' ? 'dark' : 'light', locale: 'id-ID', timezoneId: 'Asia/Jakarta', serviceWorkers: 'block' });
   const pg = await ctx.newPage();
   pg.setDefaultTimeout(6000);
+  if (draf) await bukaDraf(pg);
   pg.on('pageerror', (e) => { console.log(`GALAT JavaScript: ${e.message}`); process.exitCode = 1; });
   const keluar = [];
-  for (const [i, [jalur, ...langkah]] of layar.entries()) {
+  for (const [i, tujuan] of layar.entries()) {
     await siapkan(pg, server.alamat, { ...k, ...(pakaiContoh ? contoh(k.tes) : {}), ...(k.tes === 'ibt' && !pakaiContoh ? { nama: 'Istri' } : {}) });
-    if (jalur === 'mulai') await pg.evaluate(async () => { const { db } = await import('./js/db.js'); await db.kosongkan(); location.reload(); });
-    else await pg.goto(`${server.alamat}#/${jalur}`);
-    await pg.waitForTimeout(450);
-    const nama = [jalur, ...langkah, k.tes, k.lebar, k.tema, k.bahasa].join(' · ');
-    try {
-      for (const l of langkah) {
-        const calon = /^[#.[]/.test(l) ? [pg.locator(l)] : [pg.locator('dialog, main').getByRole('button', { name: l }), pg.locator('dialog, main').getByRole('link', { name: l }), pg.locator('dialog, main').getByText(l)];
-        let kena = false;
-        for (const c of calon) { const x = c.filter({ visible: true }).first(); if (await x.count()) { await x.click(); kena = true; break; } }
-        if (!kena) throw new Error(`"${l}" tidak ditemukan`);
-        await pg.waitForTimeout(350);
-      }
-    } catch (e) { console.log(`✗ ${nama}: ${e.message.split('\n')[0]}`); process.exitCode = 1; }
+    const nama = [tujuan.replaceAll('>', ' · '), k.tes, k.lebar, k.tema, k.bahasa].join(' · ');
+    if (tujuan === 'mulai') { await pg.evaluate(async () => { const { db } = await import('./js/db.js'); await db.kosongkan(); location.reload(); }); await pg.waitForTimeout(450); }
+    else await bukaLayar(pg, server.alamat, tujuan).catch((e) => { console.log(`✗ ${nama}: ${e.message.split('\n')[0]}`); process.exitCode = 1; });
     if (teks) keluar.push({ nama, teks: (await pg.evaluate(() => (document.querySelector('dialog[open]') || document.querySelector('main')).innerText)).replace(/\s*\n\s*/g, '\n').slice(0, 3500) });
     else { const jalurFoto = join(ke, `${String(n * layar.length + i + 1).padStart(2, '0')}.png`); await pg.screenshot({ path: jalurFoto, fullPage: penuh }); keluar.push({ nama, foto: jalurFoto, lebar: k.lebar }); }
   }

@@ -1,0 +1,349 @@
+{
+  "skema": 1,
+  "id": "ielts-ac-r-009",
+  "tes": [
+    "ielts-ac"
+  ],
+  "bagian": "reading",
+  "judul": "What the Sleeping Brain Keeps",
+  "tingkat": 4,
+  "menit": 20,
+  "status": "tayang",
+  "sumber": [
+    "https://faculty.wcas.northwestern.edu/paller/Schechtman-Stickgold-Paller.pdf",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7618826/fullTextXML",
+    "https://en.wikipedia.org/wiki/Sleep_and_memory"
+  ],
+  "teks": [
+    {
+      "p": "A",
+      "isi": "Quintilian, who taught rhetoric in Rome in the first century CE, made an observation that students have been rediscovering ever since: a single night, he wrote, could greatly strengthen a memory. The remark had to wait a long time for a proper test. In 1885 the psychologist Hermann Ebbinghaus charted how quickly newly learned material slips away, and his \"forgetting curves\" gave later researchers something to measure against. The first systematic experiment on sleep came in 1924, when Jenkins and Dallenbach had people learn lists of nonsense syllables. Recall was better after eight hours of sleep at night than after the same number of hours spent awake during the day. Quintilian had been right. What nobody could say with confidence was why."
+    },
+    {
+      "p": "B",
+      "isi": "The explanation offered at the time gave sleep no credit for doing anything. Forgetting, on this view, happens mainly because new experiences interfere with older ones. A sleeping person takes in almost no new information and is troubled by fewer wandering thoughts, so whatever was learned before bedtime is left undisturbed. Sleep was a shelter rather than a workshop. The idea was modest, sensible and hard to dislodge, and some researchers still defend versions of it, arguing that sleep does not improve our memories for facts but merely slows their loss."
+    },
+    {
+      "p": "C",
+      "isi": "The modern era of the subject opened in the 1990s, and it opened with rodents. Certain cells in the hippocampus, a structure deep inside the brain, respond when an animal is in a particular place. Recording from these cells, researchers found that groups of them which had been active while the animal was learning became active again during deep, slow-wave sleep, as if the experience were being run through a second time. The phenomenon, named replay, has since been seen in other parts of the brain, in songbirds and monkeys, and even in animals that are awake but resting. It did not sit comfortably with the picture of sleep as a mere shelter. Direct evidence of replay in single cells is still missing for humans, although brain imaging shows patterns linked to earlier learning reappearing while people sleep."
+    },
+    {
+      "p": "D",
+      "isi": "Out of such findings grew the account that now dominates the field, known as active systems consolidation. It supposes that the brain keeps two stores. The hippocampus learns fast and takes down the day's events; the neocortex learns slowly but holds on to things for longer. Having both means that new memories can be formed without overwriting old ones. During slow-wave sleep, the theory goes, the hippocampus repeatedly reactivates its recent records, and brain rhythms of three kinds, namely slow waves, short bursts called spindles and very rapid ripples, fall into step so that the two regions can communicate. Little by little a memory takes root in the neocortex until, eventually, it can be recalled without the hippocampus. The process is thought to be selective: memories that carry emotion, or that seem likely to matter in the future, have a better chance of benefiting."
+    },
+    {
+      "p": "E",
+      "isi": "A pattern of brain activity that accompanies better memory is not necessarily its cause, so researchers looked for a way to intervene. In 2007 a team led by Rasch released an odour while volunteers were working on a spatial task, then released it again as they lay in slow-wave sleep. Their spatial memory improved, while control groups showed no such gain. Two years later another group, led by Rudoy, refined the method. Fifty objects on a screen were each paired with a related sound, and half of the sounds were then played softly to the sleeping volunteers. When they woke, they remembered the positions of those objects better than the positions of the rest. The second result mattered because it showed that individual memories, and not just a whole session's learning, could be picked out and strengthened. It is also hard to reconcile with the shelter theory, since all fifty objects had enjoyed the same undisturbed sleep."
+    },
+    {
+      "p": "F",
+      "isi": "Not everyone agrees that the essential work of sleep is to strengthen. The synaptic homeostasis hypothesis, put forward by Tononi and Cirelli, starts from the claim that learning during the day reinforces connections between nerve cells throughout the neocortex. If this continued unchecked, the network would become saturated. Slow-wave sleep, they propose, turns the overall strength of these connections back down to the level of the previous morning. Weak links fade, stronger ones survive, and the memories worth keeping stand out more clearly against the background noise. The details remain in dispute. Some evidence ties this pruning to rapid eye movement (REM) sleep instead, and supporters have yet to show how it fits with the growing evidence for reactivation. Recent versions of the hypothesis concede that some memories may be reactivated, and so preserved."
+    },
+    {
+      "p": "G",
+      "isi": "A further question is whether the two services that sleep performs, preserving yesterday's learning and preparing the brain for today's, are really one. If memories leave the hippocampus overnight, room should be freed for new ones, and the people who retain most should also learn best the next morning. When researchers compared volunteers who had slept with others who had been kept awake all night, the sleepers did better on both counts. Yet the two benefits showed no significant correlation. A follow-up study found a link only in exploratory analyses that allowed for differences in people's initial performance. The two processes may share a mechanism, or may simply run side by side. A century after Jenkins and Dallenbach, the benefit of a night's sleep is among the firmer findings in the study of memory. What sleep does to earn that reputation is still being worked out."
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "petunjuk": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–G from the list of headings. There are more headings than paragraphs, so you will not use all of them.",
+      "pilihan": [
+        "The importance of smell in everyday memory",
+        "A transfer between two kinds of storage",
+        "A theory that gives sleep only a passive role",
+        "Why emotional memories are the first to fade",
+        "The case for sleep as a way of scaling back",
+        "Evidence that past experience is revisited during sleep",
+        "An expected connection that has proved hard to confirm",
+        "How the brains of birds and monkeys differ",
+        "An attempt to demonstrate cause rather than coincidence"
+      ]
+    },
+    {
+      "id": "b",
+      "petunjuk": "Complete the summary. Use NO MORE THAN TWO WORDS from the passage for each answer.",
+      "judul": "Two accounts of what sleep does for memory"
+    },
+    {
+      "id": "c",
+      "petunjuk": "Choose the correct answer."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph B",
+      "jawab": [
+        "A theory that gives sleep only a passive role"
+      ],
+      "bukti": {
+        "p": "B",
+        "kutip": "The explanation offered at the time gave sleep no credit for doing anything."
+      },
+      "bahas": {
+        "id": "Seluruh paragraf menjelaskan teori bahwa tidur hanya melindungi ingatan dari gangguan, tanpa berbuat apa-apa. Itulah peran pasif.",
+        "en": "The whole paragraph sets out the view that sleep merely shelters memories from interference and does nothing itself, which is a passive role."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph C",
+      "jawab": [
+        "Evidence that past experience is revisited during sleep"
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "as if the experience were being run through a second time"
+      },
+      "bahas": {
+        "id": "Gagasan utamanya adalah \"replay\": sel yang aktif saat belajar aktif lagi saat tidur. Burung dan monyet hanya contoh tempat gejala itu ditemukan, bukan perbandingan otak keduanya.",
+        "en": "The main idea is replay: cells active during learning become active again in sleep. Birds and monkeys are only examples of where it has been seen; their brains are not compared."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph D",
+      "jawab": [
+        "A transfer between two kinds of storage"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "It supposes that the brain keeps two stores."
+      },
+      "bahas": {
+        "id": "Paragraf ini menjelaskan perpindahan ingatan dari hipokampus (cepat) ke neokorteks (tahan lama). Ingatan yang beremosi justru lebih mungkin terbantu, bukan lebih dulu pudar.",
+        "en": "The paragraph explains how memories pass from the fast hippocampus to the longer-lasting neocortex. Emotional memories are said to benefit, not to fade first."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph E",
+      "jawab": [
+        "An attempt to demonstrate cause rather than coincidence"
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "A pattern of brain activity that accompanies better memory is not necessarily its cause, so researchers looked for a way to intervene."
+      },
+      "bahas": {
+        "id": "Kedua percobaan dirancang untuk membuktikan sebab, bukan sekadar kejadian yang bersamaan. Bau hanya alat di salah satu percobaan.",
+        "en": "Both experiments were designed to show that reactivation causes better memory. Smell is only the tool used in one of them."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph F",
+      "jawab": [
+        "The case for sleep as a way of scaling back"
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "turns the overall strength of these connections back down to the level of the previous morning"
+      },
+      "bahas": {
+        "id": "Hipotesis di paragraf ini menyatakan tidur menurunkan kembali kekuatan sambungan saraf, jadi \"scaling back\".",
+        "en": "The hypothesis in this paragraph is that sleep reduces the strength of connections again, in other words that it scales them back."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph G",
+      "jawab": [
+        "An expected connection that has proved hard to confirm"
+      ],
+      "bukti": {
+        "p": "G",
+        "kutip": "Yet the two benefits showed no significant correlation."
+      },
+      "bahas": {
+        "id": "Peneliti menduga dua manfaat tidur saling terkait, tetapi kaitannya tidak ditemukan atau hanya muncul di analisis tambahan.",
+        "en": "Researchers expected the two benefits of sleep to be linked, but the link was absent or appeared only in exploratory analyses."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "According to the leading theory, the day's events are first recorded in the ___, which is quick to learn.",
+      "batasKata": 2,
+      "jawab": [
+        "hippocampus"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "The hippocampus learns fast and takes down the day's events"
+      },
+      "bahas": {
+        "id": "Hipokampus belajar cepat dan mencatat kejadian hari itu. Neokorteks belajar lambat, jadi tidak cocok.",
+        "en": "The hippocampus learns fast and takes down the day's events. The neocortex is the slow learner, so it does not fit."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "During slow-wave sleep, three types of ___ become synchronised, allowing recent memories to be passed on to the neocortex.",
+      "batasKata": 2,
+      "jawab": [
+        "brain rhythms",
+        "rhythms"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "brain rhythms of three kinds, namely slow waves, short bursts called spindles and very rapid ripples, fall into step"
+      },
+      "bahas": {
+        "id": "\"Fall into step\" berarti menjadi selaras (synchronised). Yang jumlahnya tiga jenis adalah irama otak. \"Slow waves\" hanya salah satunya.",
+        "en": "\"Fall into step\" means become synchronised, and what comes in three kinds is brain rhythms. Slow waves are only one of the three."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Memories connected with ___ or with future needs appear to have an advantage.",
+      "batasKata": 2,
+      "jawab": [
+        "emotion",
+        "emotions"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "memories that carry emotion, or that seem likely to matter in the future, have a better chance of benefiting"
+      },
+      "bahas": {
+        "id": "Dua jenis ingatan yang lebih mungkin terbantu adalah yang membawa emosi dan yang mungkin penting nanti.",
+        "en": "The two kinds of memory with a better chance of benefiting are those that carry emotion and those that may matter later."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "A rival hypothesis holds that, if the connections made stronger by learning were never weakened, the network would end up ___.",
+      "batasKata": 2,
+      "jawab": [
+        "saturated"
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "If this continued unchecked, the network would become saturated."
+      },
+      "bahas": {
+        "id": "Bila penguatan berlangsung terus tanpa dikurangi, jaringan akan jenuh (saturated).",
+        "en": "If the strengthening went on without any reduction, the network would become saturated."
+      }
+    },
+    {
+      "id": 11,
+      "jenis": "pilihan",
+      "kelompok": "c",
+      "tanya": "What does the writer say about the 1924 experiment?",
+      "pilihan": [
+        "It cast doubt on Ebbinghaus's work on forgetting.",
+        "It supported an ancient claim without accounting for it.",
+        "It showed that learning is less effective during the day.",
+        "It was the first to measure the speed of forgetting."
+      ],
+      "jawab": [
+        "It supported an ancient claim without accounting for it."
+      ],
+      "bukti": {
+        "p": "A",
+        "kutip": "Quintilian had been right. What nobody could say with confidence was why."
+      },
+      "bahas": {
+        "id": "Hasilnya membenarkan pengamatan Quintilian, tetapi sebabnya belum diketahui. Percobaan ini membandingkan ingatan setelah tidur dan setelah terjaga, bukan mutu belajar di siang hari.",
+        "en": "The result confirmed Quintilian's remark but the reason was unknown. The experiment compared recall after sleep and after waking hours, not how well people learn during the day."
+      }
+    },
+    {
+      "id": 12,
+      "jenis": "pilihan",
+      "kelompok": "c",
+      "tanya": "What are we told about replay in human beings?",
+      "pilihan": [
+        "It takes place only when people are awake.",
+        "It is unconnected with what they have learned.",
+        "It has been recorded more often than in other animals.",
+        "It has not been directly observed in individual cells."
+      ],
+      "jawab": [
+        "It has not been directly observed in individual cells."
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "Direct evidence of replay in single cells is still missing for humans"
+      },
+      "bahas": {
+        "id": "Bukti langsung di tingkat satu sel belum ada pada manusia. Pencitraan otak justru menunjukkan pola yang terkait dengan hal yang dipelajari, saat orang tidur.",
+        "en": "Direct evidence at the level of single cells is missing for humans. Brain imaging does show patterns linked to learning, and it shows them during sleep."
+      }
+    },
+    {
+      "id": 13,
+      "jenis": "pilihan",
+      "kelompok": "c",
+      "tanya": "Why was the experiment by Rudoy's group an advance on the one carried out in 2007?",
+      "pilihan": [
+        "It showed that particular memories could be targeted.",
+        "It avoided waking the volunteers during the night.",
+        "It was the first to compare results with a control group.",
+        "It proved that sounds are more effective than smells."
+      ],
+      "jawab": [
+        "It showed that particular memories could be targeted."
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "it showed that individual memories, and not just a whole session's learning, could be picked out and strengthened"
+      },
+      "bahas": {
+        "id": "Percobaan kedua memperlihatkan bahwa ingatan satu per satu bisa dipilih dan diperkuat. Kelompok pembanding sudah ada pada 2007, dan suara tidak pernah dibandingkan dengan bau.",
+        "en": "The second experiment showed that single memories could be selected and strengthened. Control groups were already used in 2007, and sounds were never compared with smells."
+      }
+    },
+    {
+      "id": 14,
+      "jenis": "pilihan",
+      "kelompok": "c",
+      "tanya": "What do the studies described in the final paragraph suggest?",
+      "pilihan": [
+        "Sleep helps people to keep memories but not to form new ones.",
+        "Losing a night of sleep has less effect than was once believed.",
+        "Keeping old memories and gaining new ones may be separate benefits of sleep.",
+        "People who remember most from the day before find it harder to learn the next morning."
+      ],
+      "jawab": [
+        "Keeping old memories and gaining new ones may be separate benefits of sleep."
+      ],
+      "bukti": {
+        "p": "G",
+        "kutip": "The two processes may share a mechanism, or may simply run side by side."
+      },
+      "bahas": {
+        "id": "Orang yang tidur lebih baik dalam kedua hal, tetapi keduanya tidak berkorelasi secara berarti, jadi mungkin berjalan sendiri-sendiri. Pilihan pertama salah karena tidur juga membantu belajar hal baru.",
+        "en": "Sleepers did better on both measures, yet the two were not significantly correlated, so they may simply run side by side. The first option is wrong because sleep helped new learning too."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "100e470631fd645c"
+  }
+}

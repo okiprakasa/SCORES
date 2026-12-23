@@ -1,6 +1,6 @@
 // Service worker: semua berkas aplikasi disimpan supaya bisa dibuka tanpa internet. Audio disimpan terpisah per paket.
 // VERSION dinaikkan alat/rilis.mjs bersama APP_VERSION. Browser ini juga menyimpan data SMARTS, jadi hanya cache berawalan scores- yang disentuh.
-const VERSION = 'v0.1.0';
+const VERSION = 'v0.2.0';
 const CACHE = `scores-app-${VERSION}`;
 const CACHE_AUDIO = 'scores-audio';
 const CACHE_SDK = 'scores-sdk';
@@ -9,11 +9,11 @@ const ASSETS = [
   './', './index.html', './privasi.html', './uji-hp.html', './manifest.webmanifest',
   './css/app.css', './css/tes.css', './css/laptop.css',
   './icons/ikon.svg', './icons/ikon-192.png',
-  './js/app.js', './js/awal.js', './js/baca-hasil.js', './js/catat.js', './js/db.js', './js/firebase-config.js', './js/fitur-bicara.js', './js/fitur-hari-ini.js',
-  './js/fitur-kata.js', './js/fitur-kemajuan.js', './js/fitur-latihan.js', './js/fitur-mulai.js', './js/fitur-nilai.js', './js/fitur-setelan.js', './js/fitur-susun.js',
-  './js/fitur-tulis.js', './js/format-tes.js', './js/grafik.js', './js/hari.js', './js/ikon.js', './js/komponen.js', './js/konten.js', './js/konversi.js', './js/pewaktu.js',
-  './js/prompt.js', './js/rekam.js', './js/rencana.js', './js/riwayat.js', './js/setelan.js', './js/suara.js', './js/sync.js', './js/tautan.js', './js/teks-en.js',
-  './js/teks-id.js', './js/teks.js', './js/uji-hp.js', './js/util.js',
+  './js/app.js', './js/awal.js', './js/baca-hasil.js', './js/bacaan.js', './js/catat.js', './js/db.js', './js/firebase-config.js', './js/fitur-bicara.js', './js/fitur-hari-ini.js',
+  './js/fitur-kata.js', './js/fitur-kemajuan.js', './js/fitur-latihan.js', './js/fitur-mulai.js', './js/fitur-nilai.js', './js/fitur-setelan.js', './js/fitur-soal.js', './js/fitur-susun.js',
+  './js/fitur-tulis.js', './js/format-tes.js', './js/grafik.js', './js/hari.js', './js/ikon.js', './js/komponen.js', './js/konten.js', './js/konversi.js', './js/nilai.js', './js/pewaktu.js',
+  './js/prompt.js', './js/rekam.js', './js/rencana.js', './js/riwayat.js', './js/setelan.js', './js/soal-tampil.js', './js/suara.js', './js/sync.js', './js/tautan.js', './js/teks-en.js',
+  './js/teks-id.js', './js/teks.js', './js/uji-hp.js', './js/ulang.js', './js/util.js',
 ];
 
 self.addEventListener('install', (e) => {

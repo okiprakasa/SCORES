@@ -12,6 +12,7 @@ const GARIS = {
   writing: 'M5 19l1-4L16 5l3 3L9 18zM13 8l3 3M4 21h16',
   speaking: 'M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM6 11a6 6 0 0 0 12 0M12 17v4M9 21h6',
   structure: 'M4 6h7v5H4zM13 13h7v5h-7zM7.500 11v4.500H13',
+  suara: 'M4 10v4h4l5 4V6l-5 4zM16.500 9a4 4 0 0 1 0 6M19 6.500a8 8 0 0 1 0 11', salah: 'M5 4h12a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2zM9.500 9.500l5 5M14.500 9.500l-5 5',
   kembali: 'M15 5l-7 7 7 7', lanjut: 'M9 5l7 7-7 7', tutup: 'M6 6l12 12M18 6L6 18', centang: 'M5 12l5 5 9-10',
   putar: 'M8 5l11 7-11 7z', jeda: 'M8 5v14M16 5v14', rekam: 'M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10z', henti: 'M7 7h10v10H7z',
   salin: 'M9 9h11v11H9zM5 15H4V4h11v1', bagi: 'M12 15V3M8 7l4-4 4 4M5 12v8h14v-8', unduh: 'M12 4v11M8 11l4 4 4-4M5 20h14',

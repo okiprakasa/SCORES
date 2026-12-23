@@ -1,0 +1,303 @@
+{
+  "skema": 1,
+  "id": "ielts-ac-r-008",
+  "tes": [
+    "ielts-ac"
+  ],
+  "bagian": "reading",
+  "judul": "The Birth of Nicaraguan Sign Language",
+  "tingkat": 3,
+  "menit": 20,
+  "status": "tayang",
+  "sumber": [
+    "https://languagecreationlab.uconn.edu/wp-content/uploads/sites/644/2014/03/senghascoppola2001.pdf",
+    "https://www.bristol.ac.uk/news/2004/503.html",
+    "https://www.nbcnews.com/id/wbna6029190",
+    "https://en.wikipedia.org/wiki/Nicaraguan_Sign_Language"
+  ],
+  "teks": [
+    {
+      "p": "A",
+      "isi": "Most languages are so old that nobody can say how they began. Linguists can compare them, trace their changes and guess at their origins, but they arrive on the scene thousands of years too late. In Nicaragua, however, a language came into existence within living memory. Before the 1970s, deaf people in the country rarely met one another. Most were kept at home by families who could hear, and they communicated with their relatives through simple gestures that each household had invented for itself. A few classes existed for young children, but no lasting community of deaf people had formed, and there was no national sign language for anyone to learn."
+    },
+    {
+      "p": "B",
+      "isi": "This changed in 1977, when a school in the capital, Managua, opened its doors to 25 deaf pupils. Two years later there were 100, and in 1980 a vocational school was added for teenagers. By 1983 the two schools had more than 400 deaf students between them. The official aim was to teach the children to speak Spanish and to read it on other people's lips, and the results were disappointing. Outside the lessons, though, nobody stopped the pupils from using their hands. On the buses and in the school grounds they began to share the gestures they had brought from home, and before long these had grown into a common system of signs."
+    },
+    {
+      "p": "C",
+      "isi": "The staff did not realise what they were seeing. To them, the children were merely miming because they had failed to learn Spanish. In 1986 the Ministry of Education asked Judy Kegl, a linguist from the United States, for help. Kegl noticed that the youngest children were not simply copying the older ones. Their signing was more complicated and followed rules, such as changing a verb to agree with the people involved. Kegl decided to record the new language without interfering with it, and took care not to introduce American Sign Language. The decision was not welcomed by everybody. Felicia Ackerman was among those who asked whether it was morally acceptable to leave the children isolated in this way."
+    },
+    {
+      "p": "D",
+      "isi": "Later research tried to discover exactly where the rules had come from. In a study published in 2001, Ann Senghas and Marie Coppola looked at the direction in which signs were made. A sign is normally produced in front of the chest, but it can also be moved to one side. If the signs for \"see\" and \"pay\" are both directed to the left, for example, this can show that the same person was seen and then paid. Senghas and Coppola found that this device was used most by people who had joined the community after 1983 and had been very young at the time. These signers had spent fewer years using the language than the first group, yet their grammar was more systematic. The researchers concluded that the changes had been introduced by children aged ten or under."
+    },
+    {
+      "p": "E",
+      "isi": "In 2004, a team including Senghas and Sotaro Kita reported another experiment. Thirty deaf signers of different ages and ten hearing speakers of Spanish were asked to watch a cartoon and describe what happened. In one scene, a cat that has swallowed a bowling ball rolls down a steep street. When the hearing participants moved their hands as they talked, they always showed the rolling and the descent together, in a single gesture. The signers often divided the event into two signs, one for \"roll\" and one for \"down\", and the youngest did so most of all. This may seem a step backwards, since in reality the two things happen at once. But small units have a great advantage: they can be rearranged to express an unlimited number of ideas. Kita argued that this tendency to break events into pieces reflects the way in which children learn."
+    },
+    {
+      "p": "F",
+      "isi": "What the case proves is still disputed. The psychologist Steven Pinker has called it unique in history, the only occasion on which scientists have been able to watch a language being created from nothing. Kegl believes that the first young children who learned from the older pupils already possessed a language as rich as any other, and that everything since then has been the ordinary change that all languages go through. Senghas, by contrast, sees a gradual process in which each new group of children made the system more complex. William Stokoe, a pioneer in the study of American Sign Language, was more sceptical. Stokoe did not accept that the Nicaraguan case showed that humans are born with a special ability for language, and doubted whether the signs had really developed without any influence from Spanish or American Sign Language."
+    },
+    {
+      "p": "G",
+      "isi": "In the meantime, the language has continued to grow. By 2004 it had about 800 deaf users, aged from 4 to 45, and since 1996 Nicaraguans have also been writing it down with a system of symbols. New features tend to appear first among children who are not yet teenagers. They are then picked up by those who are younger still, but not by adults. The result is a community that turns our usual expectations upside down, because the most fluent signers are the youngest, while their elders preserve the language as it was in its earliest days. For researchers, a conversation between the generations is almost like a journey through time."
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "petunjuk": "Look at the following statements and the list of people. Match each statement with the correct person. There is one person whom you do not need.",
+      "pilihan": [
+        "Felicia Ackerman",
+        "Judy Kegl",
+        "Sotaro Kita",
+        "Steven Pinker",
+        "Ann Senghas",
+        "William Stokoe"
+      ]
+    },
+    {
+      "id": "b",
+      "petunjuk": "Do the following statements agree with the information in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts it, or NOT GIVEN if there is no information on this."
+    },
+    {
+      "id": "c",
+      "petunjuk": "Complete the summary. Use ONE WORD ONLY from the passage for each answer.",
+      "judul": "Describing movement: the 2004 study"
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "cocok",
+      "kelompok": "a",
+      "tanya": "The way in which the deaf children were treated may not have been ethical.",
+      "jawab": [
+        "Felicia Ackerman"
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "Felicia Ackerman was among those who asked whether it was morally acceptable to leave the children isolated in this way."
+      },
+      "bahas": {
+        "id": "Ackerman mempertanyakan apakah membiarkan anak-anak itu terisolasi bisa dibenarkan secara moral. Kegl justru yang mengambil keputusan itu.",
+        "en": "Ackerman asked whether it was morally acceptable to leave the children isolated. Kegl was the person who had made that decision."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "cocok",
+      "kelompok": "a",
+      "tanya": "Dividing an event into separate parts is connected with how children learn.",
+      "jawab": [
+        "Sotaro Kita"
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "Kita argued that this tendency to break events into pieces reflects the way in which children learn."
+      },
+      "bahas": {
+        "id": "Kita mengaitkan kebiasaan memecah peristiwa menjadi bagian kecil dengan cara anak belajar.",
+        "en": "Kita linked the habit of breaking events into small pieces with the way children learn."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "cocok",
+      "kelompok": "a",
+      "tanya": "Nothing like this has ever been observed by scientists in any other place.",
+      "jawab": [
+        "Steven Pinker"
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "The psychologist Steven Pinker has called it unique in history, the only occasion on which scientists have been able to watch a language being created from nothing."
+      },
+      "bahas": {
+        "id": "Pinker menyebut kasus ini satu-satunya dalam sejarah yang bisa disaksikan ilmuwan.",
+        "en": "Pinker described the case as unique in history and the only one that scientists have been able to watch."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "cocok",
+      "kelompok": "a",
+      "tanya": "The language was already complete at an early stage in its history.",
+      "jawab": [
+        "Judy Kegl"
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "Kegl believes that the first young children who learned from the older pupils already possessed a language as rich as any other"
+      },
+      "bahas": {
+        "id": "Menurut Kegl, anak-anak pertama sudah memiliki bahasa yang sama kayanya dengan bahasa lain. Senghas berpendapat sebaliknya: bahasa itu menjadi rumit sedikit demi sedikit.",
+        "en": "Kegl thinks the first young children already had a language as rich as any other. Senghas holds the opposite view, that it became complex gradually."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "cocok",
+      "kelompok": "a",
+      "tanya": "Other languages may have played a part in the development of the signs.",
+      "jawab": [
+        "William Stokoe"
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "doubted whether the signs had really developed without any influence from Spanish or American Sign Language"
+      },
+      "bahas": {
+        "id": "Stokoe meragukan bahwa isyarat itu berkembang tanpa pengaruh bahasa Spanyol atau Bahasa Isyarat Amerika.",
+        "en": "Stokoe doubted that the signs had developed without any influence from Spanish or American Sign Language."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "tfng",
+      "kelompok": "b",
+      "tanya": "Before the 1970s, most deaf Nicaraguans used the same set of gestures.",
+      "jawab": [
+        "FALSE"
+      ],
+      "bukti": {
+        "p": "A",
+        "kutip": "they communicated with their relatives through simple gestures that each household had invented for itself"
+      },
+      "bahas": {
+        "id": "Setiap keluarga menciptakan isyaratnya sendiri, jadi isyarat itu berbeda-beda.",
+        "en": "Each household had invented its own gestures, so they were not the same."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "tfng",
+      "kelompok": "b",
+      "tanya": "Pupils at the Managua school were free to communicate with gestures when they were not in class.",
+      "jawab": [
+        "TRUE"
+      ],
+      "bukti": {
+        "p": "B",
+        "kutip": "Outside the lessons, though, nobody stopped the pupils from using their hands."
+      },
+      "bahas": {
+        "id": "Di luar pelajaran, misalnya di bus dan halaman sekolah, tidak ada yang melarang murid memakai isyarat.",
+        "en": "Outside lessons, for example on the buses and in the school grounds, nobody stopped pupils from using gestures."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "tfng",
+      "kelompok": "b",
+      "tanya": "In the 2001 study, the people with the most years of signing experience had the most systematic grammar.",
+      "jawab": [
+        "FALSE"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "These signers had spent fewer years using the language than the first group, yet their grammar was more systematic."
+      },
+      "bahas": {
+        "id": "Yang tata bahasanya paling teratur justru kelompok yang lebih singkat memakai bahasa itu, tetapi mulai belajar sejak sangat kecil.",
+        "en": "The signers with the more systematic grammar had fewer years of experience, but they had started when they were very young."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "tfng",
+      "kelompok": "b",
+      "tanya": "Some of the hearing people in the 2004 study had deaf relatives.",
+      "jawab": [
+        "NOT GIVEN"
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "Thirty deaf signers of different ages and ten hearing speakers of Spanish were asked to watch a cartoon and describe what happened."
+      },
+      "bahas": {
+        "id": "Bacaan hanya menyebut bahwa sepuluh peserta bisa mendengar dan berbahasa Spanyol. Keluarga mereka tidak dibahas.",
+        "en": "The passage says only that ten participants could hear and spoke Spanish. It gives no information about their families."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "tfng",
+      "kelompok": "b",
+      "tanya": "Adults in the deaf community tend not to adopt new features of the language.",
+      "jawab": [
+        "TRUE"
+      ],
+      "bukti": {
+        "p": "G",
+        "kutip": "They are then picked up by those who are younger still, but not by adults."
+      },
+      "bahas": {
+        "id": "Ciri baru muncul di kalangan anak-anak dan ditiru oleh yang lebih muda, tetapi tidak oleh orang dewasa.",
+        "en": "New features appear among children and are copied by younger ones, but not by adults."
+      }
+    },
+    {
+      "id": 11,
+      "jenis": "isian",
+      "kelompok": "c",
+      "tanya": "Deaf and hearing participants were asked to explain what they had seen in a ___.",
+      "batasKata": 1,
+      "jawab": [
+        "cartoon"
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "Thirty deaf signers of different ages and ten hearing speakers of Spanish were asked to watch a cartoon and describe what happened."
+      },
+      "bahas": {
+        "id": "Peserta menonton kartun (\"cartoon\"), lalu menceritakan isinya.",
+        "en": "The participants watched a cartoon and then described what happened in it."
+      }
+    },
+    {
+      "id": 12,
+      "jenis": "isian",
+      "kelompok": "c",
+      "tanya": "Hearing people used one ___ to show both how the cat moved and which way it went.",
+      "batasKata": 1,
+      "jawab": [
+        "gesture"
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "they always showed the rolling and the descent together, in a single gesture"
+      },
+      "bahas": {
+        "id": "\"The rolling\" adalah cara bergerak dan \"the descent\" arahnya. Keduanya ditunjukkan dalam satu gerakan tangan (\"gesture\"). \"Sign\" dipakai untuk penutur bahasa isyarat, yang justru sering memakai dua.",
+        "en": "\"The rolling\" is how the cat moved and \"the descent\" is the direction, and both were shown in one gesture. \"Sign\" is used for the deaf participants, who often needed two."
+      }
+    },
+    {
+      "id": 13,
+      "jenis": "isian",
+      "kelompok": "c",
+      "tanya": "Many deaf people used two separate signs, and small units of this kind are useful because they can be ___ to communicate an endless variety of ideas.",
+      "batasKata": 1,
+      "jawab": [
+        "rearranged"
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "they can be rearranged to express an unlimited number of ideas"
+      },
+      "bahas": {
+        "id": "Satuan kecil bisa disusun ulang (\"rearranged\") untuk menyampaikan gagasan yang tidak terbatas.",
+        "en": "Small units can be rearranged to express an unlimited number of ideas."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "49ba233153159340"
+  }
+}

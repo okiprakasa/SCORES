@@ -1,0 +1,329 @@
+{
+  "skema": 1,
+  "id": "ielts-ac-r-011",
+  "tes": [
+    "ielts-ac"
+  ],
+  "bagian": "reading",
+  "judul": "Cooling the City from the Top",
+  "tingkat": 3,
+  "menit": 20,
+  "status": "tayang",
+  "sumber": [
+    "https://heatisland.lbl.gov/coolscience/cool-roofs",
+    "https://news.climate.columbia.edu/2012/03/07/new-york-roofs-brighter-whiter-cooler",
+    "https://news.asu.edu/content/research-reveals-effectiveness-urban-heat-reducing-technologies",
+    "https://en.wikipedia.org/wiki/Urban_heat_island"
+  ],
+  "teks": [
+    {
+      "p": "A",
+      "isi": "In the 1810s Luke Howard compared temperatures in London with those in the countryside around it and noticed that after dark the city was warmer by about two degrees Celsius. His was the first known report of what is now called an urban heat island, although it was not he who gave it that name. The effect is not universal, for some cities show no distinct heat island at all. But with more than half of the world's population now living in urban areas, and very hot days expected to become more frequent, a scientific curiosity has turned into a serious problem for planners."
+    },
+    {
+      "p": "B",
+      "isi": "Why should a city be hotter than the fields outside it? Part of the answer lies in its materials. Concrete and asphalt soak up the sun's energy all day and release it slowly after sunset, which is why the contrast with the countryside is usually sharpest at night, when people most need relief. Part of it lies in shape. Tall buildings offer many surfaces for sunlight to strike, and they also block the wind that might have carried the warmth away. Then there is what is missing: with few trees, a city loses both shade and the cooling that takes place as plants give off moisture. Finally, vehicles, factories and air conditioners all add waste heat of their own. The last of these creates an awkward circle, since a machine that makes a bedroom comfortable does so by warming the street outside."
+    },
+    {
+      "p": "C",
+      "isi": "Roofs have attracted particular attention. By one estimate, dark ones are responsible for nearly 40 per cent of the extra warmth. A cool roof depends on two properties. It must reflect most of the sunlight that reaches it, and it must be good at giving off, as radiation, whatever heat it does absorb. The simplest example is a white one. On a typical summer afternoon, a clean white roof that reflects 80 per cent of sunlight will stay about 31°C cooler than a grey one that reflects only 20 per cent. Owners who dislike white have an alternative. About half of the sun's energy arrives as near-infrared light, which the human eye cannot detect, so manufacturers have developed coloured tiles that look exactly like traditional ones but reflect far more of this invisible light. The gain is smaller, at around 12°C in one comparison, but nobody looking at the house would know."
+    },
+    {
+      "p": "D",
+      "isi": "How such surfaces perform on real buildings has been tested in New York. Scientists from Columbia University and NASA compared two kinds of professionally fitted white membrane with a simple white paint. On 22 July 2011, the hottest day of that summer, some black roofs reached 77°C, whereas a white test surface reached only 53°C. When new, all three materials worked about equally well. The membranes, moreover, had lost little of their reflectivity after four years, while the paint was only about half as effective after two. Stuart Gaffin, who led the study, nevertheless defended the paint. It cost about 50 cents per square foot, compared with $15 to $28 for a membrane; it did not call for skilled workers; and it could be applied at once, without waiting for an old roof to reach the end of its life. Even in its weakened state, it reflected far more light than a black roof."
+    },
+    {
+      "p": "E",
+      "isi": "The benefits reach beyond the roof itself. In buildings without air conditioning, cool roofs bring down the indoor temperature; in those that have it, they reduce the demand for electricity on the hottest afternoons, and with it the risk of power cuts. Cooler air also slows the formation of ozone at ground level, the main component of smog, which can make breathing problems worse. And when a team led by Oscar Brousse of University College London used a computer model to compare ways of cooling London's streets during a heatwave in 2018, reflective roofs, which lowered the average temperature by 1.2°C, came out well ahead of both solar panels and additional trees."
+    },
+    {
+      "p": "F",
+      "isi": "There is, of course, a price. A roof that rejects the sun's warmth in summer also rejects it in winter, so buildings in cold regions may need more heating. How serious this \"winter penalty\" is remains a matter of debate. Scientists at the Lawrence Berkeley National Laboratory in California consider it small in most of the United States: winter days are short, the sun is low, the sky is often cloudy, and a roof covered in snow is white whatever lies underneath. Others are less relaxed. Matei Georgescu of Arizona State University, whose team modelled the effects of cool roofs in all four seasons, concluded that in some regions the energy saved in summer is almost entirely lost in winter. A smaller objection is that light reflected from a low building can dazzle people in the taller ones beside it."
+    },
+    {
+      "p": "G",
+      "isi": "Georgescu's simulations contained a surprise. In Florida, the widespread use of cool roofs appeared to reduce rainfall by 2 to 4 millimetres a day, or nearly half, with consequences for rivers, water supplies and wildlife. In California's Central Valley, by contrast, the same roofs seemed to work well. Green roofs, which are covered with living plants, showed a different balance: they cooled their surroundings less in summer but did not add to the need for heating in winter. The aim, Georgescu stressed, was not to rank the technologies but to set out the strengths and weaknesses of each. For planners this is a less exciting lesson than a single cure would be, but a more useful one. A coat of white paint is cheap, quick and often effective; whether it is wise depends on where the roof happens to be."
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "petunjuk": "The passage has seven paragraphs, A–G. Which paragraph contains the following information? Choose the correct letter.",
+      "pilihan": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ]
+    },
+    {
+      "id": "b",
+      "petunjuk": "Complete the notes. Use NO MORE THAN TWO WORDS from the passage for each answer.",
+      "judul": "Cool roofs: how they work and how well they last"
+    },
+    {
+      "id": "c",
+      "petunjuk": "Choose the correct answer."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "cocok",
+      "kelompok": "a",
+      "tanya": "a comparison of the prices of different roofing materials",
+      "jawab": [
+        "D"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "It cost about 50 cents per square foot, compared with $15 to $28 for a membrane"
+      },
+      "bahas": {
+        "id": "Hanya paragraf D yang memuat harga cat dan membran per kaki persegi.",
+        "en": "Only paragraph D gives prices, for the paint and for the membranes."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "cocok",
+      "kelompok": "a",
+      "tanya": "a reference to the earliest account of a phenomenon",
+      "jawab": [
+        "A"
+      ],
+      "bukti": {
+        "p": "A",
+        "kutip": "His was the first known report of what is now called an urban heat island"
+      },
+      "bahas": {
+        "id": "Paragraf A menyebut laporan pertama yang diketahui tentang pulau panas perkotaan, oleh Luke Howard.",
+        "en": "Paragraph A refers to the first known report of the urban heat island, by Luke Howard."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "cocok",
+      "kelompok": "a",
+      "tanya": "a possible effect of cool roofs on the weather in one region",
+      "jawab": [
+        "G"
+      ],
+      "bukti": {
+        "p": "G",
+        "kutip": "In Florida, the widespread use of cool roofs appeared to reduce rainfall by 2 to 4 millimetres a day"
+      },
+      "bahas": {
+        "id": "Berkurangnya hujan di Florida adalah pengaruh pada cuaca di satu wilayah.",
+        "en": "The drop in rainfall in Florida is an effect on the weather of one region."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "cocok",
+      "kelompok": "a",
+      "tanya": "an example of how keeping people cool can make a city hotter",
+      "jawab": [
+        "B"
+      ],
+      "bukti": {
+        "p": "B",
+        "kutip": "a machine that makes a bedroom comfortable does so by warming the street outside"
+      },
+      "bahas": {
+        "id": "Paragraf B menjelaskan bahwa pendingin ruangan membuang panas ke jalan, sehingga kota makin panas.",
+        "en": "Paragraph B explains that air conditioners release heat into the street, which makes the city hotter."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "cocok",
+      "kelompok": "a",
+      "tanya": "a description of products whose special quality cannot be noticed",
+      "jawab": [
+        "C"
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "manufacturers have developed coloured tiles that look exactly like traditional ones but reflect far more of this invisible light"
+      },
+      "bahas": {
+        "id": "Genteng berwarna itu tampak sama dengan genteng biasa, padahal memantulkan lebih banyak cahaya inframerah dekat.",
+        "en": "The coloured tiles look the same as ordinary ones, although they reflect far more near-infrared light."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "A cool roof sends sunlight back and gives off any heat it absorbs in the form of ___.",
+      "batasKata": 2,
+      "jawab": [
+        "radiation"
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "it must be good at giving off, as radiation, whatever heat it does absorb"
+      },
+      "bahas": {
+        "id": "Panas yang terserap dilepaskan sebagai radiasi. Cahaya matahari dipantulkan, bukan diserap lalu dilepas.",
+        "en": "Absorbed heat is given off as radiation. Sunlight is what the roof reflects."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Around half of the sun's ___ reaches the earth as light that people are unable to see.",
+      "batasKata": 2,
+      "jawab": [
+        "energy"
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "About half of the sun's energy arrives as near-infrared light, which the human eye cannot detect"
+      },
+      "bahas": {
+        "id": "Sekitar separuh energi matahari datang sebagai cahaya inframerah dekat yang tidak terlihat mata.",
+        "en": "About half of the sun's energy arrives as near-infrared light, which is invisible to us."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "In the New York study, the membranes kept most of their ___ for four years.",
+      "batasKata": 2,
+      "jawab": [
+        "reflectivity"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "The membranes, moreover, had lost little of their reflectivity after four years"
+      },
+      "bahas": {
+        "id": "\"Lost little\" sama dengan \"kept most\". Yang bertahan adalah daya pantulnya (reflectivity).",
+        "en": "\"Lost little\" means the same as \"kept most\", and what lasted was their reflectivity."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "One advantage of the paint is that ___ are not needed to put it on.",
+      "batasKata": 2,
+      "jawab": [
+        "skilled workers"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "it did not call for skilled workers"
+      },
+      "bahas": {
+        "id": "\"Did not call for\" berarti tidak membutuhkan. Cat itu bisa dipasang tanpa pekerja terampil.",
+        "en": "\"Did not call for\" means did not need: the paint can be put on without skilled workers."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "pilihan",
+      "kelompok": "c",
+      "tanya": "What did the study by the team from University College London find?",
+      "pilihan": [
+        "Solar panels made the streets warmer during the heatwave.",
+        "Additional trees made no difference to street temperatures.",
+        "Reflective roofs cooled the streets more than trees did.",
+        "The heatwave of 2018 was mainly caused by dark roofs."
+      ],
+      "jawab": [
+        "Reflective roofs cooled the streets more than trees did."
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "came out well ahead of both solar panels and additional trees"
+      },
+      "bahas": {
+        "id": "Atap pemantul lebih unggul daripada panel surya dan pohon tambahan. Keduanya kalah efektif, bukan tidak berpengaruh atau memperparah panas.",
+        "en": "Reflective roofs did better than both solar panels and extra trees. The other two were less effective, which does not mean that they had no effect or made things worse."
+      }
+    },
+    {
+      "id": 11,
+      "jenis": "pilihan",
+      "kelompok": "c",
+      "tanya": "Why do scientists at the Lawrence Berkeley National Laboratory think the \"winter penalty\" is generally small?",
+      "pilihan": [
+        "Roofs receive little sunlight in winter in any case.",
+        "Heating costs less than cooling in most of the United States.",
+        "Snow stops the heat inside a building from escaping.",
+        "Few people live in the coldest parts of the country."
+      ],
+      "jawab": [
+        "Roofs receive little sunlight in winter in any case."
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "winter days are short, the sun is low, the sky is often cloudy, and a roof covered in snow is white whatever lies underneath"
+      },
+      "bahas": {
+        "id": "Hari pendek, matahari rendah, dan langit mendung membuat atap memang hanya menerima sedikit sinar. Salju disebut karena warnanya putih, bukan karena menahan panas.",
+        "en": "Short days, a low sun and cloudy skies mean that any roof gets little sunlight in winter. Snow is mentioned because it is white, not because it keeps heat in."
+      }
+    },
+    {
+      "id": 12,
+      "jenis": "pilihan",
+      "kelompok": "c",
+      "tanya": "What does the writer say about green roofs?",
+      "pilihan": [
+        "They cool a city better than white roofs do in summer.",
+        "They reduced rainfall in the simulations for Florida.",
+        "They were the technology that Georgescu preferred.",
+        "They avoid a disadvantage that cool roofs can have."
+      ],
+      "jawab": [
+        "They avoid a disadvantage that cool roofs can have."
+      ],
+      "bukti": {
+        "p": "G",
+        "kutip": "they cooled their surroundings less in summer but did not add to the need for heating in winter"
+      },
+      "bahas": {
+        "id": "Atap hijau tidak menambah kebutuhan pemanas di musim dingin, yaitu kelemahan atap dingin. Di musim panas justru kurang mendinginkan, dan Georgescu tidak memeringkat teknologinya.",
+        "en": "Green roofs do not increase the need for heating in winter, which is a drawback of cool roofs. They cool less in summer, and Georgescu did not rank the technologies."
+      }
+    },
+    {
+      "id": 13,
+      "jenis": "pilihan",
+      "kelompok": "c",
+      "tanya": "Which statement best describes the writer's conclusion about cool roofs?",
+      "pilihan": [
+        "They are a cheap answer that every city should adopt.",
+        "They are a useful measure whose value varies from place to place.",
+        "They create more problems than they solve in most climates.",
+        "They should be replaced by green roofs as soon as possible."
+      ],
+      "jawab": [
+        "They are a useful measure whose value varies from place to place."
+      ],
+      "bukti": {
+        "p": "G",
+        "kutip": "A coat of white paint is cheap, quick and often effective; whether it is wise depends on where the roof happens to be."
+      },
+      "bahas": {
+        "id": "Penulis mengakui atap dingin murah dan sering berhasil, tetapi menekankan bahwa kecocokannya bergantung pada tempat.",
+        "en": "The writer accepts that cool roofs are cheap and often effective but stresses that whether they are a wise choice depends on the location."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "be7c8adfcf1d104e"
+  }
+}

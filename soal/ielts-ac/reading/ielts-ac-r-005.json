@@ -1,0 +1,298 @@
+{
+  "skema": 1,
+  "id": "ielts-ac-r-005",
+  "tes": [
+    "ielts-ac"
+  ],
+  "bagian": "reading",
+  "judul": "How an Octopus Thinks",
+  "tingkat": 3,
+  "menit": 20,
+  "status": "tayang",
+  "sumber": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8988249/",
+    "https://www.sciencedaily.com/releases/2020/11/201102120027.htm",
+    "https://www.pbs.org/wgbh/nova/article/octopus-suckers-thinking",
+    "https://news.harvard.edu/gazette/story/2010/10/thinking-like-an-octopus/"
+  ],
+  "teks": [
+    {
+      "p": "A",
+      "isi": "Dolphins, chimpanzees, elephants and certain birds all have a reputation for being clever, and all of them, like us, are vertebrates. Whatever mental abilities they share with humans may therefore owe something to a common inheritance. The octopus is a different matter. The last creature that was an ancestor of both octopuses and people lived somewhere between 500 and 600 million years ago, so the intelligence of the octopus probably developed along a path of its own. For Peter Godfrey-Smith, a philosopher who has spent years diving among octopuses in Sydney Harbour, this is what makes the animal valuable. It allows us to ask which features of a mind are likely to appear wherever intelligence arises, and which are merely human habits."
+    },
+    {
+      "p": "B",
+      "isi": "The differences begin with anatomy. An octopus has about 500 million neurons, roughly as many as a dog. In a dog, however, most of those cells are packed inside the skull. In the octopus, the central brain is the smallest of the three main divisions of the nervous system, with no more than 50 million neurons. The two optic lobes, which deal with information from the eyes, contain well over twice as many, and by far the largest share, some 350 million, is spread along the eight arms. Only about 30,000 nerve fibres connect these three divisions. With such a narrow channel between them, a good deal of the work must be done locally."
+    },
+    {
+      "p": "C",
+      "isi": "How much can an arm manage by itself? In experiments reported in 1963, arms that had been removed from the body went on gripping whatever touched their suckers for up to three hours, and the grip was, if anything, stronger than that of an intact animal. When such an arm was pricked, it pulled away. Research published in 2001 showed that arms cut off from the brain could still produce movements almost identical to normal ones. The usual interpretation is that the brain selects an action and gives the order to start or stop, while the detailed instructions are kept in the arm. The arrangement is economical. A boneless arm can bend in a practically unlimited number of ways, and a brain of this size could not hope to calculate them all. Instead, the octopus relies on a small set of standard movements, which need only to be aimed and performed at the right speed."
+    },
+    {
+      "p": "D",
+      "isi": "Some researchers look for thinking on an even smaller scale. According to Dominic Sivitilli of the University of Washington, a single sucker carries tens of thousands of receptors that respond to touch and to chemicals, whereas a human fingertip has a few hundred touch receptors. Sivitilli's team filmed captive octopuses investigating unfamiliar objects, then used a computer program to judge whether the arms were acting together or separately. The early results, presented in 2019, suggested that they do both. When one sucker finds something promising, such as food, it appears to prompt its neighbour to check. If the neighbour is also interested, the message is passed on, until the whole arm curls around the object without the brain having been consulted. Agreement is not guaranteed, though, and one part of an arm may end up pulling against another."
+    },
+    {
+      "p": "E",
+      "isi": "Not everyone would call this thought. Jennifer Mather, a psychologist at the University of Lethbridge who specialises in octopuses and their relatives, found the project exciting but objected that it had not shown arms making decisions. Since it relied entirely on video, she noted, it could not reveal what signals were travelling within the arms or between them. Similar care is needed with something Godfrey-Smith has described. When an octopus is put into a strange tank with food in the middle, some of its arms may crowd into a corner, as if looking for safety, while others drag the animal towards the meal. The creature seems literally in two minds, but there may be other explanations."
+    },
+    {
+      "p": "F",
+      "isi": "A more controlled test was published in 2020 by Tamar Gutnick and colleagues. Octopuses had to push one arm into a Y-shaped maze to obtain food. Because the walls were opaque, the animals could not watch what the arm was doing. In the first version, each animal always found its food on the same side, and an arm that took the wrong branch found its way blocked by a net. Five animals out of six learned the correct direction. In the second version, one branch was rough and the other smooth, and only the texture showed which was correct. Again five octopuses out of six succeeded, this time by exploring slowly rather than thrusting the arm straight in. The crucial finding came afterwards: trained animals could solve the maze with an arm that had never entered it. Had each arm been learning for itself, this would have been impossible. The arm gathers the information, the team argued, but the learning itself takes place in the brain."
+    },
+    {
+      "p": "G",
+      "isi": "Gutnick therefore rejects the popular claim that an octopus has nine brains; it has one, with eight very capable arms. Others are still willing to speculate. In a paper published in 2022, the philosopher Sidney Carls-Diamante asked whether an arm might have a simple awareness of its own, separate from that of the animal it belongs to – a possibility to explore, not a discovery. Nor is it known where in the brain the lessons of the maze are stored. Perhaps the most useful advice comes from Sivitilli, who would rather ask how octopuses are intelligent than how intelligent they are. Seen in this way, the octopus is not on a higher or lower step of a ladder with humans at the top. It is simply a different answer to the problem of making sense of the world."
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "petunjuk": "The passage has seven paragraphs, A–G. Which paragraph contains the following information? Choose the correct letter, A–G.",
+      "pilihan": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ]
+    },
+    {
+      "id": "b",
+      "petunjuk": "Complete the summary. Use ONE WORD ONLY from the passage for each answer.",
+      "judul": "Testing one arm at a time"
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "cocok",
+      "kelompok": "a",
+      "tanya": "a reason why it is efficient to keep the instructions for movement outside the brain",
+      "jawab": [
+        "C"
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "A boneless arm can bend in a practically unlimited number of ways, and a brain of this size could not hope to calculate them all."
+      },
+      "bahas": {
+        "id": "Paragraf C menyebut susunan ini \"economical\": lengan bisa menekuk dengan cara yang hampir tak terbatas, terlalu banyak untuk dihitung otak. Paragraf B hanya memberi jumlah sel, bukan alasan efisiensinya.",
+        "en": "Paragraph C calls the arrangement economical and explains that the possible movements are too many for the brain to calculate. Paragraph B gives cell numbers but does not explain why the system is efficient."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "cocok",
+      "kelompok": "a",
+      "tanya": "a contrast between how sensitive an octopus and a person are to touch",
+      "jawab": [
+        "D"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "a single sucker carries tens of thousands of receptors that respond to touch and to chemicals, whereas a human fingertip has a few hundred touch receptors"
+      },
+      "bahas": {
+        "id": "Paragraf D membandingkan jumlah reseptor pada satu pengisap dengan ujung jari manusia.",
+        "en": "Paragraph D compares the number of receptors in one sucker with the number in a human fingertip."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "cocok",
+      "kelompok": "a",
+      "tanya": "an explanation of why octopuses can teach us more about intelligence in general than other clever animals can",
+      "jawab": [
+        "A"
+      ],
+      "bukti": {
+        "p": "A",
+        "kutip": "It allows us to ask which features of a mind are likely to appear wherever intelligence arises, and which are merely human habits."
+      },
+      "bahas": {
+        "id": "Paragraf A menjelaskan bahwa kecerdasan gurita berkembang di jalur sendiri, sehingga bisa menunjukkan ciri mana yang umum. Paragraf G juga membahas kecerdasan, tetapi tidak membandingkannya dengan hewan cerdas lain.",
+        "en": "Paragraph A says octopus intelligence developed separately, so it can show which features are universal. Paragraph G also discusses intelligence but does not compare octopuses with other clever animals."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "cocok",
+      "kelompok": "a",
+      "tanya": "a criticism of the type of evidence that a study depended on",
+      "jawab": [
+        "E"
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "Since it relied entirely on video, she noted, it could not reveal what signals were travelling within the arms or between them."
+      },
+      "bahas": {
+        "id": "Di paragraf E, Mather mengkritik penelitian itu karena hanya memakai video. Paragraf D menggambarkan penelitiannya, tetapi tanpa kritik terhadap buktinya.",
+        "en": "In paragraph E Mather points out the limits of relying on video alone. Paragraph D describes the same study but does not criticise its evidence."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "cocok",
+      "kelompok": "a",
+      "tanya": "figures showing how nerve cells are divided among different parts of the body",
+      "jawab": [
+        "B"
+      ],
+      "bukti": {
+        "p": "B",
+        "kutip": "by far the largest share, some 350 million, is spread along the eight arms"
+      },
+      "bahas": {
+        "id": "Paragraf B memberi jumlah neuron di otak, lobus optik, dan lengan.",
+        "en": "Paragraph B gives the number of neurons in the brain, the optic lobes and the arms."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "In the 2020 study, octopuses could not see the arm they were using, because the sides of the maze were ___.",
+      "batasKata": 1,
+      "jawab": [
+        "opaque"
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "Because the walls were opaque, the animals could not watch what the arm was doing."
+      },
+      "bahas": {
+        "id": "\"Sides\" sama dengan \"walls\". Dinding yang \"opaque\" (tidak tembus pandang) membuat gurita tidak bisa melihat lengannya.",
+        "en": "\"Sides\" means the walls. They were opaque, so the octopuses could not see through them."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "In the first version of the test, a ___ stopped any arm that chose the wrong side.",
+      "batasKata": 1,
+      "jawab": [
+        "net"
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "an arm that took the wrong branch found its way blocked by a net"
+      },
+      "bahas": {
+        "id": "\"Stopped\" adalah parafrasa \"blocked\". Yang menghalangi adalah jaring (\"net\").",
+        "en": "\"Stopped\" paraphrases \"blocked\", and the thing that blocked the arm was a net."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "In the second version, the animals had to identify the correct branch by its ___.",
+      "batasKata": 1,
+      "jawab": [
+        "texture"
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "one branch was rough and the other smooth, and only the texture showed which was correct"
+      },
+      "bahas": {
+        "id": "Satu cabang kasar dan yang lain halus, jadi petunjuknya adalah tekstur. \"Direction\" hanya berlaku untuk versi pertama.",
+        "en": "One branch was rough and the other smooth, so texture was the clue. Direction mattered only in the first version."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "As a result, the animals moved their arms more ___ than in the first version.",
+      "batasKata": 1,
+      "jawab": [
+        "slowly"
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "this time by exploring slowly rather than thrusting the arm straight in"
+      },
+      "bahas": {
+        "id": "Pada versi kedua, hewan itu menjelajah perlahan, tidak langsung mendorong lengannya masuk.",
+        "en": "In the second version the animals explored slowly instead of pushing the arm straight in."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Because trained octopuses could also succeed with an arm that was new to the task, the team concluded that learning happens in the ___.",
+      "batasKata": 1,
+      "jawab": [
+        "brain"
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "The arm gathers the information, the team argued, but the learning itself takes place in the brain."
+      },
+      "bahas": {
+        "id": "Lengan hanya mengumpulkan informasi. Pembelajarannya terjadi di otak, sehingga lengan yang belum dilatih pun bisa berhasil.",
+        "en": "The arm only gathers information. Learning takes place in the brain, which is why an untrained arm could succeed."
+      }
+    },
+    {
+      "id": 11,
+      "jenis": "pilihan",
+      "tanya": "Which TWO of the following were observed in octopus arms that had been separated from the body?",
+      "pilih": 2,
+      "pilihan": [
+        "Their grip was weaker than that of a living animal.",
+        "They moved away from something that hurt them.",
+        "They went on moving for several days.",
+        "They held on to objects that touched them.",
+        "They developed movements that had not been seen before."
+      ],
+      "jawab": [
+        "They moved away from something that hurt them.",
+        "They held on to objects that touched them."
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "arms that had been removed from the body went on gripping whatever touched their suckers for up to three hours, and the grip was, if anything, stronger than that of an intact animal. When such an arm was pricked, it pulled away."
+      },
+      "bahas": {
+        "id": "Lengan yang terlepas tetap mencengkeram benda yang menyentuhnya dan menarik diri saat ditusuk. Cengkeramannya justru lebih kuat, bukan lebih lemah, dan bertahan sampai tiga jam, bukan berhari-hari.",
+        "en": "The separated arms kept gripping things that touched them and pulled away when pricked. Their grip was stronger, not weaker, and the effect lasted up to three hours, not days."
+      }
+    },
+    {
+      "id": 12,
+      "jenis": "pilihan",
+      "tanya": "Why does the writer mention the question that Sivitilli prefers to ask?",
+      "pilihan": [
+        "to explain how the intelligence of an octopus can be measured",
+        "to show that researchers now agree about how octopuses think",
+        "to suggest that the octopus mind should be understood on its own terms",
+        "to argue that octopuses are less intelligent than people used to believe"
+      ],
+      "jawab": [
+        "to suggest that the octopus mind should be understood on its own terms"
+      ],
+      "bukti": {
+        "p": "G",
+        "kutip": "Seen in this way, the octopus is not on a higher or lower step of a ladder with humans at the top. It is simply a different answer to the problem of making sense of the world."
+      },
+      "bahas": {
+        "id": "Bagi penulis, pertanyaan \"bagaimana\" menunjukkan bahwa gurita bukan lebih tinggi atau lebih rendah daripada manusia, melainkan berbeda. Penulis tidak membahas cara mengukur kecerdasan dan tidak mengatakan para peneliti sudah sepakat.",
+        "en": "For the writer, asking \"how\" shows that the octopus is different, not higher or lower than humans. The writer does not explain how to measure intelligence or say that researchers now agree."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "37e3342baaa92ec9"
+  }
+}

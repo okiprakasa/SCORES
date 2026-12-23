@@ -16,3 +16,7 @@ body.fokus .isi:not(.dua) { max-width: 760px; }
 .isi.kerja { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); max-width: 1320px; align-items: start; }
 .kerja .soal-samping { position: sticky; top: 84px; max-height: calc(100dvh - 100px); overflow: auto; }
 .kerja .tulis { min-height: calc(100dvh - 240px); }
+body.fokus .isi.kerja { max-width: 1320px; }
+.isi.kerja > .bilah { grid-column: 1 / -1; }
+.isi.kerja > .panel-baca { position: sticky; top: 84px; max-height: calc(100dvh - 100px); overflow: auto; padding-right: 12px; }
+.tab-soal { display: none; }

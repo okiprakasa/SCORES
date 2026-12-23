@@ -1,0 +1,892 @@
+{
+  "skema": 1,
+  "id": "ibt-r-001",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "reading",
+  "judul": "Reading Set 1",
+  "tingkat": 3,
+  "menit": 20,
+  "status": "tayang",
+  "sumber": [
+    "https://oceanservice.noaa.gov/facts/mangroves.html",
+    "https://www.nist.gov/node/1826956",
+    "https://historyofinformation.com/detail.php?entryid=2447",
+    "https://en.wikipedia.org/wiki/Quipu",
+    "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts",
+    "https://nationalzoo.si.edu/animals/american-flamingo",
+    "https://gwern.net/doc/crime/2020-philpot.pdf",
+    "https://en.wikipedia.org/wiki/Bystander_effect"
+  ],
+  "tahap": {
+    "satu": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "mudah": [
+      "5",
+      "6",
+      "7"
+    ],
+    "sulit": [
+      "8",
+      "9"
+    ]
+  },
+  "teks": [
+    {
+      "p": "1",
+      "jenis": "lengkapi",
+      "judul": "Mangrove Forests",
+      "isi": "Mangroves are trees and shrubs that grow along warm, muddy coasts. They cannot {1} freezing temperatures, so they are found only in tropical and subtropical {2}. Many species are easy to {3} by their tangled roots, {4} seem to lift the trunk {5} the water like a set of stilts. These roots slow the {6} of the tides, so fine mud {7} on the bottom. Over time, this process raises the level of the {8} and protects the coast from {9}. The roots also offer fish and other animals food and a safe {10} to hide from predators."
+    },
+    {
+      "p": "2",
+      "jenis": "harian",
+      "rupa": "email",
+      "judul": "Your bike",
+      "isi": "To: Marisol Tran\nFrom: Pedal Works, Student Center\nSubject: Your bike\n\nHi Marisol,\n\nWe replaced the brake cables on your bike this morning, as you asked. While doing the work, our mechanic noticed that the back tire is badly worn. A new tire costs $28, and we can put it on today at no charge for labor.\n\nPlease reply by 3 p.m. to tell us whether you want the new tire. Either way, your bike will be ready to pick up after 5 p.m. We close at 7.\n\nTheo\nPedal Works"
+    },
+    {
+      "p": "3",
+      "jenis": "harian",
+      "rupa": "jadwal",
+      "judul": "Night Shuttle: Exam Week",
+      "isi": "December 7–11\n\nDuring exam week, the library will stay open until 2 a.m., so the free night shuttle will run later than usual.\n\nBlue Line: Library – North Gate – North Dorms\nEvery 15 minutes, 8 p.m. to 2:30 a.m.\n\nGreen Line: Library – Hillcrest Apartments\nEvery 30 minutes, 8 p.m. to 1 a.m.\n\nAfter 1 a.m., Hillcrest residents may ride the Blue Line to North Gate, where a campus safety officer will meet them and walk with them the rest of the way. All riders must show the driver a student ID when they board. The regular schedule returns on Saturday, December 12."
+    },
+    {
+      "p": "4",
+      "jenis": "akademik",
+      "judul": "Records in Knots",
+      "isi": "In the fifteenth and early sixteenth centuries, the Inka Empire governed millions of people in western South America. Unlike other large states of the time, it did not use a conventional writing system. Instead, its officials relied on khipu, sets of colored cords made of cotton or of llama or alpaca fiber.\n\nA typical khipu has one main cord with many smaller cords hanging from it. Information was stored in knots tied along these hanging cords. In 1912, the scholar Leslie Leland Locke showed that the knots follow a base-ten system. The height of a group of knots on the cord tells the reader whether it stands for ones, tens, or hundreds, and an empty space where knots would be expected represents zero. Trained specialists made and read the cords, using them to keep track of population, taxes, and goods. Messengers could roll khipu into small bundles and carry them across the empire.\n\nNumbers may not be the whole story, however. The color of a cord, the type of fiber, and the direction of a knot may also have carried meaning, and some scholars believe that khipu recorded stories as well as statistics. So far, no one has been able to read such messages with certainty. The Spanish destroyed many khipu, and fewer than 1,400 are known to survive, but researchers continue to compare them in search of clues."
+    },
+    {
+      "p": "5",
+      "jenis": "harian",
+      "rupa": "pesan",
+      "judul": "Biology Project Group Chat",
+      "isi": "Lena: Hi everyone! I booked a study room in the library for tomorrow at 4.\nOmar: Great, thanks. Which one?\nLena: Room 12, on the second floor.\nPriya: My lab class ends at 4:15, so I'll be a little late. Please start without me.\nOmar: No problem. I'll bring my laptop so we can work on the slides.\nLena: Perfect. Priya, can you bring the photos you took of the plants? We need them for the second slide.\nPriya: Sure. They're on my phone. I'll send them to you tonight so that you have them before the meeting."
+    },
+    {
+      "p": "6",
+      "jenis": "harian",
+      "rupa": "iklan",
+      "judul": "Help Wanted: Marigold Café",
+      "isi": "Do you like coffee and friendly people? Marigold Café, next to the campus bookstore, is looking for two students to work on weekend mornings.\n\nHours: Saturday and Sunday, 7 a.m. to 11 a.m.\nPay: $16 an hour, plus a free breakfast\n\nYou do not need any experience. We will teach you how to make every drink on our menu. However, you must be able to start work by September 15.\n\nTo apply, come to the café any weekday after 2 p.m. and ask for Mrs. Delgado. Please do not call, because we are often too busy to answer the phone."
+    },
+    {
+      "p": "7",
+      "jenis": "akademik",
+      "judul": "Why Are Flamingos Pink?",
+      "isi": "Flamingos are famous for their bright pink feathers, but they are not born with this color. When a chick comes out of its egg, it has soft white or gray feathers and a straight bill. It takes several years for the young bird to become pink.\n\nThe color comes from the flamingo's food. Many plants and tiny algae make natural colors called carotenoids. These are the same materials that make carrots orange and ripe tomatoes red. Flamingos eat algae, and they also eat small animals, such as brine shrimp, that have eaten algae. The bird's body breaks down the carotenoids, and the color ends up in its feathers.\n\nFlamingos have an unusual way of eating. A flamingo puts its head upside down in shallow water and moves it from side to side. Its tongue pumps water in and out of its bill. Small plates along the edge of the bill work like a comb. They let the water out but keep the food inside.\n\nBoth parents take care of a chick. They build a nest of mud that looks like a small volcano, and the female lays one large egg. At first, the chick cannot find its own food. Both parents feed it a special liquid called crop milk, which is full of protein and fat. Later, the chick learns to eat on its own."
+    },
+    {
+      "p": "8",
+      "jenis": "harian",
+      "rupa": "pengumuman",
+      "judul": "Media Lab: Changes to Equipment Loans",
+      "isi": "Because several video cameras came back damaged or late last semester, the Media Lab is revising its loan policy as of February 1. Cameras, which could previously be borrowed for a week, must now be returned within three days. Loan periods for microphones and tripods are unaffected. Students enrolled in a film course may be granted an extension, provided that their instructor emails us before the original due date; requests made afterward will not be considered, whatever the reason.\n\nLate returns will no longer result in a fine. Instead, borrowers will lose access to all equipment for two weeks per late item. We recognize that accidents happen, so anyone who reports damage at the time of return will not be charged for the repair. Damage that we discover ourselves, however, will be billed to the last borrower.\n\nQuestions? Please ask at the front desk."
+    },
+    {
+      "p": "9",
+      "jenis": "akademik",
+      "judul": "Do Bystanders Really Stand By?",
+      "isi": "In 1964, a New York newspaper reported that 38 witnesses had done nothing during the fatal attack on a young woman named Kitty Genovese. The account was later shown to be grossly exaggerated, yet it prompted the psychologists John Darley and Bibb Latané to conduct a series of influential experiments. They staged emergencies and found that individuals were less inclined to help when others were present, as if responsibility had been divided among everyone there. The finding, known as the bystander effect, became a staple of psychology textbooks.\n\nA study published in 2019 approached the matter from another angle. Rather than asking how a given individual behaves, Richard Philpot and his colleagues asked how likely a victim is to receive help from anyone at all. They examined security camera footage of 219 public conflicts in Amsterdam, Cape Town, and Lancaster. In roughly nine cases out of ten, at least one bystander stepped in, whether by calming an aggressor, pulling the parties apart, or comforting a victim. The rate was similar in all three cities, although they differ greatly in how safe people feel in public. Moreover, the more bystanders there were, the likelier it was that someone would act.\n\nThese results do not necessarily overturn the earlier work. Each member of a crowd may indeed feel less obliged to act, but a crowd also contains more potential helpers."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "lengkapi",
+      "p": "1",
+      "tanya": "sur____",
+      "awal": "sur",
+      "jawab": [
+        "survive"
+      ],
+      "bahas": {
+        "id": "Setelah \"cannot\" dipakai bentuk dasar. Tumbuhan tidak dapat bertahan hidup (survive) dalam suhu beku.",
+        "en": "A base verb follows \"cannot\". Plants that cannot survive freezing weather grow only where it is warm."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "lengkapi",
+      "p": "1",
+      "tanya": "reg____",
+      "awal": "reg",
+      "jawab": [
+        "regions"
+      ],
+      "bahas": {
+        "id": "\"Tropical and subtropical\" adalah kata sifat yang menerangkan wilayah. Bentuknya jamak karena ada dua jenis wilayah.",
+        "en": "\"Tropical and subtropical\" describes areas of the world. The plural is needed because two kinds of regions are named."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "lengkapi",
+      "p": "1",
+      "tanya": "iden____",
+      "awal": "iden",
+      "jawab": [
+        "identify"
+      ],
+      "bahas": {
+        "id": "\"Easy to\" diikuti bentuk dasar. \"Identify by\" berarti mengenali lewat ciri tertentu, di sini akarnya.",
+        "en": "\"Easy to\" takes a base verb. To identify something by a feature is to recognize it from that feature, here the roots."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "lengkapi",
+      "p": "1",
+      "tanya": "wh___",
+      "awal": "wh",
+      "jawab": [
+        "which"
+      ],
+      "bahas": {
+        "id": "Kata ini menghubungkan \"roots\" dengan keterangannya setelah koma, jadi dipakai \"which\".",
+        "en": "The word links \"roots\" to extra information after a comma, so the relative pronoun \"which\" is needed."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "lengkapi",
+      "p": "1",
+      "tanya": "ab___",
+      "awal": "ab",
+      "jawab": [
+        "above"
+      ],
+      "bahas": {
+        "id": "Akar mengangkat batang ke atas permukaan air, seperti egrang. \"About\" tidak cocok dengan makna itu.",
+        "en": "The roots lift the trunk higher than the water, like stilts. \"About\" does not fit that meaning."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "lengkapi",
+      "p": "1",
+      "tanya": "move____",
+      "awal": "move",
+      "jawab": [
+        "movement"
+      ],
+      "bahas": {
+        "id": "Setelah \"the\" dan sebelum \"of\" dibutuhkan kata benda: gerakan air pasang.",
+        "en": "A noun is needed between \"the\" and \"of\": the roots slow the movement of the tides."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "lengkapi",
+      "p": "1",
+      "tanya": "set____",
+      "awal": "set",
+      "jawab": [
+        "settles"
+      ],
+      "bahas": {
+        "id": "\"Mud\" tunggal dan kalimatnya bertenses present, jadi \"settles\", yaitu mengendap di dasar.",
+        "en": "\"Mud\" is singular and the paragraph is in the present tense, so the verb is \"settles\", meaning sinks and stays."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "lengkapi",
+      "p": "1",
+      "tanya": "gro___",
+      "awal": "gro",
+      "jawab": [
+        "ground"
+      ],
+      "bahas": {
+        "id": "Lumpur yang menumpuk menaikkan permukaan tanah (ground).",
+        "en": "As mud collects, the level of the ground rises."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "lengkapi",
+      "p": "1",
+      "tanya": "ero____",
+      "awal": "ero",
+      "jawab": [
+        "erosion"
+      ],
+      "bahas": {
+        "id": "Akar melindungi pantai dari pengikisan oleh ombak dan arus, yaitu erosion.",
+        "en": "The coast is protected from being worn away by waves and currents, which is erosion."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "lengkapi",
+      "p": "1",
+      "tanya": "pl___",
+      "awal": "pl",
+      "jawab": [
+        "place"
+      ],
+      "bahas": {
+        "id": "\"A safe\" membutuhkan kata benda tunggal. Tempat aman untuk bersembunyi adalah \"a safe place to hide\".",
+        "en": "\"A safe\" needs a singular noun. The natural phrase is \"a safe place to hide\"."
+      }
+    },
+    {
+      "id": 11,
+      "jenis": "pilihan",
+      "p": "2",
+      "tanya": "Why did Theo write to Marisol?",
+      "pilihan": [
+        "To explain why a repair has been delayed",
+        "To request payment for the brake cables",
+        "To ask whether she wants an extra repair",
+        "To say that the shop will close early today"
+      ],
+      "jawab": [
+        "To ask whether she wants an extra repair"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "Please reply by 3 p.m. to tell us whether you want the new tire."
+      },
+      "bahas": {
+        "id": "Theo meminta Marisol memutuskan apakah ban belakang juga diganti. Kabel rem sudah selesai diganti, dan email itu tidak menagih pembayarannya.",
+        "en": "Theo needs a decision about replacing the worn back tire. The brake cables are already done, and the email does not ask for payment for them."
+      }
+    },
+    {
+      "id": 12,
+      "jenis": "pilihan",
+      "p": "2",
+      "tanya": "What will happen if Marisol does not want a new tire?",
+      "pilihan": [
+        "She will have to pay for labor.",
+        "She will need to make another appointment.",
+        "Her brake cables will not be replaced.",
+        "She can still collect her bike this evening."
+      ],
+      "jawab": [
+        "She can still collect her bike this evening."
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "Either way, your bike will be ready to pick up after 5 p.m."
+      },
+      "bahas": {
+        "id": "\"Either way\" berarti apa pun keputusannya, sepedanya siap setelah pukul 5 sore. Kabel remnya sudah diganti pagi itu.",
+        "en": "\"Either way\" means that the bike will be ready after 5 p.m. whatever she decides. The brake cables were already replaced that morning."
+      }
+    },
+    {
+      "id": 13,
+      "jenis": "pilihan",
+      "p": "3",
+      "tanya": "Why will the shuttle run later than usual?",
+      "pilihan": [
+        "The library will have longer hours.",
+        "More students are living in the dorms.",
+        "A new shuttle line is being tested.",
+        "The regular drivers will be on vacation."
+      ],
+      "jawab": [
+        "The library will have longer hours."
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "During exam week, the library will stay open until 2 a.m., so the free night shuttle will run later than usual."
+      },
+      "bahas": {
+        "id": "Kata \"so\" menunjukkan sebabnya: perpustakaan buka sampai pukul 2 pagi. Tidak ada jalur baru yang diuji.",
+        "en": "The word \"so\" gives the reason: the library stays open until 2 a.m. Nothing is said about testing a new line."
+      }
+    },
+    {
+      "id": 14,
+      "jenis": "pilihan",
+      "p": "3",
+      "tanya": "How can a Hillcrest resident get home from the library at 1:30 a.m.?",
+      "pilihan": [
+        "By waiting for the next Green Line shuttle",
+        "By taking the Blue Line and then walking with an officer",
+        "By asking a campus safety officer for a ride",
+        "By riding the Blue Line as far as the North Dorms"
+      ],
+      "jawab": [
+        "By taking the Blue Line and then walking with an officer"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "After 1 a.m., Hillcrest residents may ride the Blue Line to North Gate, where a campus safety officer will meet them and walk with them the rest of the way."
+      },
+      "bahas": {
+        "id": "Green Line berhenti pukul 1 pagi. Setelah itu, penghuni Hillcrest naik Blue Line sampai North Gate, lalu berjalan ditemani petugas, bukan diantar dengan kendaraan.",
+        "en": "The Green Line stops at 1 a.m. After that, Hillcrest residents ride the Blue Line to North Gate and walk from there with an officer, who does not give them a ride."
+      }
+    },
+    {
+      "id": 15,
+      "jenis": "pilihan",
+      "p": "3",
+      "tanya": "What must riders do when they get on the shuttle?",
+      "pilihan": [
+        "Pay the driver in cash",
+        "Tell the driver where they live",
+        "Prove that they are students",
+        "Show that they have an exam that week"
+      ],
+      "jawab": [
+        "Prove that they are students"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "All riders must show the driver a student ID when they board."
+      },
+      "bahas": {
+        "id": "Kartu mahasiswa membuktikan bahwa penumpang adalah mahasiswa. Bus ini gratis, jadi tidak ada pembayaran.",
+        "en": "A student ID proves that the rider is a student. The shuttle is free, so no payment is needed."
+      }
+    },
+    {
+      "id": 16,
+      "jenis": "pilihan",
+      "p": "4",
+      "tanya": "What is the passage mainly about?",
+      "pilihan": [
+        "How Spanish rule changed the way the Inka counted and collected taxes",
+        "Why the Inka Empire became larger than other states of its time",
+        "How one scholar found the oldest surviving khipu in South America",
+        "How the Inka kept records with cords, and what remains unknown about them"
+      ],
+      "jawab": [
+        "How the Inka kept records with cords, and what remains unknown about them"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "Numbers may not be the whole story, however."
+      },
+      "bahas": {
+        "id": "Bacaan menjelaskan cara khipu menyimpan catatan, lalu beralih ke hal yang belum terpecahkan. Locke disebut karena menjelaskan sistem simpulnya, bukan karena menemukan khipu tertua.",
+        "en": "The passage explains how khipu stored records and then turns to what is still unsolved. Locke is mentioned for explaining the knots, not for finding the oldest khipu."
+      }
+    },
+    {
+      "id": 17,
+      "jenis": "pilihan",
+      "p": "4",
+      "tanya": "According to the passage, how was zero shown on a khipu?",
+      "pilihan": [
+        "By tying one knot close to the main cord",
+        "By leaving part of the cord without knots",
+        "By using a cord of a different color",
+        "By adding a cord made of another fiber"
+      ],
+      "jawab": [
+        "By leaving part of the cord without knots"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "an empty space where knots would be expected represents zero"
+      },
+      "bahas": {
+        "id": "Nol ditandai dengan ruang kosong di tempat yang seharusnya ada simpul. Warna dan jenis serat disebut untuk kemungkinan makna lain, bukan untuk nol.",
+        "en": "Zero was an empty space where knots would normally be. Color and fiber are mentioned as possible carriers of other meanings, not of zero."
+      }
+    },
+    {
+      "id": 18,
+      "jenis": "pilihan",
+      "p": "4",
+      "tanya": "The word \"conventional\" in the passage is closest in meaning to",
+      "pilihan": [
+        "ordinary",
+        "secret",
+        "complicated",
+        "ancient"
+      ],
+      "jawab": [
+        "ordinary"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "Unlike other large states of the time, it did not use a conventional writing system."
+      },
+      "bahas": {
+        "id": "\"Conventional\" berarti lazim atau biasa dipakai. Negara besar lain memakai tulisan seperti yang umum dikenal, sedangkan Inka memakai tali.",
+        "en": "\"Conventional\" means of the usual, accepted kind. Other large states had ordinary writing, while the Inka used cords instead."
+      }
+    },
+    {
+      "id": 19,
+      "jenis": "pilihan",
+      "p": "4",
+      "tanya": "Why does the author mention the color of a cord and the type of fiber?",
+      "pilihan": [
+        "To explain why so few khipu have survived",
+        "To show that khipu were valued as works of art",
+        "To describe how messengers told khipu apart",
+        "To suggest that khipu may have held more than numbers"
+      ],
+      "jawab": [
+        "To suggest that khipu may have held more than numbers"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "The color of a cord, the type of fiber, and the direction of a knot may also have carried meaning"
+      },
+      "bahas": {
+        "id": "Rincian itu mendukung kalimat sebelumnya, \"Numbers may not be the whole story\". Khipu sedikit tersisa karena dihancurkan, bukan karena warna atau seratnya.",
+        "en": "These details support the claim that numbers \"may not be the whole story\". Few khipu survive because many were destroyed, not because of their color or fiber."
+      }
+    },
+    {
+      "id": 20,
+      "jenis": "pilihan",
+      "p": "4",
+      "tanya": "What can be inferred about researchers who study khipu today?",
+      "pilihan": [
+        "They no longer accept Locke's explanation of the knots.",
+        "They have found that few khipu were used for keeping accounts.",
+        "They understand the numbers on khipu better than any other content.",
+        "They depend on Spanish translations to read the cords."
+      ],
+      "jawab": [
+        "They understand the numbers on khipu better than any other content."
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "So far, no one has been able to read such messages with certainty."
+      },
+      "bahas": {
+        "id": "Sistem angkanya sudah dijelaskan sejak 1912, tetapi pesan yang bukan angka belum dapat dibaca dengan pasti. Bacaan tidak menyebut penjelasan Locke ditolak.",
+        "en": "The number system was explained in 1912, but possible messages other than numbers still cannot be read with certainty. Nothing suggests that Locke's explanation has been rejected."
+      }
+    },
+    {
+      "id": 21,
+      "jenis": "pilihan",
+      "p": "5",
+      "tanya": "Why will Priya be late?",
+      "pilihan": [
+        "She has to take photos of some plants.",
+        "Her class ends after the meeting starts.",
+        "She needs to borrow a laptop.",
+        "She does not know where the room is."
+      ],
+      "jawab": [
+        "Her class ends after the meeting starts."
+      ],
+      "bukti": {
+        "p": "5",
+        "kutip": "My lab class ends at 4:15, so I'll be a little late."
+      },
+      "bahas": {
+        "id": "Kelas lab Priya baru selesai pukul 4.15, sedangkan pertemuannya mulai pukul 4. Foto tanamannya sudah ada di ponselnya.",
+        "en": "Priya's lab class ends at 4:15, but the meeting starts at 4. The plant photos are already on her phone."
+      }
+    },
+    {
+      "id": 22,
+      "jenis": "pilihan",
+      "p": "5",
+      "tanya": "What will Priya do tonight?",
+      "pilihan": [
+        "Send some pictures to Lena",
+        "Finish the second slide",
+        "Book a study room",
+        "Meet Omar at the library"
+      ],
+      "jawab": [
+        "Send some pictures to Lena"
+      ],
+      "bukti": {
+        "p": "5",
+        "kutip": "I'll send them to you tonight so that you have them before the meeting."
+      },
+      "bahas": {
+        "id": "\"Them\" adalah foto tanaman yang diminta Lena. Ruang belajar sudah dipesan, dan slide dikerjakan bersama besok.",
+        "en": "\"Them\" means the plant photos that Lena asked for. The room is already booked, and the group will work on the slides tomorrow."
+      }
+    },
+    {
+      "id": 23,
+      "jenis": "pilihan",
+      "p": "6",
+      "tanya": "What will the café give to its new workers?",
+      "pilihan": [
+        "Work on weekday afternoons",
+        "Lower prices at the bookstore",
+        "Free lunch after work",
+        "Lessons in making drinks"
+      ],
+      "jawab": [
+        "Lessons in making drinks"
+      ],
+      "bukti": {
+        "p": "6",
+        "kutip": "We will teach you how to make every drink on our menu."
+      },
+      "bahas": {
+        "id": "Kafe akan mengajari pegawai baru membuat semua minuman. Yang gratis adalah sarapan, bukan makan siang.",
+        "en": "The café will teach new workers to make every drink. The free meal is breakfast, not lunch."
+      }
+    },
+    {
+      "id": 24,
+      "jenis": "pilihan",
+      "p": "6",
+      "tanya": "How should a student ask for the job?",
+      "pilihan": [
+        "By calling Mrs. Delgado",
+        "By writing an email",
+        "By visiting the café",
+        "By going to the bookstore"
+      ],
+      "jawab": [
+        "By visiting the café"
+      ],
+      "bukti": {
+        "p": "6",
+        "kutip": "To apply, come to the café any weekday after 2 p.m. and ask for Mrs. Delgado."
+      },
+      "bahas": {
+        "id": "Pelamar diminta datang langsung ke kafe. Iklan itu malah meminta orang untuk tidak menelepon.",
+        "en": "Students are asked to come to the café in person. The ad says not to call."
+      }
+    },
+    {
+      "id": 25,
+      "jenis": "pilihan",
+      "p": "7",
+      "tanya": "What is the passage mainly about?",
+      "pilihan": [
+        "Why flamingos like to live together in very large groups",
+        "How flamingos get their color, eat, and raise their chicks",
+        "How flamingos are different from other birds that live near water",
+        "What people can do to protect flamingos and their nests"
+      ],
+      "jawab": [
+        "How flamingos get their color, eat, and raise their chicks"
+      ],
+      "bukti": {
+        "p": "7",
+        "kutip": "The color comes from the flamingo's food."
+      },
+      "bahas": {
+        "id": "Bacaan membahas warna, cara makan, dan perawatan anak flamingo. Kelompok besar, burung lain, dan perlindungan tidak dibahas.",
+        "en": "The passage covers the bird's color, its way of eating, and the care of its chicks. Large groups, other birds, and protection are not discussed."
+      }
+    },
+    {
+      "id": 26,
+      "jenis": "pilihan",
+      "p": "7",
+      "tanya": "According to the passage, how are flamingos and carrots alike?",
+      "pilihan": [
+        "They change color when they are ready to eat.",
+        "They both grow best in shallow water.",
+        "They are both food for brine shrimp.",
+        "Their color comes from the same kind of material."
+      ],
+      "jawab": [
+        "Their color comes from the same kind of material."
+      ],
+      "bukti": {
+        "p": "7",
+        "kutip": "These are the same materials that make carrots orange and ripe tomatoes red."
+      },
+      "bahas": {
+        "id": "Keduanya berwarna karena karotenoid. Udang air asin makan alga, bukan wortel.",
+        "en": "Both get their color from carotenoids. Brine shrimp eat algae, not carrots."
+      }
+    },
+    {
+      "id": 27,
+      "jenis": "pilihan",
+      "p": "7",
+      "tanya": "The phrase \"ends up\" in the passage is closest in meaning to",
+      "pilihan": [
+        "finally arrives",
+        "quickly disappears",
+        "becomes weak",
+        "stays away"
+      ],
+      "jawab": [
+        "finally arrives"
+      ],
+      "bukti": {
+        "p": "7",
+        "kutip": "The bird's body breaks down the carotenoids, and the color ends up in its feathers."
+      },
+      "bahas": {
+        "id": "\"Ends up\" berarti akhirnya sampai di suatu tempat. Warna dari makanan akhirnya sampai di bulu, jadi bukan menghilang.",
+        "en": "\"Ends up\" means to be in a place at the end of a process. The color from the food finally reaches the feathers, so it does not disappear."
+      }
+    },
+    {
+      "id": 28,
+      "jenis": "pilihan",
+      "p": "7",
+      "tanya": "Why does the author mention a comb?",
+      "pilihan": [
+        "To explain how flamingos clean their feathers",
+        "To describe the shape of a nest",
+        "To help readers picture a part of the bill",
+        "To show how the tongue moves"
+      ],
+      "jawab": [
+        "To help readers picture a part of the bill"
+      ],
+      "bukti": {
+        "p": "7",
+        "kutip": "Small plates along the edge of the bill work like a comb."
+      },
+      "bahas": {
+        "id": "Lempeng kecil di tepi paruh disamakan dengan sisir agar mudah dibayangkan. Bentuk sarang disamakan dengan gunung api, bukan sisir.",
+        "en": "The small plates on the bill are compared to a comb so that readers can imagine them. The nest is compared to a volcano, not a comb."
+      }
+    },
+    {
+      "id": 29,
+      "jenis": "pilihan",
+      "p": "7",
+      "tanya": "What can be inferred about a flamingo chick that has just come out of its egg?",
+      "pilihan": [
+        "It looks quite different from its parents.",
+        "It can already find food in the water.",
+        "It is fed only by its mother.",
+        "It leaves the nest on the first day."
+      ],
+      "jawab": [
+        "It looks quite different from its parents."
+      ],
+      "bukti": {
+        "p": "7",
+        "kutip": "When a chick comes out of its egg, it has soft white or gray feathers and a straight bill. It takes several years for the young bird to become pink."
+      },
+      "bahas": {
+        "id": "Anaknya berbulu putih atau abu-abu, sedangkan induknya merah muda. Kedua induk memberinya makan, jadi bukan hanya ibunya.",
+        "en": "The chick is white or gray, while its parents are pink. Both parents feed it, not only the mother."
+      }
+    },
+    {
+      "id": 30,
+      "jenis": "pilihan",
+      "p": "8",
+      "tanya": "What is the main purpose of the notice?",
+      "pilihan": [
+        "To announce that new cameras are available",
+        "To invite film students to use the lab",
+        "To explain new rules for borrowing equipment",
+        "To ask borrowers to pay overdue fines"
+      ],
+      "jawab": [
+        "To explain new rules for borrowing equipment"
+      ],
+      "bukti": {
+        "p": "8",
+        "kutip": "the Media Lab is revising its loan policy as of February 1"
+      },
+      "bahas": {
+        "id": "Pengumuman ini menjelaskan aturan peminjaman yang berubah mulai 1 Februari. Denda justru dihapus, bukan ditagih.",
+        "en": "The notice explains loan rules that change on February 1. Fines are being dropped, not collected."
+      }
+    },
+    {
+      "id": 31,
+      "jenis": "pilihan",
+      "p": "8",
+      "tanya": "Who might be allowed to keep a camera for more than three days?",
+      "pilihan": [
+        "A film student who explains an emergency the day after the camera is due",
+        "A film student whose instructor writes to the lab before the camera is due",
+        "A student who borrows a microphone and a tripod with the camera",
+        "A student who offers to pay for the additional days in advance"
+      ],
+      "jawab": [
+        "A film student whose instructor writes to the lab before the camera is due"
+      ],
+      "bukti": {
+        "p": "8",
+        "kutip": "Students enrolled in a film course may be granted an extension, provided that their instructor emails us before the original due date"
+      },
+      "bahas": {
+        "id": "Perpanjangan hanya mungkin bagi mahasiswa kelas film yang pengajarnya mengirim email sebelum tenggat. Permintaan setelah tenggat ditolak apa pun alasannya.",
+        "en": "An extension is possible only for film students whose instructor emails before the due date. Later requests are refused \"whatever the reason\", even an emergency."
+      }
+    },
+    {
+      "id": 32,
+      "jenis": "pilihan",
+      "p": "8",
+      "tanya": "What will happen to a borrower who returns two items late?",
+      "pilihan": [
+        "The borrower will have to pay a separate fine for each item.",
+        "The borrower will lose access only to those two items.",
+        "The borrower will need an instructor's permission to use the lab again.",
+        "The borrower will be unable to borrow anything for four weeks."
+      ],
+      "jawab": [
+        "The borrower will be unable to borrow anything for four weeks."
+      ],
+      "bukti": {
+        "p": "8",
+        "kutip": "Instead, borrowers will lose access to all equipment for two weeks per late item."
+      },
+      "bahas": {
+        "id": "Hukumannya dua minggu untuk setiap barang, jadi dua barang berarti empat minggu, dan berlaku untuk semua alat. Denda sudah tidak dipakai.",
+        "en": "The penalty is two weeks for each late item, so two items mean four weeks, and it covers all equipment. Fines are no longer used."
+      }
+    },
+    {
+      "id": 33,
+      "jenis": "pilihan",
+      "p": "8",
+      "tanya": "What does the new policy encourage borrowers to do?",
+      "pilihan": [
+        "Admit that an item is damaged when they bring it back",
+        "Repair a damaged item before they return it",
+        "Have an instructor inspect an item before they return it",
+        "Borrow microphones and tripods instead of cameras"
+      ],
+      "jawab": [
+        "Admit that an item is damaged when they bring it back"
+      ],
+      "bukti": {
+        "p": "8",
+        "kutip": "anyone who reports damage at the time of return will not be charged for the repair"
+      },
+      "bahas": {
+        "id": "Peminjam yang melapor saat mengembalikan tidak ditagih, sedangkan kerusakan yang ditemukan petugas akan ditagih. Aturan itu mendorong orang untuk jujur, bukan memperbaiki sendiri.",
+        "en": "Those who report damage pay nothing, while damage found by the staff is billed. That rewards honesty; nothing suggests that borrowers should make repairs themselves."
+      }
+    },
+    {
+      "id": 34,
+      "jenis": "pilihan",
+      "p": "9",
+      "tanya": "What is the main idea of the passage?",
+      "pilihan": [
+        "Newspaper reports have had little influence on psychological research.",
+        "Security cameras make people more willing to help strangers in public.",
+        "Experiments on helping behavior have been shown to have no value.",
+        "Evidence from real conflicts gives a more hopeful view of bystanders."
+      ],
+      "jawab": [
+        "Evidence from real conflicts gives a more hopeful view of bystanders."
+      ],
+      "bukti": {
+        "p": "9",
+        "kutip": "In roughly nine cases out of ten, at least one bystander stepped in"
+      },
+      "bahas": {
+        "id": "Rekaman kejadian nyata menunjukkan korban hampir selalu dibantu. Penulis juga menyatakan bahwa hasil ini tidak serta-merta membatalkan eksperimen lama.",
+        "en": "Footage of real events shows that victims are usually helped. The author adds that this does not necessarily overturn the experiments, so they are not presented as worthless."
+      }
+    },
+    {
+      "id": 35,
+      "jenis": "pilihan",
+      "p": "9",
+      "tanya": "How did the 2019 study differ from the earlier experiments?",
+      "pilihan": [
+        "It staged emergencies in busy public places.",
+        "It measured whether a victim got help from anyone.",
+        "It focused on the motives of individual witnesses.",
+        "It was limited to people in a single country."
+      ],
+      "jawab": [
+        "It measured whether a victim got help from anyone."
+      ],
+      "bukti": {
+        "p": "9",
+        "kutip": "Rather than asking how a given individual behaves, Richard Philpot and his colleagues asked how likely a victim is to receive help from anyone at all."
+      },
+      "bahas": {
+        "id": "Penelitian 2019 melihat peluang korban ditolong oleh siapa pun, bukan perilaku satu orang. Kejadian buatan dipakai dalam eksperimen lama.",
+        "en": "The 2019 study looked at the chance that anybody would help, not at how one person behaves. It was the earlier experiments that used staged emergencies."
+      }
+    },
+    {
+      "id": 36,
+      "jenis": "pilihan",
+      "p": "9",
+      "tanya": "The word \"staple\" in the passage is closest in meaning to",
+      "pilihan": [
+        "regular feature",
+        "minor detail",
+        "disputed claim",
+        "recent addition"
+      ],
+      "jawab": [
+        "regular feature"
+      ],
+      "bukti": {
+        "p": "9",
+        "kutip": "The finding, known as the bystander effect, became a staple of psychology textbooks."
+      },
+      "bahas": {
+        "id": "\"Staple\" berarti sesuatu yang selalu ada atau menjadi bagian pokok. Temuan yang berpengaruh itu rutin dimuat di buku teks.",
+        "en": "A \"staple\" is something that is regularly included. This influential finding came to appear in textbooks as a matter of course."
+      }
+    },
+    {
+      "id": 37,
+      "jenis": "pilihan",
+      "p": "9",
+      "tanya": "Why does the author mention how safe people feel in the three cities?",
+      "pilihan": [
+        "To explain why one city had fewer conflicts than the others",
+        "To argue that cameras are needed most in dangerous areas",
+        "To show that the pattern holds in quite different settings",
+        "To suggest that bystanders have made the streets safer"
+      ],
+      "jawab": [
+        "To show that the pattern holds in quite different settings"
+      ],
+      "bukti": {
+        "p": "9",
+        "kutip": "The rate was similar in all three cities, although they differ greatly in how safe people feel in public."
+      },
+      "bahas": {
+        "id": "Kata \"although\" menekankan bahwa hasilnya tetap serupa walaupun keadaan kotanya berbeda. Jumlah konflik per kota tidak dibandingkan.",
+        "en": "\"Although\" stresses that the rate stayed similar despite the differences between the cities. The number of conflicts in each city is not compared."
+      }
+    },
+    {
+      "id": 38,
+      "jenis": "pilihan",
+      "p": "9",
+      "tanya": "What does the passage imply about the bystander effect and the 2019 results?",
+      "pilihan": [
+        "They conflict because the early experiments were poorly designed.",
+        "Both can be true because they answer different questions.",
+        "They differ because people have become kinder since the 1960s.",
+        "Both suggest that a victim is safer when few people are present."
+      ],
+      "jawab": [
+        "Both can be true because they answer different questions."
+      ],
+      "bukti": {
+        "p": "9",
+        "kutip": "Each member of a crowd may indeed feel less obliged to act, but a crowd also contains more potential helpers."
+      },
+      "bahas": {
+        "id": "Satu orang mungkin kurang terdorong menolong, tetapi kelompok yang besar tetap lebih mungkin memiliki penolong. Jadi kedua temuan bisa sama-sama benar, dan kerumunan justru menambah peluang ditolong.",
+        "en": "One person may feel less responsible while the group as a whole is still more likely to include a helper, so the findings are compatible. The 2019 study found that more bystanders made help likelier, not less likely."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "c12d0d008bdcea64"
+  }
+}

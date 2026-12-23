@@ -1,5 +1,6 @@
 import { contoh } from '../contoh.mjs';
 import { LAYAR } from '../daftar-layar.mjs';
+import { bukaLayar } from '../layar.mjs';
 
 export default ({ uji, pastikan, siapkan }) => {
   uji('isian awal sampai Hari Ini', async ({ pg, alamat }) => {
@@ -22,7 +23,7 @@ export default ({ uji, pastikan, siapkan }) => {
     for (const bahasa of ['id', 'en']) for (const [tes, layar] of Object.entries(LAYAR)) {
       await siapkan(pg, alamat, { tes, bahasa, ...contoh(tes) });
       for (const l of layar) {
-        await pg.goto(`${alamat}#/${l}`);
+        await bukaLayar(pg, alamat, l, 60);
         await pg.locator('main h1').waitFor();
         const lebih = await pg.evaluate(() => document.documentElement.scrollWidth - innerWidth);
         pastikan(lebih <= 0, `${l} ${tes} ${bahasa} meluber ${lebih} px`);

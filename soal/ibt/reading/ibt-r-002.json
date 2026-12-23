@@ -1,0 +1,889 @@
+{
+  "skema": 1,
+  "id": "ibt-r-002",
+  "tes": [
+    "ibt"
+  ],
+  "bagian": "reading",
+  "judul": "Reading Set 2",
+  "tingkat": 3,
+  "menit": 20,
+  "status": "tayang",
+  "sumber": [
+    "https://www.nps.gov/subjects/caves/speleothems.htm",
+    "https://blog.nationalmuseum.ch/en/2026/03/the-swiss-alchemist-who-invented-a-new-shade-of-blue/",
+    "https://en.wikipedia.org/wiki/Prussian_blue",
+    "https://en.wikipedia.org/wiki/Sea_otter",
+    "https://theconversation.com/tulip-mania-the-classic-story-of-a-dutch-financial-bubble-is-mostly-wrong-91413"
+  ],
+  "tahap": {
+    "satu": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "mudah": [
+      "5",
+      "6",
+      "7"
+    ],
+    "sulit": [
+      "8",
+      "9"
+    ]
+  },
+  "teks": [
+    {
+      "p": "1",
+      "jenis": "lengkapi",
+      "judul": "Stone Shapes in Caves",
+      "isi": "Many limestone caves are famous for stone shapes that hang from the ceiling like icicles. They begin to {1} when water carrying dissolved {2} passes {3} cracks in the rock. Each drop leaves {4} a very thin ring of stone before it falls to the {5}. Over a long {6}, the rings build up into a hollow {7}. The falling drops still contain some mineral material, so {8} stone shape slowly grows upward from below. Eventually, the two may {9} and join, creating a solid column that {10} the top and bottom of the cave."
+    },
+    {
+      "p": "2",
+      "jenis": "harian",
+      "rupa": "pengumuman",
+      "judul": "Notice to Residents of Alder Hall",
+      "isi": "The hot water will be turned off on Thursday, March 5, from 9 a.m. to about 3 p.m. while workers replace a pump in the basement. Cold water will not be affected.\n\nIf you need a hot shower during these hours, you may use the locker rooms in Fielding Gym. The desk staff will let you in if you show your Alder Hall room key. No towels are provided, so please bring your own.\n\nThe laundry room will also be closed until Friday morning.\n\nAlder Hall Office"
+    },
+    {
+      "p": "3",
+      "jenis": "harian",
+      "rupa": "email",
+      "judul": "Museum visit on Friday",
+      "isi": "To: Students in History 214\nFrom: Professor Ines Calloway\nSubject: Museum visit on Friday\n\nDear all,\n\nOur visit to the Harbor Museum will go ahead this Friday, but the museum's guide is free only in the morning. We will therefore meet at 9:30 instead of 1:00. I know that some of you have a chemistry class then. Please do not skip it. The exhibit is open until the end of the month, so you may go on your own and use the audio guide.\n\nEveryone should write a page about one object from the exhibit. Admission is free with your student ID, but the audio guide costs $4. Keep your receipt, and the department will pay you back.\n\nProfessor Calloway"
+    },
+    {
+      "p": "4",
+      "jenis": "akademik",
+      "judul": "A Blue Made by Mistake",
+      "isi": "For centuries, European painters who wanted a bright, lasting blue had few choices. The best was ultramarine, which was made by grinding lapis lazuli, a stone brought all the way from Afghanistan. It was so expensive that it was often reserved for important figures, such as the Virgin Mary, and paying for it was a way for a patron to display wealth.\n\nThat situation changed because of a mistake in Berlin in the early 1700s. According to the traditional account, a color maker named Johann Jacob Diesbach was preparing a red dye from insects. One of his ingredients, potash, came from another man's laboratory, where it had been in contact with animal blood. Instead of red, Diesbach obtained a deep blue. Historians have found it hard to confirm this story, but the new pigment, later called Prussian blue, was real enough. It was strong and lasting, and, above all, it was cheap.\n\nThe pigment soon appeared in European paintings, and its use eventually spread much further. Imported into Japan, it gave Katsushika Hokusai the blue of his famous wave. Engineers' drawings were once copied by a process that formed the pigment on paper, which is why such plans are called blueprints. More recently, doctors have given it to people poisoned by certain metals. Few laboratory errors have proved so useful."
+    },
+    {
+      "p": "5",
+      "jenis": "harian",
+      "rupa": "media sosial",
+      "judul": "Riverton Campus Garden",
+      "isi": "Posted today at 8:10 a.m.\n\nGood news! We have more tomatoes than we can eat, so we are giving them away. Come to the garden behind the Science Building today between noon and 2 p.m. and take some home. They are free, but please bring your own bag.\n\nWe also need help. Every Saturday at 10 a.m., our members water the plants and pull out weeds. New people are always welcome, and we have extra gloves for everyone. If you want to join us, just come on Saturday. You do not need to sign up."
+    },
+    {
+      "p": "6",
+      "jenis": "harian",
+      "rupa": "jadwal",
+      "judul": "Lakeside Pool: Winter Hours",
+      "isi": "January 6 to March 20\n\nMonday to Friday\n6:30 a.m. to 9:00 a.m.: Open to all students\n12:00 p.m. to 2:00 p.m.: Open to all students\n5:00 p.m. to 7:00 p.m.: Swim team only\n\nSaturday\n10:00 a.m. to 1:00 p.m.: Open to all students\n1:30 p.m. to 2:30 p.m.: Lessons for beginners\n\nSunday: Closed\n\nStudents swim free. Guests pay $5 and must come with a student. Would you like to join the Saturday lesson? Write your name on the list at the front desk by Thursday. The class is small, so please do not wait too long."
+    },
+    {
+      "p": "7",
+      "jenis": "akademik",
+      "judul": "The Sea Otter and Its Forest",
+      "isi": "Sea otters live along the coasts of the northern Pacific Ocean. In one important way, they are different from whales and seals. Those animals have a thick layer of fat that keeps them warm. Sea otters do not. Instead, they have the thickest fur of any animal in the world.\n\nOtters dive to the bottom of the sea to find food, such as crabs, clams, and sea urchins. They are also among the few mammals that use tools. An otter often floats on its back with a rock on its chest and hits a shell against the rock until it opens.\n\nTheir fur almost caused them to disappear. From the 1700s, hunters killed huge numbers of otters and sold the fur. By 1911, perhaps only 1,000 to 2,000 were left. In that year, four countries agreed to stop the hunting. After that, the number of otters slowly began to grow.\n\nThis was good news for other sea life, too. Sea urchins eat kelp, a very large seaweed that grows in thick underwater forests. In places without otters, the number of urchins often grows, and they may destroy a whole kelp forest. When otters return, they eat the urchins, and the kelp can grow again. Kelp forests give many other animals food and shelter. So, by looking for its dinner, the otter helps to protect a whole community."
+    },
+    {
+      "p": "8",
+      "jenis": "harian",
+      "rupa": "email",
+      "judul": "Your study abroad application",
+      "isi": "To: Devon Achterberg\nFrom: Rosalind Meeks, Study Abroad Office\nSubject: Your application\n\nDear Devon,\n\nYour essay for the fall program in Lisbon made a strong impression on the committee, and we would like to offer you a place, subject to one condition.\n\nYour transcript shows an incomplete grade in Statistics. Unless this is resolved by May 10, we will have to give your place to someone on the waiting list. Your instructor has told us that she is willing to accept your missing project until May 3.\n\nPlease note that the host university no longer houses visiting students. Although we can send you a list of approved landlords, you would sign your own rental contract, and deposits are rarely refundable. I would therefore hold off on committing to a room until your grade is final.\n\nPlease let me know by Friday whether you still wish to go.\n\nRegards,\nRosalind Meeks"
+    },
+    {
+      "p": "9",
+      "jenis": "akademik",
+      "judul": "The Tulip Crash Reconsidered",
+      "isi": "Few episodes in financial history are invoked as readily as the Dutch \"tulip mania\" of the 1630s. In the familiar version, an entire nation, from aristocrats to chimney sweeps, gambled on flower bulbs until prices collapsed in February 1637, leaving ruined speculators and a crippled economy.\n\nThe historian Anne Goldgar, who spent years in Dutch archives, found little to support this tale. Prices did soar and then collapse, and the rarest bulbs cost as much as a fine house. Yet she could identify only 37 people who had spent more than 300 guilders, about what a master craftsman earned in a year, and nearly all of them were wealthy merchants. Because the bulbs were still in the ground when the market fell, payment was not yet due, so losses existed largely on paper. Goldgar did not find a single person whose bankruptcy could be traced to tulips.\n\nWhere, then, did the legend come from? Soon after the crash, satirical songs and pamphlets mocked the traders. Later writers borrowed from this material, and in 1841 Charles Mackay, drawing on one of them, retold the story in a hugely successful book that is still echoed on financial websites. The tale endures, perhaps, less because it is accurate than because it is convenient: it offers a warning about greed that can be attached to whatever investment is currently in fashion."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "lengkapi",
+      "p": "1",
+      "tanya": "fo__",
+      "awal": "fo",
+      "jawab": [
+        "form"
+      ],
+      "bahas": {
+        "id": "\"Begin to\" diikuti bentuk dasar. \"Form\" di sini berarti terbentuk.",
+        "en": "\"Begin to\" takes a base verb. Here \"form\" means to come into existence."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "lengkapi",
+      "p": "1",
+      "tanya": "mine____",
+      "awal": "mine",
+      "jawab": [
+        "minerals"
+      ],
+      "bahas": {
+        "id": "Air membawa mineral yang terlarut dari batuan. Bentuk jamak dipakai karena tidak ada kata sandang.",
+        "en": "The water carries dissolved minerals from the rock. The plural is used because there is no article."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "lengkapi",
+      "p": "1",
+      "tanya": "thr____",
+      "awal": "thr",
+      "jawab": [
+        "through"
+      ],
+      "bahas": {
+        "id": "Air melewati celah di batu, jadi \"passes through cracks\".",
+        "en": "Water goes in one side of a crack and out the other, so it \"passes through\" the cracks."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "lengkapi",
+      "p": "1",
+      "tanya": "beh___",
+      "awal": "beh",
+      "jawab": [
+        "behind"
+      ],
+      "bahas": {
+        "id": "\"Leave behind\" berarti meninggalkan sesuatu setelah pergi. Tetesan meninggalkan cincin batu tipis.",
+        "en": "\"Leave behind\" means to let something remain after moving away. Each drop leaves a thin ring of stone."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "lengkapi",
+      "p": "1",
+      "tanya": "fl___",
+      "awal": "fl",
+      "jawab": [
+        "floor"
+      ],
+      "bahas": {
+        "id": "Tetesan jatuh dari langit-langit ke lantai gua.",
+        "en": "The drop falls from the ceiling to the floor of the cave."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "lengkapi",
+      "p": "1",
+      "tanya": "per___",
+      "awal": "per",
+      "jawab": [
+        "period"
+      ],
+      "bahas": {
+        "id": "\"Over a long period\" berarti dalam waktu yang lama.",
+        "en": "\"Over a long period\" means during a long stretch of time."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "lengkapi",
+      "p": "1",
+      "tanya": "tu__",
+      "awal": "tu",
+      "jawab": [
+        "tube"
+      ],
+      "bahas": {
+        "id": "Cincin yang bertumpuk membentuk pipa berongga, yaitu \"a hollow tube\".",
+        "en": "Rings that build up one after another make a hollow tube."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "lengkapi",
+      "p": "1",
+      "tanya": "ano____",
+      "awal": "ano",
+      "jawab": [
+        "another"
+      ],
+      "bahas": {
+        "id": "\"Stone shape\" tunggal dan ini bentuk yang kedua, jadi \"another\", yang tidak perlu kata sandang lagi.",
+        "en": "\"Stone shape\" is singular and this is a second one, so \"another\" fits without a further article."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "lengkapi",
+      "p": "1",
+      "tanya": "to___",
+      "awal": "to",
+      "jawab": [
+        "touch"
+      ],
+      "bahas": {
+        "id": "Bentuk dari atas dan dari bawah akhirnya bersentuhan lalu menyatu.",
+        "en": "The shape from above and the one from below finally touch and then join."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "lengkapi",
+      "p": "1",
+      "tanya": "conn____",
+      "awal": "conn",
+      "jawab": [
+        "connects"
+      ],
+      "bahas": {
+        "id": "\"Column\" tunggal, jadi kata kerjanya berakhiran -s. Tiang itu menghubungkan bagian atas dan bawah gua.",
+        "en": "\"Column\" is singular, so the verb ends in -s. The column joins the top and bottom of the cave."
+      }
+    },
+    {
+      "id": 11,
+      "jenis": "pilihan",
+      "p": "2",
+      "tanya": "Why will there be no hot water on Thursday?",
+      "pilihan": [
+        "A pipe in the gym has broken.",
+        "A piece of equipment is being replaced.",
+        "The basement has filled with water.",
+        "The laundry room is being painted."
+      ],
+      "jawab": [
+        "A piece of equipment is being replaced."
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "The hot water will be turned off on Thursday, March 5, from 9 a.m. to about 3 p.m. while workers replace a pump in the basement."
+      },
+      "bahas": {
+        "id": "Pekerja mengganti pompa di ruang bawah tanah. Pengumuman tidak menyebut kebocoran atau banjir.",
+        "en": "Workers are replacing a pump in the basement. The notice says nothing about a broken pipe or a flood."
+      }
+    },
+    {
+      "id": 12,
+      "jenis": "pilihan",
+      "p": "2",
+      "tanya": "What should residents take with them if they want to shower at the gym?",
+      "pilihan": [
+        "A towel and their room key",
+        "A towel and their student ID",
+        "Their room key and some money",
+        "Their gym card and a towel"
+      ],
+      "jawab": [
+        "A towel and their room key"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "The desk staff will let you in if you show your Alder Hall room key. No towels are provided, so please bring your own."
+      },
+      "bahas": {
+        "id": "Penghuni masuk dengan menunjukkan kunci kamar dan harus membawa handuk sendiri. Kartu mahasiswa dan kartu gym tidak disebut.",
+        "en": "Residents get in by showing their room key, and they must bring their own towel. A student ID or gym card is not mentioned."
+      }
+    },
+    {
+      "id": 13,
+      "jenis": "pilihan",
+      "p": "3",
+      "tanya": "What is the main purpose of the email?",
+      "pilihan": [
+        "To explain why a visit has been canceled",
+        "To ask students which day they prefer",
+        "To correct a mistake about a paper",
+        "To tell students about a new meeting time"
+      ],
+      "jawab": [
+        "To tell students about a new meeting time"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "We will therefore meet at 9:30 instead of 1:00."
+      },
+      "bahas": {
+        "id": "Kunjungan tetap berjalan, tetapi jamnya berubah dari 1.00 menjadi 9.30. Kunjungan itu tidak dibatalkan.",
+        "en": "The visit will still take place, but the time has moved from 1:00 to 9:30. It has not been canceled."
+      }
+    },
+    {
+      "id": 14,
+      "jenis": "pilihan",
+      "p": "3",
+      "tanya": "What does the professor want students with a chemistry class to do?",
+      "pilihan": [
+        "Leave the chemistry class early",
+        "Join the group in the afternoon",
+        "Visit the museum at another time",
+        "Write about something else"
+      ],
+      "jawab": [
+        "Visit the museum at another time"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "The exhibit is open until the end of the month, so you may go on your own and use the audio guide."
+      },
+      "bahas": {
+        "id": "Mereka diminta tetap masuk kelas dan pergi sendiri di lain waktu. Tidak ada rombongan sore karena pemandunya hanya bisa pagi hari.",
+        "en": "They should attend their class and go to the museum on their own later. There is no afternoon group, because the guide is free only in the morning."
+      }
+    },
+    {
+      "id": 15,
+      "jenis": "pilihan",
+      "p": "3",
+      "tanya": "What does the professor say about the audio guide?",
+      "pilihan": [
+        "It is included in the price of admission.",
+        "Students can get back the money they spend on it.",
+        "Students must use it to write their page.",
+        "It is available only in the morning."
+      ],
+      "jawab": [
+        "Students can get back the money they spend on it."
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "Keep your receipt, and the department will pay you back."
+      },
+      "bahas": {
+        "id": "Panduan audio berharga $4, tetapi jurusan akan menggantinya bila ada kuitansi. Yang hanya bisa pagi hari adalah pemandu museum.",
+        "en": "The audio guide costs $4, but the department will repay students who keep the receipt. It is the museum's guide, a person, who is free only in the morning."
+      }
+    },
+    {
+      "id": 16,
+      "jenis": "pilihan",
+      "p": "4",
+      "tanya": "What is the main idea of the passage?",
+      "pilihan": [
+        "An accident gave the world an affordable blue with many uses.",
+        "European painters were slow to accept colors made in laboratories.",
+        "Ultramarine was a better pigment than those that replaced it.",
+        "Berlin became the center of European painting in the 1700s."
+      ],
+      "jawab": [
+        "An accident gave the world an affordable blue with many uses."
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "Few laboratory errors have proved so useful."
+      },
+      "bahas": {
+        "id": "Bacaan bercerita tentang biru yang ditemukan karena kesalahan, harganya murah, lalu dipakai di banyak bidang. Pelukis Eropa justru segera memakainya.",
+        "en": "The passage tells how a blue discovered by mistake proved cheap and came to be used in many fields. European painters in fact adopted it soon."
+      }
+    },
+    {
+      "id": 17,
+      "jenis": "pilihan",
+      "p": "4",
+      "tanya": "According to the traditional account, why did Diesbach obtain a blue color?",
+      "pilihan": [
+        "He added ultramarine to a red dye.",
+        "He used the wrong kind of insect.",
+        "One of his ingredients was not pure.",
+        "He was trying to copy a blue stone."
+      ],
+      "jawab": [
+        "One of his ingredients was not pure."
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "One of his ingredients, potash, came from another man's laboratory, where it had been in contact with animal blood."
+      },
+      "bahas": {
+        "id": "Potash yang dipakainya sudah tercampur darah hewan. Ia sedang membuat warna merah, bukan meniru batu biru.",
+        "en": "The potash he used had been in contact with animal blood. He was trying to make red, not to copy a blue stone."
+      }
+    },
+    {
+      "id": 18,
+      "jenis": "pilihan",
+      "p": "4",
+      "tanya": "The phrase \"reserved for\" in the passage is closest in meaning to",
+      "pilihan": [
+        "hidden from",
+        "copied from",
+        "sold to",
+        "kept for"
+      ],
+      "jawab": [
+        "kept for"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "It was so expensive that it was often reserved for important figures, such as the Virgin Mary"
+      },
+      "bahas": {
+        "id": "\"Reserved for\" berarti disimpan khusus untuk. Karena mahal, warna itu hanya dipakai untuk tokoh penting dalam lukisan.",
+        "en": "\"Reserved for\" means set aside for a special use. Because it was costly, the color was kept for important figures in a painting."
+      }
+    },
+    {
+      "id": 19,
+      "jenis": "pilihan",
+      "p": "4",
+      "tanya": "Why does the author mention blueprints?",
+      "pilihan": [
+        "To explain how Hokusai planned his famous picture",
+        "To give an example of the pigment's use outside painting",
+        "To show that engineers produced a better blue",
+        "To describe how the pigment reached Japan"
+      ],
+      "jawab": [
+        "To give an example of the pigment's use outside painting"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "Engineers' drawings were once copied by a process that formed the pigment on paper, which is why such plans are called blueprints."
+      },
+      "bahas": {
+        "id": "Kalimat sebelumnya menyatakan bahwa pemakaiannya menyebar lebih jauh. Salinan gambar teknik adalah contohnya, di luar seni lukis.",
+        "en": "The paragraph says that the use of the pigment \"spread much further\". Copies of engineers' drawings are an example from outside painting."
+      }
+    },
+    {
+      "id": 20,
+      "jenis": "pilihan",
+      "p": "4",
+      "tanya": "What does the author suggest about the story of Diesbach's discovery?",
+      "pilihan": [
+        "It may not be completely accurate.",
+        "It was first told by Diesbach himself.",
+        "It was invented in order to sell the pigment.",
+        "It has been shown to be false."
+      ],
+      "jawab": [
+        "It may not be completely accurate."
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "Historians have found it hard to confirm this story"
+      },
+      "bahas": {
+        "id": "Sejarawan sulit memastikan cerita itu, jadi mungkin tidak seluruhnya tepat. Sulit dipastikan tidak sama dengan terbukti salah.",
+        "en": "Historians have found the story hard to confirm, so it may not be entirely accurate. That is not the same as having been proved false."
+      }
+    },
+    {
+      "id": 21,
+      "jenis": "pilihan",
+      "p": "5",
+      "tanya": "Why is the garden giving away tomatoes?",
+      "pilihan": [
+        "It is going to close soon.",
+        "It wants to thank its members.",
+        "It could not sell them.",
+        "It has too many of them."
+      ],
+      "jawab": [
+        "It has too many of them."
+      ],
+      "bukti": {
+        "p": "5",
+        "kutip": "We have more tomatoes than we can eat, so we are giving them away."
+      },
+      "bahas": {
+        "id": "Tomatnya lebih banyak daripada yang bisa dimakan anggota. Unggahan itu tidak menyebut penjualan.",
+        "en": "There are more tomatoes than the members can eat. The post does not mention selling them."
+      }
+    },
+    {
+      "id": 22,
+      "jenis": "pilihan",
+      "p": "5",
+      "tanya": "What should people do if they want to help in the garden?",
+      "pilihan": [
+        "Write their name on a list",
+        "Buy a pair of gloves",
+        "Go there on Saturday morning",
+        "Come today at noon"
+      ],
+      "jawab": [
+        "Go there on Saturday morning"
+      ],
+      "bukti": {
+        "p": "5",
+        "kutip": "If you want to join us, just come on Saturday."
+      },
+      "bahas": {
+        "id": "Orang yang ingin membantu cukup datang hari Sabtu pukul 10 pagi. Tidak perlu mendaftar, dan sarung tangan sudah ada.",
+        "en": "Helpers can just come on Saturday at 10 a.m. They do not need to sign up, and the garden has gloves for them."
+      }
+    },
+    {
+      "id": 23,
+      "jenis": "pilihan",
+      "p": "6",
+      "tanya": "Marco is a student, but he is not on the swim team. When can he NOT use the pool?",
+      "pilihan": [
+        "On Tuesday at 6 p.m.",
+        "On Monday at 7 a.m.",
+        "On Friday at 1 p.m.",
+        "On Saturday at 11 a.m."
+      ],
+      "jawab": [
+        "On Tuesday at 6 p.m."
+      ],
+      "bukti": {
+        "p": "6",
+        "kutip": "5:00 p.m. to 7:00 p.m.: Swim team only"
+      },
+      "bahas": {
+        "id": "Senin sampai Jumat pukul 5 sampai 7 sore hanya untuk tim renang. Tiga waktu lainnya terbuka untuk semua mahasiswa.",
+        "en": "From Monday to Friday, 5 to 7 p.m. is only for the swim team. The other three times are open to all students."
+      }
+    },
+    {
+      "id": 24,
+      "jenis": "pilihan",
+      "p": "6",
+      "tanya": "What must a student do to take the Saturday lesson?",
+      "pilihan": [
+        "Pay $5 at the front desk",
+        "Put their name on a list by Thursday",
+        "Come to the pool with a guest",
+        "Join the swim team first"
+      ],
+      "jawab": [
+        "Put their name on a list by Thursday"
+      ],
+      "bukti": {
+        "p": "6",
+        "kutip": "Write your name on the list at the front desk by Thursday."
+      },
+      "bahas": {
+        "id": "Mahasiswa harus menulis namanya di daftar paling lambat hari Kamis. Biaya $5 hanya untuk tamu.",
+        "en": "Students must write their name on the list by Thursday. The $5 fee is only for guests."
+      }
+    },
+    {
+      "id": 25,
+      "jenis": "pilihan",
+      "p": "7",
+      "tanya": "What is the main idea of the passage?",
+      "pilihan": [
+        "Sea otters are better at finding food than whales and seals are.",
+        "People still hunt sea otters because their fur is worth a lot of money.",
+        "Sea otters were almost lost, and they are important to life in the sea.",
+        "Kelp forests grow best in places where there are many sea urchins."
+      ],
+      "jawab": [
+        "Sea otters were almost lost, and they are important to life in the sea."
+      ],
+      "bukti": {
+        "p": "7",
+        "kutip": "So, by looking for its dinner, the otter helps to protect a whole community."
+      },
+      "bahas": {
+        "id": "Bacaan menceritakan berang-berang laut yang hampir punah dan manfaatnya bagi hutan kelp. Perburuannya sudah dihentikan sejak 1911.",
+        "en": "The passage tells how sea otters nearly disappeared and how they help kelp forests. The countries agreed to stop the hunting in 1911."
+      }
+    },
+    {
+      "id": 26,
+      "jenis": "pilihan",
+      "p": "7",
+      "tanya": "According to the passage, what does a sea otter use a rock for?",
+      "pilihan": [
+        "Opening hard shells",
+        "Catching crabs",
+        "Staying under the water",
+        "Breaking pieces of kelp"
+      ],
+      "jawab": [
+        "Opening hard shells"
+      ],
+      "bukti": {
+        "p": "7",
+        "kutip": "An otter often floats on its back with a rock on its chest and hits a shell against the rock until it opens."
+      },
+      "bahas": {
+        "id": "Berang-berang memukulkan cangkang ke batu sampai terbuka. Saat itu ia mengapung, bukan menyelam.",
+        "en": "The otter hits a shell against the rock until the shell opens. It does this while it is floating, not under the water."
+      }
+    },
+    {
+      "id": 27,
+      "jenis": "pilihan",
+      "p": "7",
+      "tanya": "The word \"shelter\" in the passage is closest in meaning to",
+      "pilihan": [
+        "open water",
+        "warm weather",
+        "bright color",
+        "a safe place"
+      ],
+      "jawab": [
+        "a safe place"
+      ],
+      "bukti": {
+        "p": "7",
+        "kutip": "Kelp forests give many other animals food and shelter."
+      },
+      "bahas": {
+        "id": "\"Shelter\" berarti tempat berlindung. Hutan kelp memberi hewan makanan dan tempat yang aman.",
+        "en": "\"Shelter\" is a place that protects you. Kelp forests give animals food and somewhere safe to live."
+      }
+    },
+    {
+      "id": 28,
+      "jenis": "pilihan",
+      "p": "7",
+      "tanya": "What is the purpose of the last paragraph?",
+      "pilihan": [
+        "To give another reason why people hunted otters",
+        "To explain how otters help other living things",
+        "To describe how otters teach their young",
+        "To compare kelp with other sea plants"
+      ],
+      "jawab": [
+        "To explain how otters help other living things"
+      ],
+      "bukti": {
+        "p": "7",
+        "kutip": "When otters return, they eat the urchins, and the kelp can grow again."
+      },
+      "bahas": {
+        "id": "Paragraf terakhir menunjukkan bahwa otter memakan bulu babi sehingga kelp dan hewan lain tertolong. Perburuan dibahas di paragraf sebelumnya.",
+        "en": "The last paragraph shows that otters eat urchins, which helps kelp and the animals that need it. Hunting is the topic of the paragraph before it."
+      }
+    },
+    {
+      "id": 29,
+      "jenis": "pilihan",
+      "p": "7",
+      "tanya": "What would probably happen if all the otters left an area?",
+      "pilihan": [
+        "There would be fewer sea urchins.",
+        "Hunters would come back.",
+        "Other animals would find more food.",
+        "There would be less kelp."
+      ],
+      "jawab": [
+        "There would be less kelp."
+      ],
+      "bukti": {
+        "p": "7",
+        "kutip": "In places without otters, the number of urchins often grows, and they may destroy a whole kelp forest."
+      },
+      "bahas": {
+        "id": "Tanpa otter, bulu babi bertambah banyak dan memakan kelp. Hewan lain justru kehilangan makanan dan tempat berlindung.",
+        "en": "Without otters, urchins become more numerous and eat the kelp. Other animals would then lose food and shelter."
+      }
+    },
+    {
+      "id": 30,
+      "jenis": "pilihan",
+      "p": "8",
+      "tanya": "What is the main purpose of the email?",
+      "pilihan": [
+        "To reject Devon because of a low grade",
+        "To offer Devon a place that is not yet guaranteed",
+        "To ask Devon to revise the essay",
+        "To recommend a different program to Devon"
+      ],
+      "jawab": [
+        "To offer Devon a place that is not yet guaranteed"
+      ],
+      "bukti": {
+        "p": "8",
+        "kutip": "we would like to offer you a place, subject to one condition"
+      },
+      "bahas": {
+        "id": "\"Subject to one condition\" berarti tawaran itu berlaku hanya bila syaratnya dipenuhi. Esainya dipuji, bukan diminta diperbaiki.",
+        "en": "\"Subject to one condition\" means that the offer depends on something. The essay is praised, so no revision is requested."
+      }
+    },
+    {
+      "id": 31,
+      "jenis": "pilihan",
+      "p": "8",
+      "tanya": "What condition is attached to the offer?",
+      "pilihan": [
+        "Devon must improve his application essay.",
+        "Devon must find a room and pay a deposit.",
+        "Devon's Statistics grade must be settled in time.",
+        "Devon must first join the waiting list."
+      ],
+      "jawab": [
+        "Devon's Statistics grade must be settled in time."
+      ],
+      "bukti": {
+        "p": "8",
+        "kutip": "Unless this is resolved by May 10, we will have to give your place to someone on the waiting list."
+      },
+      "bahas": {
+        "id": "\"This\" adalah nilai Statistics yang belum lengkap. Kamar justru disarankan dipesan belakangan, setelah nilainya pasti.",
+        "en": "\"This\" refers to the incomplete Statistics grade. Renting a room is not a condition; the advice is to wait until the grade is final."
+      }
+    },
+    {
+      "id": 32,
+      "jenis": "pilihan",
+      "p": "8",
+      "tanya": "Why does Rosalind advise Devon to wait before renting a room?",
+      "pilihan": [
+        "Devon could lose money if the trip does not happen.",
+        "Rooms are likely to become cheaper later.",
+        "The list of approved landlords is not ready.",
+        "The host university might offer him housing."
+      ],
+      "jawab": [
+        "Devon could lose money if the trip does not happen."
+      ],
+      "bukti": {
+        "p": "8",
+        "kutip": "deposits are rarely refundable. I would therefore hold off on committing to a room until your grade is final."
+      },
+      "bahas": {
+        "id": "Uang muka jarang dikembalikan. Bila nilainya tidak beres dan ia batal berangkat, uang itu bisa hilang. Universitas tujuan sudah tidak menyediakan tempat tinggal.",
+        "en": "Deposits are rarely returned, so Devon could lose one if the grade is not resolved and the trip is off. The host university no longer houses visiting students."
+      }
+    },
+    {
+      "id": 33,
+      "jenis": "pilihan",
+      "p": "8",
+      "tanya": "What is implied about Devon's Statistics instructor?",
+      "pilihan": [
+        "She helped with the application essay.",
+        "She thinks that Devon should not go abroad.",
+        "She has already sent in his final grade.",
+        "She is giving Devon another chance to finish the work."
+      ],
+      "jawab": [
+        "She is giving Devon another chance to finish the work."
+      ],
+      "bukti": {
+        "p": "8",
+        "kutip": "Your instructor has told us that she is willing to accept your missing project until May 3."
+      },
+      "bahas": {
+        "id": "Pengajarnya masih mau menerima proyek yang belum dikumpulkan sampai 3 Mei. Nilainya masih belum lengkap, jadi belum dikirim.",
+        "en": "She will still accept the project that Devon did not hand in. The grade is incomplete, so a final one has not been sent."
+      }
+    },
+    {
+      "id": 34,
+      "jenis": "pilihan",
+      "p": "9",
+      "tanya": "What is the main idea of the passage?",
+      "pilihan": [
+        "Dutch merchants were unusually careful investors.",
+        "Tulip prices in the 1630s never actually rose very far.",
+        "A well-known story of financial ruin is largely a myth.",
+        "Satirical writing can help to prevent financial crises."
+      ],
+      "jawab": [
+        "A well-known story of financial ruin is largely a myth."
+      ],
+      "bukti": {
+        "p": "9",
+        "kutip": "The historian Anne Goldgar, who spent years in Dutch archives, found little to support this tale."
+      },
+      "bahas": {
+        "id": "Goldgar hampir tidak menemukan bukti bagi cerita yang terkenal itu. Harganya memang melonjak lalu jatuh, jadi bukan kenaikan harga yang dibantah.",
+        "en": "Goldgar found little evidence for the familiar tale of ruin. She accepts that prices soared and fell, so it is not the rise in prices that is denied."
+      }
+    },
+    {
+      "id": 35,
+      "jenis": "pilihan",
+      "p": "9",
+      "tanya": "According to the passage, why did the crash cause little real loss?",
+      "pilihan": [
+        "Traders had sold their houses in time.",
+        "The bulbs could be planted again.",
+        "Merchants were repaid by the state.",
+        "Buyers had not yet paid for the bulbs."
+      ],
+      "jawab": [
+        "Buyers had not yet paid for the bulbs."
+      ],
+      "bukti": {
+        "p": "9",
+        "kutip": "Because the bulbs were still in the ground when the market fell, payment was not yet due, so losses existed largely on paper."
+      },
+      "bahas": {
+        "id": "Pembayaran baru jatuh tempo setelah umbi diserahkan, jadi kerugiannya sebagian besar hanya di atas kertas. Bantuan negara tidak disebut.",
+        "en": "Payment was not due until later, so the losses were mostly on paper. The passage does not mention any repayment by the state."
+      }
+    },
+    {
+      "id": 36,
+      "jenis": "pilihan",
+      "p": "9",
+      "tanya": "The word \"invoked\" in the passage is closest in meaning to",
+      "pilihan": [
+        "forgotten",
+        "cited",
+        "investigated",
+        "regretted"
+      ],
+      "jawab": [
+        "cited"
+      ],
+      "bukti": {
+        "p": "9",
+        "kutip": "Few episodes in financial history are invoked as readily as the Dutch \"tulip mania\" of the 1630s."
+      },
+      "bahas": {
+        "id": "\"Invoked\" berarti disebut sebagai contoh atau alasan. Peristiwa ini mudah sekali dikutip orang, bukan diteliti.",
+        "en": "\"Invoked\" means mentioned as an example or in support of a point. The episode is readily cited; the passage does not say that it is readily investigated."
+      }
+    },
+    {
+      "id": 37,
+      "jenis": "pilihan",
+      "p": "9",
+      "tanya": "Why does the author mention what a master craftsman earned in a year?",
+      "pilihan": [
+        "To indicate how large a sum 300 guilders was",
+        "To prove that craftsmen never bought tulips",
+        "To suggest that merchants paid low wages",
+        "To explain why rare bulbs were hard to grow"
+      ],
+      "jawab": [
+        "To indicate how large a sum 300 guilders was"
+      ],
+      "bukti": {
+        "p": "9",
+        "kutip": "Yet she could identify only 37 people who had spent more than 300 guilders, about what a master craftsman earned in a year"
+      },
+      "bahas": {
+        "id": "Penghasilan setahun dipakai sebagai pembanding agar pembaca tahu nilai 300 guilder. Kalimat itu tidak menyatakan bahwa perajin tidak pernah membeli tulip.",
+        "en": "A year's earnings give readers a way to judge the value of 300 guilders. The sentence does not claim that craftsmen never bought tulips."
+      }
+    },
+    {
+      "id": 38,
+      "jenis": "pilihan",
+      "p": "9",
+      "tanya": "What does the author suggest about the lasting popularity of the tulip story?",
+      "pilihan": [
+        "It is likely to fade as new kinds of investment appear.",
+        "It shows how widely Goldgar's research has been read.",
+        "It depends more on the story's lesson than on its truth.",
+        "It results from recent discoveries in Dutch archives."
+      ],
+      "jawab": [
+        "It depends more on the story's lesson than on its truth."
+      ],
+      "bukti": {
+        "p": "9",
+        "kutip": "The tale endures, perhaps, less because it is accurate than because it is convenient"
+      },
+      "bahas": {
+        "id": "Cerita itu bertahan karena berguna sebagai peringatan tentang keserakahan, bukan karena benar. Investasi baru justru membuatnya terus dipakai.",
+        "en": "The story lasts because it is a handy warning about greed, not because it is accurate. New investments give people fresh reasons to repeat it."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "5d9b556ae33e92fd"
+  }
+}

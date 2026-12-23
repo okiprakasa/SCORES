@@ -5,10 +5,10 @@ import { setBahasa, bahasa, t } from './teks.js';
 import { $, ganti, h, tambah } from './util.js';
 import * as sync from './sync.js';
 
-export const APP_VERSION = '0.1.0';
+export const APP_VERSION = '0.2.0';
 const MENU = [['hariIni', 'hari-ini'], ['latihan', 'latihan'], ['kata', 'kata'], ['kemajuan', 'kemajuan'], ['setelan', 'setelan']];
 /** Layar di luar menu bawah dan menu yang disorot saat layar itu terbuka. */
-const LAIN = { mulai: 'hari-ini', tulis: 'latihan', susun: 'latihan', bicara: 'latihan', nilai: 'latihan' };
+const LAIN = { mulai: 'hari-ini', tulis: 'latihan', susun: 'latihan', bicara: 'latihan', soal: 'latihan', nilai: 'latihan' };
 
 let bersih = null; // penutup layar yang sedang tampil: menyimpan dan menghentikan pewaktu
 let urut = 0;

@@ -251,7 +251,7 @@ salah: <kalimat salah> => <perbaikan> [jenis]
 
 - Tampilan laptop: bacaan di kiri, soal di kanan. Tampilan HP: bacaan dan soal berpindah lewat tab, posisi gulir masing-masing tetap.
 - Bacaan bisa ditandai. Soal bisa diberi bendera untuk ditinjau.
-- **Mode belajar:** pembahasan langsung setelah menjawab, audio bisa diputar ulang, transkrip bisa dibuka.
+- **Mode belajar:** pembahasan langsung setelah menjawab, tidak menghitung skor, audio bisa diputar ulang, transkrip bisa dibuka.
 - **Mode tes:** berwaktu, audio diputar sekali, pembahasan di akhir. Tampilannya polos tanpa animasi dan warna ramai.
 - Setiap pembahasan menunjukkan **kalimat bukti** di bacaan atau transkrip dan alasan pilihan lain salah.
 - Penilaian isian singkat IELTS: huruf besar dan kecil diabaikan, ejaan harus benar, batas jumlah kata diperiksa, semua jawaban yang diterima tertulis di berkas soal.
@@ -263,6 +263,8 @@ salah: <kalimat salah> => <perbaikan> [jenis]
 - Kartu berisi kata, pengucapan, arti Indonesia, contoh kalimat, pasangan kata, dan audio.
 - Kata datang dari paket kata, dari bacaan (ketuk kata lalu **Simpan**), dan dari tulisan sendiri.
 - Lima kotak dengan jarak ulang 1, 3, 7, 16, dan 35 hari. Benar naik satu kotak, salah kembali ke kotak 1.
+- Kotak 1 dan 2 menanyakan arti dari kata. Kotak 3 sampai 5 menanyakan kata dari artinya, karena itu yang dipakai saat menulis dan berbicara.
+- **Sudah hafal** pada kata baru: kata langsung ke kotak 4, tidak memakai jatah harian, dan diganti kata lain.
 - Jarak ulang dipotong agar setiap kata muncul lagi paling lambat 3 hari sebelum tes.
 - Paling banyak 8 kata baru per hari. Bila ulangan menumpuk lebih dari 40, kata baru berhenti sementara.
 
@@ -347,6 +349,23 @@ Satu paket soal satu berkas JSON: `soal/<tes>/<bagian>/<id>.json`. Daftarnya di 
 | `diskusi` | `ibt/writing/ibt-diskusi-001` | `guru`, `teman[{nama, isi}]` (dua) |
 | `susun` | `ibt/writing/ibt-susun-001`, 10 soal | `tanya` = kalimat lawan bicara, `potongan` huruf kecil dan teracak (boleh satu pengecoh), `nama` = potongan yang memang berhuruf besar, `jawab` = semua susunan yang benar |
 | `interview` | `ibt/speaking/ibt-i-001`, 4 soal | `pengantar` di tingkat paket |
+
+**Soal berkunci** (Reading, Listening, Structure):
+
+| `jenis` | Dipakai untuk | Bentuk |
+|---|---|---|
+| `pilihan` | pilihan ganda | `pilihan[]`. `pilih: 2` bila harus memilih dua, dihitung dua nomor |
+| `tfng`, `ynng` | True/False/Not Given, Yes/No/Not Given | tanpa `pilihan` |
+| `heading` | judul paragraf | `tanya`: "Paragraph A". Daftar judul di `kelompok.pilihan`, lebih banyak daripada soalnya |
+| `cocok` | mencocokkan informasi, tokoh, atau akhir kalimat | pilihan bersama di `kelompok.pilihan`, mis. huruf paragraf |
+| `isian` | kalimat, ringkasan, catatan, tabel, jawaban singkat | `tanya` memuat `___` tepat sekali, `batasKata`, `angka: true` bila satu angka boleh ditambahkan |
+| `lengkapi` | TOEFL iBT Complete the Words | `teks.isi` memuat `{id}` di tempat katanya, `tanya` "set____" (garis bawah = huruf yang hilang), `awal` "set", `jawab` ["settled"], tanpa `bukti` |
+
+- `kelompok[]` di tingkat paket: `{id, petunjuk, pilihan?, judul?}`. Setiap soal menunjuk `kelompok`. Petunjuk berbahasa Inggris dan ditulis sendiri.
+- `teks[]`: `{p, isi}` per paragraf untuk IELTS. TOEFL iBT dan Listening: satu entri per teks, `{p, jenis, judul, isi}` dengan jenis `lengkapi`, `harian`, `akademik`, `percakapan`, `pengumuman`, `kuliah`, `tanggapan`, dan setiap soal menunjuk teksnya lewat `p`.
+- TOEFL iBT adaptif: `tahap: {satu: [p…], mudah: [p…], sulit: [p…]}`. Jumlah soal tiap tahap sama dengan `js/format-tes.js`.
+
+**Paket kata** di `soal/kata/<id>.json`: `{skema, id, judul: {id, en}, tes[], tingkat, status, kata: [{k, jenis, ipa, arti, contoh, pasangan[]}]}`. `k` huruf kecil dan unik di semua paket, `contoh` memuat kata itu, `pasangan` dua sampai empat. Daftarnya di `soal/kata.json`.
 
 - `tinjau` diisi `alat/uji-buta.mjs`, termasuk `sidik` isi soal. Soal yang diubah setelah uji buta harus diuji lagi. Paket beraudio juga butuh `tinjau.didengar` dari pemilik.
 - `soal/daftar.json` dibuat `node tests/cek-soal.mjs --daftar`, tidak diedit dengan tangan.

@@ -24,6 +24,7 @@ export const ganti = (el, ...anak) => { el.replaceChildren(...anakSah(anak)); re
 export const tanggal = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 export const geser = (tgl, n) => { const d = new Date(`${tgl}T12:00:00Z`); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
 export const selisih = (a, b) => Math.round((new Date(`${b}T12:00:00Z`) - new Date(`${a}T12:00:00Z`)) / 864e5);
+export const tglPendek = (tgl, bahasa) => new Date(`${tgl}T12:00:00Z`).toLocaleDateString(bahasa === 'en' ? 'en-GB' : 'id-ID', { day: 'numeric', month: 'short', timeZone: 'UTC' });
 export const tglPanjang = (tgl, bahasa) => new Date(`${tgl}T12:00:00Z`).toLocaleDateString(bahasa === 'en' ? 'en-GB' : 'id-ID', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 
 export const id = () => [...crypto.getRandomValues(new Uint8Array(10))].map((x) => x.toString(36).padStart(2, '0')).join('').slice(0, 16);

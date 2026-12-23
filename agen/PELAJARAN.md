@@ -9,3 +9,6 @@ Bentuk: `tanggal · yang terjadi · sebabnya · cara menghindarinya`
 2026-12-23 · uji sinkron lolos padahal kodenya salah · Firebase tiruan memulihkan sesi seketika · tiruan harus meniru jeda dan urutan aslinya
 2026-12-23 · catatan lama menimpa versi baru dari perangkat lain · layar menyimpan saat ditutup walaupun tidak ada ketikan · simpan hanya setelah ada perubahan, dan bandingkan `_u` sebelum menimpa
 2026-12-23 · latihan berjalan ganda karena ketuk dua kali · fungsi async dipanggil lagi sebelum selesai · kunci per langkah, dan uji dengan dua `click()` berurutan
+2026-12-24 · data pengguna terhapus saat luring · `catch(() => null)` menyamakan "gagal dimuat" dengan "sudah tidak ada" · bedakan keduanya, dan hapus hanya bila daftar resminya berhasil dibaca
+2026-12-24 · uji gagal atau lolos tergantung kecepatan · `count()` dibaca tepat setelah ketukan, sebelum layar digambar · tunggu dengan `waitFor()`, baru hitung
+2026-12-24 · penguji buta salah menyalin jawaban di 14 soal · 38 soal dikerjakan sekaligus tanpa memeriksa teksnya · suruh mencari kalimat buktinya dulu, dan baca ulang teks sebelum menyalahkan kunci

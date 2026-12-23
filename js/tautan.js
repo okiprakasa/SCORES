@@ -9,5 +9,7 @@ export const RESMI = [
   { tes: ['ibt'], nama: 'ETS: Speaking scoring guides (PDF)', url: 'https://www.ets.org/pdfs/toefl/toefl-ibt-speaking-rubrics.pdf', ket: 'skor' },
   { tes: ['itp'], nama: 'ETS: prepare for TOEFL ITP', url: 'https://www.ets.org/toefl/itp/prepare.html', ket: 'semua' },
 ];
+/** Tempat laporan soal. Isi laporan ditulis pengguna sendiri di sana. */
+export const ISSUE = 'https://github.com/okiprakasa/SCORES/issues/new';
 /** Nama buku yang lazim dipakai, untuk isian cepat. Isinya tidak pernah ada di aplikasi. */
 export const BUKU = { ielts: ['Cambridge IELTS 16', 'Cambridge IELTS 17', 'Cambridge IELTS 18', 'Cambridge IELTS 19', 'Cambridge IELTS 20'], ibt: ['The Official Guide to the TOEFL iBT Test', 'Official TOEFL iBT Tests'], itp: ['Longman TOEFL', 'Official Guide to the TOEFL ITP'] };

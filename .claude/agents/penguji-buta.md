@@ -21,7 +21,7 @@ For each file path you are given (`.buta/<id>.json`):
 ```
 
 - Copy the option text exactly. Use an array only when `pilih` is more than 1.
-- Gap fills: give the exact words, within `batasKata`.
+- Gap fills: give the exact words, within `batasKata`. If more than one wording from the text is equally right, give them all as an array: the key must accept every one. Do not add a note for that.
 - `catatan` holds real defects only. Leave it as `{}` when there are none. Use the key `"umum"` for a defect in the passage or the whole task.
 
 Reply with one line per file: the id, how many questions you answered, and how many notes. Do not repeat your answers.

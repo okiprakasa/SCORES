@@ -1,0 +1,294 @@
+{
+  "skema": 1,
+  "id": "ielts-ac-r-010",
+  "tes": [
+    "ielts-ac"
+  ],
+  "bagian": "reading",
+  "judul": "The Story of the Pencil",
+  "tingkat": 2,
+  "menit": 20,
+  "status": "tayang",
+  "sumber": [
+    "https://en.wikipedia.org/wiki/Pencil",
+    "https://www.madehow.com/Volume-1/Pencil.html",
+    "https://www.themarginalian.org/2013/06/24/history-of-the-pencil/",
+    "https://www.mentalfloss.com/article/648189/who-invented-the-pencil"
+  ],
+  "teks": [
+    {
+      "p": "A",
+      "isi": "The pencil is such an ordinary object that few of us wonder where it came from. More than 14 billion are made every year, and most of them are used, sharpened and forgotten. Yet the pencil has a surprising history, beginning with its name. The word comes from a Latin expression meaning \"little tail\", and in the Middle Ages it described a small brush that was used with ink. The Romans had also written with a stylus, a thin metal stick that scratched marks into wax."
+    },
+    {
+      "p": "B",
+      "isi": "The story of the modern pencil starts in the 1560s at Borrowdale, in the hills of northwest England. According to a popular account, a tree fell over and a large deposit of a dark, shiny material was found underneath it. This was graphite, and the Borrowdale supply was unusually pure and solid. It could easily be sawn into sticks, and to this day no other large deposit has been found in this solid form. It was so valuable that smuggling became common in the area. Because chemistry was still a young science, people believed that they had found a kind of lead, and they called it \"black lead\". Only in the late eighteenth century did scientists show that it was a form of carbon and name it after the Greek word for \"to write\". The old mistake has lasted: English speakers still talk about the \"lead\" in a pencil, and the German word for pencil means \"lead pen\"."
+    },
+    {
+      "p": "C",
+      "isi": "Graphite is soft, so a bare stick of it needs some kind of support. The first users wrapped it in string or sheepskin. At about the time of the Borrowdale discovery, an Italian couple called Bernacotti probably drew the first plans for a pencil with a wooden case. Their idea was to make a hole through a stick of juniper wood. A better method soon followed. Two halves of wood were carved, a stick of graphite was placed between them, and the halves were joined with glue. This is still, in its main steps, how pencils are produced today. The oldest surviving pencil, a German carpenter's pencil from the seventeenth century, was found in an old timbered house."
+    },
+    {
+      "p": "D",
+      "isi": "For a long time England had the best graphite, and so it led the pencil trade. In Germany, makers were mixing graphite powder with other substances as early as 1662, but their pencils were not as good. The real change was a result of war. In the 1790s France was fighting Britain, and British ships prevented it from importing either English graphite or German pencils. Nicolas-Jacques Conté, an officer in the French army, found an answer in 1795. He mixed powdered graphite with clay, shaped the mixture into rods and baked them in a kiln, a type of very hot oven. There was an extra advantage: with more clay the rod became harder, and with less it became softer and blacker. An Austrian, Joseph Hardtmuth, had discovered the same process a few years before, but it is Conté who usually receives the credit."
+    },
+    {
+      "p": "E",
+      "isi": "Americans, meanwhile, bought their pencils from Europe. When war with Britain stopped this trade in 1812, William Munroe, a cabinetmaker in Concord, Massachusetts, began to produce the first American wooden pencils. His method was very slow. In nearby Acton, a mill owner named Ebenezer Wood decided to let machines do the work. He was the first person to cut pencils with a circular saw, and he also made the first cases with six or eight sides. Wood explained his inventions to anyone who was interested. One company that learned from him was Eberhard Faber, which built a factory in New York and became the leader in the business. Another improvement came from the writer Henry David Thoreau, whose father owned a pencil factory in Concord. The graphite they had was of low quality, but Thoreau found that he could still make a good pencil by adding clay to it."
+    },
+    {
+      "p": "F",
+      "isi": "The eraser arrived later. In March 1858 Hymen Lipman received the first patent for attaching one to the end of a pencil, and he went on to sell it to a businessman, Joseph Reckendorfer, for $100,000. It was a bad investment. Reckendorfer took a pencil company to court for copying the idea, but in 1875 the US Supreme Court decided against him. Lipman had not invented anything new, it said; he had only joined two things that already existed, and so his patent had no legal force. Wood was a problem too. American makers liked red cedar, which had a pleasant smell and did not break into splinters when it was sharpened. By the early twentieth century there was not enough of it, and companies had to reuse timber from old fences and barns. Finally they turned to another tree, incense cedar, adding colour and perfume so that it seemed like the wood customers knew."
+    },
+    {
+      "p": "G",
+      "isi": "A modern factory would not seem completely strange to Conté. Graphite and clay are mixed with water, formed into long strings, dried and baked. The strings are then dipped in hot wax or oil, which helps them to write smoothly, and laid between two flat pieces of wood that are cut up into separate pencils. Most pencils have six sides, so that they do not roll off the desk. The letters on them show how hard they are: H stands for hard and B for black, while HB, the usual choice for writing, is in the middle. There is no common standard, however, so two HB pencils from different companies may not make exactly the same mark. A pencil also lasts longer than most people imagine. According to one calculation, it could draw a line more than 1,100 kilometres long."
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "petunjuk": "Do the following statements agree with the information in the passage? Choose TRUE if the statement agrees with the information, FALSE if it contradicts the information, or NOT GIVEN if there is no information on this."
+    },
+    {
+      "id": "b",
+      "petunjuk": "Complete the sentences. Use ONE WORD ONLY from the passage for each answer."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "In the Middle Ages, the word \"pencil\" was used for a different kind of tool.",
+      "jawab": [
+        "TRUE"
+      ],
+      "bukti": {
+        "p": "A",
+        "kutip": "in the Middle Ages it described a small brush that was used with ink"
+      },
+      "bahas": {
+        "id": "Pada Abad Pertengahan kata itu berarti kuas kecil untuk tinta, jadi memang alat yang berbeda.",
+        "en": "In the Middle Ages the word meant a small brush used with ink, which is a different tool."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "Borrowdale is the only place where a large amount of solid graphite has been discovered.",
+      "jawab": [
+        "TRUE"
+      ],
+      "bukti": {
+        "p": "B",
+        "kutip": "to this day no other large deposit has been found in this solid form"
+      },
+      "bahas": {
+        "id": "Sampai sekarang belum ada endapan besar lain dalam bentuk padat seperti itu, jadi Borrowdale satu-satunya.",
+        "en": "No other large deposit in this solid form has ever been found, so Borrowdale is the only one."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "People in the sixteenth century understood what graphite was made of.",
+      "jawab": [
+        "FALSE"
+      ],
+      "bukti": {
+        "p": "B",
+        "kutip": "people believed that they had found a kind of lead"
+      },
+      "bahas": {
+        "id": "Orang waktu itu mengira grafit sejenis timbal. Baru di akhir abad ke-18 diketahui bahwa grafit adalah karbon.",
+        "en": "At that time people thought it was a kind of lead. It was shown to be carbon only in the late eighteenth century."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "The Bernacottis earned a lot of money from their wooden pencil.",
+      "jawab": [
+        "NOT GIVEN"
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "an Italian couple called Bernacotti probably drew the first plans for a pencil with a wooden case"
+      },
+      "bahas": {
+        "id": "Bacaan hanya menyebut rancangan mereka. Tidak ada keterangan tentang penghasilan atau penjualannya.",
+        "en": "The passage mentions only their plans. It says nothing about sales or money."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "The method of putting a wooden case around graphite has changed completely since the early days.",
+      "jawab": [
+        "FALSE"
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "This is still, in its main steps, how pencils are produced today."
+      },
+      "bahas": {
+        "id": "Cara lama, yaitu dua bagian kayu yang direkatkan mengapit grafit, pada dasarnya masih dipakai sekarang.",
+        "en": "The old method of gluing two pieces of wood around the graphite is still basically the one in use."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "The pencils made by Conté were cheaper than English ones.",
+      "jawab": [
+        "NOT GIVEN"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "He mixed powdered graphite with clay, shaped the mixture into rods and baked them in a kiln"
+      },
+      "bahas": {
+        "id": "Bacaan menjelaskan cara Conté membuat pensil dan kelebihannya soal kekerasan, tetapi tidak membandingkan harganya.",
+        "en": "The passage explains how Conté made his pencils and how he controlled their hardness, but it does not compare prices."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Conté could make a pencil harder by increasing the amount of ___.",
+      "batasKata": 1,
+      "jawab": [
+        "clay"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "with more clay the rod became harder"
+      },
+      "bahas": {
+        "id": "Makin banyak tanah liat (clay), makin keras batangnya. Grafit salah karena justru membuatnya lebih lunak dan hitam.",
+        "en": "More clay made the rod harder. Graphite is wrong because a larger share of it makes the rod softer and blacker."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Ebenezer Wood was the first to use a circular ___ in the production of pencils.",
+      "batasKata": 1,
+      "jawab": [
+        "saw"
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "He was the first person to cut pencils with a circular saw"
+      },
+      "bahas": {
+        "id": "Wood adalah orang pertama yang memotong pensil dengan gergaji bundar (circular saw).",
+        "en": "Wood was the first person to cut pencils with a circular saw."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Thoreau was able to make good pencils although the ___ he had was poor.",
+      "batasKata": 1,
+      "jawab": [
+        "graphite"
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "The graphite they had was of low quality, but Thoreau found that he could still make a good pencil by adding clay to it."
+      },
+      "bahas": {
+        "id": "Yang bermutu rendah adalah grafitnya. Tanah liat adalah bahan yang ia tambahkan untuk mengatasinya.",
+        "en": "It was the graphite that was of low quality. Clay was what he added to solve the problem."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "In 1875, a court decided that Lipman's ___ was not valid.",
+      "batasKata": 1,
+      "jawab": [
+        "patent"
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "so his patent had no legal force"
+      },
+      "bahas": {
+        "id": "Mahkamah Agung menyatakan paten Lipman tidak berkekuatan hukum karena ia hanya menggabungkan dua benda yang sudah ada.",
+        "en": "The Supreme Court said that Lipman's patent had no legal force, because he had only joined two existing things."
+      }
+    },
+    {
+      "id": 11,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "When red cedar became hard to get, some wood was taken from barns and ___.",
+      "batasKata": 1,
+      "jawab": [
+        "fences"
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "companies had to reuse timber from old fences and barns"
+      },
+      "bahas": {
+        "id": "Perusahaan memakai ulang kayu dari pagar (fences) dan lumbung tua.",
+        "en": "Companies reused timber from old fences and barns."
+      }
+    },
+    {
+      "id": 12,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Pencil cores write more smoothly after they have been put into wax or ___.",
+      "batasKata": 1,
+      "jawab": [
+        "oil"
+      ],
+      "bukti": {
+        "p": "G",
+        "kutip": "The strings are then dipped in hot wax or oil, which helps them to write smoothly"
+      },
+      "bahas": {
+        "id": "Isi pensil dicelupkan ke lilin panas atau minyak (oil) supaya menulis dengan halus.",
+        "en": "The strings are dipped in hot wax or oil so that they write smoothly."
+      }
+    },
+    {
+      "id": 13,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Pencils with the same letters can be different because companies do not share a ___.",
+      "batasKata": 1,
+      "jawab": [
+        "standard"
+      ],
+      "bukti": {
+        "p": "G",
+        "kutip": "There is no common standard, however, so two HB pencils from different companies may not make exactly the same mark."
+      },
+      "bahas": {
+        "id": "\"Do not share\" sama dengan \"no common\". Yang tidak ada adalah standar bersama.",
+        "en": "\"Do not share\" matches \"no common\": what is missing is a standard that all companies follow."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "f3d323af55352f0b"
+  }
+}
