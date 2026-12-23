@@ -31,7 +31,7 @@ Tanggal di bawah adalah **batas sasaran** yang dihitung mundur dari hari tes, bu
 
 Pekerjaan yang tidak bisa diselesaikan tanpa pemilik. Tahap berikutnya tetap berjalan.
 
-1. **Tayangkan aplikasi.** GitHub › Settings › Pages › Source: **GitHub Actions**. Setelah itu Actions › Uji › **Run workflow**. Sebelum ini dilakukan, aplikasi belum bisa dibuka di HP.
+1. ~~Tayangkan aplikasi.~~ Selesai 24 Desember 2026: `https://okiprakasa.github.io/SCORES/`.
 2. **Coba di HP.** Buka `https://okiprakasa.github.io/SCORES/uji-hp.html` di iPhone dan Android, tekan setiap tombol, lalu kirim hasilnya ke Claude Code. Ulangi dari aplikasi yang sudah dipasang di layar utama.
 3. **Tanggal tes yang pasti** untuk dua peserta, diisi di aplikasi (Setelan), bukan di repo.
 4. **Firebase, bila ingin data sama di beberapa perangkat.** Aplikasi tetap berjalan tanpa ini.
