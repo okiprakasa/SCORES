@@ -6,6 +6,7 @@ import { extname, join } from 'node:path';
 import { chromium } from 'playwright-core';
 import { AKAR } from '../alat/umum.mjs';
 
+process.env.TZ = 'Asia/Jakarta'; // sama dengan timezoneId browser ujinya. Server GitHub memakai UTC, jadi tanggalnya bisa berbeda satu hari
 const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.webmanifest': 'application/manifest+json', '.png': 'image/png', '.svg': 'image/svg+xml', '.mp3': 'audio/mpeg' };
 /** Aplikasi disajikan di /SCORES/ seperti di GitHub Pages. ubah: { 'sw.js': (isi) => isi } untuk meniru versi baru. */
 export async function mulaiServer({ ubah = {} } = {}) {
