@@ -29,7 +29,7 @@ const temuan = baca('agen/TEMUAN.md').split('\n').map((b) => /^\| (P\d+) \| ([^|
 const siap = temuan.filter((t) => t.status === 'siap' && t.nilai > 0).sort((a, b) => b.nilai - a.nilai);
 if (temuan.length) baris.push(`Temuan: ${siap.length} siap, ${temuan.length - siap.length} lainnya${siap[0] ? `. Teratas: ${siap[0].no} ${siap[0].isi.slice(0, 90)}` : ''}`);
 
-const SELANG = 6; // hari antarputaran, sedikit di bawah jadwal mingguannya
+const SELANG = 12; // hari antarputaran. Jadwalnya tanggal 1 dan 16, jarak terpendeknya 13 hari (16 Februari ke 1 Maret)
 if (arg.includes('--putaran')) {
   const alasan = [];
   if (git('fetch', '-q', 'origin') === null) baris.push('GitHub tidak terjangkau');
