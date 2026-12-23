@@ -19,6 +19,8 @@ export function kalimat(isi) {
   if (awal < isi.length) hasil.push(isi.slice(awal));
   return hasil;
 }
+/** Subjudul di teks praktis: baris pendek sendirian sebelum isinya, tanpa tanda baca di ujungnya. */
+export const subjudul = (sebelum, k) => /(?:^|\n\n)$/.test(sebelum) && /[^\n]\n$/.test(k) && k.length <= 60 && (/^[A-Z] {2}/.test(k) || !/^•|: |[.,:;!]\s*$/.test(k)); // iklan berhuruf: "A  Lost: grey cat"
 /** Kata di titik ketukan, atau null. */
 function kataDi(e) {
   const r = document.caretPositionFromPoint?.(e.clientX, e.clientY) || document.caretRangeFromPoint?.(e.clientX, e.clientY);
@@ -61,7 +63,7 @@ export function bacaan({ teks, berhuruf = true, tanda = new Set(), saatTanda = (
     let letak = 0;
     const bagian = kalimat(x.isi).map((k, i) => {
       const kunci = `${x.p}.${i}`;
-      const span = h('span', { class: tanda.has(kunci) ? 'ditandai' : '', onclick: (e) => ketuk(e, kunci, k, span) }, k);
+      const span = h('span', { class: `${tanda.has(kunci) ? 'ditandai' : ''} ${subjudul(x.isi.slice(0, letak), k) ? 'subjudul' : ''}`, onclick: (e) => ketuk(e, kunci, k, span) }, k);
       peta.set(kunci, { span, p: x.p, awal: letak, akhir: letak + k.length });
       letak += k.length;
       return span;

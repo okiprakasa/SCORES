@@ -1,0 +1,377 @@
+{
+  "skema": 1,
+  "id": "itp-s-004",
+  "tes": [
+    "itp"
+  ],
+  "bagian": "structure",
+  "ke": 2,
+  "judul": "Nature, History, and the Arts",
+  "tingkat": 2,
+  "menit": 16,
+  "status": "tayang",
+  "kelompok": [
+    {
+      "id": "w",
+      "petunjuk": "Each sentence has four underlined parts. Choose the one underlined part that must be changed for the sentence to be correct."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "The rings of Saturn [consist] mainly of [pieces] of ice [that ranges] greatly [in] size.",
+      "jawab": [
+        "C"
+      ],
+      "betul": "that range",
+      "bahas": {
+        "id": "\"That\" merujuk ke \"pieces\" yang jamak, sehingga kata kerjanya \"range\".",
+        "en": "\"That\" refers to the plural \"pieces\", so the verb is \"range\"."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "[Despite of] its small size, the shrew [has] an [enormous] appetite [for] insects.",
+      "jawab": [
+        "A"
+      ],
+      "betul": "Despite",
+      "bahas": {
+        "id": "\"Despite\" tidak diikuti \"of\".",
+        "en": "\"Despite\" is never followed by \"of\"."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "Ansel Adams [is known] [chiefly] for his [dramatically] photographs of [the] American West.",
+      "jawab": [
+        "C"
+      ],
+      "betul": "dramatic",
+      "bahas": {
+        "id": "Kata yang menerangkan kata benda \"photographs\" harus kata sifat, \"dramatic\".",
+        "en": "The noun \"photographs\" must be modified by an adjective, \"dramatic\"."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "Unlike [most] birds, the kiwi [has] nostrils [at] the tip of [their] bill.",
+      "jawab": [
+        "D"
+      ],
+      "betul": "its",
+      "bahas": {
+        "id": "Kata gantinya merujuk ke \"the kiwi\" yang tunggal, sehingga dipakai \"its\".",
+        "en": "The pronoun refers to the singular \"the kiwi\", so it must be \"its\"."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "[By] the time the Erie Canal opened in 1825, workers [have spent] eight years [digging] it [across] New York.",
+      "jawab": [
+        "B"
+      ],
+      "betul": "had spent",
+      "bahas": {
+        "id": "Tindakan yang selesai sebelum peristiwa lampau lain memakai \"had spent\".",
+        "en": "An action completed before another past event takes the past perfect, \"had spent\"."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "[Because] its [mild] climate, the region [attracts] [many] retirees.",
+      "jawab": [
+        "A"
+      ],
+      "betul": "Because of",
+      "bahas": {
+        "id": "Sebelum kata benda dipakai \"because of\". \"Because\" memerlukan subjek dan kata kerja.",
+        "en": "A noun phrase requires \"because of\". \"Because\" needs a subject and verb."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "The job of a park ranger includes [protecting] wildlife, [guiding] visitors, and [to enforce] [park rules].",
+      "jawab": [
+        "C"
+      ],
+      "betul": "enforcing",
+      "bahas": {
+        "id": "Daftar setelah \"includes\" harus sejajar dalam bentuk -ing.",
+        "en": "The items after \"includes\" must be parallel -ing forms."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "Helium is [so] [light] that balloons [fill] with it [rise] quickly.",
+      "jawab": [
+        "C"
+      ],
+      "betul": "filled",
+      "bahas": {
+        "id": "Balon itu diisi oleh orang, sehingga dipakai partisip pasif \"filled\". Bentuk \"fill\" membuat dua kata kerja utama bertumpuk.",
+        "en": "The balloon receives the action, so the past participle \"filled\" is needed. \"Fill\" would put two main verbs side by side."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "The Pacific Ocean is [deeper] [on average] [than] [Atlantic Ocean].",
+      "jawab": [
+        "D"
+      ],
+      "betul": "the Atlantic Ocean",
+      "bahas": {
+        "id": "Nama samudra memakai kata sandang \"the\".",
+        "en": "Names of oceans take the article \"the\"."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "[Alike] many other reptiles, turtles [lay] their eggs [on land], [even] those that spend their lives at sea.",
+      "jawab": [
+        "A"
+      ],
+      "betul": "Like",
+      "bahas": {
+        "id": "Sebelum kata benda untuk menyatakan kemiripan dipakai \"like\". \"Alike\" tidak diikuti objek.",
+        "en": "\"Like\" is used before a noun to show similarity. \"Alike\" cannot take an object."
+      }
+    },
+    {
+      "id": 11,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "The Harlem Renaissance was a period [during] [that] African American art and literature [flourished] [remarkably].",
+      "jawab": [
+        "B"
+      ],
+      "betul": "which",
+      "bahas": {
+        "id": "Setelah preposisi dipakai \"which\", bukan \"that\".",
+        "en": "A relative pronoun after a preposition must be \"which\", not \"that\"."
+      }
+    },
+    {
+      "id": 12,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "Not only [did] Mark Twain write novels, [but] he also [gave] [popular lecture].",
+      "jawab": [
+        "D"
+      ],
+      "betul": "popular lectures",
+      "bahas": {
+        "id": "\"Lecture\" dapat dihitung, sehingga tanpa kata sandang harus jamak.",
+        "en": "\"Lecture\" is a count noun, so without an article it must be plural."
+      }
+    },
+    {
+      "id": 13,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "Before [the invention] of refrigeration, people [preserved] meat by [salt] it or [smoking] it.",
+      "jawab": [
+        "C"
+      ],
+      "betul": "salting",
+      "bahas": {
+        "id": "Setelah \"by\" dipakai bentuk -ing, sejajar dengan \"smoking\".",
+        "en": "\"By\" is followed by an -ing form, parallel with \"smoking\"."
+      }
+    },
+    {
+      "id": 14,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "[So few] rain falls in parts of the Atacama Desert that [some] [places] go years [without] a drop.",
+      "jawab": [
+        "A"
+      ],
+      "betul": "So little",
+      "bahas": {
+        "id": "\"Rain\" tidak dapat dihitung, sehingga dipakai \"little\", bukan \"few\".",
+        "en": "\"Rain\" is uncountable, so it takes \"little\", not \"few\"."
+      }
+    },
+    {
+      "id": 15,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "The ancient Maya [developed] a calendar that was [remarkable] accurate and [a system] of [writing].",
+      "jawab": [
+        "B"
+      ],
+      "betul": "remarkably",
+      "bahas": {
+        "id": "Kata yang menerangkan kata sifat \"accurate\" harus kata keterangan, \"remarkably\".",
+        "en": "The adjective \"accurate\" must be modified by an adverb, \"remarkably\"."
+      }
+    },
+    {
+      "id": 16,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "Adult salmon [usually] return [to] the stream [where] they hatched to lay [its] eggs.",
+      "jawab": [
+        "D"
+      ],
+      "betul": "their",
+      "bahas": {
+        "id": "Kata gantinya merujuk ke \"adult salmon\" yang di sini jamak (\"they\"), sehingga dipakai \"their\".",
+        "en": "The pronoun refers to the plural salmon (\"they\"), so it must be \"their\"."
+      }
+    },
+    {
+      "id": 17,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "[The most of] the heat [in] a house [can be lost] through [poorly] insulated walls and roofs.",
+      "jawab": [
+        "A"
+      ],
+      "betul": "Most of",
+      "bahas": {
+        "id": "\"Most of\" dalam arti sebagian besar tidak diawali \"the\".",
+        "en": "\"Most of\", meaning the majority of, does not take \"the\"."
+      }
+    },
+    {
+      "id": 18,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "Alexander Graham Bell, [who] [is famous] for the telephone, [also worked] [as teacher] of the deaf.",
+      "jawab": [
+        "D"
+      ],
+      "betul": "as a teacher",
+      "bahas": {
+        "id": "Kata benda tunggal yang dapat dihitung memerlukan \"a\".",
+        "en": "A singular count noun needs the article \"a\"."
+      }
+    },
+    {
+      "id": 19,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "Bamboo is [a] grass [that it] can [be used] to make furniture, paper, and [even] clothing.",
+      "jawab": [
+        "B"
+      ],
+      "betul": "that",
+      "bahas": {
+        "id": "\"That\" sudah menjadi subjek klausa relatif, sehingga \"it\" berlebihan.",
+        "en": "\"That\" is already the subject of the relative clause, so \"it\" is extra."
+      }
+    },
+    {
+      "id": 20,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "The first [successful] steamboat service in America [began] [in] 1807, when Robert Fulton's boat [sails] up the Hudson River.",
+      "jawab": [
+        "D"
+      ],
+      "betul": "sailed",
+      "bahas": {
+        "id": "Peristiwa pada tahun 1807 memakai bentuk lampau \"sailed\".",
+        "en": "An event in 1807 takes the past tense, \"sailed\"."
+      }
+    },
+    {
+      "id": 21,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "[Surround] by water [on] three sides, Florida [has] a very long [coastline].",
+      "jawab": [
+        "A"
+      ],
+      "betul": "Surrounded",
+      "bahas": {
+        "id": "Florida dikelilingi air, sehingga dipakai partisip pasif \"Surrounded\".",
+        "en": "Florida receives the action, so the past participle \"Surrounded\" is needed."
+      }
+    },
+    {
+      "id": 22,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "Jane Addams devoted [much of] her life to [improving] the lives of [immigrant] [family].",
+      "jawab": [
+        "D"
+      ],
+      "betul": "families",
+      "bahas": {
+        "id": "\"The lives\" jamak dan \"family\" tidak memakai kata sandang, sehingga harus \"families\".",
+        "en": "The plural \"lives\" and the lack of an article require \"families\"."
+      }
+    },
+    {
+      "id": 23,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "A [desert] is defined less by [their] temperature [than] by [how little] precipitation it receives.",
+      "jawab": [
+        "B"
+      ],
+      "betul": "its",
+      "bahas": {
+        "id": "Kata gantinya merujuk ke \"a desert\" yang tunggal, sehingga dipakai \"its\".",
+        "en": "The pronoun refers to the singular \"a desert\", so it must be \"its\"."
+      }
+    },
+    {
+      "id": 24,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "The Rocky Mountains [stretch] [for] more than [three thousand mile] from western Canada [to] New Mexico.",
+      "jawab": [
+        "C"
+      ],
+      "betul": "three thousand miles",
+      "bahas": {
+        "id": "Sesudah bilangan lebih dari satu, \"mile\" harus jamak.",
+        "en": "After a number greater than one, \"mile\" must be plural."
+      }
+    },
+    {
+      "id": 25,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "Paper [was invented] in China and [later] [spreading] [to] other parts of the world.",
+      "jawab": [
+        "C"
+      ],
+      "betul": "spread",
+      "bahas": {
+        "id": "Kata kerja kedua harus sejajar sebagai kata kerja utama lampau, \"spread\".",
+        "en": "The second verb must be a past-tense main verb, \"spread\"."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "02cc919aae7aac67"
+  }
+}

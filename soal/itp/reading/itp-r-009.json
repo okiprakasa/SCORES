@@ -1,0 +1,262 @@
+{
+  "skema": 1,
+  "id": "itp-r-009",
+  "tes": [
+    "itp"
+  ],
+  "bagian": "reading",
+  "judul": "How Mountains Shape Rainfall",
+  "tingkat": 3,
+  "menit": 11,
+  "status": "tayang",
+  "sumber": [
+    "https://en.wikipedia.org/wiki/Orographic_lift",
+    "https://en.wikipedia.org/wiki/Rain_shadow"
+  ],
+  "teks": [
+    {
+      "p": "1",
+      "isi": "Mountains do more than decorate a landscape; they can decide how much rain falls on the land around them. When wind carrying moisture from an ocean or a large lake reaches a mountain range, the air cannot pass through the barrier, so it is forced upward. As it climbs, it cools, and its relative humidity rises. Once the air can no longer hold all of its water vapor, clouds form, and rain or snow may follow. This process is known as orographic lift."
+    },
+    {
+      "p": "2",
+      "isi": "The side of a range that faces the incoming wind, called the windward side, therefore tends to be generously watered. On parts of the sea-facing slopes of coastal mountains in northwestern North America, for example, more than 3.5 meters of precipitation can fall in a single year. Precipitation is usually heaviest slightly upwind of the crest, before the air has crossed the summit."
+    },
+    {
+      "p": "3",
+      "isi": "Conditions change sharply on the opposite, or leeward, side. Having lost much of its moisture, the air now descends. Sinking air is compressed and grows warmer, which increases its capacity to hold water vapor and discourages further condensation. The result is a dry zone called a rain shadow. In some places, land receiving only about 200 millimeters of precipitation a year lies a mere 25 kilometers from a very wet area."
+    },
+    {
+      "p": "4",
+      "isi": "Rain shadows appear on several continents. In the state of Washington, the town of Aberdeen receives roughly 2,200 millimeters of rain annually, while the Dungeness Valley, sheltered by the Olympic Mountains, gets only 250 to 380 millimeters. In New Zealand, the western side of the Southern Alps is drenched, yet areas about 50 kilometers to the east are far drier. Such contrasts often appear in natural vegetation as well, since the land behind a range is frequently covered by shrubs or desert rather than the plant life found on the wetter side."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "pilihan",
+      "tanya": "What does the passage mainly discuss?",
+      "pilihan": [
+        "The reasons coastal towns receive more snow than inland towns",
+        "The way mountain ranges produce unequal rainfall on their two sides",
+        "The methods scientists use to measure precipitation at high elevations",
+        "The effect of ocean temperatures on the direction of prevailing winds"
+      ],
+      "jawab": [
+        "The way mountain ranges produce unequal rainfall on their two sides"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "they can decide how much rain falls on the land around them"
+      },
+      "bahas": {
+        "id": "Seluruh bacaan menjelaskan bagaimana pegunungan membuat satu sisi basah dan sisi lain kering. Arah angin yang dipengaruhi suhu laut tidak dibahas.",
+        "en": "The whole passage explains how mountains make one side wet and the other dry. Ocean temperatures and wind direction are not discussed."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "pilihan",
+      "tanya": "According to paragraph 1, why does moist air move upward at a mountain range?",
+      "pilihan": [
+        "It is warmer than the air resting on the summit",
+        "It becomes lighter after releasing its water vapor",
+        "It is blocked by the range and cannot go through it",
+        "It is pulled toward clouds that have already formed"
+      ],
+      "jawab": [
+        "It is blocked by the range and cannot go through it"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "the air cannot pass through the barrier, so it is forced upward"
+      },
+      "bahas": {
+        "id": "Udara tidak bisa menembus penghalang sehingga dipaksa naik. Uap air baru dilepaskan setelah udara naik, bukan sebelumnya.",
+        "en": "The air cannot pass through the barrier, so it is forced up. It releases water only after rising, not before."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "pilihan",
+      "tanya": "The word \"generously\" in paragraph 2 is closest in meaning to",
+      "pilihan": [
+        "abundantly",
+        "occasionally",
+        "evenly",
+        "gradually"
+      ],
+      "jawab": [
+        "abundantly"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "tends to be generously watered"
+      },
+      "bahas": {
+        "id": "\"Generously watered\" berarti mendapat banyak air. \"Evenly\" (merata) tidak sama dengan banyak.",
+        "en": "\"Generously watered\" means receiving plenty of water. \"Evenly\" describes distribution, not amount."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "pilihan",
+      "tanya": "According to paragraph 2, where is precipitation usually greatest?",
+      "pilihan": [
+        "Far out over the ocean, before the wind reaches land",
+        "At the foot of the range on the leeward side",
+        "Well beyond the summit, where the air begins to sink",
+        "A short distance before the crest, on the windward side"
+      ],
+      "jawab": [
+        "A short distance before the crest, on the windward side"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "Precipitation is usually heaviest slightly upwind of the crest"
+      },
+      "bahas": {
+        "id": "Bacaan menyebut hujan paling lebat sedikit di sisi datang angin dari puncak. Setelah melewati puncak, udara turun dan mengering.",
+        "en": "It is heaviest slightly upwind of the crest. Past the summit the air sinks and dries."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "pilihan",
+      "tanya": "The word \"which\" in paragraph 3 refers to the fact that the sinking air",
+      "pilihan": [
+        "has crossed a high summit",
+        "is compressed and grows warmer",
+        "has lost much of its moisture",
+        "lies near a very wet area"
+      ],
+      "jawab": [
+        "is compressed and grows warmer"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "Sinking air is compressed and grows warmer, which increases its capacity"
+      },
+      "bahas": {
+        "id": "\"Which\" menunjuk pada pemampatan dan pemanasan udara, yang menaikkan kemampuannya menahan uap air. Kehilangan kelembapan justru tidak menaikkan kapasitas itu.",
+        "en": "\"Which\" points to the compression and warming, which raise the air's capacity to hold vapor. Losing moisture does not raise that capacity."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "pilihan",
+      "tanya": "What can be inferred from paragraph 3 about air that is rising and cooling?",
+      "pilihan": [
+        "It can hold less water vapor than it could when it was warmer",
+        "It is compressed more strongly than air that is sinking",
+        "It usually produces a rain shadow on the windward slope",
+        "It gains moisture from the ground as it approaches the crest"
+      ],
+      "jawab": [
+        "It can hold less water vapor than it could when it was warmer"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "Sinking air is compressed and grows warmer, which increases its capacity to hold water vapor"
+      },
+      "bahas": {
+        "id": "Bila pemanasan menaikkan kemampuan udara menahan uap air, pendinginan menurunkannya. Bayangan hujan terjadi di sisi bawah angin, bukan sisi datang angin.",
+        "en": "If warming raises the air's capacity, cooling lowers it. Rain shadows form on the leeward side, not the windward side."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "pilihan",
+      "tanya": "The word \"mere\" in paragraph 3 is closest in meaning to",
+      "pilihan": [
+        "steep",
+        "full",
+        "only",
+        "nearly"
+      ],
+      "jawab": [
+        "only"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "lies a mere 25 kilometers from a very wet area"
+      },
+      "bahas": {
+        "id": "\"A mere 25 kilometers\" menekankan bahwa jaraknya hanya segitu, yaitu dekat. \"Nearly\" berarti hampir, yang mengubah angkanya.",
+        "en": "\"A mere 25 kilometers\" stresses that the distance is only that much. \"Nearly\" would change the figure itself."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "pilihan",
+      "tanya": "According to the passage, which place is kept dry by the Olympic Mountains?",
+      "pilihan": [
+        "The town of Aberdeen",
+        "The eastern Southern Alps",
+        "The coast of New Zealand",
+        "The Dungeness Valley"
+      ],
+      "jawab": [
+        "The Dungeness Valley"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "the Dungeness Valley, sheltered by the Olympic Mountains"
+      },
+      "bahas": {
+        "id": "Lembah Dungeness terlindung oleh Pegunungan Olympic. Aberdeen justru menerima hujan sangat banyak.",
+        "en": "The Dungeness Valley is sheltered by the Olympics. Aberdeen, by contrast, is very wet."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "pilihan",
+      "tanya": "All of the following are mentioned in the passage as features of leeward air or land EXCEPT",
+      "pilihan": [
+        "air that warms as it descends",
+        "frequent fog that settles in the valleys",
+        "vegetation made up of shrubs",
+        "places that are desert"
+      ],
+      "jawab": [
+        "frequent fog that settles in the valleys"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "Sinking air is compressed and grows warmer"
+      },
+      "bahas": {
+        "id": "Kabut di lembah tidak disebut. Udara yang menghangat, semak, dan gurun semuanya disebut.",
+        "en": "Valley fog is never mentioned. Warming air, shrubs, and desert all are."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "pilihan",
+      "tanya": "Why does the author mention Washington and New Zealand in paragraph 4?",
+      "pilihan": [
+        "To show that rain shadows occur only near the Pacific Ocean",
+        "To argue that islands receive more rain than continents",
+        "To give examples of the contrast that rain shadows create",
+        "To suggest that rainfall patterns have changed over time"
+      ],
+      "jawab": [
+        "To give examples of the contrast that rain shadows create"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "Rain shadows appear on several continents."
+      },
+      "bahas": {
+        "id": "Keduanya contoh perbedaan curah hujan antara dua sisi pegunungan. Bacaan tidak mengatakan bayangan hujan hanya ada dekat Pasifik.",
+        "en": "Both illustrate the wet and dry contrast across a range. The passage never limits rain shadows to the Pacific."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "00c1b70413c271c6"
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "skema": 1,
+  "id": "itp-r-003",
+  "tes": [
+    "itp"
+  ],
+  "bagian": "reading",
+  "judul": "Bird Migration",
+  "tingkat": 2,
+  "menit": 11,
+  "status": "tayang",
+  "teks": [
+    {
+      "p": "1",
+      "isi": "Every year, many birds travel between the places where they breed and the places where they spend the colder months. To leave at the right time, a migrant cannot wait until food has disappeared or harsh weather has arrived. One of its most reliable guides is the length of the day. Special light receptors in the brain register the lengthening days of late winter and early spring, setting off a series of changes in the body. The bird molts, its hormones shift, and it begins to eat more."
+    },
+    {
+      "p": "2",
+      "isi": "These preparations can be dramatic. Within days, some species build larger flight muscles and adjust the size of their digestive organs. Others nearly double their body weight by feeding heavily on berries, insects, or mollusks. Much of the added weight is fat, which serves as the main fuel for long flights. Even so, the calendar alone does not decide the moment of departure. A bird may also respond to temperature, rainfall, food supply, its own physical condition, and the behavior of other birds. It may, for example, sit out a storm before setting off."
+    },
+    {
+      "p": "3",
+      "isi": "Once in the air, a migrant must hold its course. Birds can obtain a sense of direction from the sun, the stars, and the magnetic field of the Earth. When researchers alter the magnetic field around a captive migrant, it may head the wrong way. Knowing which way is north, however, is not the same as knowing where one is. The ability to judge location is far less understood, although magnetic patterns and smell may both contribute."
+    },
+    {
+      "p": "4",
+      "isi": "Experience also matters. In studies of White-crowned Sparrows that were carried away from their usual path, adults managed to return to their normal route. Young birds, which had not yet made the journey, did not correct for the move and could end up in the wrong place. Such findings suggest that a compass sense is inherited, whereas knowledge of a particular route is partly learned."
+    }
+  ],
+  "sumber": [
+    "https://www.scientificamerican.com/article/how-do-birds-know-when-to-migrate/",
+    "https://www.audubon.org/magazine/spring-2022/how-birds-perform-amazing-migratory-feats-and"
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "pilihan",
+      "tanya": "What is the passage mainly about?",
+      "pilihan": [
+        "Why some bird species have stopped migrating in recent years",
+        "How scientists capture and mark birds in order to follow them",
+        "How migrating birds prepare, time their departure, and find their way",
+        "Which foods allow birds to fly the longest distances without rest"
+      ],
+      "jawab": [
+        "How migrating birds prepare, time their departure, and find their way"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "To leave at the right time, a migrant cannot wait until food has disappeared"
+      },
+      "bahas": {
+        "id": "Bacaan membahas waktu keberangkatan, persiapan tubuh, dan navigasi. Makanan hanya bagian dari persiapan.",
+        "en": "The passage covers timing, bodily preparation, and navigation. Food is only part of the preparation."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "pilihan",
+      "tanya": "According to paragraph 1, what first sets off changes in a migrant's body in spring?",
+      "pilihan": [
+        "Days that are growing longer",
+        "A sudden shortage of food",
+        "The arrival of warm rain",
+        "The departure of other birds"
+      ],
+      "jawab": [
+        "Days that are growing longer"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "Special light receptors in the brain register the lengthening days of late winter and early spring"
+      },
+      "bahas": {
+        "id": "Reseptor cahaya di otak menangkap hari yang makin panjang, lalu tubuh berubah. Hujan dan burung lain baru disebut sebagai faktor waktu berangkat.",
+        "en": "Light receptors register longer days, which starts the changes. Rain and other birds are factors in departure timing."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "pilihan",
+      "tanya": "The word \"dramatic\" in paragraph 2 is closest in meaning to",
+      "pilihan": [
+        "theatrical",
+        "harmful",
+        "gradual",
+        "striking"
+      ],
+      "jawab": [
+        "striking"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "These preparations can be dramatic."
+      },
+      "bahas": {
+        "id": "Di sini \"dramatic\" berarti sangat mencolok, terlihat dari berat badan yang hampir dua kali lipat. \"Theatrical\" adalah arti lain yang tidak cocok.",
+        "en": "Here \"dramatic\" means striking, as shown by birds nearly doubling their weight. \"Theatrical\" is a different sense."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "pilihan",
+      "tanya": "The word \"Others\" in paragraph 2 refers to other",
+      "pilihan": [
+        "organs",
+        "species",
+        "muscles",
+        "days"
+      ],
+      "jawab": [
+        "species"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "Others nearly double their body weight"
+      },
+      "bahas": {
+        "id": "\"Others\" melanjutkan \"some species\" pada kalimat sebelumnya. Organ tidak bisa memakan buni atau serangga.",
+        "en": "\"Others\" continues \"some species\" in the previous sentence. Organs do not feed on berries or insects."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "pilihan",
+      "tanya": "According to paragraph 2, what is the chief source of energy for a long flight?",
+      "pilihan": [
+        "Enlarged muscles",
+        "Digestive hormones",
+        "Stored fat",
+        "Water from berries"
+      ],
+      "jawab": [
+        "Stored fat"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "Much of the added weight is fat, which serves as the main fuel for long flights."
+      },
+      "bahas": {
+        "id": "Lemak disebut sebagai bahan bakar utama penerbangan jauh. Otot terbang membesar, tetapi bukan sumber energinya.",
+        "en": "Fat is named as the main fuel. Flight muscles grow, but they are not the fuel."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "pilihan",
+      "tanya": "Which of the following is NOT mentioned as something that may affect when a bird departs?",
+      "pilihan": [
+        "The amount of rainfall",
+        "The phase of the tides",
+        "The condition of its body",
+        "The actions of other birds"
+      ],
+      "jawab": [
+        "The phase of the tides"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "A bird may also respond to temperature, rainfall, food supply, its own physical condition, and the behavior of other birds."
+      },
+      "bahas": {
+        "id": "Pasang surut tidak disebut. Curah hujan, kondisi tubuh, dan perilaku burung lain semuanya ada dalam daftar.",
+        "en": "Tides are not mentioned. Rainfall, body condition, and other birds' behavior are all listed."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "pilihan",
+      "tanya": "The word \"alter\" in paragraph 3 is closest in meaning to",
+      "pilihan": [
+        "change",
+        "measure",
+        "remove",
+        "observe"
+      ],
+      "jawab": [
+        "change"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "When researchers alter the magnetic field around a captive migrant"
+      },
+      "bahas": {
+        "id": "\"Alter\" berarti mengubah. Bila medannya dihilangkan (\"remove\"), itu berbeda dari mengubahnya.",
+        "en": "\"Alter\" means to change. Removing a field is not the same as altering it."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "pilihan",
+      "tanya": "What does the author suggest about birds' ability to judge where they are?",
+      "pilihan": [
+        "It depends entirely on the position of the sun",
+        "It is stronger in captive birds than in wild ones",
+        "It is the same thing as their sense of direction",
+        "Scientists have not yet explained it well"
+      ],
+      "jawab": [
+        "Scientists have not yet explained it well"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "The ability to judge location is far less understood"
+      },
+      "bahas": {
+        "id": "Paragraf 3 menyatakan kemampuan menentukan lokasi jauh kurang dipahami. Penulis justru membedakannya dari kemampuan menentukan arah.",
+        "en": "Paragraph 3 says location sense is far less understood. The author explicitly separates it from direction sense."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "pilihan",
+      "tanya": "What happened to young White-crowned Sparrows that were moved from their usual path?",
+      "pilihan": [
+        "They failed to adjust for the change in position",
+        "They waited for adult birds to guide them",
+        "They returned to the place where they were hatched",
+        "They lost their ability to sense magnetic fields"
+      ],
+      "jawab": [
+        "They failed to adjust for the change in position"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "Young birds, which had not yet made the journey, did not correct for the move"
+      },
+      "bahas": {
+        "id": "Burung muda tidak mengoreksi perpindahan itu sehingga bisa sampai di tempat yang salah. Menunggu burung dewasa tidak disebut.",
+        "en": "Young birds did not correct for the displacement and could end up in the wrong place. Waiting for adults is not mentioned."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "pilihan",
+      "tanya": "Why does the author mention the study of White-crowned Sparrows?",
+      "pilihan": [
+        "To prove that adult birds do not need a sense of direction",
+        "To show that part of a migratory route must be learned",
+        "To illustrate how storms can force birds off their course",
+        "To argue that moving wild birds does them lasting harm"
+      ],
+      "jawab": [
+        "To show that part of a migratory route must be learned"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "knowledge of a particular route is partly learned"
+      },
+      "bahas": {
+        "id": "Perbedaan burung dewasa dan muda menunjukkan bahwa rute sebagian dipelajari dari pengalaman. Tidak disimpulkan bahwa burung dewasa tidak butuh kompas.",
+        "en": "The adult-versus-young difference shows that the route is partly learned. It does not show adults need no compass."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "cb3eb31d88a0df65"
+  }
+}

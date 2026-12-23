@@ -1,0 +1,36 @@
+{
+  "skema": 1,
+  "id": "ielts-gt-w1-012",
+  "tes": [
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "A Change of Working Hours",
+  "tingkat": 3,
+  "menit": 20,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "surat",
+      "tipe": "semi-formal",
+      "tanya": "You would like to change the hours that you work. You have decided to put your request to your manager, Ms Alvarez, in writing.\n\nWrite a letter to her. Begin your letter with: Dear Ms Alvarez,\n\nIn your letter, cover these points.",
+      "poin": [
+        "Describe the change you would like to make",
+        "Explain your reasons for asking",
+        "Say how your work could still be covered"
+      ],
+      "contoh": "Dear Ms Alvarez,\n\nFollowing our brief chat on Friday, I am setting out my request to adjust my working hours from the beginning of next month.\n\nAt present I work from nine until half past five. If possible, I would like to start at half past seven and finish at four on Mondays, Wednesdays and Thursdays, keeping my usual hours on the other two days. My total for the week would stay exactly the same.\n\nThe reason is a change at home. My mother has recently had a hip operation, and on those three afternoons there is nobody to take her to physiotherapy or prepare her evening meal. My sister can help on Tuesdays and Fridays, and we expect this arrangement to be needed for about six months.\n\nI have thought about how to avoid any disruption. The early start would let me process the overnight orders before the warehouse team arrives, which should speed up the morning dispatch. Kofi has kindly agreed to take any customer calls after four, and I would check my messages again at six in case something urgent has come up.\n\nI would be glad to try this for a month and then review it with you.\n\nKind regards,\nSofia Marin",
+      "bahas": {
+        "id": "Perubahan yang diminta ditulis dengan jam dan hari yang tepat, lalu alasannya jujur tanpa dramatis. Penulis mengantisipasi keberatan manajer dan menawarkan masa percobaan, misalnya \"try this for a month\". Kesalahan yang sering terjadi adalah hanya membahas kepentingan sendiri dan tidak menjelaskan bagaimana pekerjaan tetap berjalan.",
+        "en": "The change is set out with exact hours and days, and the reason is honest without being dramatic. The writer anticipates the manager's concerns and offers a trial, as in \"try this for a month\". A common mistake is discussing only your own needs and not how the work will still get done."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "a4eadf50a488c146"
+  }
+}

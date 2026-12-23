@@ -1,0 +1,36 @@
+{
+  "skema": 1,
+  "id": "ielts-gt-w1-016",
+  "tes": [
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "A Wrong Hotel Bill",
+  "tingkat": 3,
+  "menit": 20,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "surat",
+      "tipe": "formal",
+      "tanya": "You stayed at a hotel recently, and after returning home you noticed that you had been charged the wrong amount. You want to contact the hotel manager.\n\nWrite a letter to the manager. Begin your letter with: Dear Sir or Madam,\n\nIn your letter, cover these points.",
+      "poin": [
+        "Give the details of your stay",
+        "Explain what is wrong with the bill",
+        "Say what you expect the hotel to do"
+      ],
+      "contoh": "Dear Sir or Madam,\n\nI have found two incorrect charges on the bill for my recent visit to the Lakeside Hotel, and I would be grateful if you could put them right.\n\nI stayed in room 214 for two nights, arriving on Friday 9 October and leaving on Sunday 11 October. The booking, reference LH-7730, was made through your website at a rate of 85 pounds per night, with breakfast included.\n\nMy card statement shows a payment of 236 pounds, which is 66 pounds more than agreed. According to the itemised receipt, I was charged 36 pounds for two breakfasts, although these were part of the rate. There is also a charge of 30 pounds for items from the minibar. I did not take anything from it; in fact, I mentioned at reception on the first evening that the fridge was already empty when I arrived.\n\nPlease refund the 66 pounds to the card I used and send me a corrected receipt, which I need in order to claim my expenses. I enclose copies of the booking confirmation and the original receipt. I would appreciate a reply within fourteen days.\n\nThe stay was otherwise very pleasant, and I trust this can be settled quickly.\n\nYours faithfully,\nThomas Berg",
+      "bahas": {
+        "id": "Angka-angkanya cocok dan mudah diperiksa, sehingga kesalahan tagihan langsung terlihat. Permintaan dan tenggatnya jelas, misalnya \"refund the 66 pounds\" dan \"within fourteen days\", dengan nada yang tetap tenang. Kesalahan yang sering terjadi adalah hanya menulis bahwa tagihannya salah tanpa menyebut jumlah yang seharusnya.",
+        "en": "The figures add up and are easy to check, so the billing error is obvious at once. The request and deadline are clear, as in \"refund the 66 pounds\" and \"within fourteen days\", and the tone stays calm. A common mistake is saying the bill is wrong without stating what the amount should have been."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "05e7dcebc55c5964"
+  }
+}

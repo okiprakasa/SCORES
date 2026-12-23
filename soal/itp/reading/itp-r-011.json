@@ -1,0 +1,266 @@
+{
+  "skema": 1,
+  "id": "itp-r-011",
+  "tes": [
+    "itp"
+  ],
+  "bagian": "reading",
+  "judul": "The Light of Fireflies",
+  "tingkat": 2,
+  "menit": 11,
+  "status": "tayang",
+  "sumber": [
+    "https://en.wikipedia.org/wiki/Firefly",
+    "https://www.nps.gov/grsm/learn/nature/fireflies.htm"
+  ],
+  "teks": [
+    {
+      "p": "1",
+      "isi": "On warm summer evenings, small points of light drift above fields and along the edges of forests. They are produced by fireflies, which are not flies at all but beetles. The light comes from a special organ in the abdomen, where a substance called luciferin reacts with oxygen with the help of an enzyme, luciferase. Unlike an incandescent bulb, which releases most of its energy as heat, this reaction gives off very little warmth. For this reason it is often described as cold light."
+    },
+    {
+      "p": "2",
+      "isi": "Adult fireflies use their glow mainly to find mates. Each species has its own pattern, which may differ in color, in the length of each flash, or in the pause between flashes. Typically a male flashes while flying, and a female perched near the ground answers from below. The exchange helps the two recognize members of their own kind."
+    },
+    {
+      "p": "3",
+      "isi": "The signals can also be exploited. Females of the genus Photuris imitate the replies of smaller fireflies belonging to another genus, Photinus. When a hopeful male comes down to investigate, he is eaten. The meal supplies the female with defensive chemicals that make her distasteful to predators."
+    },
+    {
+      "p": "4",
+      "isi": "Light serves other purposes as well. Even young fireflies, called larvae, glow, apparently as a warning that they are unpleasant to eat. Most of a firefly's life is in fact spent in this early stage, among fallen leaves, hunting snails and worms. The adult stage lasts only a few weeks."
+    },
+    {
+      "p": "5",
+      "isi": "In a few places, thousands of males flash in unison. Visitors to the Great Smoky Mountains gather to watch one such species in late spring and early summer, although scientists do not fully understand why the insects coordinate their signals. Meanwhile, researchers believe that many firefly populations are declining. Habitat loss, pesticides, and artificial lighting, which interferes with courtship, are among the likely causes."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "pilihan",
+      "tanya": "What is the main topic of the passage?",
+      "pilihan": [
+        "The ways fireflies produce and use their light",
+        "The methods scientists use to count firefly populations",
+        "The differences between fireflies and true flies",
+        "The effects of summer weather on forest insects"
+      ],
+      "jawab": [
+        "The ways fireflies produce and use their light"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "small points of light drift above fields"
+      },
+      "bahas": {
+        "id": "Bacaan membahas cara kunang-kunang menghasilkan cahaya dan kegunaannya. Perbedaan dengan lalat hanya disebut sekilas.",
+        "en": "The passage covers how fireflies make light and what they use it for. The contrast with flies is only a passing remark."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "pilihan",
+      "tanya": "According to paragraph 1, why is firefly light often called cold light?",
+      "pilihan": [
+        "It appears only after the air has cooled",
+        "It is produced without any need for oxygen",
+        "It releases very little heat as it is made",
+        "It has a pale color that resembles moonlight"
+      ],
+      "jawab": [
+        "It releases very little heat as it is made"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "this reaction gives off very little warmth"
+      },
+      "bahas": {
+        "id": "Reaksinya hampir tidak mengeluarkan panas. Reaksi itu justru memerlukan oksigen.",
+        "en": "The reaction gives off very little heat. It does require oxygen."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "pilihan",
+      "tanya": "The word \"perched\" in paragraph 2 is closest in meaning to",
+      "pilihan": [
+        "hidden",
+        "resting",
+        "crawling",
+        "hovering"
+      ],
+      "jawab": [
+        "resting"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "a female perched near the ground answers from below"
+      },
+      "bahas": {
+        "id": "\"Perched\" berarti hinggap atau bertengger. \"Hovering\" berarti melayang di udara, yaitu kebalikannya.",
+        "en": "\"Perched\" means settled on something. \"Hovering\" means staying in the air."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "pilihan",
+      "tanya": "According to paragraph 2, what usually happens during courtship?",
+      "pilihan": [
+        "Both insects flash while flying side by side",
+        "A female flashes first and a male waits on a leaf",
+        "A male changes his pattern to copy a rival's",
+        "A male signals in flight and a female replies"
+      ],
+      "jawab": [
+        "A male signals in flight and a female replies"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "a male flashes while flying, and a female perched near the ground answers from below"
+      },
+      "bahas": {
+        "id": "Jantan berkedip sambil terbang, lalu betina di dekat tanah membalas. Keduanya tidak terbang berdampingan.",
+        "en": "The male flashes in flight and the female answers from near the ground. They do not fly side by side."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "pilihan",
+      "tanya": "The word \"he\" in paragraph 3 refers to",
+      "pilihan": [
+        "a predator of fireflies",
+        "a male of the genus Photinus",
+        "a female of the genus Photuris",
+        "a male of the genus Photuris"
+      ],
+      "jawab": [
+        "a male of the genus Photinus"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "When a hopeful male comes down to investigate, he is eaten."
+      },
+      "bahas": {
+        "id": "Betina Photuris meniru balasan betina Photinus, sehingga yang turun dan dimakan adalah jantan Photinus.",
+        "en": "Photuris females copy Photinus replies, so the male lured down and eaten is a Photinus."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "pilihan",
+      "tanya": "What can be inferred from paragraph 3 about male Photinus fireflies?",
+      "pilihan": [
+        "They avoid any female that flashes from the ground",
+        "They seldom fly down to look for females",
+        "They are usually larger than females of the genus Photuris",
+        "They cannot always tell a false reply from a real one"
+      ],
+      "jawab": [
+        "They cannot always tell a false reply from a real one"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "Females of the genus Photuris imitate the replies of smaller fireflies"
+      },
+      "bahas": {
+        "id": "Karena jantan turun ke arah sinyal tiruan, mereka tidak selalu bisa membedakannya. Ukuran Photinus justru lebih kecil.",
+        "en": "Since males come down to the imitation, they cannot always detect it. Photinus are described as the smaller fireflies."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "pilihan",
+      "tanya": "According to paragraph 4, where do firefly larvae spend their time?",
+      "pilihan": [
+        "Among leaves that have fallen to the ground",
+        "In shallow ponds where snails are plentiful",
+        "Inside the bark of dead or dying trees",
+        "On tall grasses along the edges of fields"
+      ],
+      "jawab": [
+        "Among leaves that have fallen to the ground"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "among fallen leaves, hunting snails and worms"
+      },
+      "bahas": {
+        "id": "Larva hidup di antara daun gugur. Siput adalah mangsanya, tetapi kolam tidak disebut.",
+        "en": "Larvae live among fallen leaves. Snails are their prey, but ponds are not mentioned."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "pilihan",
+      "tanya": "The word \"unison\" in paragraph 5 is closest in meaning to",
+      "pilihan": [
+        "large numbers",
+        "complete silence",
+        "perfect time together",
+        "a single location"
+      ],
+      "jawab": [
+        "perfect time together"
+      ],
+      "bukti": {
+        "p": "5",
+        "kutip": "thousands of males flash in unison"
+      },
+      "bahas": {
+        "id": "\"In unison\" berarti serempak. Jumlah yang besar sudah dinyatakan oleh \"thousands\".",
+        "en": "\"In unison\" means all at the same moment. The large number is already stated by \"thousands\"."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "pilihan",
+      "tanya": "All of the following are mentioned as likely causes of firefly decline EXCEPT",
+      "pilihan": [
+        "the loss of places to live",
+        "collection by park visitors",
+        "the use of chemicals against pests",
+        "lighting made by people"
+      ],
+      "jawab": [
+        "collection by park visitors"
+      ],
+      "bukti": {
+        "p": "5",
+        "kutip": "Habitat loss, pesticides, and artificial lighting"
+      },
+      "bahas": {
+        "id": "Bacaan menyebut hilangnya habitat, pestisida, dan cahaya buatan. Penangkapan oleh pengunjung tidak disebut.",
+        "en": "Habitat loss, pesticides, and artificial light are listed. Collection by visitors is not."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "pilihan",
+      "tanya": "Why does the author mention an incandescent bulb in paragraph 1?",
+      "pilihan": [
+        "To explain how artificial lighting disturbs courtship",
+        "To show that fireflies are brighter than electric lamps",
+        "To contrast its heat with that of the firefly's reaction",
+        "To suggest that engineers have copied the firefly's organ"
+      ],
+      "jawab": [
+        "To contrast its heat with that of the firefly's reaction"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "Unlike an incandescent bulb, which releases most of its energy as heat"
+      },
+      "bahas": {
+        "id": "Bola lampu dipakai sebagai pembanding: ia melepaskan banyak panas, sedangkan reaksi kunang-kunang tidak. Gangguan cahaya buatan dibahas di paragraf 5, bukan di sini.",
+        "en": "The bulb is a contrast in heat output. Disturbance by artificial light comes up in paragraph 5, not here."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "8a3518bdf4c3c720"
+  }
+}

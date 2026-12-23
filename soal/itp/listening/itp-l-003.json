@@ -1,0 +1,281 @@
+{
+  "skema": 1,
+  "id": "itp-l-003",
+  "tes": [
+    "itp"
+  ],
+  "bagian": "listening",
+  "judul": "Campus Radio and Off-Campus Housing",
+  "tingkat": 2,
+  "menit": 6,
+  "ke": 3,
+  "status": "tayang",
+  "teks": [
+    {
+      "p": "a",
+      "jenis": "percakapan",
+      "judul": "Joining the Campus Radio Station",
+      "suara": {
+        "Woman": "af_bella",
+        "Man": "am_michael",
+        "Narrator": "am_fenrir"
+      },
+      "isi": "Narrator: Questions thirty-one to thirty-four. Listen to a conversation between two students.\nWoman: Hey, Marcus. I saw your name on the schedule for the campus radio station. Since when are you a broadcaster?\nMan: Since last month. I host a jazz program on Sunday nights.\nWoman: That's great. I've been curious about the station, but I assumed you had to be a journalism major.\nMan: Not at all. I study civil engineering, and nobody has ever asked about my major. What you do need is to finish the training course.\nWoman: Is it very long?\nMan: Four Saturday mornings. You learn how to run the sound board, and on the last day you record a short practice show.\nWoman: I'm not sure I'd be comfortable talking on the air. I get nervous just answering questions in class.\nMan: You don't have to start at the microphone. A lot of people begin by helping to choose music or by writing the community announcements.\nWoman: Writing is something I can do. When does the next course begin?\nMan: The second week of February. But the sign-up sheet fills quickly, so I'd put your name down today. It's on the door of room one twelve in the student center.\nWoman: I'll go over there as soon as my lab is finished.\nNarrator: Number thirty-one. What are the speakers mainly discussing?\n(jeda 12)\nNarrator: Number thirty-two. What had the woman assumed about the station?\n(jeda 12)\nNarrator: Number thirty-three. What do students do on the last day of the training course?\n(jeda 12)\nNarrator: Number thirty-four. What does the man advise the woman to do?\n(jeda 12)",
+      "detik": 137.3,
+      "waktu": [
+        0,
+        5.5,
+        12.7,
+        17.3,
+        23.7,
+        33.1,
+        34.6,
+        42.4,
+        48.8,
+        57.4,
+        61.5,
+        71.9,
+        74.7,
+        77.8,
+        89.8,
+        93.2,
+        105.2,
+        109.5,
+        121.5,
+        124.9
+      ]
+    },
+    {
+      "p": "b",
+      "jenis": "percakapan",
+      "judul": "Moving Off Campus",
+      "suara": {
+        "Man": "am_puck",
+        "Woman": "af_sarah",
+        "Narrator": "am_fenrir"
+      },
+      "isi": "Narrator: Questions thirty-five to thirty-eight. Listen to a conversation between two students.\nMan: You look worried, Dana. Is it the history exam?\nWoman: No, that went fine. It's my housing. I'm moving off campus next year, and I have to choose between two apartments by Friday.\nMan: What's the difference between them?\nWoman: One is right across the street from the science building. It's small, and the rent is pretty high. The other one is much bigger and cheaper, but it's on the far side of town.\nMan: Is there a bus?\nWoman: There is, but it only comes once an hour, and it stops running at eight.\nMan: Don't you have that astronomy lab at night?\nWoman: Twice a week, until ten. And it's required, so I'll be taking the second half of it next year.\nMan: Then you'd be paying for taxis, or walking home for an hour in the dark. Have you added that into the cost?\nWoman: I hadn't. I was only comparing the rent.\nMan: And if the close one feels too expensive, you might look for someone to share it.\nWoman: There's only one bedroom. But you're right about the taxis. Once I figure those in, the cheap place isn't such a bargain. I'll call the landlord of the small one this afternoon.\nNarrator: Number thirty-five. What is the woman's problem?\n(jeda 12)\nNarrator: Number thirty-six. What is one advantage of the apartment on the far side of town?\n(jeda 12)\nNarrator: Number thirty-seven. Why does the man mention the astronomy lab?\n(jeda 12)\nNarrator: Number thirty-eight. What will the woman probably do?\n(jeda 12)",
+      "detik": 130.4,
+      "waktu": [
+        0,
+        5.6,
+        8.6,
+        16.7,
+        18.7,
+        28.9,
+        30.3,
+        34.5,
+        36.9,
+        42.9,
+        49.3,
+        52.1,
+        56.9,
+        67.7,
+        70.3,
+        82.3,
+        87.3,
+        99.3,
+        103.3,
+        115.3,
+        118
+      ]
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "pilihan",
+      "p": "a",
+      "tanya": "What are the speakers mainly discussing?",
+      "pilihan": [
+        "Why the man chose to study engineering.",
+        "How the woman could join the radio station.",
+        "Which jazz programs the woman enjoys.",
+        "How to prepare for a presentation in class."
+      ],
+      "jawab": [
+        "How the woman could join the radio station."
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "I've been curious about the station"
+      },
+      "bahas": {
+        "id": "Sepanjang percakapan, mereka membahas syarat dan cara bergabung dengan stasiun radio. Jurusan teknik hanya disebut sambil lalu.",
+        "en": "The talk is about how she could get involved in the station. His major is only mentioned in passing."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "pilihan",
+      "p": "a",
+      "tanya": "What had the woman assumed about the station?",
+      "pilihan": [
+        "It broadcast programs only on Sundays.",
+        "Its members were mostly engineers.",
+        "It paid students to host weekly programs.",
+        "Only journalism students could work there."
+      ],
+      "jawab": [
+        "Only journalism students could work there."
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "I assumed you had to be a journalism major"
+      },
+      "bahas": {
+        "id": "Ia mengira anggotanya harus dari jurusan jurnalistik. Hari Minggu hanya jadwal acara laki-laki itu.",
+        "en": "She thought members had to study journalism. Sunday is just when the man's program airs."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "pilihan",
+      "p": "a",
+      "tanya": "What do students do on the last day of the training course?",
+      "pilihan": [
+        "They record a short practice show.",
+        "They take a written test on the equipment.",
+        "They choose the music for a jazz program.",
+        "They read the community announcements."
+      ],
+      "jawab": [
+        "They record a short practice show."
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "on the last day you record a short practice show"
+      },
+      "bahas": {
+        "id": "Pada hari terakhir, peserta merekam siaran latihan singkat. Memilih musik adalah tugas yang bisa diambil pemula, bukan bagian hari terakhir.",
+        "en": "The last day is for recording a practice show. Choosing music is a task for beginners, not the final session."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "pilihan",
+      "p": "a",
+      "tanya": "What does the man advise the woman to do?",
+      "pilihan": [
+        "Wait until her nervousness has passed.",
+        "Visit the station during a Sunday show.",
+        "Sign up for the course that same day.",
+        "Finish her lab work before deciding."
+      ],
+      "jawab": [
+        "Sign up for the course that same day."
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "I'd put your name down today"
+      },
+      "bahas": {
+        "id": "Daftar cepat penuh, jadi ia menyarankan mendaftar hari itu juga. Praktikum hanya menentukan kapan perempuan itu akan pergi.",
+        "en": "The sheet fills quickly, so he urges her to sign up today. The lab only affects when she will go."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "pilihan",
+      "p": "b",
+      "tanya": "What is the woman's problem?",
+      "pilihan": [
+        "She did poorly on her history exam.",
+        "She cannot find anyone to share a room.",
+        "She must choose where to live next year.",
+        "She has to change her astronomy class."
+      ],
+      "jawab": [
+        "She must choose where to live next year."
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "I have to choose between two apartments by Friday"
+      },
+      "bahas": {
+        "id": "Ia harus memilih satu dari dua apartemen sebelum Jumat. Ujian sejarahnya justru berjalan lancar.",
+        "en": "She has to pick one of two apartments by Friday. Her history exam actually went well."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "pilihan",
+      "p": "b",
+      "tanya": "What is one advantage of the apartment on the far side of town?",
+      "pilihan": [
+        "It offers more space for less money.",
+        "It is close to the science building.",
+        "It has a bus that runs all night.",
+        "It has a second bedroom to share."
+      ],
+      "jawab": [
+        "It offers more space for less money."
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "The other one is much bigger and cheaper"
+      },
+      "bahas": {
+        "id": "Apartemen yang jauh lebih luas dan lebih murah. Yang dekat gedung sains adalah apartemen satunya, dan busnya berhenti pukul delapan.",
+        "en": "The distant apartment is bigger and cheaper. The other one is near the science building, and the bus stops at eight."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "pilihan",
+      "p": "b",
+      "tanya": "Why does the man mention the astronomy lab?",
+      "pilihan": [
+        "To suggest that she postpone the course.",
+        "To show that the two of them share a class.",
+        "To explain why the rent is so high.",
+        "To point out a problem with getting home."
+      ],
+      "jawab": [
+        "To point out a problem with getting home."
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "Don't you have that astronomy lab at night?"
+      },
+      "bahas": {
+        "id": "Praktikum malam selesai pukul sepuluh, setelah bus berhenti, sehingga pulang jadi masalah. Ia tidak menyarankan menunda mata kuliah yang wajib itu.",
+        "en": "The lab ends after the buses stop, so getting home is a problem. He does not suggest delaying the required course."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "pilihan",
+      "p": "b",
+      "tanya": "What will the woman probably do?",
+      "pilihan": [
+        "Look for a roommate to share the larger place.",
+        "Rent the apartment near the science building.",
+        "Buy a bus pass for the coming year.",
+        "Stay in campus housing one more year."
+      ],
+      "jawab": [
+        "Rent the apartment near the science building."
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "I'll call the landlord of the small one this afternoon."
+      },
+      "bahas": {
+        "id": "Setelah memperhitungkan ongkos taksi, ia akan menghubungi pemilik apartemen kecil, yaitu yang di seberang gedung sains. Apartemen murah tidak lagi menarik.",
+        "en": "With taxi costs included, she will call about the small apartment, which is near the science building. The cheaper one no longer appeals."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "c67a388ed938fb71",
+    "didengar": "mesin 2026-12-24"
+  },
+  "audio": {
+    "kb": 1569,
+    "sidik": "b03d0babfa41c003"
+  }
+}

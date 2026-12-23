@@ -1,0 +1,36 @@
+{
+  "skema": 1,
+  "id": "ielts-gt-w1-010",
+  "tes": [
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "A Bag Left on the Train",
+  "tingkat": 3,
+  "menit": 20,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "surat",
+      "tipe": "formal",
+      "tanya": "You left a bag on a train recently, and when you tried to get it back, the information given by the railway company's staff was confusing. You have decided to write to the company's customer relations manager.\n\nWrite a letter to the manager. Begin your letter with: Dear Sir or Madam,\n\nIn your letter, cover these points.",
+      "poin": [
+        "Give details of the journey and the bag you left behind",
+        "Explain what happened when you asked the staff for help",
+        "Request specific action from the company"
+      ],
+      "contoh": "Dear Sir or Madam,\n\nOn Monday 6 March I left a bag on one of your trains, and despite three attempts to trace it, I still do not know where it is.\n\nI was travelling on the 17.42 service from Ashby to Kingsport, where I got off. The bag, a dark blue canvas rucksack with a leather strap, was on the rack above seat 23 in the second carriage. It contains a pair of reading glasses and a notebook holding several months of research.\n\nI reported the loss at the Kingsport ticket office within half an hour and was told to telephone your lost property line the next morning. The person who answered said that items from that route are kept at Ashby. When I went there on Wednesday, however, a member of staff explained that everything is sent to a central store and that I should complete an online form. I have done so, but have received no reply or reference number.\n\nCould you please confirm whether the rucksack has been handed in and, if so, where and when I may collect it? I would also suggest that your staff be given one clear procedure to follow, to spare other passengers this confusion.\n\nYours faithfully,\nMartin Zhou",
+      "bahas": {
+        "id": "Rincian perjalanan dan ciri tas disusun agar mudah ditindaklanjuti, sedangkan kebingungan pelayanan diceritakan secara urut tanpa marah. Permintaannya jelas, yaitu \"confirm whether the rucksack has been handed in\" dan perbaikan prosedur. Kesalahan yang sering terjadi adalah lupa menyebut tanggal, jam, atau ciri barang, sehingga perusahaan tidak bisa berbuat apa-apa.",
+        "en": "The journey and the bag are described so that someone can act on them, and the confusing service is told in order without anger. The requests are clear: to \"confirm whether the rucksack has been handed in\" and to fix the procedure. A common mistake is leaving out the date, the time or a description of the item, so the company can do nothing."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "ea287e62549bc866"
+  }
+}

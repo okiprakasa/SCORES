@@ -79,7 +79,7 @@ export async function siapkan(pg, alamat, { tes = 'ielts-ac', nama = 'Oki', tang
 /** Semua paket di folder soal dianggap tayang, untuk melihat draf dan paket uji. tambahan: { 'ibt/reading/x.json': paket }. */
 export async function bukaDraf(pg, tambahan = {}) {
   const { jenisPaket, susunDaftar } = await import('./cek-soal.mjs');
-  const paket = [...JSON.parse(susunDaftar()).paket, ...Object.entries(tambahan).map(([jalur, p]) => ({ id: p.id, tes: p.tes, bagian: p.bagian, jenis: jenisPaket(p), judul: p.judul, tingkat: p.tingkat, menit: p.menit, jalur }))];
+  const paket = [...JSON.parse(susunDaftar()).paket, ...Object.entries(tambahan).map(([jalur, p]) => ({ id: p.id, tes: p.tes, bagian: p.bagian, jenis: jenisPaket(p), judul: p.judul, tingkat: p.tingkat, menit: p.menit, ...(p.ke && { ke: p.ke }), jalur }))];
   await pg.route('**/soal/daftar.json', (r) => r.fulfill({ json: { skema: 1, paket: paket.map((p) => ({ ...p, status: 'tayang' })) } }));
   for (const [jalur, p] of Object.entries(tambahan)) await pg.route(`**/soal/${jalur}`, (r) => r.fulfill({ json: p }));
 }

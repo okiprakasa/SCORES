@@ -1,0 +1,263 @@
+{
+  "skema": 1,
+  "id": "itp-r-014",
+  "tes": [
+    "itp"
+  ],
+  "bagian": "reading",
+  "judul": "Quilts in American History",
+  "tingkat": 3,
+  "menit": 11,
+  "status": "tayang",
+  "sumber": [
+    "https://en.wikipedia.org/wiki/Quilting",
+    "https://en.wikipedia.org/wiki/Quilts_of_Gee%27s_Bend",
+    "https://en.wikipedia.org/wiki/NAMES_Project_AIDS_Memorial_Quilt"
+  ],
+  "teks": [
+    {
+      "p": "1",
+      "isi": "A quilt is made of at least three layers: a decorative top, a soft filling called batting, and a backing, all held together by rows of stitches. In American homes, quilts provided warmth, but they also became a record of the people who made them. Many colonial quilts had tops made from a single piece of fabric, decorated mainly by fine stitching. Patchwork, in which small pieces of cloth are sewn into a larger design, dates from the 1770s in America."
+    },
+    {
+      "p": "2",
+      "isi": "Patchwork suited households that wasted little. Makers in the late eighteenth and nineteenth centuries often combined scraps of wool, silk, linen, and cotton in a single piece. Some pioneer quilters sewed their pieces onto paper patterns cut from old letters, newspapers, and catalogs. Where that paper has survived, it has given historians glimpses of everyday life."
+    },
+    {
+      "p": "3",
+      "isi": "One of the most admired traditions developed in Gee's Bend, a small, isolated community in Alabama whose African American residents are descended from enslaved plantation workers. Women there made quilts from worn work clothes, flour sacks, and other leftover cloth to keep their families warm in unheated houses. Rather than copying standard designs exactly, many began with a simple form and then improvised. An exhibition that opened in 2002 and traveled to major museums won these bedcovers praise as remarkable works of modern art."
+    },
+    {
+      "p": "4",
+      "isi": "Quilts have also served public purposes. In 1987 activists displayed the AIDS Memorial Quilt on the National Mall in Washington, D.C. It then consisted of 1,920 panels, each about the size of a grave, which paid tribute to people who had died of the disease. The project has since grown to tens of thousands of panels, showing how a domestic craft can express grief on a national scale."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "pilihan",
+      "tanya": "What is the passage mainly about?",
+      "pilihan": [
+        "The techniques needed to stitch a quilt by hand",
+        "The reasons museums began to collect folk art",
+        "The roles that quilts have played in American life",
+        "The differences between colonial and modern fabrics"
+      ],
+      "jawab": [
+        "The roles that quilts have played in American life"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "they also became a record of the people who made them"
+      },
+      "bahas": {
+        "id": "Bacaan membahas berbagai peran quilt: penghangat, catatan sejarah, karya seni, dan peringatan. Cara menjahit hanya disinggung.",
+        "en": "The passage covers quilts as bedding, historical record, art, and memorial. Stitching technique is barely touched."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "pilihan",
+      "tanya": "According to paragraph 1, how were many colonial quilts decorated?",
+      "pilihan": [
+        "With scraps sewn into repeating shapes",
+        "Chiefly through careful needlework",
+        "With pictures painted on the backing",
+        "Mainly with dyes made from plants"
+      ],
+      "jawab": [
+        "Chiefly through careful needlework"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "decorated mainly by fine stitching"
+      },
+      "bahas": {
+        "id": "Atasan quilt kolonial sering berupa satu lembar kain yang dihias terutama dengan jahitan halus. Potongan perca adalah patchwork.",
+        "en": "Many colonial tops were one piece of fabric decorated by fine stitching. Sewn scraps describe patchwork."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "pilihan",
+      "tanya": "What can be inferred from paragraph 2 about patchwork?",
+      "pilihan": [
+        "It made use of cloth that might otherwise have been thrown away",
+        "It required more expensive fabric than earlier quilts did",
+        "It was practiced mostly by professional seamstresses",
+        "It disappeared once cotton became widely available"
+      ],
+      "jawab": [
+        "It made use of cloth that might otherwise have been thrown away"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "Patchwork suited households that wasted little."
+      },
+      "bahas": {
+        "id": "Patchwork cocok bagi rumah tangga hemat karena memakai sisa kain. Penjahit profesional tidak disebut.",
+        "en": "It suited thrifty households because it used scraps. Professional seamstresses are not mentioned."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "pilihan",
+      "tanya": "The word \"glimpses\" in paragraph 2 is closest in meaning to",
+      "pilihan": [
+        "complete records",
+        "written rules",
+        "fond memories",
+        "brief views"
+      ],
+      "jawab": [
+        "brief views"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "it has given historians glimpses of everyday life"
+      },
+      "bahas": {
+        "id": "\"Glimpses\" berarti pandangan sekilas. \"Complete records\" berlawanan dengan arti sekilas.",
+        "en": "A \"glimpse\" is a brief, partial view. \"Complete records\" is nearly the opposite."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "pilihan",
+      "tanya": "The word \"it\" in paragraph 2 refers to",
+      "pilihan": [
+        "patchwork",
+        "that paper",
+        "cotton",
+        "a single piece"
+      ],
+      "jawab": [
+        "that paper"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "Where that paper has survived, it has given historians glimpses"
+      },
+      "bahas": {
+        "id": "Yang memberi gambaran kepada sejarawan adalah kertas pola yang masih tersisa, karena berasal dari surat dan koran lama.",
+        "en": "The surviving paper, cut from letters and newspapers, is what informs historians."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "pilihan",
+      "tanya": "According to paragraph 3, why did women in Gee's Bend originally make quilts?",
+      "pilihan": [
+        "To sell them to museums in large cities",
+        "To preserve patterns brought from other states",
+        "To decorate the walls of plantation houses",
+        "To protect their families against the cold"
+      ],
+      "jawab": [
+        "To protect their families against the cold"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "to keep their families warm in unheated houses"
+      },
+      "bahas": {
+        "id": "Tujuannya menghangatkan keluarga di rumah tanpa pemanas. Pengakuan dari museum datang jauh kemudian.",
+        "en": "The aim was warmth in unheated houses. Museum recognition came much later."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "pilihan",
+      "tanya": "The word \"improvised\" in paragraph 3 is closest in meaning to",
+      "pilihan": [
+        "invented as they went",
+        "worked in large groups",
+        "repaired what was torn",
+        "measured with great care"
+      ],
+      "jawab": [
+        "invented as they went"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "many began with a simple form and then improvised"
+      },
+      "bahas": {
+        "id": "\"Improvise\" berarti mencipta secara spontan sambil bekerja. \"Measured with great care\" menyiratkan rencana yang ketat.",
+        "en": "To improvise is to make things up while working. Careful measuring implies a fixed plan."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "pilihan",
+      "tanya": "All of the following are mentioned as materials used in quilts EXCEPT",
+      "pilihan": [
+        "linen",
+        "silk",
+        "leather",
+        "flour sacks"
+      ],
+      "jawab": [
+        "leather"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "Women there made quilts from worn work clothes, flour sacks, and other leftover cloth"
+      },
+      "bahas": {
+        "id": "Kulit tidak disebut. Linen dan sutra ada di paragraf 2, karung tepung di paragraf 3.",
+        "en": "Leather is never mentioned. Linen and silk appear in paragraph 2, flour sacks in paragraph 3."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "pilihan",
+      "tanya": "According to paragraph 4, what was true of the AIDS Memorial Quilt in 1987?",
+      "pilihan": [
+        "It was stored in a museum in Washington",
+        "Its panels honored people who had lost their lives",
+        "It had already grown to tens of thousands of panels",
+        "Its panels were small enough to be held in one hand"
+      ],
+      "jawab": [
+        "Its panels honored people who had lost their lives"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "paid tribute to people who had died of the disease"
+      },
+      "bahas": {
+        "id": "Panel-panelnya mengenang orang-orang yang meninggal. Jumlah puluhan ribu baru tercapai kemudian; pada 1987 ada 1.920.",
+        "en": "The panels honored people who had died. Tens of thousands came later; in 1987 there were 1,920."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "pilihan",
+      "tanya": "Why does the author discuss the AIDS Memorial Quilt?",
+      "pilihan": [
+        "To compare its design with those made in Gee's Bend",
+        "To argue that quilting is no longer done in homes",
+        "To show that a household craft can carry a message to the public",
+        "To explain how activists raised money for medical research"
+      ],
+      "jawab": [
+        "To show that a household craft can carry a message to the public"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "showing how a domestic craft can express grief on a national scale"
+      },
+      "bahas": {
+        "id": "Contoh ini menunjukkan bahwa kerajinan rumah tangga dapat menyampaikan duka di tingkat nasional. Penggalangan dana tidak dibahas.",
+        "en": "It shows that a domestic craft can express public grief. Fundraising is not discussed."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "29640cbea6c82bc2"
+  }
+}

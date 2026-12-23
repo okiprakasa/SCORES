@@ -15,7 +15,7 @@ import { periksaTugas } from './bentuk-tugas.mjs';
 
 const TES = ['ielts-ac', 'ielts-gt', 'ibt', 'itp'];
 const BAGIAN = ['listening', 'reading', 'writing', 'speaking', 'structure'];
-const TETAP = { tfng: ['TRUE', 'FALSE', 'NOT GIVEN'], ynng: ['YES', 'NO', 'NOT GIVEN'] };
+const TETAP = { tfng: ['TRUE', 'FALSE', 'NOT GIVEN'], ynng: ['YES', 'NO', 'NOT GIVEN'], galat: ['A', 'B', 'C', 'D'] };
 const SOAL = join(AKAR, 'soal');
 const rapi = (s) => String(s).replace(/\s+/g, ' ').trim();
 const terisi = (s) => typeof s === 'string' && s.trim() !== '';
@@ -44,7 +44,8 @@ export function periksaPaket(jalur, p) {
   if (!(p.tingkat >= 1 && p.tingkat <= 5)) g.push('tingkat harus 1 sampai 5');
   if (!(p.menit > 0)) g.push('menit harus lebih dari 0');
   if (!['draf', 'tayang'].includes(p.status)) g.push('status harus draf atau tayang');
-  if (p.bagian === 'reading' && p.tes?.some((t) => t.startsWith('ielts-ac')) && !p.sumber?.length) g.push('sumber fakta kosong');
+  if (p.bagian === 'reading' && ['ielts-ac', 'itp'].includes(p.tes?.[0]) && !p.sumber?.length) g.push('sumber fakta kosong');
+  if (p.bagian === 'reading' && p.tes?.[0] === 'ielts-gt' && p.ke === 3 && !p.sumber?.length) g.push('sumber fakta kosong');
   if (p.sumber?.some((s) => !/^https:\/\//.test(s))) g.push('sumber harus tautan https');
   if (!Array.isArray(p.soal) || !p.soal.length) return [...g, 'soal kosong'];
 

@@ -1,0 +1,280 @@
+{
+  "skema": 1,
+  "id": "itp-l-007",
+  "tes": [
+    "itp"
+  ],
+  "bagian": "listening",
+  "judul": "A Research Project and a Parking Ticket",
+  "tingkat": 3,
+  "menit": 6,
+  "ke": 3,
+  "status": "tayang",
+  "teks": [
+    {
+      "p": "a",
+      "jenis": "percakapan",
+      "judul": "A Change in the Research Project",
+      "suara": {
+        "Man": "am_michael",
+        "Woman": "af_kore",
+        "Narrator": "am_fenrir"
+      },
+      "isi": "Narrator: Questions thirty-one to thirty-four. Listen to a conversation between two students.\nMan: Priya, how's your sociology project coming along? Weren't you going to interview shoppers at the farmers' market?\nWoman: That was the plan. Then I found out the market closes for the winter at the end of this month, and my approval to interview people won't come through until after that.\nMan: Ouch. Can't you just start now and turn in the form later?\nWoman: Absolutely not. The review board won't let you use anything you collect before they sign off.\nMan: So are you switching topics?\nWoman: I don't want to. I've already done all the background reading on how people choose where to buy food. Professor Adams suggested I keep the question and change the place.\nMan: To a supermarket?\nWoman: I thought of that, but the manager would have to give permission, and that could take weeks. There's a student food cooperative in the basement of Miller Hall, though. It's open all year, and the members run it themselves.\nMan: Won't students give you different answers from the people at the market?\nWoman: Very likely. I'll have to say so in the report, and I can't compare them with older shoppers. But a smaller study that I can actually finish beats a perfect one that never happens.\nNarrator: Number thirty-one. What problem does the woman have with her original plan?\n(jeda 12)\nNarrator: Number thirty-two. What does the woman say about starting the interviews now?\n(jeda 12)\nNarrator: Number thirty-three. Why does the woman prefer not to change her topic?\n(jeda 12)\nNarrator: Number thirty-four. What limitation of her new plan does the woman recognize?\n(jeda 12)",
+      "detik": 140.3,
+      "waktu": [
+        0,
+        5.5,
+        12.6,
+        22.5,
+        26.1,
+        32.2,
+        34.4,
+        44.9,
+        46.8,
+        59.4,
+        63.5,
+        74.5,
+        78.9,
+        90.9,
+        95.1,
+        107.1,
+        111.2,
+        123.2,
+        127.9
+      ]
+    },
+    {
+      "p": "b",
+      "jenis": "percakapan",
+      "judul": "A Problem with a Campus Parking Permit",
+      "suara": {
+        "Woman": "af_nicole",
+        "Man": "am_puck",
+        "Narrator": "am_fenrir"
+      },
+      "isi": "Narrator: Questions thirty-five to thirty-eight. Listen to a conversation between a student and a university employee.\nWoman: Excuse me. I found this ticket on my windshield, and I don't understand it. I paid for a parking permit in August.\nMan: Let's have a look. May I see your student ID? All right. You do have a permit, and it's good through May.\nWoman: Then why was I fined?\nMan: The permit is registered to a blue sedan. According to the ticket, the officer saw a white hatchback.\nWoman: That's my brother's car. Mine's in the repair shop, so he lent me his for the week. I moved the sticker over to his window.\nMan: I see. The trouble is that the sticker doesn't travel. Each one is tied to a single license plate. If you're driving a different car, you need a temporary pass, which you can get here or on our website.\nWoman: Does it cost extra?\nMan: Not if you already have a permit.\nWoman: I wish I'd known. Do I still have to pay the thirty dollars?\nMan: You can appeal. For a first offense, the committee usually cancels the fine if you attach the repair shop's receipt. You have ten days.\nWoman: I'll have the receipt when I pick up my car on Friday.\nMan: That's well within the limit. Meanwhile, let me print you that temporary pass, so it doesn't happen again tomorrow.\nNarrator: Number thirty-five. Why does the woman go to speak with the man?\n(jeda 12)\nNarrator: Number thirty-six. Why was the woman fined?\n(jeda 12)\nNarrator: Number thirty-seven. What should the woman have done before driving the other car?\n(jeda 12)\nNarrator: Number thirty-eight. What will the woman probably do on Friday?\n(jeda 12)",
+      "detik": 146.8,
+      "waktu": [
+        0,
+        7.3,
+        18.7,
+        24.3,
+        26.4,
+        32.7,
+        44.5,
+        56,
+        58.1,
+        60.1,
+        65.3,
+        73.3,
+        78.1,
+        84.7,
+        88.1,
+        100.1,
+        102.6,
+        114.6,
+        119.1,
+        131.1,
+        134.4
+      ]
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "pilihan",
+      "p": "a",
+      "tanya": "What problem does the woman have with her original plan?",
+      "pilihan": [
+        "The shoppers refused to answer her questions.",
+        "The review board rejected her research topic.",
+        "The market will close before she is approved.",
+        "The professor wanted a much larger study."
+      ],
+      "jawab": [
+        "The market will close before she is approved."
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "my approval to interview people won't come through until after that"
+      },
+      "bahas": {
+        "id": "Izinnya baru keluar setelah pasar tutup untuk musim dingin. Dewan peninjau tidak menolak topiknya.",
+        "en": "Approval will arrive only after the market has closed. The board did not reject her topic."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "pilihan",
+      "p": "a",
+      "tanya": "What does the woman say about starting the interviews now?",
+      "pilihan": [
+        "The information could not be used.",
+        "The form would take longer to process.",
+        "The market manager would object to it.",
+        "The shoppers would be too busy to talk."
+      ],
+      "jawab": [
+        "The information could not be used."
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "won't let you use anything you collect before they sign off"
+      },
+      "bahas": {
+        "id": "Data yang dikumpulkan sebelum persetujuan tidak boleh dipakai. Ia tidak menyebut keberatan dari pengelola pasar.",
+        "en": "Nothing gathered before approval may be used. A market manager's objection is never mentioned."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "pilihan",
+      "p": "a",
+      "tanya": "Why does the woman prefer not to change her topic?",
+      "pilihan": [
+        "She has already interviewed several shoppers.",
+        "Her professor will not accept a new subject.",
+        "Her classmates are studying all the other topics.",
+        "She has already done the background reading."
+      ],
+      "jawab": [
+        "She has already done the background reading."
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "I've already done all the background reading"
+      },
+      "bahas": {
+        "id": "Ia sudah menyelesaikan bacaan latar belakang, sehingga hanya tempatnya yang diganti. Wawancara belum ia lakukan.",
+        "en": "Her reading is already done, so she only changes the location. She has not interviewed anyone yet."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "pilihan",
+      "p": "a",
+      "tanya": "What limitation of her new plan does the woman recognize?",
+      "pilihan": [
+        "The cooperative is closed during the winter.",
+        "The answers may not represent older shoppers.",
+        "The members may not give her permission for weeks.",
+        "The report will have to be turned in late."
+      ],
+      "jawab": [
+        "The answers may not represent older shoppers."
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "I can't compare them with older shoppers"
+      },
+      "bahas": {
+        "id": "Ia mengakui anggota koperasi yang mahasiswa bisa menjawab berbeda dan tidak bisa dibandingkan dengan pembeli yang lebih tua. Koperasi itu buka sepanjang tahun.",
+        "en": "Student members may answer differently, and older shoppers cannot be compared. The cooperative is open all year."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "pilihan",
+      "p": "b",
+      "tanya": "Why does the woman go to speak with the man?",
+      "pilihan": [
+        "To buy a parking permit for the spring.",
+        "To report that her sticker was stolen.",
+        "To ask where she can have her car repaired.",
+        "To find out why she received a ticket."
+      ],
+      "jawab": [
+        "To find out why she received a ticket."
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "I found this ticket on my windshield, and I don't understand it."
+      },
+      "bahas": {
+        "id": "Ia datang karena mendapat surat tilang padahal sudah membayar izin parkir. Izinnya masih berlaku, jadi ia tidak perlu membeli lagi.",
+        "en": "She was ticketed despite paying and wants to know why. Her permit is still valid, so she is not buying one."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "pilihan",
+      "p": "b",
+      "tanya": "Why was the woman fined?",
+      "pilihan": [
+        "The permit had expired at the end of August.",
+        "The permit was for a different vehicle.",
+        "She parked in a space reserved for officers.",
+        "Her brother used her student ID to park."
+      ],
+      "jawab": [
+        "The permit was for a different vehicle."
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "The permit is registered to a blue sedan."
+      },
+      "bahas": {
+        "id": "Izin itu terdaftar untuk satu mobil, sedangkan yang diparkir mobil saudaranya. Izinnya masih berlaku sampai Mei.",
+        "en": "The permit belongs to another license plate. It is valid until May, so it had not expired."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "pilihan",
+      "p": "b",
+      "tanya": "What should the woman have done before driving the other car?",
+      "pilihan": [
+        "Obtained a temporary parking pass.",
+        "Paid an extra fee for a second sticker.",
+        "Sent the committee a repair receipt.",
+        "Moved the sticker to the front window."
+      ],
+      "jawab": [
+        "Obtained a temporary parking pass."
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "you need a temporary pass"
+      },
+      "bahas": {
+        "id": "Untuk mobil lain diperlukan kartu parkir sementara yang gratis bagi pemilik izin. Memindahkan stiker justru yang membuat masalah.",
+        "en": "Another car requires a free temporary pass. Moving the sticker is what caused the trouble."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "pilihan",
+      "p": "b",
+      "tanya": "What will the woman probably do on Friday?",
+      "pilihan": [
+        "Pay the fine at the parking office.",
+        "Return the temporary pass to the man.",
+        "Get a document to support her appeal.",
+        "Register her brother's car with the school."
+      ],
+      "jawab": [
+        "Get a document to support her appeal."
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "I'll have the receipt when I pick up my car on Friday."
+      },
+      "bahas": {
+        "id": "Pada hari Jumat ia akan mendapat kuitansi bengkel untuk dilampirkan pada banding. Ia belum perlu membayar denda.",
+        "en": "She will get the repair receipt to attach to her appeal. She is not planning to pay the fine."
+      }
+    }
+  ],
+  "audio": {
+    "kb": 1683,
+    "sidik": "53ebcf650f06d4f1"
+  },
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "12f061a61d2e2491",
+    "didengar": "mesin 2026-12-24"
+  }
+}

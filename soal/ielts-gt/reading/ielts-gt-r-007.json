@@ -1,0 +1,340 @@
+{
+  "skema": 1,
+  "id": "ielts-gt-r-007",
+  "tes": [
+    "ielts-gt"
+  ],
+  "bagian": "reading",
+  "ke": 1,
+  "judul": "Library services and day trips",
+  "tingkat": 1,
+  "menit": 20,
+  "status": "tayang",
+  "teks": [
+    {
+      "p": "a",
+      "jenis": "praktis",
+      "judul": "Hartwell Town Library: your card and our services",
+      "isi": "Joining\nMembership is free to anyone who lives, works or studies in the borough of Hartwell. Bring one document showing your name and current address, such as a utility bill or bank statement. Children under 16 need a parent or guardian to sign the form, but they do not have to bring any document of their own. Your card is printed while you wait.\n\nBorrowing\nAdults may borrow up to 12 items at a time, and children up to 20. Books and audiobooks are lent for three weeks and DVDs for one week. There is no charge for borrowing books. DVDs cost £1.50 each, although members under 18 pay nothing for children's titles.\n\nRenewing and returning\nYou can renew a loan online, by phone or at the desk, up to three times, unless another member is waiting for the item. Books may be returned at any time through the letter box beside the main entrance. DVDs must be handed in at the desk, because the discs can break when they drop. Late books cost 15p a day. We do not charge late fees on children's cards.\n\nReservations\nIf the book you want is out, we can reserve it for you. This costs 60p if the book belongs to any library in Hartwell, and £6 if we have to order it from another county. We will text or email you when it arrives, and we hold it for ten days.\n\nComputers and printing\nMembers may use a computer free for two hours each day. Visitors who are not members pay £2 an hour. Wi-Fi is free to everyone and needs no password. Printing costs 10p a page in black and white and 40p in colour.\n\nStudy room\nThe upstairs study room seats eight. It is free to members, but must be booked at least a day ahead. Quiet talking is allowed there. Drinks with lids are welcome, but food is not.\n\nHome Library Service\nIf illness or disability makes it hard for you to visit, a volunteer can bring books to your door once a month. No reservation or late fees are charged to people who use this service."
+    },
+    {
+      "p": "b",
+      "jenis": "praktis",
+      "judul": "Stanway Coaches: day trips from Hartwell",
+      "isi": "All coaches leave from Bay 4 of Hartwell Bus Station. Unless a trip says otherwise, bookings close at 5 p.m. on the day before travel.\n\nA  Caldwell Castle and Gardens\nSaturdays, all year. Depart 8.30, back 6.00.\nAdults £28, children £15, including entry to the castle. Lunch is not provided. The castle has many narrow stone steps and no lift. Please book at least seven days ahead, as the castle asks for the names of all visitors.\n\nB  Port Ellery by the Sea\nSundays, May to September. Depart 8.00, back 7.15.\nAdults £16, children aged 5 to 15 £9, under-fives free. A whole day to spend as you like on the beach or in the old harbour. Our low-floor coach has two wheelchair spaces.\n\nC  Wickford Market and Canal Cruise\nWednesdays, all year. Depart 9.15, back 4.45.\nAdults £32, children £18. The price includes a one-hour boat trip, and there is a café on board where you can buy lunch. Browse more than sixty market stalls before we set off home.\n\nD  Ashdown Wildlife Park\nDaily during school holidays only. Depart 9.00, back 5.30.\nAdults £35, children under 16 £22, including park entry. One of our guides travels with you and describes the park and its animals on the way there. Bring a picnic or use the park's snack bar.\n\nE  Stonebridge Pottery and Orchard Farm\nFridays, all year. Depart 9.30, back 5.45.\n£44 per person, including a pottery lesson and a two-course lunch at the farm. The bowl you shape is fired after you leave and posted to your home about a month later. We cannot take children under 12 on this trip."
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "petunjuk": "Read the library guide. Choose the correct answer, A, B, C or D."
+    },
+    {
+      "id": "b",
+      "petunjuk": "Look at the five coach trips, A to E. For which trip are the following statements true? You may use any letter more than once.",
+      "pilihan": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "pilihan",
+      "kelompok": "a",
+      "p": "a",
+      "tanya": "What must a nine-year-old have in order to join the library?",
+      "pilihan": [
+        "a bill showing the child's address",
+        "a parent's or guardian's signature",
+        "a letter from the child's school",
+        "a small fee for printing the card"
+      ],
+      "jawab": [
+        "a parent's or guardian's signature"
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "Children under 16 need a parent or guardian to sign the form"
+      },
+      "bahas": {
+        "id": "Anak di bawah 16 tahun perlu tanda tangan orang tua atau wali pada formulir. Dokumen beralamat justru tidak perlu dibawa anak.",
+        "en": "Children under 16 need a parent or guardian to sign the form; they do not have to bring a document of their own."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "pilihan",
+      "kelompok": "a",
+      "p": "a",
+      "tanya": "An adult member who borrows a DVD",
+      "pilihan": [
+        "may keep it for as long as three weeks.",
+        "can return it through the letter box.",
+        "has to pay for it and return it within a week.",
+        "pays nothing if it is a film for children."
+      ],
+      "jawab": [
+        "has to pay for it and return it within a week."
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "Books and audiobooks are lent for three weeks and DVDs for one week."
+      },
+      "bahas": {
+        "id": "DVD dipinjamkan selama satu minggu dan dikenai £1.50. Pembebasan biaya hanya untuk anggota di bawah 18 tahun atas judul anak-anak.",
+        "en": "DVDs are lent for one week and cost £1.50; only under-18s borrowing children's titles pay nothing."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "pilihan",
+      "kelompok": "a",
+      "p": "a",
+      "tanya": "When is it impossible to renew a book?",
+      "pilihan": [
+        "when it has been renewed once before",
+        "when the request is made by telephone",
+        "when the loan is on a child's card",
+        "when someone else has asked for it"
+      ],
+      "jawab": [
+        "when someone else has asked for it"
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "up to three times, unless another member is waiting for the item"
+      },
+      "bahas": {
+        "id": "Pinjaman tidak bisa diperpanjang bila anggota lain sedang menunggu. Perpanjangan lewat telepon dan daring diperbolehkan.",
+        "en": "A loan cannot be renewed if another member is waiting for the item. Renewing by phone or online is allowed."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "pilihan",
+      "kelompok": "a",
+      "p": "a",
+      "tanya": "How much does it cost to reserve a book that has to come from outside the county?",
+      "pilihan": [
+        "60p",
+        "£1.50",
+        "£2",
+        "£6"
+      ],
+      "jawab": [
+        "£6"
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "£6 if we have to order it from another county"
+      },
+      "bahas": {
+        "id": "Buku yang dipesan dari county lain dikenai £6. Tarif 60p hanya untuk buku milik perpustakaan di Hartwell.",
+        "en": "A book ordered from another county costs £6; 60p applies only to books held by Hartwell libraries."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "pilihan",
+      "kelompok": "a",
+      "p": "a",
+      "tanya": "What does the guide say about the study room?",
+      "pilihan": [
+        "It has to be reserved before the day you use it.",
+        "People using it are expected to stay silent.",
+        "It can be used by visitors for a small charge.",
+        "Cold food may be eaten there but not hot food."
+      ],
+      "jawab": [
+        "It has to be reserved before the day you use it."
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "It is free to members, but must be booked at least a day ahead."
+      },
+      "bahas": {
+        "id": "Ruang belajar harus dipesan minimal sehari sebelumnya. Berbicara pelan diperbolehkan, jadi ruangan itu bukan ruang hening.",
+        "en": "The room must be booked at least a day ahead. Quiet talking is allowed, and food is not."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "pilihan",
+      "kelompok": "a",
+      "p": "a",
+      "tanya": "People who use the Home Library Service",
+      "pilihan": [
+        "receive a delivery of books every week.",
+        "do not have to pay if their books are late.",
+        "must be more than a certain age to join.",
+        "have to collect their books from a volunteer."
+      ],
+      "jawab": [
+        "do not have to pay if their books are late."
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "No reservation or late fees are charged to people who use this service."
+      },
+      "bahas": {
+        "id": "Pengguna layanan antar ke rumah tidak dikenai biaya pemesanan maupun denda. Antarannya sebulan sekali, bukan setiap minggu.",
+        "en": "Users of the service pay no reservation or late fees. Delivery is once a month, not weekly."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "p": "b",
+      "tanya": "Passengers receive something they have made some time after the trip.",
+      "jawab": [
+        "E"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "The bowl you shape is fired after you leave and posted to your home about a month later."
+      },
+      "bahas": {
+        "id": "Hanya perjalanan E: mangkuk buatan peserta dikirim lewat pos sekitar sebulan kemudian.",
+        "en": "Only trip E: the bowl you make is posted to you about a month later."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "p": "b",
+      "tanya": "This trip is unsuitable for people who have difficulty with stairs.",
+      "jawab": [
+        "A"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "The castle has many narrow stone steps and no lift."
+      },
+      "bahas": {
+        "id": "Kastel di perjalanan A punya banyak tangga batu sempit dan tidak ada lift.",
+        "en": "The castle in trip A has many narrow steps and no lift."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "p": "b",
+      "tanya": "Someone explains about the place while you are travelling to it.",
+      "jawab": [
+        "D"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "One of our guides travels with you and describes the park and its animals on the way there."
+      },
+      "bahas": {
+        "id": "Di perjalanan D, pemandu ikut di bus dan menjelaskan taman beserta satwanya.",
+        "en": "On trip D a guide travels with the group and describes the park on the way."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "p": "b",
+      "tanya": "A three-year-old can go on this trip without paying.",
+      "jawab": [
+        "B"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "under-fives free"
+      },
+      "bahas": {
+        "id": "Hanya perjalanan B yang menggratiskan anak di bawah lima tahun.",
+        "en": "Only trip B lets under-fives travel free."
+      }
+    },
+    {
+      "id": 11,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "p": "b",
+      "tanya": "You will be home earlier in the day than on any of the other trips.",
+      "jawab": [
+        "C"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "Depart 9.15, back 4.45."
+      },
+      "bahas": {
+        "id": "Perjalanan C kembali pukul 4.45, paling awal di antara kelima perjalanan.",
+        "en": "Trip C returns at 4.45, earlier than all the others."
+      }
+    },
+    {
+      "id": 12,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "p": "b",
+      "tanya": "This trip is offered only when schools are closed.",
+      "jawab": [
+        "D"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "Daily during school holidays only."
+      },
+      "bahas": {
+        "id": "Perjalanan D hanya ada saat libur sekolah. Perjalanan B terbatas pada bulan Mei sampai September, tetapi tidak bergantung pada libur sekolah.",
+        "en": "Trip D runs only in school holidays. Trip B is seasonal, but it is not tied to school holidays."
+      }
+    },
+    {
+      "id": 13,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "p": "b",
+      "tanya": "The amount you pay covers a meal.",
+      "jawab": [
+        "E"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "including a pottery lesson and a two-course lunch at the farm"
+      },
+      "bahas": {
+        "id": "Hanya harga perjalanan E yang mencakup makan siang. Di perjalanan C, makan siang dibeli sendiri di kapal.",
+        "en": "Only trip E includes lunch. On trip C you buy your own lunch on the boat."
+      }
+    },
+    {
+      "id": 14,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "p": "b",
+      "tanya": "You cannot wait until the last few days to book.",
+      "jawab": [
+        "A"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "Please book at least seven days ahead"
+      },
+      "bahas": {
+        "id": "Perjalanan A harus dipesan minimal tujuh hari sebelumnya. Perjalanan lain bisa dipesan sampai sehari sebelumnya.",
+        "en": "Trip A must be booked at least seven days ahead; the others can be booked up to the day before."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "98f583c11ae3b04e"
+  }
+}

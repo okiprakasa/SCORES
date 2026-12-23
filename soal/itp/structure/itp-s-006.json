@@ -1,0 +1,377 @@
+{
+  "skema": 1,
+  "id": "itp-s-006",
+  "tes": [
+    "itp"
+  ],
+  "bagian": "structure",
+  "ke": 2,
+  "judul": "Rivers, Deserts, and Reformers",
+  "tingkat": 3,
+  "menit": 16,
+  "status": "tayang",
+  "kelompok": [
+    {
+      "id": "w",
+      "petunjuk": "Each sentence has four underlined parts. Choose the one underlined part that must be changed for the sentence to be correct."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "Along the banks of the river [stands] [several] mills that [once] [produced] textiles.",
+      "jawab": [
+        "A"
+      ],
+      "betul": "stand",
+      "bahas": {
+        "id": "Subjeknya \"several mills\" yang berada setelah kata kerja, sehingga dipakai \"stand\".",
+        "en": "The subject, \"several mills\", follows the verb, so the verb is \"stand\"."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "The [study] of how languages [changes] over time [is known as] [historical] linguistics.",
+      "jawab": [
+        "B"
+      ],
+      "betul": "change",
+      "bahas": {
+        "id": "Kata kerja dalam klausa itu mengikuti \"languages\" yang jamak, sehingga \"change\".",
+        "en": "Within the clause the verb agrees with the plural \"languages\": \"change\"."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "Not until the twentieth century [did] astronomers [realize] [that] other galaxies [existing].",
+      "jawab": [
+        "D"
+      ],
+      "betul": "existed",
+      "bahas": {
+        "id": "Klausa setelah \"that\" memerlukan kata kerja utama, \"existed\".",
+        "en": "The clause after \"that\" needs a finite verb, \"existed\"."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "The Sonoran Desert [receives] more rain [than] most deserts, [that] [helps] explain its variety of plants.",
+      "jawab": [
+        "C"
+      ],
+      "betul": "which",
+      "bahas": {
+        "id": "Untuk merujuk ke seluruh klausa sebelumnya setelah koma dipakai \"which\".",
+        "en": "\"Which\", not \"that\", refers back to a whole clause after a comma."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "[Write] in simple language, [many] of Langston Hughes's poems [appeal] to readers [of] all ages.",
+      "jawab": [
+        "A"
+      ],
+      "betul": "Written",
+      "bahas": {
+        "id": "Puisi itu ditulis oleh penyair, sehingga dipakai partisip pasif \"Written\".",
+        "en": "The poems were written by someone, so the past participle \"Written\" is needed."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "The platypus is [one of] [the few] mammals [that] lay [egg].",
+      "jawab": [
+        "D"
+      ],
+      "betul": "eggs",
+      "bahas": {
+        "id": "\"Egg\" dapat dihitung dan tanpa kata sandang di sini, sehingga harus jamak.",
+        "en": "\"Egg\" is a count noun with no article here, so it must be plural."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "Had the Louisiana Purchase [not] [taken] place, the history of the United States [will] have been [very] different.",
+      "jawab": [
+        "C"
+      ],
+      "betul": "would",
+      "bahas": {
+        "id": "Pengandaian masa lampau memakai \"would have been\" pada kalimat akibat.",
+        "en": "A past unreal condition takes \"would have been\" in the result clause."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "[Such] [rapidly] did Chicago grow in the late 1800s that builders [could hardly] [keep pace].",
+      "jawab": [
+        "A"
+      ],
+      "betul": "So",
+      "bahas": {
+        "id": "Sebelum kata keterangan dipakai \"so\". \"Such\" dipakai sebelum frasa kata benda.",
+        "en": "\"So\" comes before an adverb. \"Such\" comes before a noun phrase."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "The more [frequently] a muscle [is exercised], the more efficiently [it] uses oxygen and the [strong] it becomes.",
+      "jawab": [
+        "D"
+      ],
+      "betul": "stronger",
+      "bahas": {
+        "id": "Pola \"the more ..., the ...\" memerlukan bentuk komparatif, \"stronger\".",
+        "en": "The \"the more ..., the ...\" pattern requires a comparative, \"stronger\"."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "The [Appalachian] Mountains, [that] [are] older than the Rockies, have been [worn down] by erosion.",
+      "jawab": [
+        "B"
+      ],
+      "betul": "which",
+      "bahas": {
+        "id": "Klausa sisipan yang diapit koma memakai \"which\", bukan \"that\".",
+        "en": "A nonrestrictive clause set off by commas takes \"which\", not \"that\"."
+      }
+    },
+    {
+      "id": 11,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "Few [inventions] have affected daily life [as] [profound] [as] electricity.",
+      "jawab": [
+        "C"
+      ],
+      "betul": "profoundly",
+      "bahas": {
+        "id": "Kata yang menerangkan kata kerja \"affected\" harus kata keterangan, \"profoundly\".",
+        "en": "The verb \"affected\" must be modified by an adverb, \"profoundly\"."
+      }
+    },
+    {
+      "id": 12,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "[Every] of the Hawaiian Islands [was formed] by volcanoes [rising] [from] the ocean floor.",
+      "jawab": [
+        "A"
+      ],
+      "betul": "Each",
+      "bahas": {
+        "id": "\"Every\" tidak dapat diikuti \"of\" seperti ini, sedangkan \"each\" dapat.",
+        "en": "\"Every\" cannot be followed directly by \"of\", but \"each\" can."
+      }
+    },
+    {
+      "id": 13,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "Quilting bees [gave] women in rural communities a chance [for exchange] news [while] they [worked].",
+      "jawab": [
+        "B"
+      ],
+      "betul": "to exchange",
+      "bahas": {
+        "id": "\"A chance\" diikuti \"to\" dan kata kerja dasar. \"For\" tidak diikuti kata kerja dasar.",
+        "en": "\"A chance\" is followed by an infinitive. \"For\" cannot take a base verb."
+      }
+    },
+    {
+      "id": 14,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "Glaciers move [so] slowly that [their] motion is [hardly never] visible [to the] eye.",
+      "jawab": [
+        "C"
+      ],
+      "betul": "hardly ever",
+      "bahas": {
+        "id": "\"Hardly\" sudah bermakna negatif, sehingga tidak digabung dengan \"never\".",
+        "en": "\"Hardly\" is already negative and cannot be combined with \"never\"."
+      }
+    },
+    {
+      "id": 15,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "Emily Roebling, [whose] husband was [too] ill to visit the site, helped [oversee] the [completing] of the Brooklyn Bridge.",
+      "jawab": [
+        "D"
+      ],
+      "betul": "completion",
+      "bahas": {
+        "id": "Antara \"the\" dan \"of\" diperlukan kata benda, \"completion\".",
+        "en": "A noun, \"completion\", is needed between \"the\" and \"of\"."
+      }
+    },
+    {
+      "id": 16,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "Tobacco was [among] the [most] [profit] crops [grown] in colonial Virginia.",
+      "jawab": [
+        "C"
+      ],
+      "betul": "profitable",
+      "bahas": {
+        "id": "Kata yang menerangkan \"crops\" setelah \"most\" harus kata sifat, \"profitable\".",
+        "en": "After \"most\", the word describing \"crops\" must be an adjective, \"profitable\"."
+      }
+    },
+    {
+      "id": 17,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "[Despite] the air at high altitudes is thin, [some] geese [are able to] fly [over] the Himalayas.",
+      "jawab": [
+        "A"
+      ],
+      "betul": "Although",
+      "bahas": {
+        "id": "Yang mengikuti adalah subjek dan kata kerja, sehingga dipakai \"although\".",
+        "en": "A subject and verb follow, so \"although\" is required."
+      }
+    },
+    {
+      "id": 18,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "Sound [travels] [about] four times faster [in] water [as] in air.",
+      "jawab": [
+        "D"
+      ],
+      "betul": "than",
+      "bahas": {
+        "id": "Setelah bentuk komparatif \"faster\" dipakai \"than\". \"As\" dipakai dalam perbandingan setara.",
+        "en": "The comparative \"faster\" is followed by \"than\". \"As\" belongs to equal comparisons."
+      }
+    },
+    {
+      "id": 19,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "Rarely [a comet is] [bright] enough [to be seen] [during] the day.",
+      "jawab": [
+        "A"
+      ],
+      "betul": "is a comet",
+      "bahas": {
+        "id": "\"Rarely\" di awal kalimat menuntut inversi: \"is a comet\".",
+        "en": "An opening \"Rarely\" requires inversion: \"is a comet\"."
+      }
+    },
+    {
+      "id": 20,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "Rachel Carson's book Silent Spring, [published] in 1962, made the public [aware] of the harm [causing] [by] pesticides.",
+      "jawab": [
+        "C"
+      ],
+      "betul": "caused",
+      "bahas": {
+        "id": "Kerugian itu disebabkan oleh pestisida, sehingga dipakai partisip pasif \"caused\".",
+        "en": "The harm is caused by pesticides, so the past participle \"caused\" is needed."
+      }
+    },
+    {
+      "id": 21,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "A plant's roots serve [to anchor] it, [absorbing] water, and [often] to store [food].",
+      "jawab": [
+        "B"
+      ],
+      "betul": "to absorb",
+      "bahas": {
+        "id": "Daftar setelah \"serve\" harus sejajar: \"to anchor\", \"to absorb\", dan \"to store\".",
+        "en": "The series after \"serve\" must be parallel: \"to anchor\", \"to absorb\", and \"to store\"."
+      }
+    },
+    {
+      "id": 22,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "The climate of San Diego is [much] milder [than] [Chicago] in [winter].",
+      "jawab": [
+        "C"
+      ],
+      "betul": "that of Chicago",
+      "bahas": {
+        "id": "Yang dibandingkan harus setara: iklim dengan iklim, sehingga \"that of Chicago\".",
+        "en": "Like must be compared with like, climate with climate, so \"that of Chicago\" is needed."
+      }
+    },
+    {
+      "id": 23,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "There [is] [more] species of beetles [than] of [any] other group of insects.",
+      "jawab": [
+        "A"
+      ],
+      "betul": "are",
+      "bahas": {
+        "id": "Subjeknya \"more species\" yang jamak, sehingga dipakai \"are\".",
+        "en": "The subject \"more species\" is plural, so the verb is \"are\"."
+      }
+    },
+    {
+      "id": 24,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "Sojourner Truth, [who] was born [into] slavery, became one of the most powerful [speaker] [for] equality.",
+      "jawab": [
+        "C"
+      ],
+      "betul": "speakers",
+      "bahas": {
+        "id": "Setelah \"one of the\" kata benda harus jamak, \"speakers\".",
+        "en": "\"One of the\" is followed by a plural noun, \"speakers\"."
+      }
+    },
+    {
+      "id": 25,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "Franklin Roosevelt's radio talks [allowed] him [speaking] [directly] to [millions of] citizens.",
+      "jawab": [
+        "B"
+      ],
+      "betul": "to speak",
+      "bahas": {
+        "id": "\"Allow\" diikuti objek lalu \"to\" dan kata kerja dasar.",
+        "en": "\"Allow\" takes an object followed by an infinitive."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "be3a47c7e6e9b600"
+  }
+}

@@ -12,7 +12,7 @@ export const SUARA = ['af_heart', 'af_bella', 'af_nicole', 'af_sarah', 'af_kore'
 export const sidikNaskah = (p) => createHash('sha256').update(p.teks.map((x) => `${x.p}|${Object.entries(x.suara).map(([a, b]) => `${a}=${b}`).sort().join(',')}|${x.isi}`).join('\n')).digest('hex').slice(0, 16);
 
 const SATUAN = ['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen'];
-const ANGKA = Array.from({ length: 41 }, (_, n) => (n < 20 ? SATUAN[n] : `${['twenty', 'thirty', 'forty'][Math.floor(n / 10) - 2]}${n % 10 ? `-${SATUAN[n % 10]}` : ''}`));
+const ANGKA = Array.from({ length: 51 }, (_, n) => (n < 20 ? SATUAN[n] : `${['twenty', 'thirty', 'forty', 'fifty'][Math.floor(n / 10) - 2]}${n % 10 ? `-${SATUAN[n % 10]}` : ''}`));
 const JEDA = /^\(jeda (\d+(?:\.\d)?)\)$/;
 export function periksaAudio(p, salah) {
   const kel = TES[p.tes?.[0]]?.keluarga;
@@ -34,7 +34,6 @@ export function periksaAudio(p, salah) {
   }
   if (p.bagian === 'listening' && kel === 'ielts') {
     const batas = PANJANG['ielts/listening'];
-    if (!(p.ke >= 1 && p.ke <= 4)) salah('ke harus 1 sampai 4');
     const isi = (p.teks[0]?.isi || '').split('\n').filter((b) => !b.startsWith('Narrator: ') && !JEDA.test(b)).map((b) => b.replace(/^[^:]+: /, '')).join(' ');
     const n = hitungKata(isi), nomor = p.soal.reduce((a, s) => a + (s.pilih || 1), 0);
     if (p.teks.length !== 1) salah('IELTS Listening: satu paket satu audio');
@@ -45,6 +44,16 @@ export function periksaAudio(p, salah) {
     if (Math.min(...sebut) !== awal || Math.max(...sebut) !== akhir) salah(`narator menyebut nomor ${Math.min(...sebut)} sampai ${Math.max(...sebut)}, sedangkan bagian ${p.ke} bernomor ${awal} sampai ${akhir}`);
     let lalu = -1;
     for (const s of p.soal) { const di = p.teks[0].isi.indexOf(s.bukti?.kutip); if (di < lalu) salah(`soal ${s.id}: jawabannya terdengar sebelum jawaban soal sebelumnya`); lalu = Math.max(lalu, di); }
+  }
+  if (p.bagian === 'listening' && TES[p.tes?.[0]]?.bagian.listening.tanyaDiAudio) { // pertanyaannya diucapkan narator, lalu diam untuk menjawab
+    let n = TES[p.tes[0]].bagian.listening.awal[p.ke - 1];
+    for (const s of p.soal) {
+      const baris = (p.teks.find((x) => x.p === s.p)?.isi || '').split('\n'), ucap = `Narrator: ${p.ke > 2 ? `Number ${ANGKA[n]}. ` : ''}${s.tanya}`, i = baris.indexOf(ucap);
+      if (i < 0) salah(`soal ${s.id}: narator harus mengucapkan "${ucap}"`);
+      else if (!/^\(jeda 1[0-5]\)$/.test(baris[i + 1])) salah(`soal ${s.id}: setelah pertanyaannya harus ada (jeda 12)`);
+      n++;
+    }
+    for (const x of p.teks) if (Object.values(x.suara || {}).some((v) => !v.startsWith('a'))) salah(`teks ${x.p}: TOEFL memakai suara Amerika`);
   }
   if (p.soal[0].jenis === 'ulang') {
     const { kata, soal } = PANJANG['ibt/ulang'];

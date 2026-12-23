@@ -1,0 +1,312 @@
+{
+  "skema": 1,
+  "id": "itp-s-005",
+  "tes": [
+    "itp"
+  ],
+  "bagian": "structure",
+  "ke": 1,
+  "judul": "Spiders, Stones, and Senators",
+  "tingkat": 3,
+  "menit": 9,
+  "status": "tayang",
+  "kelompok": [
+    {
+      "id": "s",
+      "petunjuk": "Choose the one word or phrase that best completes the sentence."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "So strong _______ that it can bridge a river.",
+      "pilihan": [
+        "the silk of some spiders is",
+        "of some spiders is the silk",
+        "that some spiders' silk is",
+        "is the silk of some spiders"
+      ],
+      "jawab": [
+        "is the silk of some spiders"
+      ],
+      "bahas": {
+        "id": "Kalimat yang diawali \"So\" diikuti kata sifat menuntut inversi: kata kerja \"is\" mendahului subjek. \"The silk ... is\" belum terbalik.",
+        "en": "An opening \"So\" plus adjective requires inversion, with \"is\" before the subject. \"The silk ... is\" is not inverted."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "_______ for its acoustics, Boston's Symphony Hall opened in 1900 and remains a model for concert halls.",
+      "pilihan": [
+        "Renowning",
+        "Renowned",
+        "It is renowned",
+        "Being renown"
+      ],
+      "jawab": [
+        "Renowned"
+      ],
+      "bahas": {
+        "id": "Partisip pasif \"Renowned\" menerangkan gedung itu. \"It is renowned\" menghasilkan dua kalimat tanpa penghubung.",
+        "en": "The past participle \"Renowned\" describes the hall. \"It is renowned\" would create two clauses with no connector."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "Only after the Rosetta Stone had been studied for many years _______ able to read Egyptian hieroglyphs.",
+      "pilihan": [
+        "were scholars",
+        "scholars were",
+        "did scholars",
+        "scholars had been"
+      ],
+      "jawab": [
+        "were scholars"
+      ],
+      "bahas": {
+        "id": "\"Only after\" beserta anak kalimatnya di awal menuntut inversi pada kalimat utama. \"Did scholars\" tidak dapat diikuti \"able\".",
+        "en": "An opening \"Only after\" clause requires inversion in the main clause. \"Did scholars\" cannot be followed by \"able\"."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "_______ the telescope, astronomers could not have discovered that Jupiter has moons of its own.",
+      "pilihan": [
+        "Unless",
+        "Except",
+        "Without",
+        "If not"
+      ],
+      "jawab": [
+        "Without"
+      ],
+      "bahas": {
+        "id": "\"Without\" diikuti kata benda untuk menyatakan syarat. \"Unless\" memerlukan subjek dan kata kerja.",
+        "en": "\"Without\" plus a noun expresses the condition. \"Unless\" requires a subject and verb."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "The novels of Willa Cather often portray settlers _______ lives were shaped by the harsh landscape of the Great Plains.",
+      "pilihan": [
+        "who their",
+        "of whom",
+        "whose",
+        "which"
+      ],
+      "jawab": [
+        "whose"
+      ],
+      "bahas": {
+        "id": "\"Whose lives\" menyatakan bahwa kehidupan itu milik para pemukim. \"Who their\" bukan susunan yang benar.",
+        "en": "\"Whose lives\" shows that the lives belong to the settlers. \"Who their\" is not a correct structure."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "Had the glaciers never advanced across North America, the Great Lakes _______ in their present form.",
+      "pilihan": [
+        "would not exist",
+        "will not exist",
+        "had not existed",
+        "did not exist"
+      ],
+      "jawab": [
+        "would not exist"
+      ],
+      "bahas": {
+        "id": "\"Had the glaciers never advanced\" adalah pengandaian masa lampau, dan akibatnya pada masa kini memakai \"would\" dengan kata kerja dasar.",
+        "en": "\"Had the glaciers never advanced\" is a past unreal condition, and its present result takes \"would\" plus the base verb."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "Most glass is made mainly from sand, _______ heated to a very high temperature before it can be shaped.",
+      "pilihan": [
+        "that must be",
+        "it must be",
+        "must be",
+        "which must be"
+      ],
+      "jawab": [
+        "which must be"
+      ],
+      "bahas": {
+        "id": "\"Which\" memulai klausa sisipan setelah koma. \"That\" tidak dipakai setelah koma seperti ini.",
+        "en": "\"Which\" introduces a nonrestrictive clause after the comma. \"That\" cannot be used this way."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "The octopus can change color rapidly, an ability _______ it to hide from predators.",
+      "pilihan": [
+        "allows",
+        "that allows",
+        "it allows",
+        "allowing that"
+      ],
+      "jawab": [
+        "that allows"
+      ],
+      "bahas": {
+        "id": "\"An ability\" adalah aposisi yang diterangkan klausa \"that allows\". \"Allows\" saja membuat kata kerja tanpa penghubung.",
+        "en": "\"An ability\" is an appositive described by the clause \"that allows\". \"Allows\" alone has no connector."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "_______ a comet comes to the Sun, the more of its ice turns into gas.",
+      "pilihan": [
+        "Closer",
+        "The closer",
+        "The closest",
+        "As closer"
+      ],
+      "jawab": [
+        "The closer"
+      ],
+      "bahas": {
+        "id": "Pola perbandingan gandanya \"the closer ..., the more ...\". \"The closest\" adalah superlatif.",
+        "en": "The double comparative pattern is \"the closer ..., the more ...\". \"The closest\" is a superlative."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "Few American photographers have influenced public opinion as profoundly _______ Dorothea Lange did during the 1930s.",
+      "pilihan": [
+        "than",
+        "like",
+        "so",
+        "as"
+      ],
+      "jawab": [
+        "as"
+      ],
+      "bahas": {
+        "id": "Perbandingan setara memakai \"as ... as\". \"Than\" hanya dipakai setelah bentuk komparatif.",
+        "en": "An equal comparison uses \"as ... as\". \"Than\" follows only a comparative form."
+      }
+    },
+    {
+      "id": 11,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "It was in Menlo Park, New Jersey, _______ Thomas Edison developed a practical electric light bulb.",
+      "pilihan": [
+        "that",
+        "which",
+        "what",
+        "there"
+      ],
+      "jawab": [
+        "that"
+      ],
+      "bahas": {
+        "id": "Pola penegasan \"It was in ... that\" memakai \"that\". \"Which\" memerlukan preposisi.",
+        "en": "The cleft pattern \"It was in ... that\" uses \"that\". \"Which\" would need a preposition."
+      }
+    },
+    {
+      "id": 12,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "Among the many achievements of the ancient Romans _______ a network of roads that linked distant provinces.",
+      "pilihan": [
+        "were",
+        "being",
+        "was",
+        "it was"
+      ],
+      "jawab": [
+        "was"
+      ],
+      "bahas": {
+        "id": "Subjeknya \"a network\" yang berada setelah kata kerja, sehingga dipakai \"was\". \"Were\" keliru karena mengikuti \"achievements\".",
+        "en": "The subject, \"a network\", follows the verb, so it takes \"was\". \"Were\" wrongly agrees with \"achievements\"."
+      }
+    },
+    {
+      "id": 13,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "Some desert frogs remain buried for months, _______ heavy rain soaks the soil.",
+      "pilihan": [
+        "they only emerge when",
+        "emerging only when",
+        "only emerge when",
+        "which emerge only when"
+      ],
+      "jawab": [
+        "emerging only when"
+      ],
+      "bahas": {
+        "id": "Frasa partisip \"emerging only when\" melengkapi kalimat dengan benar. \"They only emerge when\" membuat dua kalimat hanya dipisahkan koma.",
+        "en": "The participle phrase \"emerging only when\" completes the sentence correctly. \"They only emerge when\" creates a comma splice."
+      }
+    },
+    {
+      "id": 14,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "No matter _______ a hummingbird appears to be, it can travel hundreds of miles without stopping.",
+      "pilihan": [
+        "how delicately",
+        "what delicate",
+        "how delicacy",
+        "how delicate"
+      ],
+      "jawab": [
+        "how delicate"
+      ],
+      "bahas": {
+        "id": "Setelah \"appears to be\" diperlukan kata sifat, sehingga \"how delicate\". \"Delicately\" adalah kata keterangan.",
+        "en": "\"Appears to be\" needs an adjective, so \"how delicate\" is correct. \"Delicately\" is an adverb."
+      }
+    },
+    {
+      "id": 15,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "The United States Constitution requires that a senator _______ at least thirty years old.",
+      "pilihan": [
+        "be",
+        "is",
+        "being",
+        "to be"
+      ],
+      "jawab": [
+        "be"
+      ],
+      "bahas": {
+        "id": "Setelah \"requires that\" dipakai bentuk subjungtif, yaitu kata kerja dasar \"be\". \"Is\" tidak baku di sini.",
+        "en": "\"Requires that\" takes the subjunctive, the base form \"be\". \"Is\" is not standard here."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "36fcdb5c30d4b080"
+  }
+}

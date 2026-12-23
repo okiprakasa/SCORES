@@ -1,0 +1,288 @@
+{
+  "skema": 1,
+  "id": "ielts-gt-r-005",
+  "tes": [
+    "ielts-gt"
+  ],
+  "bagian": "reading",
+  "ke": 2,
+  "judul": "Warehouse Safety and Unpaid Leave",
+  "tingkat": 2,
+  "menit": 20,
+  "status": "tayang",
+  "teks": [
+    {
+      "p": "a",
+      "jenis": "praktis",
+      "judul": "Safety in the warehouse",
+      "isi": "Northgate Distribution: safety in the warehouse\n\nEveryone who works in the warehouse, including agency staff and students on placement, must follow these rules. You will attend a safety briefing on your first morning, and you may not go on to the warehouse floor until you have signed to say that you understood it.\n\nClothing and equipment\nA high-visibility jacket and safety boots are required at all times. We provide the jacket. Boots are your own responsibility, although the company will pay up to £45 towards a pair after three months' service. Gloves are kept in the supervisor's office and are replaced free of charge. Rings, loose scarves and headphones must not be worn.\n\nMoving about\nWalk only inside the yellow lines. Forklift trucks have priority at every crossing, so stop and make eye contact with the driver before you cross. Running is forbidden.\n\nLifting\nBefore you lift anything, check its weight on the label. Anything over 20 kilograms needs two people or a trolley. If you have a bad back or another condition that affects lifting, tell your supervisor in confidence.\n\nForklift trucks\nOnly employees holding a current company permit may drive them. A licence obtained with a previous employer is welcome, but you must still pass our own test before you are given a permit.\n\nAccidents\nReport every accident to a first aider, however small, and make sure it is written in the accident book before the end of your shift. Near misses, where nobody was hurt, should be reported too. Nobody will be blamed for reporting one.\n\nFire\nWhen the alarm sounds, leave by the nearest green exit and go to the car park at the front. Do not collect your bag or coat. The alarm is tested every Monday at 10 am, and no action is needed then."
+    },
+    {
+      "p": "b",
+      "jenis": "praktis",
+      "judul": "Applying for unpaid leave",
+      "isi": "Northgate employees may ask for up to eight weeks of unpaid leave in any year, for example to travel, to study or to care for a relative. You must have worked here for at least twelve months. Leave is not automatic: it depends on whether your work can be covered.\n\nStep 1  Talk it over\nSpeak to your supervisor informally as early as possible. This gives you both a chance to discuss possible dates. Avoid the weeks before Christmas, our peak season, when requests are almost always refused.\n\nStep 2  Use up your holiday\nCheck your holiday balance. You are expected to take any remaining paid holiday before unpaid leave begins.\n\nStep 3  Complete the request form\nThe form is available from the staff portal. State the dates you want and the reason for your request. It must reach the personnel office at least six weeks before the first day of absence.\n\nStep 4  Meet your manager\nThe warehouse manager will invite you to a short meeting to discuss how your duties will be covered. You may bring a colleague with you.\n\nStep 5  Wait for the decision\nYou will receive an answer in writing within fourteen days of the meeting. If the request is refused, the letter will explain why.\n\nStep 6  Appeal if necessary\nYou have one week to appeal to the site director, whose decision is final.\n\nBefore you go\nWhile you are away you will not be paid and you will not build up holiday. Your pension payments will also stop unless you arrange to continue them with the finance department. Hand in your security pass on your last day; it will be returned to you when you come back. Two weeks before you are due to return, confirm the date by email."
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "petunjuk": "Do the following statements agree with the information given in the notice about warehouse safety? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this."
+    },
+    {
+      "id": "b",
+      "petunjuk": "Complete the notes about the steps in applying for unpaid leave. Use NO MORE THAN TWO WORDS from the text for each answer."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "p": "a",
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "Temporary workers supplied by an agency have to obey the same safety rules as other warehouse staff.",
+      "jawab": [
+        "TRUE"
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "including agency staff and students on placement, must follow these rules"
+      },
+      "bahas": {
+        "id": "Benar: aturan berlaku untuk semua, termasuk pekerja agen dan mahasiswa magang.",
+        "en": "True: the rules apply to everyone, including agency staff."
+      }
+    },
+    {
+      "id": 2,
+      "p": "a",
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "New staff can claim money towards safety boots as soon as they start work.",
+      "jawab": [
+        "FALSE"
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "the company will pay up to £45 towards a pair after three months' service"
+      },
+      "bahas": {
+        "id": "Salah: bantuan £45 baru diberikan setelah tiga bulan bekerja.",
+        "en": "False: the £45 is paid only after three months' service."
+      }
+    },
+    {
+      "id": 3,
+      "p": "a",
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "Employees are charged for a second pair of gloves.",
+      "jawab": [
+        "FALSE"
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "Gloves are kept in the supervisor's office and are replaced free of charge."
+      },
+      "bahas": {
+        "id": "Salah: sarung tangan diganti tanpa biaya.",
+        "en": "False: gloves are replaced free of charge."
+      }
+    },
+    {
+      "id": 4,
+      "p": "a",
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "Forklift drivers have been involved in accidents at the crossings.",
+      "jawab": [
+        "NOT GIVEN"
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "Forklift trucks have priority at every crossing"
+      },
+      "bahas": {
+        "id": "Teks hanya mengatur siapa yang didahulukan di penyeberangan, tanpa menyebut pernah ada kecelakaan.",
+        "en": "The text gives the priority rule at crossings but says nothing about past accidents."
+      }
+    },
+    {
+      "id": 5,
+      "p": "a",
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "A person with a forklift licence from another company may drive a truck here without further testing.",
+      "jawab": [
+        "FALSE"
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "you must still pass our own test before you are given a permit"
+      },
+      "bahas": {
+        "id": "Salah: tetap harus lulus tes perusahaan sebelum mendapat izin.",
+        "en": "False: the company's own test must still be passed."
+      }
+    },
+    {
+      "id": 6,
+      "p": "a",
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "An incident in which no one is injured should still be reported.",
+      "jawab": [
+        "TRUE"
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "Near misses, where nobody was hurt, should be reported too."
+      },
+      "bahas": {
+        "id": "Benar: kejadian nyaris celaka juga harus dilaporkan.",
+        "en": "True: near misses should be reported as well."
+      }
+    },
+    {
+      "id": 7,
+      "p": "a",
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "The car park at the front is large enough to hold all the staff on the site.",
+      "jawab": [
+        "NOT GIVEN"
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "go to the car park at the front"
+      },
+      "bahas": {
+        "id": "Tempat parkir depan disebut sebagai titik kumpul, tetapi ukurannya tidak dibahas.",
+        "en": "The car park is named as the place to go, but its size is not mentioned."
+      }
+    },
+    {
+      "id": 8,
+      "p": "b",
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Employees need at least ___ of service before they can apply.",
+      "jawab": [
+        "twelve months",
+        "12 months"
+      ],
+      "batasKata": 2,
+      "bukti": {
+        "p": "b",
+        "kutip": "You must have worked here for at least twelve months."
+      },
+      "bahas": {
+        "id": "Masa kerja minimal dua belas bulan. Delapan minggu adalah lama cuti maksimum.",
+        "en": "At least twelve months' service is needed; eight weeks is the maximum leave."
+      }
+    },
+    {
+      "id": 9,
+      "p": "b",
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Step 1: requests for the weeks before Christmas, the company's ___, are rarely accepted.",
+      "jawab": [
+        "peak season"
+      ],
+      "batasKata": 2,
+      "bukti": {
+        "p": "b",
+        "kutip": "Avoid the weeks before Christmas, our peak season"
+      },
+      "bahas": {
+        "id": "Minggu-minggu menjelang Natal adalah musim tersibuk (peak season), sehingga permintaan hampir selalu ditolak.",
+        "en": "The weeks before Christmas are the peak season, so requests are almost always refused."
+      }
+    },
+    {
+      "id": 10,
+      "p": "b",
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Step 2: any ___ that is left should be used first.",
+      "jawab": [
+        "paid holiday",
+        "holiday"
+      ],
+      "batasKata": 2,
+      "bukti": {
+        "p": "b",
+        "kutip": "You are expected to take any remaining paid holiday before unpaid leave begins."
+      },
+      "bahas": {
+        "id": "Sisa cuti berbayar harus dipakai lebih dulu.",
+        "en": "Remaining paid holiday should be taken first."
+      }
+    },
+    {
+      "id": 11,
+      "p": "b",
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Step 3: send the form to the ___ no later than six weeks ahead.",
+      "jawab": [
+        "personnel office"
+      ],
+      "batasKata": 2,
+      "bukti": {
+        "p": "b",
+        "kutip": "It must reach the personnel office at least six weeks before the first day of absence."
+      },
+      "bahas": {
+        "id": "Formulir harus sampai di kantor personalia. Portal staf hanya tempat mengambil formulirnya.",
+        "en": "The form goes to the personnel office; the staff portal is only where you get it."
+      }
+    },
+    {
+      "id": 12,
+      "p": "b",
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Step 4: at the meeting you may be accompanied by a ___.",
+      "jawab": [
+        "colleague"
+      ],
+      "batasKata": 2,
+      "bukti": {
+        "p": "b",
+        "kutip": "You may bring a colleague with you."
+      },
+      "bahas": {
+        "id": "Anda boleh mengajak rekan kerja (colleague).",
+        "en": "You may bring a colleague."
+      }
+    },
+    {
+      "id": 13,
+      "p": "b",
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Step 6: an appeal is decided by the ___.",
+      "jawab": [
+        "site director",
+        "director"
+      ],
+      "batasKata": 2,
+      "bukti": {
+        "p": "b",
+        "kutip": "You have one week to appeal to the site director, whose decision is final."
+      },
+      "bahas": {
+        "id": "Banding diputuskan direktur lokasi, bukan manajer gudang.",
+        "en": "Appeals go to the site director, not the warehouse manager."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "87c16e9384a4037e"
+  }
+}

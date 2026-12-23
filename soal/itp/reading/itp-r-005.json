@@ -1,0 +1,262 @@
+{
+  "skema": 1,
+  "id": "itp-r-005",
+  "tes": [
+    "itp"
+  ],
+  "bagian": "reading",
+  "judul": "The Dutch Tulip Trade",
+  "tingkat": 3,
+  "menit": 11,
+  "status": "tayang",
+  "teks": [
+    {
+      "p": "1",
+      "isi": "Tulips reached western Europe from the Ottoman Empire in the sixteenth century and were at first prized mainly by collectors. The botanist Carolus Clusius, who took a post at Leiden University in 1593, showed that they could tolerate the climate of the Low Countries. By the 1630s the flowers were still rare enough to signal refinement. Especially admired were blooms streaked with contrasting colors. It is now known that these patterns were caused by a virus, which also gradually weakened a bulb's capacity to reproduce."
+    },
+    {
+      "p": "2",
+      "isi": "The calendar of the plant shaped the way it was sold. Tulips flower only briefly in spring, and bulbs could be safely lifted and moved only during the dormant months from June to September. For the rest of the year they remained in the ground. A buyer who wanted a bulb during that period therefore signed a contract to pay for it and receive it later. Such agreements could pass from one person to another before any bulb changed hands, and contemporaries mockingly called the business a trade in wind."
+    },
+    {
+      "p": "3",
+      "isi": "Prices for some bulbs climbed sharply from about the summer of 1636. Then, in early February 1637, the market abruptly collapsed. Many buyers refused to pay, leaving sellers with bulbs worth far less than the agreed sums. Disputes occupied the courts for years, and many contracts were never honored."
+    },
+    {
+      "p": "4",
+      "isi": "Later writers, most famously Charles Mackay in 1841, portrayed the episode as a national frenzy that ruined countless families. Many historians now regard that picture as exaggerated, partly because it rests heavily on satirical pamphlets. Since much of the promised money had never actually been paid, direct losses were limited, and the Dutch economy remained prosperous. The historian Anne Goldgar has argued that the deeper shock was cultural: broken agreements raised troubling questions about honor and trust."
+    }
+  ],
+  "sumber": [
+    "https://en.wikipedia.org/wiki/Tulip_mania",
+    "https://press.uchicago.edu/Misc/Chicago/301259.html"
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "pilihan",
+      "tanya": "What does the passage mainly discuss?",
+      "pilihan": [
+        "The scientific methods used by Clusius to breed new varieties of tulips",
+        "The rise and fall of a Dutch market in tulips and how it has been judged",
+        "The reasons the Dutch economy became dominant in seventeenth-century Europe",
+        "The difficulties of transporting bulbs from the Ottoman Empire to the Low Countries"
+      ],
+      "jawab": [
+        "The rise and fall of a Dutch market in tulips and how it has been judged"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "Then, in early February 1637, the market abruptly collapsed."
+      },
+      "bahas": {
+        "id": "Bacaan mencakup asal tulip, cara perdagangannya, kejatuhan harga, dan penilaian sejarawan. Clusius hanya disebut di paragraf 1.",
+        "en": "The passage covers tulips' arrival, the trading system, the collapse, and historians' views. Clusius appears only in paragraph 1."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "pilihan",
+      "tanya": "According to paragraph 1, what did Clusius demonstrate?",
+      "pilihan": [
+        "Tulips could survive the local climate",
+        "Streaked tulips were caused by a virus",
+        "Tulips could be grown from seed in one year",
+        "Collectors would pay high prices for bulbs"
+      ],
+      "jawab": [
+        "Tulips could survive the local climate"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "showed that they could tolerate the climate of the Low Countries"
+      },
+      "bahas": {
+        "id": "Clusius menunjukkan bahwa tulip tahan terhadap iklim setempat. Penyebab virus baru diketahui kemudian, bukan oleh temuannya.",
+        "en": "Clusius showed that tulips could tolerate the climate. The viral cause is something now known, not his finding."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "pilihan",
+      "tanya": "The word \"prized\" in paragraph 1 is closest in meaning to",
+      "pilihan": [
+        "awarded",
+        "displayed",
+        "purchased",
+        "valued"
+      ],
+      "jawab": [
+        "valued"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "were at first prized mainly by collectors"
+      },
+      "bahas": {
+        "id": "\"Prized\" berarti sangat dihargai. \"Awarded\" terkait kata \"prize\" sebagai hadiah, arti yang berbeda.",
+        "en": "\"Prized\" means highly valued. \"Awarded\" relates to \"prize\" as a reward, a different sense."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "pilihan",
+      "tanya": "Why were buyers in most months unable to take a bulb home immediately?",
+      "pilihan": [
+        "The law required payment to be made first",
+        "The flowers had to be judged while blooming",
+        "The bulbs were still planted in the ground",
+        "The sellers kept their bulbs in other countries"
+      ],
+      "jawab": [
+        "The bulbs were still planted in the ground"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "For the rest of the year they remained in the ground."
+      },
+      "bahas": {
+        "id": "Di luar Juni sampai September, umbi masih tertanam sehingga pembeli hanya menandatangani kontrak. Tidak disebut hukum yang mewajibkan bayar di muka.",
+        "en": "Outside June to September the bulbs stayed in the ground, so buyers signed contracts. No law requiring prior payment is mentioned."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "pilihan",
+      "tanya": "The word \"dormant\" in paragraph 2 is closest in meaning to",
+      "pilihan": [
+        "flowering",
+        "inactive",
+        "rainy",
+        "profitable"
+      ],
+      "jawab": [
+        "inactive"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "only during the dormant months from June to September"
+      },
+      "bahas": {
+        "id": "Masa \"dormant\" adalah masa umbi tidak aktif tumbuh, sehingga aman dipindahkan. Masa berbunga justru di musim semi.",
+        "en": "The dormant period is when bulbs are not actively growing and can be moved. Flowering happens in spring."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "pilihan",
+      "tanya": "The phrase \"a trade in wind\" in paragraph 2 suggests that contemporaries thought the business",
+      "pilihan": [
+        "dealt in things that buyers and sellers did not actually hold",
+        "depended on ships that carried bulbs between distant ports",
+        "was conducted chiefly out of doors during stormy months",
+        "spread from town to town with remarkable speed"
+      ],
+      "jawab": [
+        "dealt in things that buyers and sellers did not actually hold"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "contemporaries mockingly called the business a trade in wind"
+      },
+      "bahas": {
+        "id": "Julukan itu mengejek perdagangan kontrak yang berpindah tangan tanpa ada umbi yang berpindah. Kapal dan cuaca tidak dibahas.",
+        "en": "The nickname mocked contracts passing around while no bulb changed hands. Ships and weather are not involved."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "pilihan",
+      "tanya": "According to paragraph 3, what happened after prices collapsed?",
+      "pilihan": [
+        "The government paid sellers for their losses",
+        "Most buyers paid the sums they had promised",
+        "Legal quarrels continued for a long time",
+        "Courts ordered all bulbs to be destroyed"
+      ],
+      "jawab": [
+        "Legal quarrels continued for a long time"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "Disputes occupied the courts for years, and many contracts were never honored."
+      },
+      "bahas": {
+        "id": "Sengketa berlangsung bertahun-tahun di pengadilan dan banyak kontrak tidak dipenuhi. Ganti rugi dari pemerintah tidak disebut.",
+        "en": "Disputes occupied courts for years and many contracts went unhonored. No government compensation is mentioned."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "pilihan",
+      "tanya": "The word \"it\" in the phrase \"partly because it rests heavily on satirical pamphlets\" in paragraph 4 refers to",
+      "pilihan": [
+        "the episode",
+        "the year 1841",
+        "the Dutch economy",
+        "that picture"
+      ],
+      "jawab": [
+        "that picture"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "Many historians now regard that picture as exaggerated, partly because it rests heavily on satirical pamphlets."
+      },
+      "bahas": {
+        "id": "Yang bertumpu pada pamflet satire adalah gambaran tentang kegilaan nasional itu, bukan peristiwanya sendiri.",
+        "en": "What rests on satirical pamphlets is the portrayal of national frenzy, not the event itself."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "pilihan",
+      "tanya": "Which of the following is NOT mentioned in the passage about the tulip trade?",
+      "pilihan": [
+        "The transfer of contracts between people",
+        "A tax that the government collected on each sale",
+        "The refusal of many buyers to pay",
+        "The admiration for multicolored blooms"
+      ],
+      "jawab": [
+        "A tax that the government collected on each sale"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "Since much of the promised money had never actually been paid"
+      },
+      "bahas": {
+        "id": "Pajak penjualan tidak disebut. Perpindahan kontrak, penolakan membayar, dan kekaguman pada bunga bergaris ada di paragraf 2, 3, dan 1.",
+        "en": "No sales tax is mentioned. Contract transfers, refusals to pay, and admiration for streaked blooms appear in paragraphs 2, 3, and 1."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "pilihan",
+      "tanya": "What is the author's purpose in paragraph 4?",
+      "pilihan": [
+        "To question a popular account of the episode",
+        "To praise the accuracy of Mackay's research",
+        "To show that the courts treated sellers unfairly",
+        "To compare the tulip market with modern ones"
+      ],
+      "jawab": [
+        "To question a popular account of the episode"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "Many historians now regard that picture as exaggerated"
+      },
+      "bahas": {
+        "id": "Paragraf 4 menguji gambaran populer warisan Mackay dengan pandangan sejarawan masa kini. Riset Mackay justru diragukan.",
+        "en": "Paragraph 4 challenges the popular picture associated with Mackay using current scholarship. His accuracy is doubted, not praised."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "cabdb5a1c562d9fa"
+  }
+}

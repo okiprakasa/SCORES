@@ -1,0 +1,262 @@
+{
+  "skema": 1,
+  "id": "itp-r-010",
+  "tes": [
+    "itp"
+  ],
+  "bagian": "reading",
+  "judul": "The Early Days of Photography",
+  "tingkat": 3,
+  "menit": 11,
+  "status": "tayang",
+  "sumber": [
+    "https://en.wikipedia.org/wiki/History_of_photography",
+    "https://en.wikipedia.org/wiki/Daguerreotype"
+  ],
+  "teks": [
+    {
+      "p": "1",
+      "isi": "Capturing a lasting image with a camera was a stubborn problem in the early nineteenth century. In the 1820s the French inventor Joseph Nicéphore Niépce produced a view from a window on a pewter plate coated with bitumen, a tar-like substance. It is the oldest camera photograph that survives, but the exposure it required, probably several days, made the method impractical."
+    },
+    {
+      "p": "2",
+      "isi": "A far more usable process was announced in 1839 by Niépce's former partner, Louis Daguerre. To make a daguerreotype, a photographer polished a silver-plated sheet of copper to a mirror finish and then made the surface sensitive to light with chemical fumes. After the plate had been exposed in the camera, mercury vapor revealed the hidden image. The result was remarkably detailed but also delicate. Its surface could be scratched by even a light wipe, so it was sealed behind glass and usually kept in a case."
+    },
+    {
+      "p": "3",
+      "isi": "Portraits soon became the main business. Early sittings could last several minutes, but better lenses and more sensitive plates eventually reduced them to seconds. Studios were often built on rooftops, where windows admitted abundant daylight, and sitters leaned against head rests to remain motionless. In the United States alone, an estimated three million daguerreotypes were made in 1853, and many people of modest means could now own a likeness of a relative."
+    },
+    {
+      "p": "4",
+      "isi": "Yet each daguerreotype was a single object. The English scientist William Henry Fox Talbot had taken a different path, creating a negative on paper from which many prints could be made. In 1851 Frederick Scott Archer introduced the collodion process, which used glass plates and combined the sharp detail of the daguerreotype with this ability to make copies. Decades later, George Eastman replaced heavy plates with film, and his Kodak camera of 1888 allowed ordinary people to take pictures without handling chemicals themselves."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "pilihan",
+      "tanya": "What is the passage mainly about?",
+      "pilihan": [
+        "The rivalry between French and English inventors",
+        "The rise and decline of portrait studios in America",
+        "The development of photography during the nineteenth century",
+        "The chemicals that made the first cameras dangerous to use"
+      ],
+      "jawab": [
+        "The development of photography during the nineteenth century"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "Capturing a lasting image with a camera was a stubborn problem"
+      },
+      "bahas": {
+        "id": "Bacaan menelusuri perkembangan fotografi dari Niépce sampai Kodak. Studio potret hanya dibahas di satu paragraf.",
+        "en": "The passage traces photography from Niépce to Kodak. Portrait studios appear in only one paragraph."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "pilihan",
+      "tanya": "The word \"stubborn\" in paragraph 1 is closest in meaning to",
+      "pilihan": [
+        "difficult to solve",
+        "easy to overlook",
+        "likely to recur",
+        "widely discussed"
+      ],
+      "jawab": [
+        "difficult to solve"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "was a stubborn problem"
+      },
+      "bahas": {
+        "id": "Masalah yang \"stubborn\" sulit diatasi. Bacaan tidak mengatakan masalah itu berulang.",
+        "en": "A \"stubborn\" problem resists solution. The passage does not say it kept coming back."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "pilihan",
+      "tanya": "Why was Niépce's method impractical?",
+      "pilihan": [
+        "The pewter plates were too costly to buy",
+        "The finished picture faded within a few days",
+        "The camera could not be moved from the window",
+        "The plate had to be exposed for an extremely long time"
+      ],
+      "jawab": [
+        "The plate had to be exposed for an extremely long time"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "the exposure it required, probably several days, made the method impractical"
+      },
+      "bahas": {
+        "id": "Pencahayaannya kemungkinan berhari-hari. Gambarnya tidak memudar; justru masih bertahan sampai sekarang.",
+        "en": "The exposure probably took several days. The picture did not fade; it still survives."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "pilihan",
+      "tanya": "According to paragraph 2, what was the purpose of the mercury vapor?",
+      "pilihan": [
+        "To polish the silver until it reflected like a mirror",
+        "To make the image on the exposed plate visible",
+        "To make the plate sensitive to light before exposure",
+        "To protect the delicate surface against scratches"
+      ],
+      "jawab": [
+        "To make the image on the exposed plate visible"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "mercury vapor revealed the hidden image"
+      },
+      "bahas": {
+        "id": "Uap raksa memunculkan gambar tersembunyi setelah pencahayaan. Kepekaan terhadap cahaya diberikan oleh uap kimia sebelumnya.",
+        "en": "Mercury vapor revealed the hidden image after exposure. Light sensitivity came from fumes applied earlier."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "pilihan",
+      "tanya": "The word \"it\" in paragraph 2 refers to",
+      "pilihan": [
+        "the camera",
+        "the copper",
+        "the result",
+        "the case"
+      ],
+      "jawab": [
+        "the result"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "it was sealed behind glass and usually kept in a case"
+      },
+      "bahas": {
+        "id": "\"It\" adalah hasilnya, yaitu daguerreotype yang permukaannya mudah tergores. Kotak adalah tempat menyimpannya, bukan yang disimpan.",
+        "en": "\"It\" is the result, the easily scratched daguerreotype. The case is where it was kept."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "pilihan",
+      "tanya": "All of the following are mentioned in paragraph 3 as features of portrait photography EXCEPT",
+      "pilihan": [
+        "supports that helped people hold still",
+        "rooftop rooms that let in daylight",
+        "painted backgrounds behind the sitter",
+        "improvements that shortened sittings"
+      ],
+      "jawab": [
+        "painted backgrounds behind the sitter"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "sitters leaned against head rests to remain motionless"
+      },
+      "bahas": {
+        "id": "Latar lukisan tidak disebut. Sandaran kepala, ruang di atap, dan lensa serta pelat yang lebih baik semuanya disebut.",
+        "en": "Painted backgrounds are never mentioned. Head rests, rooftop studios, and shorter sittings all are."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "pilihan",
+      "tanya": "The word \"modest\" in paragraph 3 is closest in meaning to",
+      "pilihan": [
+        "shy",
+        "limited",
+        "reasonable",
+        "humble-minded"
+      ],
+      "jawab": [
+        "limited"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "many people of modest means"
+      },
+      "bahas": {
+        "id": "\"Modest means\" berarti penghasilan terbatas. Arti \"pemalu\" atau \"rendah hati\" tidak cocok untuk keuangan.",
+        "en": "\"Modest means\" is limited income. The senses of shy or humble do not apply to money."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "pilihan",
+      "tanya": "What can be inferred about daguerreotypes from paragraph 4?",
+      "pilihan": [
+        "They could not be used to print additional copies",
+        "They were invented after Talbot's negative process failed",
+        "They were made on glass rather than on metal",
+        "They remained the leading method after film appeared"
+      ],
+      "jawab": [
+        "They could not be used to print additional copies"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "each daguerreotype was a single object"
+      },
+      "bahas": {
+        "id": "Daguerreotype disebut benda tunggal, berbeda dengan negatif kertas Talbot yang bisa dicetak berkali-kali. Pelatnya tembaga berlapis perak, bukan kaca.",
+        "en": "It was a single object, unlike Talbot's printable negative. Its plate was silver-plated copper, not glass."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "pilihan",
+      "tanya": "According to paragraph 4, what advantage did the collodion process offer?",
+      "pilihan": [
+        "It removed the need for any chemicals in a studio",
+        "It allowed pictures to be taken on rolls of film",
+        "It produced images that could not be scratched",
+        "It joined fine detail with the possibility of copies"
+      ],
+      "jawab": [
+        "It joined fine detail with the possibility of copies"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "combined the sharp detail of the daguerreotype with this ability to make copies"
+      },
+      "bahas": {
+        "id": "Proses kolodion menggabungkan ketajaman daguerreotype dengan kemampuan memperbanyak. Gulungan film baru datang dari Eastman.",
+        "en": "Collodion combined sharp detail with copying. Film came later with Eastman."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "pilihan",
+      "tanya": "How is the passage organized?",
+      "pilihan": [
+        "It compares two cameras and then recommends one of them",
+        "It describes a series of advances in the order they occurred",
+        "It states a theory and then presents evidence against it",
+        "It explains a modern technique and then traces its drawbacks"
+      ],
+      "jawab": [
+        "It describes a series of advances in the order they occurred"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "Decades later, George Eastman replaced heavy plates with film"
+      },
+      "bahas": {
+        "id": "Bacaan menyajikan kemajuan secara berurutan, dari 1820-an sampai 1888. Tidak ada kamera yang direkomendasikan atau teori yang dibantah.",
+        "en": "The advances are presented in time order, from the 1820s to 1888. No camera is recommended and no theory is challenged."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "f23e5170efa6a91e"
+  }
+}

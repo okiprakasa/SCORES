@@ -1,0 +1,36 @@
+{
+  "skema": 1,
+  "id": "ielts-gt-w1-008",
+  "tes": [
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "Advice for a Moving Cousin",
+  "tingkat": 2,
+  "menit": 20,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "surat",
+      "tipe": "informal",
+      "tanya": "Your cousin is going to move to the town or city where you live, to start a new job. Your cousin has asked you for some advice before arriving.\n\nWrite a letter to your cousin. Begin your letter with: Dear Ravi,\n\nIn your letter, cover these points.",
+      "poin": [
+        "Recommend an area to live in and give your reasons",
+        "Give some advice about getting around",
+        "Suggest how your cousin could meet new people"
+      ],
+      "contoh": "Dear Ravi,\n\nBrilliant news about the job! I'm thrilled you'll be living nearby at last, and yes, of course I've got some advice for you.\n\nIf I were you, I'd look for a room in Northgate. It's not the prettiest part of town, but rents are much lower than in the centre, there's a huge market selling cheap vegetables, and your office is only fifteen minutes away. Avoid the streets around the stadium, though. They're lovely and quiet until match day, when you can't even get to your own front door.\n\nAs for getting around, don't bother bringing your car. Parking costs a fortune and the traffic over the bridge is a nightmare every morning. Buy a second-hand bike instead, or get a monthly bus card if you're feeling lazy. The card pays for itself in about two weeks.\n\nTo make friends, you could join the running group that meets in Victoria Park on Wednesdays. Don't panic, they're very slow, and they usually end up in a café afterwards. That's how I met half the people I know here.\n\nLet me know when you're arriving and I'll meet you with the van.\n\nAll the best,\nAnika",
+      "bahas": {
+        "id": "Setiap saran disertai alasan, seperti sewa yang lebih murah dan parkir yang mahal, jadi nasihatnya meyakinkan. Ungkapan akrab seperti \"If I were you\" dan \"don't bother bringing your car\" pas untuk sepupu. Kesalahan yang sering terjadi adalah memberi daftar saran tanpa alasan, sehingga poinnya terasa tidak dikembangkan.",
+        "en": "Every suggestion comes with a reason, such as cheaper rent and expensive parking, so the advice is convincing. Friendly phrases like \"If I were you\" and \"don't bother bringing your car\" suit a cousin. A common mistake is listing tips without reasons, which leaves the points undeveloped."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "b14ef0447de0bf9f"
+  }
+}

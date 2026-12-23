@@ -6,7 +6,12 @@ import { ISSUE } from './tautan.js';
 import { bahasa, dwi, t } from './teks.js';
 import { dialog, ganti, h, kabar, salin } from './util.js';
 
-const TETAP = { tfng: ['TRUE', 'FALSE', 'NOT GIVEN'], ynng: ['YES', 'NO', 'NOT GIVEN'] };
+const TETAP = { tfng: ['TRUE', 'FALSE', 'NOT GIVEN'], ynng: ['YES', 'NO', 'NOT GIVEN'], galat: ['A', 'B', 'C', 'D'] };
+/** Empat bagian bergaris bawah di soal Written Expression ditulis [seperti ini]. */
+const GARIS = /\[([^\]]+)\]/g;
+const polos = (s) => s.tanya.replace(GARIS, '$1');
+/** Teks soal: polos, atau dengan bagian bergaris bawah dan hurufnya. */
+export const teksTanya = (s) => (s.jenis === 'galat' ? s.tanya.split(GARIS).map((x, i) => (i % 2 ? h('span', { class: 'bergaris' }, h('u', {}, x), h('sub', { 'aria-label': ` (${TETAP.galat[(i - 1) / 2]}) ` }, TETAP.galat[(i - 1) / 2])) : x)) : s.tanya);
 const ROMAWI = ['i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix', 'x', 'xi', 'xii'];
 const KETIK = { spellcheck: 'false', autocorrect: 'off', autocapitalize: 'off', autocomplete: 'off', lang: 'en' };
 export const kelompokSoal = (paket, s) => paket.kelompok?.find((k) => k.id === s.kelompok);
@@ -15,7 +20,7 @@ export function nomorSoal(soal, mulai = 1) {
   let n = mulai;
   return new Map(soal.map((s) => { const a = n; n += s.pilih || 1; return [s.id, s.pilih > 1 ? `${a}–${n - 1}` : String(a)]; }));
 }
-export const nomorAwal = (paket) => (paket.ke ? (paket.ke - 1) * TES[paket.tes[0]].bagian[paket.bagian].perBagian + 1 : 1);
+export const nomorAwal = (paket) => (paket.ke ? TES[paket.tes[0]].bagian[paket.bagian].awal[paket.ke - 1] : 1);
 /** Pilihan pendek seperti huruf paragraf tidak perlu ditulis ulang di daftar. */
 const pendek = (pilihan) => pilihan.every((p) => p.length <= 3);
 const label = (jenis, i) => (jenis === 'heading' ? ROMAWI[i] : 'ABCDEFGHIJKL'[i]);
@@ -36,7 +41,7 @@ export function kartuSoal({ s, nomor, kelompok, nilai, saatUbah = () => {}, kana
   const tanda = [];
   let isian, kunciIsi;
   if (pilihan) {
-    const banyak = s.pilih > 1;
+    const banyak = s.pilih > 1, garis = s.jenis === 'galat' && [...s.tanya.matchAll(GARIS)].map((m) => m[1]);
     let dipilih = new Set([nilai ?? []].flat());
     const label = pilihan.map((p) => {
       const kotak = h('input', { type: banyak ? 'checkbox' : 'radio', name: nama, checked: dipilih.has(p), onchange: () => {
@@ -44,9 +49,9 @@ export function kartuSoal({ s, nomor, kelompok, nilai, saatUbah = () => {}, kana
         saatUbah(banyak ? [...dipilih] : p);
       } });
       tanda.push([p, kotak]);
-      return h('label', { class: 'pilihan' }, kotak, h('span', {}, p));
+      return h('label', { class: 'pilihan' }, kotak, h('span', {}, garis ? [h('b', {}, p), ` ${garis[pilihan.indexOf(p)]}`] : p));
     });
-    isian = h('fieldset', { class: 'daftar' }, h('legend', { class: 'sembunyi' }, `${nomor}. ${s.tanya}`), label);
+    isian = h('fieldset', { class: 'daftar' }, h('legend', { class: 'sembunyi' }, `${nomor}. ${polos(s)}`), label);
     kunciIsi = () => { for (const [p, kotak] of tanda) { kotak.disabled = true; const l = kotak.closest('label'); if (s.jawab.includes(p)) l.classList.add('benar'); else if (kotak.checked) l.classList.add('salah'); } };
   } else if (kelompok?.pilihan) {
     const opsi = kelompok.pilihan;
@@ -59,7 +64,7 @@ export function kartuSoal({ s, nomor, kelompok, nilai, saatUbah = () => {}, kana
   }
   const [awal, akhir] = s.jenis === 'isian' ? s.tanya.split(/_{3,}/) : [s.tanya];
   const el = h('div', { class: `soal j-${s.jenis}`, id: `kotak-${s.id}` },
-    h('div', { class: 'baris soal-kepala' }, h('span', { class: 'nomor' }, nomor), h('div', { class: 'tumbuh soal-tanya', lang: 'en' }, s.jenis === 'isian' ? [awal, isian, akhir] : s.tanya), kanan),
+    h('div', { class: 'baris soal-kepala' }, h('span', { class: 'nomor' }, nomor), h('div', { class: 'tumbuh soal-tanya', lang: 'en' }, s.jenis === 'isian' ? [awal, isian, akhir] : teksTanya(s)), kanan),
     s.jenis !== 'isian' && isian);
   return { el, kunci: (r) => { kunciIsi(r); el.classList.add(r.benar ? 'sudah-benar' : 'sudah-salah'); }, fokus: () => (tanda[0]?.[1] || isian).focus() };
 }
@@ -87,8 +92,9 @@ export function pembahasan({ paket, s, jawab, hasil = nilaiSoal(s, jawab), lihat
   return h('div', { class: `umpan ${hasil.benar ? 'baik' : 'buruk'}`, role: 'status' },
     h('p', {}, ikon(hasil.benar ? 'centang' : 'tutup', 20), h('strong', {}, t(pesan, { n: s.batasKata }))),
     !hasil.benar && !terlihat && h('p', {}, t('soal.jawaban'), ' ', h('strong', { lang: 'en' }, s.jenis === 'lengkapi' ? s.jawab[0] : s.jawab.join(' / '))),
+    s.betul && h('p', {}, t('soal.seharusnya'), ' ', h('strong', { lang: 'en' }, s.betul)),
     h('p', {}, dwi(s.bahas)),
-    s.bukti?.kutip && h('blockquote', { lang: 'en' }, s.bukti.kutip, paket.teks?.length > 1 && !paket.tahap && paket.bagian !== 'listening' && h('cite', { lang: bahasa() }, ` (${t('soal.paragraf', { p: s.bukti.huruf ?? s.bukti.p })})`)),
+    s.bukti?.kutip && h('blockquote', { lang: 'en' }, s.bukti.kutip, paket.teks?.length > 1 && !paket.teks.find((x) => x.p === s.bukti.p)?.jenis && paket.bagian !== 'listening' && h('cite', { lang: bahasa() }, ` (${t('soal.paragraf', { p: s.bukti.huruf ?? s.bukti.p })})`)),
     tambahan,
     h('div', { class: 'bungkus' }, dengarBukti && h('button', { class: 'tombol kecil-tombol', onclick: dengarBukti }, ikon('suara', 20), t('audio.dengarBukti')), lihatBukti && s.bukti && h('button', { class: 'tombol kecil-tombol', onclick: lihatBukti }, ikon('reading', 20), t(paket.bagian === 'listening' ? 'audio.lihatTranskrip' : 'soal.lihatBukti')), h('button', { class: 'tombol polos kecil-tombol', onclick: () => laporkan(paket, s) }, t('soal.laporkan'))));
 }

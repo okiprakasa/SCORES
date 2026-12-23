@@ -1,0 +1,300 @@
+{
+  "skema": 1,
+  "id": "ielts-gt-r-002",
+  "tes": [
+    "ielts-gt"
+  ],
+  "bagian": "reading",
+  "ke": 2,
+  "judul": "Home Working and Travel Expenses",
+  "tingkat": 2,
+  "menit": 20,
+  "status": "tayang",
+  "teks": [
+    {
+      "p": "a",
+      "jenis": "praktis",
+      "judul": "Working from home: our policy",
+      "isi": "This policy applies to all office-based staff at Larkfield Insurance. It does not apply to reception or post room employees, whose work has to be done on site.\n\nWho can work from home\nYou may ask to work from home once you have passed your probation period. Put your request to your line manager in writing. If you are not sure whether your job is suitable, speak to the human resources team first. Most staff may spend up to two days a week at home. Tuesday is our team day, when everyone is expected in the office, so it cannot be chosen.\n\nEquipment\nThe company will lend you a laptop and a headset. We do not supply office furniture, but you can claim up to £120 towards a suitable chair if you keep the receipt. Before your first day at home, you must complete a safety checklist about your workspace. Your manager will not visit your home, but may ask you to send a photograph of your desk.\n\nWorking hours\nYour contracted hours do not change. You must be available between 10 am and 3 pm, which we call core time, and you may arrange the rest of your day to suit you. Record your hours on the timesheet every Friday. Extra hours are only paid if they have been approved in advance.\n\nSecurity\nNever use a public network, such as one in a café or on a train, to open customer files. Connect through the company's secure link. Paper documents containing customer details must not be taken out of the building. If your laptop is lost or stolen, telephone the IT helpdesk immediately, even at night or at the weekend.\n\nChanging the arrangement\nEvery arrangement is reviewed after three months. Either you or your manager may end it by giving four weeks' notice. During busy periods, such as the end of the financial year, you may be asked to come in on your usual home days."
+    },
+    {
+      "p": "b",
+      "jenis": "praktis",
+      "judul": "Claiming travel expenses",
+      "isi": "If you spend your own money while travelling on company business, you can claim it back. Follow this guidance so that you are paid without delay.\n\nBefore you travel\nObtain approval from your line manager for any journey that includes an overnight stay. Train tickets and hotel rooms should be booked through our travel agent, which sends the bill straight to the company, so there is nothing for you to claim.\n\nWhat you can claim\n• Trains: standard class only.\n• Your own car: 40 pence per mile. Parking charges are refunded, but parking fines are not.\n• Meals: up to £25 a day when you are away overnight. Alcohol is never paid for. Nor can you claim the costs of a partner or friend who travels with you.\n• Taxis: only when there is no reasonable public transport, or when you are travelling after 10 pm.\n\nHow to claim\n1 Collect a receipt for everything you buy. A bank statement is not accepted instead.\n2 Open the expenses page on the staff website and complete one form for each journey.\n3 Enter the project code for the work. Your manager can give you this.\n4 Photograph your receipts and attach them to the form.\n5 Submit the form within 30 days of returning. Later claims need the signature of a director.\n\nPayment\nClaims approved by the 15th of the month are added to your salary at the end of that month. Those approved after that date are paid the following month. Keep your original receipts for six months, as the finance team may ask to see them. If you expect to spend more than £200, you may ask for an advance, which will be taken off your final claim. Questions about a claim should go to the finance team, not to your manager."
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "petunjuk": "Complete the sentences. Use NO MORE THAN TWO WORDS from the text for each answer."
+    },
+    {
+      "id": "b",
+      "petunjuk": "Complete the notes. Use ONE WORD AND/OR A NUMBER from the text for each answer."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "p": "a",
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Staff cannot apply to work from home until they have completed their ___.",
+      "jawab": [
+        "probation period",
+        "probation"
+      ],
+      "batasKata": 2,
+      "bukti": {
+        "p": "a",
+        "kutip": "You may ask to work from home once you have passed your probation period."
+      },
+      "bahas": {
+        "id": "Permintaan baru boleh diajukan setelah masa percobaan (probation period) dilewati.",
+        "en": "You may ask only once you have passed your probation period."
+      }
+    },
+    {
+      "id": 2,
+      "p": "a",
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Home working is not allowed on Tuesday because it is the company's ___.",
+      "jawab": [
+        "team day"
+      ],
+      "batasKata": 2,
+      "bukti": {
+        "p": "a",
+        "kutip": "Tuesday is our team day, when everyone is expected in the office"
+      },
+      "bahas": {
+        "id": "Selasa adalah hari tim, sehingga semua orang diharapkan hadir di kantor.",
+        "en": "Tuesday is the team day, when everyone is expected in the office."
+      }
+    },
+    {
+      "id": 3,
+      "p": "a",
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Employees who buy a chair must have the ___ in order to claim money towards it.",
+      "jawab": [
+        "receipt"
+      ],
+      "batasKata": 2,
+      "bukti": {
+        "p": "a",
+        "kutip": "you can claim up to £120 towards a suitable chair if you keep the receipt"
+      },
+      "bahas": {
+        "id": "Klaim kursi hanya berlaku bila bukti pembeliannya (receipt) disimpan.",
+        "en": "You can claim towards a chair only if you keep the receipt."
+      }
+    },
+    {
+      "id": 4,
+      "p": "a",
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "A ___ about the place where you will work has to be filled in before you start working at home.",
+      "jawab": [
+        "safety checklist",
+        "checklist"
+      ],
+      "batasKata": 2,
+      "bukti": {
+        "p": "a",
+        "kutip": "you must complete a safety checklist about your workspace"
+      },
+      "bahas": {
+        "id": "Sebelum hari pertama bekerja di rumah, Anda wajib mengisi daftar periksa keselamatan.",
+        "en": "A safety checklist about your workspace must be completed first."
+      }
+    },
+    {
+      "id": 5,
+      "p": "a",
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "The period during which all home workers must be available is known as ___.",
+      "jawab": [
+        "core time"
+      ],
+      "batasKata": 2,
+      "bukti": {
+        "p": "a",
+        "kutip": "You must be available between 10 am and 3 pm, which we call core time"
+      },
+      "bahas": {
+        "id": "Jam 10.00 sampai 15.00, saat Anda harus dapat dihubungi, disebut core time.",
+        "en": "The hours from 10 am to 3 pm are called core time."
+      }
+    },
+    {
+      "id": 6,
+      "p": "a",
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Customer files must be opened through the company's ___ and never on a public network.",
+      "jawab": [
+        "secure link"
+      ],
+      "batasKata": 2,
+      "bukti": {
+        "p": "a",
+        "kutip": "Connect through the company's secure link."
+      },
+      "bahas": {
+        "id": "Berkas pelanggan dibuka lewat sambungan aman perusahaan (secure link).",
+        "en": "You must connect through the company's secure link."
+      }
+    },
+    {
+      "id": 7,
+      "p": "a",
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "A missing laptop must be reported at once to the ___.",
+      "jawab": [
+        "IT helpdesk",
+        "helpdesk"
+      ],
+      "batasKata": 2,
+      "bukti": {
+        "p": "a",
+        "kutip": "telephone the IT helpdesk immediately"
+      },
+      "bahas": {
+        "id": "Laptop yang hilang atau dicuri harus segera dilaporkan lewat telepon ke meja bantuan TI, bukan ke manajer.",
+        "en": "A lost or stolen laptop must be reported to the IT helpdesk immediately."
+      }
+    },
+    {
+      "id": 8,
+      "p": "b",
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Hotels and trains: book through the travel ___",
+      "jawab": [
+        "agent"
+      ],
+      "batasKata": 1,
+      "bukti": {
+        "p": "b",
+        "kutip": "Train tickets and hotel rooms should be booked through our travel agent"
+      },
+      "bahas": {
+        "id": "Tiket kereta dan hotel dipesan lewat agen perjalanan perusahaan.",
+        "en": "Tickets and rooms are booked through the travel agent."
+      }
+    },
+    {
+      "id": 9,
+      "p": "b",
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Own car: mileage and parking are refunded, but not parking ___",
+      "jawab": [
+        "fines"
+      ],
+      "batasKata": 1,
+      "bukti": {
+        "p": "b",
+        "kutip": "Parking charges are refunded, but parking fines are not."
+      },
+      "bahas": {
+        "id": "Biaya parkir diganti, tetapi denda parkir (fines) tidak.",
+        "en": "Parking charges are refunded but fines are not."
+      }
+    },
+    {
+      "id": 10,
+      "p": "b",
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Meals on overnight trips: maximum of ___ per day",
+      "jawab": [
+        "£25",
+        "25 pounds",
+        "25"
+      ],
+      "batasKata": 1,
+      "angka": true,
+      "bukti": {
+        "p": "b",
+        "kutip": "up to £25 a day when you are away overnight"
+      },
+      "bahas": {
+        "id": "Batas uang makan adalah £25 per hari bila menginap. Angka £200 adalah batas untuk meminta uang muka.",
+        "en": "The limit is £25 a day; £200 relates to advances."
+      }
+    },
+    {
+      "id": 11,
+      "p": "b",
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Claim form: include the project ___, available from your manager",
+      "jawab": [
+        "code"
+      ],
+      "batasKata": 1,
+      "bukti": {
+        "p": "b",
+        "kutip": "Enter the project code for the work. Your manager can give you this."
+      },
+      "bahas": {
+        "id": "Formulir harus memuat kode proyek yang bisa diminta kepada manajer.",
+        "en": "The project code must be entered, and your manager can give it to you."
+      }
+    },
+    {
+      "id": 12,
+      "p": "b",
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Claims sent more than 30 days after a trip must be signed by a ___",
+      "jawab": [
+        "director"
+      ],
+      "batasKata": 1,
+      "bukti": {
+        "p": "b",
+        "kutip": "Later claims need the signature of a director."
+      },
+      "bahas": {
+        "id": "Klaim yang terlambat memerlukan tanda tangan direktur, bukan manajer lini.",
+        "en": "Late claims need a director's signature, not the line manager's."
+      }
+    },
+    {
+      "id": 13,
+      "p": "b",
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Original receipts must be kept for ___ months",
+      "jawab": [
+        "six",
+        "6"
+      ],
+      "batasKata": 1,
+      "angka": true,
+      "bukti": {
+        "p": "b",
+        "kutip": "Keep your original receipts for six months"
+      },
+      "bahas": {
+        "id": "Bukti asli disimpan selama enam bulan karena bagian keuangan mungkin memintanya.",
+        "en": "Original receipts must be kept for six months."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "d971785d7a5c4285"
+  }
+}

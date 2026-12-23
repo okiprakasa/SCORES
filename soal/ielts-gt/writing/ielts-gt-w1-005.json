@@ -1,0 +1,36 @@
+{
+  "skema": 1,
+  "id": "ielts-gt-w1-005",
+  "tes": [
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "Missing the Wedding",
+  "tingkat": 2,
+  "menit": 20,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "surat",
+      "tipe": "informal",
+      "tanya": "A close friend has invited you to her wedding, but you are not able to go. You want to write to her yourself to tell her.\n\nWrite a letter to your friend. Begin your letter with: Dear Maya,\n\nIn your letter, cover these points.",
+      "poin": [
+        "Apologise for not being able to attend",
+        "Explain what is keeping you away",
+        "Suggest a way of celebrating with her later"
+      ],
+      "contoh": "Dear Maya,\n\nYour beautiful invitation arrived last week, and I've been putting off this reply because I really hate what I have to tell you. I'm so sorry, but I won't be able to be there on the 14th of August.\n\nYou know the nursing course I started last year? My final practical exam has been fixed for the 13th and 14th, and it's on the other side of the country from you. I asked my tutor whether I could sit it on another date, but the next chance isn't until February, and I'd have to delay qualifying by six months. I went through every train and flight I could find, too, and none of them would get me to you before the dancing was over.\n\nI'd love to make it up to you, though. How about I come and visit in September, once you're back from your honeymoon? I'll cook that spicy noodle dish you're always asking for, and you can show me every single photo and tell me which uncle embarrassed himself.\n\nI'll be thinking of you all day. Give Arjun a big hug from me.\n\nWith all my love,\nJess",
+      "bahas": {
+        "id": "Permintaan maafnya tulus dan muncul di paragraf pertama, sedangkan alasannya rinci sehingga tidak terdengar mengada-ada. Penutupnya menawarkan rencana yang akrab, misalnya \"How about I come and visit in September\". Kesalahan yang sering terjadi adalah alasan yang hanya berbunyi \"I am very busy\", yang bisa menyinggung perasaan teman.",
+        "en": "The apology is sincere and comes in the first paragraph, and the reason is detailed enough not to sound like an excuse. It ends with a personal plan, as in \"How about I come and visit in September\". A common mistake is giving no more reason than \"I am very busy\", which can hurt a friend's feelings."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "d8f0c76bcd0518c5"
+  }
+}

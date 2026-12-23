@@ -1,4 +1,4 @@
-import { gabung, pilihBagian } from '../../js/gabung.js';
+import { gabung, menitGabungan, nilaiSet, pilihBagian } from '../../js/gabung.js';
 import { beruntunTerbaik, buatKalender, lencana } from '../../js/kebiasaan.js';
 import { geser } from '../../js/util.js';
 
@@ -27,9 +27,17 @@ export default ({ sama, benar }) => {
   benar('gabungan: kelompok dan bukti menunjuk paketnya sendiri', g.soal.at(-1).kelompok === 'r2.a' && g.soal.at(-1).bukti.p === 'r2.B' && g.teks.some((x) => x.p === 'r2.B') && g.teks[3].huruf === 'B');
   sama('gabungan: hanya bacaan pertama tiap paket berjudul', g.teks.map((x) => x.judul), ['r1', undefined, 'r2', undefined]);
 
+  const { teks: _, ...tanpaTeks } = P('s1', 2);
+  sama('gabungan: paket Structure tanpa teks', [gabung('s1+s2', [tanpaTeks, { ...tanpaTeks, id: 's2' }], 25)].map((x) => [x.teks.length, x.soal.length, x.menit])[0], [0, 4, 25]);
+  sama('lama gabungan: Listening menurut audionya, bagian lain waktu resminya', [menitGabungan([{ menit: 7 }, { menit: 9 }], 'listening', 35), menitGabungan([{ menit: 9 }, { menit: 16 }], 'structure', 25), menitGabungan([{ menit: 20 }], 'reading', 30)], [16, 25, 20]);
+
   const B = (id, ke, tingkat = 1) => ({ id, ke, tingkat });
   const l8 = [1, 2, 3, 4, 5, 6, 7, 8].map((n) => B(`l${n}`, ((n - 1) % 4) + 1));
   sama('simulasi listening memilih set utuh yang belum pernah', pilihBagian(l8, 4, [{ paket: 'l2', tgl: '2027-01-01' }]), ['l5', 'l6', 'l7', 'l8']);
+  sama('simulasi: set yang satu paketnya ditarik dilewati, set lain tetap ada', pilihBagian(l8.slice(1), 4, []), ['l5', 'l6', 'l7', 'l8']);
+  const K = (paket, benar, x = {}) => ({ paket, benar, dari: 10, mode: 'tes', _u: 1, ...x });
+  sama('skor set: belum lengkap, menyebut bagian yang tersisa', nilaiSet(l8.slice(0, 4), [K('l1', 9), K('l2', 8, { mode: 'belajar' }), K('l4', 5, { gabungan: 'x' })], { paket: 'l3', benar: 7, dari: 10 }), { sisa: [l8[1], l8[3]] });
+  sama('skor set: memakai pengerjaan terakhir tiap bagian', nilaiSet(l8.slice(0, 4), [K('l1', 9), K('l1', 6, { _u: 5 }), K('l2', 8), K('l4', 5)], { paket: 'l3', benar: 7, dari: 10 }), { benar: 26, dari: 40 });
   sama('simulasi listening tanpa set utuh', pilihBagian(l8.slice(1, 4), 4, []), null);
   const r = [B('a', undefined, 3), B('b', undefined, 1), B('c', undefined, 2), B('d', undefined, 1)];
   sama('simulasi reading: yang lama dulu, urut dari yang mudah', pilihBagian(r, 3, [{ paket: 'b', tgl: '2027-01-02' }]), ['d', 'c', 'a']);

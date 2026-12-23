@@ -15,3 +15,5 @@ Bentuk: `tanggal · yang terjadi · sebabnya · cara menghindarinya`
 2026-12-24 · uji lolos di komputer, gagal di GitHub lewat tengah malam · zona waktu Node (UTC) berbeda dari browser uji (WIB) · `tests/layar.mjs` mengunci zona waktunya; coba juga dengan `TZ=UTC`
 2026-12-24 · uji buta tertimpa saat audio dibuat · `buat-audio.py` memegang isi berkas soal selama satu menit lalu menuliskannya kembali · jangan jalankan `banding` pada paket yang audionya sedang dibuat
 2026-12-24 · tombol putar mati setelah audio gagal · `audio.paused` tetap `false` setelah galat, dan `load()` mengembalikan posisi ke 0 · pakai tanda gagal sendiri dan simpan posisinya sebelum memuat ulang
+2026-12-24 · simulasi Structure gagal dibuka padahal paketnya satu per satu berjalan · penggabungan menganggap semua paket punya `teks` · setiap bagian tes punya satu alur simulasi di `tests/alur` dan satu baris gabungan di `tests/daftar-layar.mjs`
+2026-12-24 · audio lolos padahal satu kalimat tidak terdengar oleh pemeriksa · Whisper melompati kalimat setelah jeda, dan selisihnya masih di bawah 6% · `cek` kini mendengarkan ulang per baris dan gagal bila lima kata berturut-turut hilang

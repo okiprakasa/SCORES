@@ -1,0 +1,262 @@
+{
+  "skema": 1,
+  "id": "itp-r-015",
+  "tes": [
+    "itp"
+  ],
+  "bagian": "reading",
+  "judul": "The Discovery of Neptune",
+  "tingkat": 3,
+  "menit": 11,
+  "status": "tayang",
+  "sumber": [
+    "https://en.wikipedia.org/wiki/Discovery_of_Neptune",
+    "https://en.wikipedia.org/wiki/Neptune"
+  ],
+  "teks": [
+    {
+      "p": "1",
+      "isi": "Most planets were known because people could simply see them in the sky. Neptune, which is invisible to the unaided eye, was different: astronomers worked out where it should be before anyone recognized it through a telescope. The clue came from Uranus, a planet discovered in 1781. As observations accumulated over the following decades, Uranus did not follow the path that calculations based on Newton's law of gravity predicted for it."
+    },
+    {
+      "p": "2",
+      "isi": "Some astronomers suspected that an unseen body farther from the Sun was pulling on Uranus. Finding it required solving an unusual problem. Instead of calculating how a known planet would disturb its neighbor, a mathematician had to start with the disturbance and deduce the position of its source. In the 1840s, John Couch Adams in England and Urbain Le Verrier in France each tackled this task, working independently."
+    },
+    {
+      "p": "3",
+      "isi": "Le Verrier published a predicted position in June 1846 and then a fuller estimate, including the planet's likely mass and orbit, in August. On September 23 of that year, Johann Gottfried Galle, aided by Heinrich d'Arrest, searched for the planet at the Berlin Observatory. As they compared the sky with a recently prepared star chart, they found an object that did not appear on it. The object lay within about one degree of the spot Le Verrier had indicated."
+    },
+    {
+      "p": "4",
+      "isi": "The success was celebrated as a triumph of mathematics, but it soon led to a quarrel. British astronomers pointed out that Adams had also made a prediction, and the question of who deserved credit caused a long international dispute. Adams himself acknowledged that Le Verrier came first. Later research showed, moreover, that Galileo had recorded Neptune in his drawings more than two centuries earlier. He had taken it for an ordinary fixed star."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "pilihan",
+      "tanya": "What is the passage mainly about?",
+      "pilihan": [
+        "How Neptune was located through calculation and then observed",
+        "How Newton's law of gravity was shown to be incorrect",
+        "Why British and French astronomers refused to cooperate",
+        "How telescopes improved during the nineteenth century"
+      ],
+      "jawab": [
+        "How Neptune was located through calculation and then observed"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "astronomers worked out where it should be before anyone recognized it"
+      },
+      "bahas": {
+        "id": "Bacaan menceritakan bagaimana Neptunus dihitung letaknya lalu diamati. Hukum Newton tidak dibantah; justru perhitungannya terbukti berhasil.",
+        "en": "The passage tells how Neptune was predicted and then seen. Newton's law is not overturned; calculations based on it succeeded."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "pilihan",
+      "tanya": "According to paragraph 1, what suggested that another planet might exist?",
+      "pilihan": [
+        "A faint light that could be seen without a telescope",
+        "Changes in the brightness of Uranus over many years",
+        "A difference between the actual and expected path of Uranus",
+        "A gap between Uranus and the planets nearer the Sun"
+      ],
+      "jawab": [
+        "A difference between the actual and expected path of Uranus"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "Uranus did not follow the path that calculations"
+      },
+      "bahas": {
+        "id": "Uranus tidak mengikuti lintasan yang diperkirakan. Kecerahannya tidak dibahas.",
+        "en": "Uranus strayed from its predicted path. Its brightness is not discussed."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "pilihan",
+      "tanya": "The word \"accumulated\" in paragraph 1 is closest in meaning to",
+      "pilihan": [
+        "became clearer",
+        "were repeated",
+        "were disputed",
+        "piled up"
+      ],
+      "jawab": [
+        "piled up"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "As observations accumulated over the following decades"
+      },
+      "bahas": {
+        "id": "\"Accumulated\" berarti terkumpul semakin banyak. \"Were repeated\" hanya berarti diulang, bukan bertambah banyak.",
+        "en": "To \"accumulate\" is to build up in number. \"Were repeated\" does not convey a growing collection."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "pilihan",
+      "tanya": "According to paragraph 2, what made the problem unusual?",
+      "pilihan": [
+        "It involved two planets that had never been observed",
+        "It required reasoning backward from an effect to its cause",
+        "It depended on a law that had not yet been tested",
+        "It had to be solved by two people working together"
+      ],
+      "jawab": [
+        "It required reasoning backward from an effect to its cause"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "a mathematician had to start with the disturbance and deduce the position of its source"
+      },
+      "bahas": {
+        "id": "Biasanya gangguan dihitung dari planet yang sudah diketahui; di sini letak sumbernya disimpulkan dari gangguannya. Adams dan Le Verrier bekerja terpisah.",
+        "en": "The position of the cause had to be deduced from its effect. Adams and Le Verrier worked separately."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "pilihan",
+      "tanya": "The word \"tackled\" in paragraph 2 is closest in meaning to",
+      "pilihan": [
+        "avoided",
+        "described",
+        "took on",
+        "completed"
+      ],
+      "jawab": [
+        "took on"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "each tackled this task"
+      },
+      "bahas": {
+        "id": "\"Tackle\" berarti mulai menangani suatu tugas atau masalah. \"Completed\" menyatakan selesai, padahal artinya tidak sejauh itu.",
+        "en": "To \"tackle\" a task is to take it on. \"Completed\" refers to finishing, which the word itself does not say."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "pilihan",
+      "tanya": "The word \"it\" in paragraph 3 refers to",
+      "pilihan": [
+        "the star chart",
+        "the observatory",
+        "the sky",
+        "the prediction"
+      ],
+      "jawab": [
+        "the star chart"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "they found an object that did not appear on it"
+      },
+      "bahas": {
+        "id": "Benda itu tidak tercantum pada peta bintang. Karena itulah mereka tahu benda itu bukan bintang yang sudah dikenal.",
+        "en": "The object was not on the star chart, which showed it was not a known star."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "pilihan",
+      "tanya": "According to paragraph 3, what did Galle and d'Arrest do on September 23, 1846?",
+      "pilihan": [
+        "They published the first calculation of the planet's orbit",
+        "They corrected several mistakes in Le Verrier's figures",
+        "They drew a new chart of the stars surrounding Uranus",
+        "They located an object close to the predicted position"
+      ],
+      "jawab": [
+        "They located an object close to the predicted position"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "The object lay within about one degree of the spot Le Verrier had indicated."
+      },
+      "bahas": {
+        "id": "Mereka menemukan benda dalam jarak sekitar satu derajat dari titik prediksi. Peta bintangnya sudah dibuat sebelumnya.",
+        "en": "They found an object about one degree from the predicted spot. The chart already existed."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "pilihan",
+      "tanya": "All of the following are stated in the passage EXCEPT",
+      "pilihan": [
+        "Neptune cannot be seen without optical aid",
+        "Adams received an official prize for his prediction",
+        "Le Verrier and Adams did their work separately",
+        "Galileo had once recorded Neptune in a drawing"
+      ],
+      "jawab": [
+        "Adams received an official prize for his prediction"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "British astronomers pointed out that Adams had also made a prediction"
+      },
+      "bahas": {
+        "id": "Hadiah untuk Adams tidak disebut. Tiga pernyataan lainnya ada di paragraf 1, 2, dan 4.",
+        "en": "No prize for Adams is mentioned. The other three appear in paragraphs 1, 2, and 4."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "pilihan",
+      "tanya": "What can be inferred about Galileo from paragraph 4?",
+      "pilihan": [
+        "He did not realize that he had observed a planet",
+        "He predicted the position of Neptune mathematically",
+        "He doubted that any planet lay beyond Uranus",
+        "He used the same star chart as the Berlin astronomers"
+      ],
+      "jawab": [
+        "He did not realize that he had observed a planet"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "He had taken it for an ordinary fixed star."
+      },
+      "bahas": {
+        "id": "Ia mengira Neptunus bintang biasa, jadi tidak sadar telah melihat planet. Ia tidak melakukan perhitungan untuk menemukannya.",
+        "en": "He took Neptune for a star, so he did not know it was a planet. He made no prediction of it."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "pilihan",
+      "tanya": "How is paragraph 4 related to the rest of the passage?",
+      "pilihan": [
+        "It offers evidence that the calculations were mistaken",
+        "It introduces a method that replaced the one described earlier",
+        "It presents complications concerning credit for the discovery",
+        "It summarizes the steps that led to finding Uranus"
+      ],
+      "jawab": [
+        "It presents complications concerning credit for the discovery"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "the question of who deserved credit caused a long international dispute"
+      },
+      "bahas": {
+        "id": "Paragraf 4 menambahkan persoalan siapa yang berjasa, termasuk pengamatan lama Galileo. Perhitungannya tidak dinyatakan salah.",
+        "en": "It adds complications about credit, including Galileo's earlier sighting. The calculations are not called wrong."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "9e9105a675c6de82"
+  }
+}

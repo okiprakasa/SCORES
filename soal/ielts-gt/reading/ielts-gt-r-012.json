@@ -1,0 +1,329 @@
+{
+  "skema": 1,
+  "id": "ielts-gt-r-012",
+  "tes": [
+    "ielts-gt"
+  ],
+  "bagian": "reading",
+  "ke": 3,
+  "judul": "How the Netherlands became a cycling country",
+  "tingkat": 4,
+  "menit": 20,
+  "status": "tayang",
+  "sumber": [
+    "https://en.wikipedia.org/wiki/Cycling_in_the_Netherlands",
+    "https://dutchreview.com/culture/how-the-netherlands-became-a-cycling-country/",
+    "https://the-low-countries.com/article/how-the-dutch-got-on-their-bikes",
+    "https://www.cursor.tue.nl/en/news/2021/december/week-4/the-netherlands-became-a-cycling-nation-thanks-to-the-polder-model"
+  ],
+  "teks": [
+    {
+      "p": "A",
+      "isi": "Few countries are as closely linked with the bicycle as the Netherlands. There are more bicycles than people, around a quarter of all journeys are made by bike, and about 35,000 kilometres of cycle track are physically separated from motor traffic. Visitors often assume that all this follows naturally from a flat landscape and compact towns, or that the Dutch have simply always travelled this way. The history is less tidy. Cycling did become a national habit early on, but it later declined sharply, and the streets that tourists admire today are largely the result of choices made after people had begun to question the direction their cities were taking."
+    },
+    {
+      "p": "B",
+      "isi": "The bicycle did not catch on especially quickly. Early machines appeared around 1820 and were treated as an amusing hobby for the rich, and for much of the nineteenth century riding remained a pastime for young men with money. Britain and several other neighbours had more bicycle owners. The change came towards the end of the century. A touring club founded in 1883, known as the ANWB, began to present the bicycle as a practical means of everyday transport, and in 1885 the first Dutch cycle path opened in Utrecht. Progress was then rapid. By 1911 the Dutch owned more bicycles per head than any other people in Europe."
+    },
+    {
+      "p": "C",
+      "isi": "By the 1920s there were about two million bicycles in the country, and the government saw in them a source of income. Motor vehicle taxes did not raise enough to pay for the new roads that cars required, so a tax on bicycles was introduced to make up the difference. Cyclists were therefore helping to finance roads that they were not allowed to use. Engineers argued that this was unfair, and the government responded by building paths for cyclists. Meanwhile, the bicycle was acquiring a patriotic image. When Princess Juliana became engaged in 1936, she and her future husband posed for the cameras on a tandem."
+    },
+    {
+      "p": "D",
+      "isi": "In 1940 the Netherlands had roughly four million bicycles for a population of eight million. About half of them disappeared during the German occupation, many taken by force for use by the army. For years afterwards, the loss was remembered with bitterness. Nevertheless, the bicycle soon recovered its place. Fuel remained scarce, few families could afford a car, and until about 1960 the average inhabitant continued to cycle around 1,500 kilometres a year. To most people there was nothing remarkable about this; it was simply how one got to work, to school or to the shops."
+    },
+    {
+      "p": "E",
+      "isi": "Prosperity changed the picture. As cars became affordable, the distance cycled by the average person fell to about 800 kilometres a year, even though most households still owned bicycles. Planners assumed that the future belonged to the motor car. Roads were widened by knocking down houses, and city squares were turned into car parks. Not everyone accepted this. In Amsterdam, a proposal to drive major roads through old neighbourhoods was abandoned after thousands protested. In 1965 a city councillor, Luud Schimmelpennink, suggested closing the centre to cars and providing 22,000 white bicycles for anyone to use free of charge. The council rejected the idea, and the several dozen bicycles that his supporters painted and left in the streets were soon seized by the police."
+    },
+    {
+      "p": "F",
+      "isi": "What finally forced the issue was the cost in lives. In 1971 more than 3,000 people were killed on Dutch roads, about 400 of them children under the age of fourteen. A campaign with a shocking name, Stop de Kindermoord, or 'Stop the Child Murder', demanded streets that were safe to walk and ride in. Its supporters blocked traffic and painted bicycle symbols on roads where they wanted cycle lanes. Then, in 1973, an international oil crisis added a second argument. To save fuel, the government declared car-free Sundays, and for a short time people could see what their streets were like without engines."
+    },
+    {
+      "p": "G",
+      "isi": "The oil soon flowed again, but policy had begun to move. A national Cyclists' Union was formed in 1975, and in the same period The Hague and Tilburg laid out special cycle routes, while Delft created a whole network. Between 1978 and 1988 the country's cycle network grew from 9,300 to 16,100 kilometres, an increase of 73 per cent, compared with 11 per cent for motorways. The roads became far safer for the young: child deaths, which had numbered 400 in 1971, were down to 14 by 2010. The historian Henk-Jan Dekker argues that no single leader brought this about. It was the work of a loose alliance of campaigners and officials at several levels of government."
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "petunjuk": "The passage has seven paragraphs, A to G. Choose the correct heading for each paragraph from the list of headings.",
+      "pilihan": [
+        "How the design of the bicycle improved",
+        "Wartime losses and a return to normal",
+        "A habit that was not simply inevitable",
+        "Cities reshaped for the motor car",
+        "Other countries follow the Dutch example",
+        "A pastime that became practical transport",
+        "Public anger over danger on the streets",
+        "The health benefits of daily exercise",
+        "Where the money for new roads came from",
+        "Official action and lasting results"
+      ]
+    },
+    {
+      "id": "b",
+      "petunjuk": "Complete each sentence with the correct ending.",
+      "pilihan": [
+        "was turned down by the city council.",
+        "led the government to stop people driving on Sundays.",
+        "was given up after many people objected to it.",
+        "brought about the country's first cycle path.",
+        "was meant to help pay for roads used by cars."
+      ]
+    },
+    {
+      "id": "c",
+      "petunjuk": "Choose the correct answer, A, B, C or D."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph A",
+      "jawab": [
+        "A habit that was not simply inevitable"
+      ],
+      "bukti": {
+        "p": "A",
+        "kutip": "The history is less tidy."
+      },
+      "bahas": {
+        "id": "Paragraf A menolak anggapan bahwa budaya sepeda terjadi dengan sendirinya: kebiasaan itu sempat merosot dan dipulihkan lewat pilihan.",
+        "en": "Paragraph A rejects the idea that Dutch cycling simply followed from geography: it declined and was restored by choices."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph B",
+      "jawab": [
+        "A pastime that became practical transport"
+      ],
+      "bukti": {
+        "p": "B",
+        "kutip": "began to present the bicycle as a practical means of everyday transport"
+      },
+      "bahas": {
+        "id": "Paragraf B menceritakan perubahan dari hobi orang kaya menjadi alat angkut sehari-hari.",
+        "en": "Paragraph B traces the move from a hobby for the rich to everyday transport."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph C",
+      "jawab": [
+        "Where the money for new roads came from"
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "so a tax on bicycles was introduced to make up the difference"
+      },
+      "bahas": {
+        "id": "Pokok paragraf C ialah pajak sepeda untuk membiayai jalan. Jalur sepeda muncul sebagai tanggapan atas pajak itu.",
+        "en": "Paragraph C centres on the bicycle tax that helped fund roads; the cycle paths came in response to it."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph D",
+      "jawab": [
+        "Wartime losses and a return to normal"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "Nevertheless, the bicycle soon recovered its place."
+      },
+      "bahas": {
+        "id": "Paragraf D menyebut hilangnya separuh sepeda saat pendudukan, lalu pemakaiannya pulih.",
+        "en": "Paragraph D describes the loss of half the bicycles and the recovery afterwards."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph E",
+      "jawab": [
+        "Cities reshaped for the motor car"
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "Roads were widened by knocking down houses, and city squares were turned into car parks."
+      },
+      "bahas": {
+        "id": "Paragraf E membahas kota yang diubah demi mobil beserta penentangannya. Kemarahan atas korban jiwa baru dibahas di paragraf F.",
+        "en": "Paragraph E is about cities being remade for cars and the resistance to this; anger over deaths comes in F."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph F",
+      "jawab": [
+        "Public anger over danger on the streets"
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "What finally forced the issue was the cost in lives."
+      },
+      "bahas": {
+        "id": "Paragraf F berpusat pada korban kecelakaan dan kampanye yang menuntut jalan aman.",
+        "en": "Paragraph F centres on road deaths and the campaign for safe streets."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph G",
+      "jawab": [
+        "Official action and lasting results"
+      ],
+      "bukti": {
+        "p": "G",
+        "kutip": "The oil soon flowed again, but policy had begun to move."
+      },
+      "bahas": {
+        "id": "Paragraf G memuat kebijakan, pembangunan jaringan, dan hasilnya.",
+        "en": "Paragraph G covers the policies, the new routes and their results."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "The bicycle tax of the 1920s",
+      "jawab": [
+        "was meant to help pay for roads used by cars."
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "Motor vehicle taxes did not raise enough to pay for the new roads that cars required"
+      },
+      "bahas": {
+        "id": "Pajak sepeda menutup kekurangan dana jalan untuk mobil. Jalur sepeda pertama sudah ada sejak 1885, jauh sebelum pajak itu.",
+        "en": "The tax made up a shortfall in money for roads for cars. The first cycle path dates from 1885, long before it."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "The plan for free white bicycles",
+      "jawab": [
+        "was turned down by the city council."
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "The council rejected the idea"
+      },
+      "bahas": {
+        "id": "Dewan kota menolak gagasan itu. Rencana yang dibatalkan karena diprotes ribuan orang adalah rencana jalan, bukan sepeda putih.",
+        "en": "The council rejected it. The plan dropped after mass protest was the road proposal, not the white bicycles."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "The oil crisis of 1973",
+      "jawab": [
+        "led the government to stop people driving on Sundays."
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "To save fuel, the government declared car-free Sundays"
+      },
+      "bahas": {
+        "id": "Krisis minyak membuat pemerintah menetapkan hari Minggu tanpa mobil.",
+        "en": "The oil crisis led the government to declare car-free Sundays."
+      }
+    },
+    {
+      "id": 11,
+      "jenis": "pilihan",
+      "kelompok": "c",
+      "tanya": "What does the writer say about cycling in the years just after the war?",
+      "pilihan": [
+        "It was regarded as a sign of national pride.",
+        "It was an ordinary part of daily life.",
+        "It was limited by a shortage of bicycles.",
+        "It was encouraged by new government rules."
+      ],
+      "jawab": [
+        "It was an ordinary part of daily life."
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "To most people there was nothing remarkable about this"
+      },
+      "bahas": {
+        "id": "Bersepeda saat itu dianggap biasa saja, cara orang pergi bekerja atau bersekolah. Citra patriotik dibahas pada masa sebelum perang.",
+        "en": "Cycling was unremarkable, simply how people got about. The patriotic image belongs to the period before the war."
+      }
+    },
+    {
+      "id": 12,
+      "jenis": "pilihan",
+      "kelompok": "c",
+      "tanya": "Supporters of Stop de Kindermoord",
+      "pilihan": [
+        "took action in the streets themselves.",
+        "asked for Sundays without any traffic.",
+        "were mainly people who had lost children.",
+        "wanted motorways to be made narrower."
+      ],
+      "jawab": [
+        "took action in the streets themselves."
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "Its supporters blocked traffic and painted bicycle symbols on roads where they wanted cycle lanes."
+      },
+      "bahas": {
+        "id": "Pendukungnya menghalangi lalu lintas dan melukis simbol sepeda sendiri. Hari Minggu tanpa mobil ditetapkan pemerintah karena krisis minyak.",
+        "en": "They blocked traffic and painted symbols themselves. Car-free Sundays were the government's response to the oil crisis."
+      }
+    },
+    {
+      "id": 13,
+      "jenis": "pilihan",
+      "kelompok": "c",
+      "tanya": "The figures for 1978 to 1988 show that",
+      "pilihan": [
+        "more motorway than cycle route was built.",
+        "cycle journeys rose by nearly three quarters.",
+        "child deaths fell faster than at any other time.",
+        "the cycle network grew much faster than the motorways."
+      ],
+      "jawab": [
+        "the cycle network grew much faster than the motorways."
+      ],
+      "bukti": {
+        "p": "G",
+        "kutip": "an increase of 73 per cent, compared with 11 per cent for motorways"
+      },
+      "bahas": {
+        "id": "Jaringan sepeda tumbuh 73 persen, jauh di atas jalan tol yang 11 persen. Angka 73 persen itu panjang jaringan, bukan jumlah perjalanan.",
+        "en": "The cycle network grew 73 per cent against 11 per cent for motorways. The 73 per cent refers to length, not journeys."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "11ebdcd6e4bba588"
+  }
+}

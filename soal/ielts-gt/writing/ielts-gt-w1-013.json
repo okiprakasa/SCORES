@@ -1,0 +1,36 @@
+{
+  "skema": 1,
+  "id": "ielts-gt-w1-013",
+  "tes": [
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "Saving the Town Library",
+  "tingkat": 4,
+  "menit": 20,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "surat",
+      "tipe": "formal",
+      "tanya": "Your local newspaper has reported that the council plans to close the public library in your area. You disagree with the plan and want readers to hear your view.\n\nWrite a letter to the editor of the newspaper. Begin your letter with: Dear Sir or Madam,\n\nIn your letter, cover these points.",
+      "poin": [
+        "State your position on the proposed closure",
+        "Explain who would be affected and in what way",
+        "Suggest an alternative that the council could consider"
+      ],
+      "contoh": "Dear Sir or Madam,\n\nYour report last week that the council intends to close Fairview Library should concern every resident, and I believe the proposal is a serious mistake.\n\nThe savings may look attractive on paper, but the cost would fall on those least able to bear it. Many pensioners in our neighbourhood rely on the library for company as much as for books. Pupils from crowded homes go there to study, and job seekers without a computer use it to complete applications that can only be submitted online. The nearest alternative is two bus journeys away, so for many of these people closure would in practice mean losing the service altogether.\n\nThere is a better way. Rather than shutting the building, the council could share it. The advice centre currently rents expensive offices on the High Street and could move into the empty upper floor, while a volunteer-run café might occupy the entrance hall. Income from both would offset much of the running cost, and opening hours could be maintained with a smaller paid team.\n\nI urge the council to publish its figures and consult the public before any decision is taken, and I encourage fellow readers to make their voices heard.\n\nYours faithfully,\nGrace Adeyemi",
+      "bahas": {
+        "id": "Sikap penulis tegas sejak kalimat pertama, dan dampaknya dirinci untuk tiga kelompok warga. Alternatifnya realistis dan menjawab alasan biaya, seperti \"the council could share it\". Kesalahan yang sering terjadi pada surat pembaca adalah menulis esai umum tentang manfaat membaca tanpa menanggapi rencana penutupan itu.",
+        "en": "The position is clear from the first sentence, and the effects are spelled out for three groups of residents. The alternative is realistic and answers the cost argument, as in \"the council could share it\". A common mistake in letters to an editor is writing a general essay on the value of reading instead of responding to the closure plan."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "584ff007c1a46d46"
+  }
+}

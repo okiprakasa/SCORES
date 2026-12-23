@@ -10,8 +10,8 @@ import { nilaiSoal } from '../js/nilai.js';
 import { AKAR, hariIni } from './umum.mjs';
 
 const BUTA = join(AKAR, '.buta');
-const KOLOM = ['id', 'jenis', 'tanya', 'pilihan', 'pilih', 'batasKata', 'petunjuk', 'potongan', 'kelompok', 'data', 'gambar', 'poin', 'tema', 'kepada', 'perihal', 'guru', 'teman', 'nama', 'p', 'awal', 'angka']; // selain ini tidak ikut
-const TAHU = [...KOLOM, 'jawab', 'bukti', 'bahas', 'contoh', 'tipe', 'periksa'];
+const KOLOM = ['id', 'jenis', 'tanya', 'pilihan', 'pilih', 'batasKata', 'petunjuk', 'potongan', 'kelompok', 'data', 'gambar', 'poin', 'tema', 'kepada', 'perihal', 'guru', 'teman', 'nama', 'p', 'awal', 'angka', 'bab']; // selain ini tidak ikut
+const TAHU = [...KOLOM, 'jawab', 'betul', 'bukti', 'bahas', 'contoh', 'tipe', 'periksa'];
 const [mode, ...id] = process.argv.slice(2);
 if (!['siapkan', 'banding', 'tayang'].includes(mode) || !id.length) { console.error('Pemakaian: node alat/uji-buta.mjs siapkan|banding|tayang <id…>'); process.exit(2); }
 

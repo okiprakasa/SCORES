@@ -1,0 +1,325 @@
+{
+  "skema": 1,
+  "id": "ielts-gt-r-003",
+  "tes": [
+    "ielts-gt"
+  ],
+  "bagian": "reading",
+  "ke": 3,
+  "judul": "The Invention of Instant Noodles",
+  "tingkat": 3,
+  "menit": 20,
+  "status": "tayang",
+  "sumber": [
+    "https://www.nissin.com/en_jp/about/founder/",
+    "https://en.wikipedia.org/wiki/Momofuku_Ando",
+    "https://www.nippon.com/en/views/b07206/",
+    "https://www.nippon.com/en/articles/-/16832"
+  ],
+  "teks": [
+    {
+      "p": "A",
+      "isi": "Few foods are as ordinary as a packet of instant noodles. They are cheap, they keep for months and they can be ready almost as soon as the kettle has boiled. Around the world people eat them by the billion: as long ago as 2009, demand had reached 98 billion servings a year. Yet this familiar product has a surprisingly precise birthday, 25 August 1958, and it owes a great deal to the persistence of one man, a Japanese businessman called Momofuku Ando."
+    },
+    {
+      "p": "B",
+      "isi": "Ando did not begin his career in the food industry. Born in 1910 in Taiwan, which was then ruled by Japan, he started a textile company at the age of 22 and in 1933 moved to Osaka, where he ran a clothing business while studying economics. His later ventures did not all prosper. A series of failures among connected firms eventually cost him his company, and at 47 he found himself with no money at all. It was from this unpromising position that he set out to do something entirely new."
+    },
+    {
+      "p": "C",
+      "isi": "The idea had been on his mind since the years after the Second World War, when food was desperately short in Japan. Health officials were encouraging people to eat bread made from wheat supplied by the United States. Ando wondered why the same flour could not be turned into noodles, which Japanese people already enjoyed. He believed that the world would be peaceful only when everyone had enough to eat, and he decided that he would develop the noodles himself."
+    },
+    {
+      "p": "D",
+      "isi": "He built a small shed in his back garden, equipped it with quite ordinary tools and worked there alone for a year, sleeping for about four hours a night. He had set himself five aims: the noodles had to taste good, last a long time, be quick to prepare, cost little and be safe. The hardest problem was to dry them so that they would keep and yet soften again in hot water. The answer came from his own kitchen. Watching his wife Masako fry tempura, he saw that hot oil drove the moisture out of food. Noodles fried in the same way could be stored, and hot water would restore them."
+    },
+    {
+      "p": "E",
+      "isi": "The result, called Chicken Ramen, was soon being described as magic. It was not, however, a bargain. A serving cost 35 yen, about six times as much as ordinary fresh noodles such as udon or soba, and it was at first regarded as something of a luxury. At first only 400 packets were made each day, and each wrapper had a clear window through which shoppers could see the noodles. The high price did not stop it selling. In time, as production grew, instant noodles became one of the cheapest meals that a person could buy, which is how most people think of them today."
+    },
+    {
+      "p": "F",
+      "isi": "Ando's second great idea came during a visit to the United States in 1966. At the offices of a supermarket chain, he watched managers break his noodles into pieces, put them in paper cups, pour hot water over them and eat them with forks. The scene showed him that, if noodles were to become a food for the whole world, he would have to pay close attention to different eating habits. What he needed was a product sold in its own cup, which could be eaten with a fork. He tried nearly forty designs before choosing a cup of foam plastic that fitted comfortably in one hand. The block of noodles was to hang in the middle of the cup, but when it was dropped in from above it tended to settle at an angle. Ando's solution was to turn the process over: the noodles were placed on the table and the cup was lowered on top of them."
+    },
+    {
+      "p": "G",
+      "isi": "Cup Noodle went on sale in September 1971 at 100 yen, four times the price of a bag of instant noodles, so customers needed to be persuaded. Nissin, the company Ando had founded, gave people the chance to try it in the busy Ginza district of Tokyo, where the streets were closed to traffic, and on good days sold 20,000 portions there. It also installed vending machines that supplied hot water, about 20,000 of them across Japan within a year. Then, in 1972, television viewers watching a long police siege saw police officers eating from the new cups, which is thought to have made the brand far better known. Ando never quite stopped inventing. In 1997 he set up an international association of noodle makers. At the age of 95 he developed a version for astronauts, and it was eaten aboard the space shuttle in 2005."
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "petunjuk": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–G from the list of headings.",
+      "pilihan": [
+        "An unexpected source of the solution",
+        "A new container suggested by watching others",
+        "A career that had nothing to do with food",
+        "A costly product in its early days",
+        "Winning over doubtful buyers",
+        "A goal inspired by hunger",
+        "Competition from rival manufacturers",
+        "Concerns about effects on health",
+        "A surprisingly large worldwide habit"
+      ]
+    },
+    {
+      "id": "b",
+      "petunjuk": "Complete the summary. Use ONE WORD ONLY from the passage for each answer."
+    },
+    {
+      "id": "c",
+      "petunjuk": "Choose the correct answer."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph B",
+      "jawab": [
+        "A career that had nothing to do with food"
+      ],
+      "bukti": {
+        "p": "B",
+        "kutip": "Ando did not begin his career in the food industry."
+      },
+      "bahas": {
+        "id": "Paragraf B menceritakan usaha tekstil dan pakaian Ando, sebelum ada urusan makanan.",
+        "en": "Paragraph B describes Ando's textile and clothing businesses, before any work with food."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph C",
+      "jawab": [
+        "A goal inspired by hunger"
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "when food was desperately short in Japan"
+      },
+      "bahas": {
+        "id": "Paragraf C menjelaskan bahwa kelaparan setelah perang melahirkan tujuan Ando. Judul tentang kesehatan keliru karena pejabat kesehatan hanya disebut mendorong makan roti.",
+        "en": "Paragraph C shows that post-war food shortages gave Ando the aim. Health officials are mentioned only as promoting bread."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph D",
+      "jawab": [
+        "An unexpected source of the solution"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "Watching his wife Masako fry tempura, he saw that hot oil drove the moisture out of food."
+      },
+      "bahas": {
+        "id": "Puncak paragraf D: jalan keluar untuk masalah pengeringan datang dari dapur rumahnya sendiri.",
+        "en": "The key point of D is that the answer to the drying problem came from his own kitchen."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph E",
+      "jawab": [
+        "A costly product in its early days"
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "it was at first regarded as something of a luxury"
+      },
+      "bahas": {
+        "id": "Paragraf E menyebut mi instan pada awalnya mahal dan dianggap barang mewah.",
+        "en": "Paragraph E says the noodles were expensive and seen as a luxury at first."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph F",
+      "jawab": [
+        "A new container suggested by watching others"
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "he watched managers break his noodles into pieces"
+      },
+      "bahas": {
+        "id": "Paragraf F tentang wadah gelas yang gagasannya muncul saat Ando mengamati orang lain.",
+        "en": "Paragraph F is about the cup, an idea that came from watching other people."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph G",
+      "jawab": [
+        "Winning over doubtful buyers"
+      ],
+      "bukti": {
+        "p": "G",
+        "kutip": "so customers needed to be persuaded"
+      },
+      "bahas": {
+        "id": "Paragraf G berisi cara Nissin meyakinkan pembeli: uji coba di Ginza, mesin penjual, dan liputan televisi.",
+        "en": "Paragraph G describes how buyers were won over: tasting in Ginza, vending machines and television exposure."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Ando carried out his experiments in a ___ behind his house.",
+      "jawab": [
+        "shed"
+      ],
+      "batasKata": 1,
+      "bukti": {
+        "p": "D",
+        "kutip": "He built a small shed in his back garden"
+      },
+      "bahas": {
+        "id": "Ando bekerja di gudang kecil (shed) di halaman belakang.",
+        "en": "Ando worked in a shed in his back garden."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "The equipment he used there was very ___.",
+      "jawab": [
+        "ordinary"
+      ],
+      "batasKata": 1,
+      "bukti": {
+        "p": "D",
+        "kutip": "equipped it with quite ordinary tools"
+      },
+      "bahas": {
+        "id": "Alat-alatnya biasa saja (ordinary).",
+        "en": "His tools were quite ordinary."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "His greatest difficulty was finding a way to ___ the noodles so that they could be stored.",
+      "jawab": [
+        "dry"
+      ],
+      "batasKata": 1,
+      "bukti": {
+        "p": "D",
+        "kutip": "The hardest problem was to dry them so that they would keep"
+      },
+      "bahas": {
+        "id": "Masalah tersulit adalah mengeringkan (dry) mi agar tahan lama.",
+        "en": "The hardest problem was to dry the noodles so that they would keep."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "He found that frying in hot ___ removed the water from them.",
+      "jawab": [
+        "oil"
+      ],
+      "batasKata": 1,
+      "bukti": {
+        "p": "D",
+        "kutip": "hot oil drove the moisture out of food"
+      },
+      "bahas": {
+        "id": "Minyak panas (oil) mengeluarkan kadar air dari makanan. Air panas justru mengembalikan kelembutannya.",
+        "en": "Hot oil drove out the moisture; hot water was what restored the noodles."
+      }
+    },
+    {
+      "id": 11,
+      "jenis": "pilihan",
+      "kelompok": "c",
+      "tanya": "What did Ando learn from the scene at the supermarket chain's offices?",
+      "jawab": [
+        "Selling noodles abroad meant allowing for how people there ate."
+      ],
+      "pilihan": [
+        "Noodles would have to be sold more cheaply in other countries.",
+        "Selling noodles abroad meant allowing for how people there ate.",
+        "Customers abroad would want a wider range of different flavours.",
+        "Many offices abroad had no convenient way of heating water."
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "he would have to pay close attention to different eating habits"
+      },
+      "bahas": {
+        "id": "Ando menyadari bahwa agar mendunia, kebiasaan makan yang berbeda harus diperhatikan. Harga, rasa, dan air panas tidak dibahas sebagai pelajaran dari peristiwa itu.",
+        "en": "He saw that different eating habits had to be taken into account. Price, flavours and hot water are not presented as lessons from the scene."
+      }
+    },
+    {
+      "id": 12,
+      "jenis": "pilihan",
+      "kelompok": "c",
+      "tanya": "How was the problem of the noodle block sitting unevenly solved?",
+      "jawab": [
+        "The cup was put over the block instead of the block into the cup."
+      ],
+      "pilihan": [
+        "The block was broken into several smaller pieces.",
+        "The cup was made wider at the top than before.",
+        "The cup was put over the block instead of the block into the cup.",
+        "The noodles were added after the hot water had been poured in."
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "the noodles were placed on the table and the cup was lowered on top of them"
+      },
+      "bahas": {
+        "id": "Prosesnya dibalik: gelas diturunkan menutupi balok mi. Memecah mi adalah perbuatan para manajer swalayan, bukan solusi pabrik.",
+        "en": "The process was reversed, with the cup lowered over the block. Breaking the noodles was what the supermarket managers did."
+      }
+    },
+    {
+      "id": 13,
+      "jenis": "pilihan",
+      "kelompok": "c",
+      "tanya": "What does the writer suggest about the police siege of 1972?",
+      "jawab": [
+        "It probably helped more people to learn about Cup Noodle."
+      ],
+      "pilihan": [
+        "It probably helped more people to learn about Cup Noodle.",
+        "It was the reason that vending machines were first installed.",
+        "It led the police to order the noodles in large quantities.",
+        "It caused Nissin to lower the price of the new product."
+      ],
+      "bukti": {
+        "p": "G",
+        "kutip": "which is thought to have made the brand far better known"
+      },
+      "bahas": {
+        "id": "Penulis mengatakan tayangan itu diduga membuat mereknya jauh lebih dikenal. Mesin penjual tidak disebut sebagai akibat pengepungan itu.",
+        "en": "The writer says the coverage is thought to have made the brand much better known; the vending machines are not linked to the siege."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "9e4a1486e7fb9d9c"
+  }
+}

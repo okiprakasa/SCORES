@@ -51,6 +51,7 @@ export default ({ sama, benar }) => {
   sama('prompt lalu jawabannya', baca(`${p}\n\n${rapi}`).skor, skor);
   const trans = promptNilai({ tes: 'ielts-ac', bagian: 'speaking', jenis: 'set', soal, jawaban: 'x', kode: 'A', cara: 'transkrip' });
   benar('transkrip: Pronunciation tidak diminta', /Do NOT score Pronunciation/.test(trans) && /P must be the word none/.test(trans));
+  benar('surat: nada yang diharapkan ikut ke prompt', /Expected register: semi-formal/.test(promptNilai({ tes: 'ielts-gt', bagian: 'writing', jenis: 'surat', soal: [{ jenis: 'surat', tipe: 'semi-formal', tanya: 'Write to your landlord.', poin: ['a', 'b', 'c'] }], jawaban: 'x', kode: 'A' })));
   benar('rekaman: jangan mengarang', /do not invent a score/.test(promptNilai({ tes: 'ibt', bagian: 'speaking', jenis: 'interview', soal, kode: 'A', cara: 'rekaman' })));
   sama('kriteria', [kriteriaUntuk('ielts-ac', 'writing', 'task1'), kriteriaUntuk('ielts-gt', 'writing', 'surat')[0], kriteriaUntuk('ibt', 'writing', 'email'), kriteriaUntuk('ielts-ac', 'speaking', 'set')], [['TA', 'CC', 'LR', 'GRA'], 'TA', ['Tugas'], S]);
   for (const [tes, jenis] of [['ielts-ac', 'set'], ['ibt', 'interview']]) { const x = promptSuara({ tes, jenis, soal: [{ jenis: 'part1', tanya: 'Q?' }, { jenis: 'part2', tanya: 'D', poin: ['a', 'b', 'c'] }], kode: 'A' }); benar(`prompt suara ${tes}`, x.includes('voice mode') && !/undefined|null/.test(x), x); }

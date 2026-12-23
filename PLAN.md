@@ -13,9 +13,9 @@ Tanggal di bawah adalah **batas sasaran** yang dihitung mundur dari hari tes, bu
 | 2 | v0.5 | Kata berulang, Buku Kesalahan, Reading | 24 Jan 2027 |
 | 3 | v1.0 | Listening, simulasi, kelompok | 7 Feb 2027 |
 | - | - | **Tes IELTS Oki, Maret 2027.** Mulai 15 Feb hanya perbaikan dan tambahan soal | |
-| 4 | v1.1 | IELTS General Training | setelah tes IELTS |
+| 4 | v1.1 | IELTS General Training | setelah tes IELTS, selesai 24 Desember 2026 |
 | - | - | **Tes TOEFL iBT istri, April 2027** | |
-| 5 | v1.2 | TOEFL ITP | setelah tes TOEFL iBT |
+| 5 | v1.1 | TOEFL ITP | setelah tes TOEFL iBT, selesai 24 Desember 2026 |
 
 **Belajar tidak menunggu aplikasi.** Sampai v0.1 tayang, mulai dari bahan resmi gratis dan satu tulisan per minggu yang dinilai lewat chatbot.
 
@@ -124,8 +124,19 @@ Tidak ada fitur baru. Yang boleh: perbaikan kesalahan, tambahan soal untuk bagia
 
 ## Tahap 4 dan 5
 
-- **v1.1 General Training:** Reading tiga bagian dan surat Task 1. Bagian lain memakai soal IELTS yang sudah ada.
-- **v1.2 TOEFL ITP:** Listening, Structure and Written Expression, Reading, dan skala 310-677.
+**v1.1, General Training.** Bagian lain memakai soal IELTS yang sudah ada.
+
+- [x] Reading tiga bagian: teks praktis, nomor bersambung, dan simulasi 40 soal.
+- [x] 4 set Reading (12 paket) dan 16 surat Task 1.
+
+**v1.1, TOEFL ITP.** Dirilis bersama General Training. Skala 310-677.
+
+- [x] Listening dengan pertanyaan yang diucapkan, Structure, Written Expression, dan Reading.
+- [x] Simulasi per bagian dan seluruh tes.
+- [x] 3 set lengkap (420 soal).
+
+**Putaran perbaikan Tahap 4 dan 5 (24 Desember 2026):** tiga belas masalah dari peninjau dan pemakaian sendiri, antara lain simulasi Structure yang gagal dibuka, satu bagian mudah yang mendapat skor penuh, dan pemeriksa audio yang melewatkan kalimat. Semuanya diperbaiki, dan yang menyangkut aplikasi punya uji.
+
 - Sesudahnya: putaran perbaikan berkala seperti folder `agen/` di SMARTS.
 
 ---

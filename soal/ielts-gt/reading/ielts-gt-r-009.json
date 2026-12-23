@@ -1,0 +1,309 @@
+{
+  "skema": 1,
+  "id": "ielts-gt-r-009",
+  "tes": [
+    "ielts-gt"
+  ],
+  "bagian": "reading",
+  "ke": 3,
+  "judul": "The golden age of the picture postcard",
+  "tingkat": 3,
+  "menit": 20,
+  "status": "tayang",
+  "sumber": [
+    "https://en.wikipedia.org/wiki/Postcard",
+    "https://sussexpostcards.info/index.php?page=2",
+    "https://www.edwardianpromenade.com/travel/the-popularity-of-postcards-in-edwardian-times/"
+  ],
+  "teks": [
+    {
+      "p": "A",
+      "isi": "The postcard began as a very plain object. In October 1869 the post office of Austria-Hungary introduced a card that carried no picture at all, only space for an address on one side and a short message on the other. People liked it at once, and about three million were posted in the first three months. Britain followed in 1870, and some 75 million cards were sent there during that year. Their attraction was price and convenience. A card could be posted more cheaply than a letter, needed no envelope, and did not oblige the writer to compose several polite paragraphs when a single line would do. Pictures were not slow to appear: a bookseller in the German town of Oldenburg, August Schwartz, is credited with posting an illustrated card in July 1870."
+    },
+    {
+      "p": "B",
+      "isi": "Although the British took to the card with enthusiasm, they were slow to decorate it. The difficulty lay in the rules of the Post Office. From 1870 it sold its own plain cards, with a halfpenny stamp already printed on them, but it would not accept a privately made card with an ordinary stamp stuck on it. Anyone who produced such a card had to put it in an envelope and pay the full letter rate of one penny. Meanwhile, picture cards were becoming a craze on the continent, especially in Germany. Only in September 1894 did the British authorities agree that a halfpenny adhesive stamp could be used on private cards. British publishers could at last compete on something like equal terms with the official card."
+    },
+    {
+      "p": "C",
+      "isi": "Even then there were limits. The early British cards were small, and one whole side was reserved for the name and address. Whatever the sender wished to say had to be squeezed onto the other side, around or beside the picture. A larger size was permitted in November 1899, but the rule about the address stayed. The decisive change came in January 1902, when a line could be drawn down the back of the card, with the message on one half and the address on the other. The front was now free to be filled entirely by an image. The United States did not adopt this divided back until 1907. Its private card industry had already been given a push in 1898, when the cost of posting such a card was cut from two cents to one."
+    },
+    {
+      "p": "D",
+      "isi": "The years that followed are often called the golden age of the picture postcard. Photography had become cheaper and its equipment less awkward to carry, so publishers could offer views of almost any street or village. Travel was also becoming affordable for the middle classes, who bought cards to show family and friends where they had been. The quantities were enormous. In 1903 the British postal system carried over 600 million postcards of all kinds. In the United States, nearly a billion were being mailed each year between 1905 and 1915, helped by a new service that delivered post to many more homes in the countryside. One estimate puts the worldwide total for 1905 alone at about seven billion."
+    },
+    {
+      "p": "E",
+      "isi": "Not every card travelled through the post. Many people, women in particular, bought them to keep. They looked for local views, parades, warships, railway engines, famous actors and animals, as well as comic drawings that ranged from rude seaside jokes to sharp political satire. According to one account, as many as half of all cards were bought by collectors, and the enthusiasm was strong enough to earn a mock medical name, 'postcarditis'. Clubs with thousands of members were set up so that cards could be exchanged. This habit explains why so many surviving examples are clean on the back, with neither stamp nor message."
+    },
+    {
+      "p": "F",
+      "isi": "The boom did not last. Estimates for Britain suggest that about 264 million picture cards were delivered around 1906, but roughly 190 million in the year to March 1910 and only 71 million four years later. The First World War then dealt a heavier blow. Sending cheerful cards came to seem frivolous, many publishers closed, and in 1918 the cost of posting a card was doubled. After the war the telephone spread, offering another quick way to pass on a short message. American producers had their own concerns, having already pressed successfully in 1909 for a tax on the high-quality cards imported from Germany. Postcards continued to be sold, but they never again held the same place in daily life. Some British publishers survived the war and kept sales fairly steady for another two decades, until falling demand and shortages of printing materials during the Second World War forced most of the rest to stop. Today old cards are once again sought by collectors, who value them as a record of the past."
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "petunjuk": "Do the following statements agree with the information in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this."
+    },
+    {
+      "id": "b",
+      "petunjuk": "Complete the sentences. Use NO MORE THAN TWO WORDS from the passage for each answer."
+    },
+    {
+      "id": "c",
+      "petunjuk": "Choose the correct answer, A, B, C or D."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "The first card issued in Austria-Hungary had an illustration on it.",
+      "jawab": [
+        "FALSE"
+      ],
+      "bukti": {
+        "p": "A",
+        "kutip": "introduced a card that carried no picture at all"
+      },
+      "bahas": {
+        "id": "Salah: kartu pertama itu sama sekali tanpa gambar.",
+        "en": "False: the card carried no picture at all."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "More postcards were sent in Britain in 1870 than in any other European country that year.",
+      "jawab": [
+        "NOT GIVEN"
+      ],
+      "bukti": {
+        "p": "A",
+        "kutip": "Britain followed in 1870, and some 75 million cards were sent there during that year."
+      },
+      "bahas": {
+        "id": "Teks menyebut jumlah di Inggris, tetapi tidak membandingkannya dengan negara lain pada tahun 1870.",
+        "en": "The passage gives the British figure but does not compare it with other countries in 1870."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "Before 1894, a privately made card could be posted in Britain at the halfpenny rate if a stamp was stuck on it.",
+      "jawab": [
+        "FALSE"
+      ],
+      "bukti": {
+        "p": "B",
+        "kutip": "it would not accept a privately made card with an ordinary stamp stuck on it"
+      },
+      "bahas": {
+        "id": "Salah: kartu buatan swasta berperangko tempel tidak diterima. Kartu itu harus dimasukkan amplop dan dikenai tarif surat satu penny.",
+        "en": "False: such cards were refused and had to go in an envelope at the one penny letter rate."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "The larger size of card allowed in 1899 cost more to post than the smaller one.",
+      "jawab": [
+        "NOT GIVEN"
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "A larger size was permitted in November 1899, but the rule about the address stayed."
+      },
+      "bahas": {
+        "id": "Teks menyebut ukuran yang lebih besar diizinkan, tetapi tidak menyebut apakah ongkos kirimnya berbeda.",
+        "en": "The passage says a larger size was permitted but says nothing about its postage."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "British senders could use a divided back earlier than Americans could.",
+      "jawab": [
+        "TRUE"
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "The United States did not adopt this divided back until 1907."
+      },
+      "bahas": {
+        "id": "Benar: Inggris mengizinkannya pada 1902, Amerika Serikat baru pada 1907.",
+        "en": "True: Britain allowed it in 1902, the United States only in 1907."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "In Britain, the number of picture cards delivered was already falling before the First World War began.",
+      "jawab": [
+        "TRUE"
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "about 264 million picture cards were delivered around 1906, but roughly 190 million in the year to March 1910 and only 71 million four years later"
+      },
+      "bahas": {
+        "id": "Benar: perkiraannya turun dari 264 juta menjadi 190 juta, lalu 71 juta pada tahun yang berakhir Maret 1914, sebelum perang pecah.",
+        "en": "True: the estimates fall from 264 million to 190 million and then to 71 million in the year to March 1914, before the war."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Unlike a letter, an early postcard did not require an ___.",
+      "batasKata": 2,
+      "jawab": [
+        "envelope"
+      ],
+      "bukti": {
+        "p": "A",
+        "kutip": "needed no envelope"
+      },
+      "bahas": {
+        "id": "Kartu pos tidak memerlukan amplop (envelope).",
+        "en": "A card needed no envelope."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "For many years, British progress with picture cards was held back by the rules of the ___.",
+      "batasKata": 2,
+      "jawab": [
+        "Post Office"
+      ],
+      "bukti": {
+        "p": "B",
+        "kutip": "The difficulty lay in the rules of the Post Office."
+      },
+      "bahas": {
+        "id": "Hambatannya adalah aturan Post Office.",
+        "en": "The obstacle was the rules of the Post Office."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Cheaper ___ with easier equipment allowed publishers to show views of very many places.",
+      "batasKata": 2,
+      "jawab": [
+        "photography"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "Photography had become cheaper and its equipment less awkward to carry"
+      },
+      "bahas": {
+        "id": "Fotografi (photography) menjadi lebih murah dan peralatannya lebih mudah dibawa.",
+        "en": "Photography had become cheaper and its equipment easier to carry."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "People who wanted to swap cards could join ___, some of which were very large.",
+      "batasKata": 2,
+      "jawab": [
+        "clubs"
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "Clubs with thousands of members were set up so that cards could be exchanged."
+      },
+      "bahas": {
+        "id": "Klub (clubs) dengan ribuan anggota dibentuk untuk saling bertukar kartu.",
+        "en": "Clubs with thousands of members were set up for exchanging cards."
+      }
+    },
+    {
+      "id": 11,
+      "jenis": "pilihan",
+      "kelompok": "c",
+      "tanya": "What is said about the appeal of the first postcards?",
+      "pilihan": [
+        "They allowed people to send brief messages cheaply.",
+        "They were decorated with views that people enjoyed.",
+        "They arrived far more quickly than ordinary letters.",
+        "They gave writers more space than a letter did."
+      ],
+      "jawab": [
+        "They allowed people to send brief messages cheaply."
+      ],
+      "bukti": {
+        "p": "A",
+        "kutip": "Their attraction was price and convenience."
+      },
+      "bahas": {
+        "id": "Daya tariknya harga dan kepraktisan: lebih murah daripada surat dan cukup satu baris pesan. Kecepatan tidak disebut.",
+        "en": "The attraction was price and convenience: cheaper than a letter and suited to a single line. Speed is not mentioned."
+      }
+    },
+    {
+      "id": 12,
+      "jenis": "pilihan",
+      "kelompok": "c",
+      "tanya": "Why do many old postcards that survive today have nothing on the back?",
+      "pilihan": [
+        "Their messages have faded over a long period.",
+        "They were unsold stock from publishers that closed.",
+        "They were bought to be collected rather than posted.",
+        "Senders were only allowed to write on the front."
+      ],
+      "jawab": [
+        "They were bought to be collected rather than posted."
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "This habit explains why so many surviving examples are clean on the back, with neither stamp nor message."
+      },
+      "bahas": {
+        "id": "Banyak kartu dibeli untuk dikoleksi sehingga tidak pernah dikirim. Aturan menulis di sisi gambar tidak menjelaskan mengapa perangko pun tidak ada.",
+        "en": "Many cards were bought to keep and never posted. A rule about where to write would not explain the missing stamps."
+      }
+    },
+    {
+      "id": 13,
+      "jenis": "pilihan",
+      "kelompok": "c",
+      "tanya": "Which of these is NOT given as something that harmed the postcard trade?",
+      "pilihan": [
+        "a rise in the cost of posting cards",
+        "a shortage of skilled photographers",
+        "the wider use of the telephone",
+        "a change in attitudes during wartime"
+      ],
+      "jawab": [
+        "a shortage of skilled photographers"
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "Sending cheerful cards came to seem frivolous, many publishers closed, and in 1918 the cost of posting a card was doubled."
+      },
+      "bahas": {
+        "id": "Kekurangan fotografer tidak disebut. Ongkos kirim yang naik, telepon, dan sikap masa perang semuanya disebut.",
+        "en": "No shortage of photographers is mentioned, whereas higher postage, the telephone and wartime attitudes all are."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "ab435808615d9ce4"
+  }
+}

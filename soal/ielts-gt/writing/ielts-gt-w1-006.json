@@ -1,0 +1,36 @@
+{
+  "skema": 1,
+  "id": "ielts-gt-w1-006",
+  "tes": [
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "A Missed Evening Class",
+  "tingkat": 2,
+  "menit": 20,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "surat",
+      "tipe": "semi-formal",
+      "tanya": "You attend an evening course, and you recently missed one of the classes. You want to contact your teacher, Mr Bennett, about it.\n\nWrite a letter to him. Begin your letter with: Dear Mr Bennett,\n\nIn your letter, cover these points.",
+      "poin": [
+        "Explain why you missed the class",
+        "Ask how you can catch up on what was covered",
+        "Say how you feel about the course so far"
+      ],
+      "contoh": "Dear Mr Bennett,\n\nI'm one of the students in your Tuesday photography class, and I wanted to let you know why my seat was empty this week.\n\nJust as I was about to leave work, our main computer system went down. As I'm responsible for it, I had no choice but to stay until it was running again, which wasn't until nearly ten o'clock. I would have sent you a message beforehand, but things were rather hectic.\n\nI know this was the session on using natural light, which I'd been particularly looking forward to. Could you tell me what I should do to catch up? If there are any handouts or slides, I'd be very grateful for a copy. I'd also like to know whether there is a practical task to complete before next week. Alternatively, I could arrive half an hour early next Tuesday if you have time to go over the main points.\n\nI should add that I'm enjoying the course enormously. Your comments on our pictures are honest but encouraging, and I've already stopped relying on the automatic setting, which I never thought I would manage.\n\nThank you, and I'll see you next week.\n\nBest regards,\nLucas Ferreira",
+      "bahas": {
+        "id": "Alasan absen disampaikan singkat tetapi masuk akal, dan pertanyaan tentang materi disertai usulan yang memudahkan guru. Pujiannya konkret, misalnya \"honest but encouraging\", sehingga terasa jujur. Kesalahan yang sering terjadi adalah meminta guru mengulang seluruh pelajaran seolah-olah itu kewajibannya.",
+        "en": "The reason for the absence is brief but convincing, and the request for material comes with a suggestion that makes things easy for the teacher. The praise is specific, for example \"honest but encouraging\", so it sounds genuine. A common mistake is asking the teacher to repeat the whole lesson as though that were their duty."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "e53948f5d585ed09"
+  }
+}

@@ -1,0 +1,324 @@
+{
+  "skema": 1,
+  "id": "ielts-gt-r-006",
+  "tes": [
+    "ielts-gt"
+  ],
+  "bagian": "reading",
+  "ke": 3,
+  "judul": "How Guide Dogs Came to Be Trained",
+  "tingkat": 3,
+  "menit": 20,
+  "status": "tayang",
+  "sumber": [
+    "https://www.igdf.org.uk/?p=1807",
+    "https://en.wikipedia.org/wiki/Morris_Frank",
+    "https://en.wikipedia.org/wiki/The_Seeing_Eye",
+    "https://en.wikipedia.org/wiki/Guide_dog"
+  ],
+  "teks": [
+    {
+      "p": "A",
+      "isi": "A guide dog that stops at a kerb or leads its owner round a hole in the pavement is now a familiar sight in many countries. The partnership between dogs and blind people is an old one. A wall painting in the Roman town of Herculaneum, buried by a volcano in the year 79, appears to show a blind man being led by a dog. Pictures and stories of this kind turn up repeatedly in later centuries. Showing such a partnership, however, is not the same as having a method. For most of that long period there were no schools for guide dogs and no agreed way of preparing an animal for the work."
+    },
+    {
+      "p": "B",
+      "isi": "The first organised attempt to change this seems to have been made in about 1780 at a hospital for blind people in Paris. A few years later, in 1788, a blind man in Vienna who made sieves for a living trained his dog, a spitz, so well that people often doubted that he was really blind. Then in 1819 Johann Wilhelm Klein, who had founded an institute for blind people in the same city, published a description of how a guide dog could be trained. His method used a stick fixed to the dog's collar, which the owner held in the left hand. It was a sensible plan, but nearly a hundred years were to pass before dogs were trained in large numbers."
+    },
+    {
+      "p": "C",
+      "isi": "What finally made the difference was the First World War, in which many soldiers lost their sight, some of them because of poison gas. According to one account, a German doctor, Gerhard Stalling, was walking in the hospital grounds with a blind patient when he was called away, and he left his dog with the man as company. On his return, the way the animal was looking after the patient persuaded him that dogs could be taught to guide. In August 1916 he opened the world's first guide dog school in the town of Oldenburg. It grew quickly, with branches in other German cities, and at its height it trained as many as 600 dogs a year, some of which went abroad."
+    },
+    {
+      "p": "D",
+      "isi": "Success did not last. The quality of the dogs declined, and in 1926 the enterprise had to close. By then another centre was operating at Potsdam, near Berlin. It could house about 100 dogs at a time and turn out up to 12 fully trained animals a month. One visitor who was deeply impressed by it was Dorothy Eustis, a wealthy American who lived in Switzerland and bred German shepherd dogs to work for the army, the police and the customs service. Eustis stayed for several months to study the methods used there and then described what had been achieved in an article for an American magazine, The Saturday Evening Post, in 1927."
+    },
+    {
+      "p": "E",
+      "isi": "Among the readers was Morris Frank, a young man from Nashville, Tennessee, who had lost the sight of one eye in a riding accident as a child and of the other while boxing as a teenager. Frank later said that the five cents spent on the magazine had bought an article worth more than a million dollars. Frank wrote to Eustis and was invited to Switzerland. There, in 1928, the young American was paired with a female German shepherd called Kiss, a name that was promptly changed to Buddy. Training was not only a matter for the dog: Frank had to learn to work with Buddy, practising at the school and then on the streets of a nearby town."
+    },
+    {
+      "p": "F",
+      "isi": "On returning to New York in June that year, Frank was eager to show what the pair could do. In front of reporters they crossed a notoriously dangerous road beside the waterfront, and later Broadway during the evening rush. Frank then sent Eustis a telegram consisting of the single word \"Success\". In 1929 the two of them founded a school called The Seeing Eye in Nashville, which moved to New Jersey two years later. Frank also campaigned for guide dogs to be allowed into places from which they were often turned away. By 1935 every railroad company in the United States let them stay with their owners on trains."
+    },
+    {
+      "p": "G",
+      "isi": "The idea soon crossed the Atlantic in the other direction too. In 1930 two people in Britain, Muriel Crooke and Rosamund Bond, got in touch with Eustis, who sent over a trainer. The first four British guide dogs completed their training the following year and were given to men who had been blinded in the war. Bringing in dogs already trained abroad was difficult because of the rules on keeping animals in quarantine. Then, in 1934, a national association was founded to provide guide dogs for blind people in Britain, building on the work that had begun with those four animals."
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "petunjuk": "The passage has seven paragraphs, A–G. Which paragraph contains the following information? You may use any letter more than once.",
+      "pilihan": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ]
+    },
+    {
+      "id": "b",
+      "petunjuk": "Complete the notes. Use ONE WORD ONLY from the passage for each answer."
+    },
+    {
+      "id": "c",
+      "petunjuk": "Choose the correct answer."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "cocok",
+      "kelompok": "a",
+      "tanya": "a description of a piece of equipment that linked a dog to its owner",
+      "jawab": [
+        "B"
+      ],
+      "bukti": {
+        "p": "B",
+        "kutip": "His method used a stick fixed to the dog's collar, which the owner held in the left hand."
+      },
+      "bahas": {
+        "id": "Paragraf B menggambarkan tongkat yang dipasang pada kalung anjing dan dipegang pemiliknya.",
+        "en": "Paragraph B describes a stick fixed to the collar and held by the owner."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "cocok",
+      "kelompok": "a",
+      "tanya": "a reason why a training organisation stopped operating",
+      "jawab": [
+        "D"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "The quality of the dogs declined, and in 1926 the enterprise had to close."
+      },
+      "bahas": {
+        "id": "Paragraf D menyebut sekolah Stalling tutup karena mutu anjingnya menurun. Paragraf C hanya menceritakan awal dan pertumbuhannya.",
+        "en": "Paragraph D says the enterprise closed because the quality of its dogs declined. C covers only its start and growth."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "cocok",
+      "kelompok": "a",
+      "tanya": "a mention of a dog being given a different name",
+      "jawab": [
+        "E"
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "a female German shepherd called Kiss, a name that was promptly changed to Buddy"
+      },
+      "bahas": {
+        "id": "Paragraf E menyebut anjing bernama Kiss yang diganti menjadi Buddy. F memakai nama Buddy tetapi tidak menyinggung pergantiannya.",
+        "en": "Paragraph E says that Kiss was renamed Buddy."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "cocok",
+      "kelompok": "a",
+      "tanya": "an example of a public demonstration intended to prove what a guide dog could do",
+      "jawab": [
+        "F"
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "In front of reporters they crossed a notoriously dangerous road beside the waterfront"
+      },
+      "bahas": {
+        "id": "Paragraf F: Frank dan Buddy menyeberangi jalan berbahaya di depan wartawan.",
+        "en": "Paragraph F describes Frank and Buddy crossing dangerous roads in front of reporters."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "cocok",
+      "kelompok": "a",
+      "tanya": "a reference to a very old picture that may show a guide dog",
+      "jawab": [
+        "A"
+      ],
+      "bukti": {
+        "p": "A",
+        "kutip": "A wall painting in the Roman town of Herculaneum, buried by a volcano in the year 79, appears to show a blind man being led by a dog."
+      },
+      "bahas": {
+        "id": "Paragraf A menyebut lukisan dinding Romawi di Herculaneum.",
+        "en": "Paragraph A mentions a Roman wall painting at Herculaneum."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Paris, about 1780: first organised attempt, made at a ___ for blind people",
+      "jawab": [
+        "hospital"
+      ],
+      "batasKata": 1,
+      "bukti": {
+        "p": "B",
+        "kutip": "at a hospital for blind people in Paris"
+      },
+      "bahas": {
+        "id": "Percobaan itu dilakukan di rumah sakit (hospital). Institut yang disebut kemudian berada di Wina.",
+        "en": "It was made at a hospital; the institute mentioned later was in Vienna."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "First World War: some soldiers were blinded by poison ___",
+      "jawab": [
+        "gas"
+      ],
+      "batasKata": 1,
+      "bukti": {
+        "p": "C",
+        "kutip": "some of them because of poison gas"
+      },
+      "bahas": {
+        "id": "Sebagian tentara buta akibat gas beracun.",
+        "en": "Some soldiers lost their sight because of poison gas."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Eustis bred dogs for the army, the police and the ___ service",
+      "jawab": [
+        "customs"
+      ],
+      "batasKata": 1,
+      "bukti": {
+        "p": "D",
+        "kutip": "bred German shepherd dogs to work for the army, the police and the customs service"
+      },
+      "bahas": {
+        "id": "Dinas ketiga adalah bea cukai (customs).",
+        "en": "The third service was customs."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Frank's message to Eustis from New York was a ___ containing one word",
+      "jawab": [
+        "telegram"
+      ],
+      "batasKata": 1,
+      "bukti": {
+        "p": "F",
+        "kutip": "Frank then sent Eustis a telegram consisting of the single word"
+      },
+      "bahas": {
+        "id": "Frank mengirim telegram berisi satu kata.",
+        "en": "Frank sent a one-word telegram."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "isian",
+      "kelompok": "b",
+      "tanya": "Britain: importing trained dogs was hard owing to ___ rules",
+      "jawab": [
+        "quarantine"
+      ],
+      "batasKata": 1,
+      "bukti": {
+        "p": "G",
+        "kutip": "because of the rules on keeping animals in quarantine"
+      },
+      "bahas": {
+        "id": "Aturan karantina menyulitkan pemasukan anjing terlatih dari luar negeri.",
+        "en": "Quarantine rules made it difficult to bring in trained dogs."
+      }
+    },
+    {
+      "id": 11,
+      "jenis": "pilihan",
+      "kelompok": "c",
+      "tanya": "What does the writer say about guide dogs before the late eighteenth century?",
+      "jawab": [
+        "They were not prepared according to any agreed method."
+      ],
+      "pilihan": [
+        "They were trained at schools run by local hospitals.",
+        "They were not prepared according to any agreed method.",
+        "They were mostly small dogs kept by people who made things.",
+        "They were not shown in any pictures that still exist."
+      ],
+      "bukti": {
+        "p": "A",
+        "kutip": "For most of that long period there were no schools for guide dogs and no agreed way of preparing an animal for the work."
+      },
+      "bahas": {
+        "id": "Selama sebagian besar masa itu tidak ada sekolah dan tidak ada cara pelatihan yang disepakati. Lukisan di Herculaneum membantah pilihan tentang gambar.",
+        "en": "For most of that period there were no schools and no agreed method. The Herculaneum painting rules out the option about pictures."
+      }
+    },
+    {
+      "id": 12,
+      "jenis": "pilihan",
+      "kelompok": "c",
+      "tanya": "What led Stalling to think that dogs could be trained as guides?",
+      "jawab": [
+        "what he observed after leaving his dog with a patient"
+      ],
+      "pilihan": [
+        "something he had read about a school in another country",
+        "a request made by a patient who owned a dog",
+        "what he observed after leaving his dog with a patient",
+        "the results of a method published a century earlier"
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "On his return, the way the animal was looking after the patient persuaded him that dogs could be taught to guide."
+      },
+      "bahas": {
+        "id": "Stalling meninggalkan anjingnya bersama pasien buta, dan cara anjing itu menjaga pasien meyakinkannya. Anjing itu milik Stalling, bukan pasien.",
+        "en": "What he saw when he returned to the patient and his dog convinced him. The dog was Stalling's, not the patient's."
+      }
+    },
+    {
+      "id": 13,
+      "jenis": "pilihan",
+      "kelompok": "c",
+      "tanya": "What point does the writer make about Frank's time in Switzerland?",
+      "jawab": [
+        "Frank had to be trained as well as the dog."
+      ],
+      "pilihan": [
+        "Frank had to be trained as well as the dog.",
+        "Frank helped to choose which breed should be used.",
+        "Frank spent most of the time in a large city.",
+        "Frank trained with several dogs before choosing one."
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "Training was not only a matter for the dog: Frank had to learn to work with Buddy"
+      },
+      "bahas": {
+        "id": "Penulis menekankan bahwa Frank juga harus belajar bekerja sama dengan Buddy.",
+        "en": "The writer stresses that Frank also had to learn to work with the dog."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "af485ab3f3f65b76"
+  }
+}

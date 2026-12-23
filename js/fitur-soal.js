@@ -5,20 +5,22 @@ import { naskah, pemutar, potonganBukti, siapkanSumber, tersimpan, unduh } from 
 import { bacaan } from './bacaan.js';
 import { catatKerja, catatSalah, catatSkor } from './catat.js';
 import { db } from './db.js';
-import { TES } from './format-tes.js';
+import { SIMULASI, TES } from './format-tes.js';
+import { nilaiSet, setUtuh } from './gabung.js';
 import { ikon } from './ikon.js';
-import { angkaSkor, bilah, kepala, pilihanSatu } from './komponen.js';
-import { bukaPaket } from './konten.js';
+import { angkaSkor, bilah, kepala, namaKe, pilihanSatu } from './komponen.js';
+import { bukaPaket, paketTes } from './konten.js';
 import { skorBagian } from './konversi.js';
 import { nilaiPaket, nilaiSoal, tahapBerikut } from './nilai.js';
 import { pewaktu } from './pewaktu.js';
 import { setelan, tesKini } from './setelan.js';
 import { tombolSimulasi } from './simulasi.js';
-import { kartuSoal, kelompokSoal, kepalaKelompok, lengkapi, nomorAwal, nomorSoal, pembahasan, pilihSebab } from './soal-tampil.js';
+import { kartuSoal, kelompokSoal, kepalaKelompok, lengkapi, nomorAwal, nomorSoal, pembahasan, pilihSebab, teksTanya } from './soal-tampil.js';
 import { t } from './teks.js';
 import { SEBAB } from './ulang.js';
-import { dialog, ganti, h, hitungKata, jam, kabar, layarNyala, megabyte, tambah } from './util.js';
+import { dialog, ganti, geser, h, hitungKata, jam, kabar, layarNyala, megabyte, tambah, tanggal } from './util.js';
 
+const UMUR_SET = 30; // hari. Bagian set yang dikerjakan lebih lama dari ini tidak ikut dihitung menjadi skor
 const PANJANG_TAB = 300; // bacaan sepanjang ini mendapat tab sendiri di HP
 const laptop = matchMedia('(min-width: 1024px)');
 const kunciDraf = (id) => `soal:${id}`;
@@ -29,10 +31,11 @@ const soalAktif = (paket, d) => (paket.tahap ? [...paket.tahap.satu, ...(d.tahap
 /** Satu layar per teks untuk paket bertahap, satu layar untuk satu bacaan IELTS. */
 function susunLayar(paket, d) {
   if (!paket.teks?.length) return [{ teks: [], soal: paket.soal }];
-  if (paket.gabungan) return paket.gabungan.map((g) => ({ teks: paket.teks.filter((x) => x.grup === g), soal: paket.soal.filter((s) => s.grup === g) }));
+  const satuan = (teks) => teks.map((x) => ({ teks: [x], soal: paket.soal.filter((s) => s.p === x.p), p: x.p }));
+  if (paket.gabungan) return paket.gabungan.flatMap((g) => { const teks = paket.teks.filter((x) => x.grup === g); return teks[0].jenis ? satuan(teks) : [{ teks, soal: paket.soal.filter((s) => s.grup === g) }]; });
   if (!paket.teks[0].jenis) return [{ teks: paket.teks, soal: paket.soal }];
   const urut = paket.tahap ? [...paket.tahap.satu, ...(d.tahap ? paket.tahap[d.tahap] : [])] : paket.teks.map((x) => x.p);
-  return urut.map((p) => ({ teks: paket.teks.filter((x) => x.p === p), soal: paket.soal.filter((s) => s.p === p), p }));
+  return satuan(urut.map((p) => paket.teks.find((x) => x.p === p)));
 }
 const terjawab = (j) => (Array.isArray(j) ? j.length > 0 : j != null && String(j).trim() !== '');
 
@@ -43,7 +46,7 @@ export async function tampil(isi, [idPaket, modeMinta]) {
   const aturan = TES[tes].bagian[paket.bagian], judul = paket.judul || t('simulasi.judulBagian', { bagian: t(`bagian.${paket.bagian}`) });
   const dengar = paket.bagian === 'listening';
   let d = null, w = null, tutupLayar = null, simpanNanti = null;
-  let P = null, sumber = dengar ? await siapkanSumber(paket) : null, padamkan = null, bukaSoalnya = null;
+  let P = null, sumber = dengar ? await siapkanSumber(paket) : null, padamkan = null, bukaSoalnya = null, bolehKe = [0, 0];
   /** Paket dan nomor asli satu soal, juga di dalam gabungan simulasi. */
   const asal = (s) => ({ paket: s.asal?.paket ?? idPaket, soal: s.asal?.soal ?? s.id });
 
@@ -57,7 +60,7 @@ export async function tampil(isi, [idPaket, modeMinta]) {
   function awal() {
     let mode = paket.gabungan ? 'tes' : modeMinta === 'tes' || modeMinta === 'belajar' ? modeMinta : localStorage.getItem('scores.mode') || 'belajar';
     const jelas = h('p', { class: 'redup' });
-    const gambar = () => { jelas.textContent = t(`soal.mode.${mode}Jelas`, { n: paket.menit }); };
+    const gambar = () => { jelas.textContent = t(`soal.mode.${mode === 'tes' && paket.ke ? 'tesSet' : `${mode}Jelas`}`, { n: paket.menit }); };
     gambar();
     const n = nilaiPaket(soalAktif(paket, {}), {}).dari;
     const mulai = (lanjut) => {
@@ -98,7 +101,7 @@ export async function tampil(isi, [idPaket, modeMinta]) {
       bukaSoalnya?.();
       if (!sekali || !aturan.sambung) return;
       const daftar = susunLayar(paket, d), i = daftar.findIndex((l) => l.teks[0].p === k.kunci);
-      if (i < daftar.length - 1) { muatAudio(daftar[i + 1].teks[0]); P.putar(); d.ke = i + 1; layar(); }
+      if (i < daftar.length - 1) { muatAudio(daftar[i + 1].teks[0]); P.putar(); if (d.ke <= i || aturan.tanyaDiAudio) { d.ke = i + 1; layar(); } }
     } });
     P.sekali = sekali;
   }
@@ -140,7 +143,7 @@ export async function tampil(isi, [idPaket, modeMinta]) {
         baca = bacaan({ teks: teks.map((x) => ({ ...x, judul: '', isi: naskah(x.isi) })), berhuruf: false });
         transkrip = h('details', { class: 'kartu' }, h('summary', {}, t('audio.transkrip')), baca.el);
       } else tundaSoal = aturan.soalSetelahAudio && !d.audio[teks[0].p]?.selesai;
-      if (otomatis && !selesai && !P.selesai && (!belajar || aturan.soalSetelahAudio)) P.putar();
+      if (otomatis && !selesai && !P.selesai && (!belajar || aturan.soalSetelahAudio || aturan.tanyaDiAudio)) P.putar();
     } else if (kosongan.length) {
       isianKata = lengkapi({ teks: teks[0], soal: kosongan, nomor, jawab: d.jawab, saatUbah: (id, v) => { d.jawab[id] = v; tandai(); berubah(); } });
       elBaca = h('div', { class: 'daftar' }, h('div', { class: 'kepala-kelompok', lang: 'en' }, h('h2', {}, teks[0].judul), h('p', {}, 'Type the missing letters to complete each word.')), isianKata.el);
@@ -184,11 +187,11 @@ export async function tampil(isi, [idPaket, modeMinta]) {
         tandai(); lanjutan(); berubah();
         if (!nilaiSoal(s, d.jawab[s.id]).benar) await catat(s);
       } }, t('soal.periksa'));
-      const x = kartuSoal({ s, nomor: nomor.get(s.id), kelompok: k, nilai: d.jawab[s.id], kanan: bendera, saatUbah: (v) => { d.jawab[s.id] = v; periksa.hidden = !belajar || !terjawab(v); tandai(); berubah(); } });
+      const x = kartuSoal({ s: aturan.tanyaDiAudio && !belajar && !selesai ? { ...s, tanya: '' } : s, nomor: nomor.get(s.id), kelompok: k, nilai: d.jawab[s.id], kanan: bendera, saatUbah: (v) => { d.jawab[s.id] = v; periksa.hidden = !belajar || !terjawab(v); tandai(); berubah(); } });
       kartu.set(s.id, x);
       tambah(x.el, umpan, belajar && !selesai && periksa);
       if (selesai || d.periksa.includes(s.id)) { ganti(umpan, bahas(s)); periksa.remove(); } else periksa.hidden = !belajar || !terjawab(d.jawab[s.id]);
-      tambah(elSoal, x.el);
+      tambah(elSoal, s.bab && h('h4', { class: 'bab', lang: 'en' }, s.bab), x.el);
     }
     // Complete the Words diperiksa sekaligus, supaya kalimatnya terbaca utuh dulu
     const umpanKata = h('div', { class: 'daftar' });
@@ -208,8 +211,10 @@ export async function tampil(isi, [idPaket, modeMinta]) {
     const aksi = h('div', { class: 'daftar' });
     const batasTahap = paket.tahap ? (ke < paket.tahap.satu.length ? [0, paket.tahap.satu.length] : [paket.tahap.satu.length, daftar.length]) : [0, daftar.length];
     if (aturan.maju && d.mode === 'tes' && !selesai) batasTahap[0] = ke; // seperti di tes, tidak bisa kembali
+    bolehKe = batasTahap;
     const terakhir = ke === batasTahap[1] - 1;
-    const pindah = (n) => { d.ke = n; berubah(); layar(tinjau && { ke: n }, true); };
+    const mendahului = () => aturan.tanyaDiAudio && d.mode === 'tes' && !selesai && P?.berjalan() && !d.audio[daftar[ke].teks[0].p]?.selesai; // pertanyaannya belum diucapkan
+    const pindah = (n) => { if (n > ke && mendahului()) { kabar(t('audio.tungguTanya'), { lama: 6000 }); return; } d.ke = n; berubah(); layar(tinjau && { ke: n }, true); };
     function lanjutan() {
       const semuaDiperiksa = soal.every((s) => d.periksa.includes(s.id));
       ganti(aksi,
@@ -251,9 +256,21 @@ export async function tampil(isi, [idPaket, modeMinta]) {
     });
   }
   async function tanyaAkhir() {
-    const kosong = soalAktif(paket, d).filter((s) => !terjawab(d.jawab[s.id])).length;
-    if (kosong && !(await dialog(t('soal.selesaiJudul'), t('soal.selesaiKosong', { n: kosong }), [{ teks: t('soal.periksaLagi'), nilai: false }, { teks: t('soal.selesai'), nilai: true, utama: true }]))) return;
+    const kosong = soalAktif(paket, d).filter((s) => !terjawab(d.jawab[s.id])), nomor = nomorSoal(soalAktif(paket, d), nomorAwal(paket)), daftar = susunLayar(paket, d);
+    const letak = (s) => daftar.findIndex((l) => l.soal.includes(s)), bisa = kosong.filter((s) => letak(s) >= bolehKe[0] && letak(s) < bolehKe[1]);
+    const ke = (s) => { document.querySelector('dialog')?.dispatchEvent(new Event('cancel', { cancelable: true })); d.ke = letak(s); berubah(); layar({ ke: d.ke, soal: s.id }); };
+    const isiDialog = [h('p', {}, t('soal.selesaiKosong', { n: kosong.length })), bisa.length > 0 && h('div', { class: 'bungkus nomor-daftar', role: 'group', 'aria-label': t('soal.belumDijawab') }, bisa.map((s) => h('button', { type: 'button', class: 'pil nomor-soal', 'aria-label': t('soal.nomor', { n: nomor.get(s.id) }), onclick: () => ke(s) }, nomor.get(s.id))))];
+    if (kosong.length && !(await dialog(t('soal.selesaiJudul'), isiDialog, [{ teks: t('soal.periksaLagi'), nilai: false }, { teks: t('soal.selesai'), nilai: true, utama: true }]))) return;
     await akhiri();
+  }
+  /** Satu bagian dari set, mis. Listening IELTS bagian 2. Skornya baru dihitung bila semua bagian set itu sudah dikerjakan seperti tes sejak skor terakhirnya, karena bagian awal memang lebih mudah. */
+  async function nilaiBagianSet(n) {
+    const milik = (await paketTes(tes)).filter((p) => p.bagian === paket.bagian);
+    const set = setUtuh(milik, SIMULASI[TES[tes].keluarga][paket.bagian].gabung).find((s) => s.some((p) => p.id === idPaket));
+    if (!set) return { sisa: [] };
+    const ref = set.map((p) => p.id).join('+'), sejak = geser(tanggal(), -UMUR_SET);
+    const lalu = (await db.semua('skor')).filter((x) => x.ref === ref).reduce((a, x) => Math.max(a, x._u), 0);
+    return { ref, ...nilaiSet(set, (await db.semua('kerja')).filter((k) => k.tes === tes && k.tgl >= sejak && k._u > lalu), { paket: idPaket, benar: n.benar, dari: n.dari }) };
   }
   async function akhiri() {
     if (d.selesai) return;
@@ -265,15 +282,16 @@ export async function tampil(isi, [idPaket, modeMinta]) {
     document.querySelector('dialog')?.dispatchEvent(new Event('cancel', { cancelable: true })); // waktu habis saat dialog terbuka
     const separuh = paket.tahap && !d.tahap; // tahap kedua belum dikerjakan: skornya akan terlalu tinggi
     clearTimeout(simpanNanti); simpanNanti = null;
-    const skor = separuh ? null : skorBagian(tes, paket.bagian, n.benar, n.dari);
-    d.skor = skor?.skor;
+    const set = paket.ke && d.mode === 'tes' ? await nilaiBagianSet(n) : null, m = set || n;
+    const skor = separuh || m.sisa ? null : skorBagian(tes, paket.bagian, m.benar, m.dari);
+    Object.assign(d, { skor: skor?.skor, set });
     // yang belum diperiksa satu per satu baru dicatat di sini. Soal yang tidak sempat dikerjakan di mode belajar tidak dianggap salah
     for (const s of soal) if (!n.per[s.id].benar && !d.periksa.includes(s.id) && (d.mode === 'tes' || terjawab(d.jawab[s.id]))) await catatSalah({ tes, bagian: paket.bagian, ...asal(s), jawab: [d.jawab[s.id] ?? ''].flat().join(' / ') });
     for (const g of paket.gabungan || [idPaket]) { // gabungan simulasi tercatat per paket, supaya rencana tahu mana yang sudah dikerjakan
-      const m = paket.gabungan ? nilaiPaket(soal.filter((s) => s.grup === g), d.jawab) : n;
-      await catatKerja({ tes, bagian: paket.bagian, jenis: 'latihan', paket: g, detik: Math.round(d.detik / (paket.gabungan?.length || 1)), benar: m.benar, dari: m.dari, mode: d.mode, ...(paket.gabungan && { gabungan: idPaket }) }, skor ? skor.skor : null);
+      const x = paket.gabungan ? nilaiPaket(soal.filter((s) => s.grup === g), d.jawab) : n;
+      await catatKerja({ tes, bagian: paket.bagian, jenis: 'latihan', paket: g, detik: Math.round(d.detik / (paket.gabungan?.length || 1)), benar: x.benar, dari: x.dari, mode: d.mode, ...(paket.gabungan && { gabungan: idPaket }) }, skor ? skor.skor : null);
     }
-    if (d.mode === 'tes' && skor) await catatSkor({ tes, bagian: paket.bagian, skor: skor.skor, pasti: false, benar: n.benar, dari: n.dari, sumber: 'scores', ref: idPaket });
+    if (d.mode === 'tes' && skor) await catatSkor({ tes, bagian: paket.bagian, skor: skor.skor, pasti: false, benar: m.benar, dari: m.dari, sumber: 'scores', ref: set?.ref || idPaket });
     await db.setKv(kunciDraf(idPaket), undefined);
     hasil();
   }
@@ -288,12 +306,14 @@ export async function tampil(isi, [idPaket, modeMinta]) {
     const salah = soal.filter((s) => !n.per[s.id].benar);
     ganti(isi, bilah(judul, paket.gabungan ? 'simulasi' : 'hari-ini'),
       h('section', { class: 'sorot' }, h('div', { class: 'hitung' }, h('b', {}, `${n.benar}/${n.dari}`), h('span', {}, t('soal.benar'))),
-        h('p', {}, d.mode === 'tes' && d.skor != null ? t('soal.perkiraan', { skor: angkaSkor(d.skor, tes), tes: TES[tes].nama }) : paket.tahap && !d.tahap ? t('soal.tahap.belum') : t('soal.tanpaSkor'), ' ', t('soal.lama', { waktu: jam(d.detik) })),
+        h('p', {}, d.mode === 'tes' && d.skor != null ? t('soal.perkiraan', { skor: angkaSkor(d.skor, tes), tes: TES[tes].nama }) : paket.tahap && !d.tahap ? t('soal.tahap.belum') : t(d.set ? 'soal.setBelum' : 'soal.tanpaSkor'), ' ', t('soal.lama', { waktu: jam(d.detik) })),
+        d.set?.dari && h('p', { class: 'kecil' }, t('soal.seluruhSet', { benar: d.set.benar, dari: d.set.dari })),
+        d.set?.sisa?.length > 0 && h('a', { class: 'tombol utama', href: `#/soal/${d.set.sisa[0].id}/tes` }, ikon('putar', 20), t('soal.lanjutSet', { nama: namaKe(tes, d.set.sisa[0]), judul: d.set.sisa[0].judul })),
         d.tahap && h('p', { class: 'kecil' }, t(`soal.tahap.${d.tahap}`))),
       h('section', { class: 'kartu' }, h('h2', {}, t('soal.semuaNomor')), h('p', { class: 'kecil redup' }, t('soal.ketukNomor')),
         h('div', { class: 'bungkus nomor-daftar' }, soal.map((s) => { const benar = n.per[s.id].benar; return h('button', { class: `pil nomor-soal ${benar ? 'benar' : 'salah'}`, 'aria-label': `${t('soal.nomor', { n: nomor.get(s.id) })}, ${t(benar ? 'umum.benar' : 'umum.belumTepat')}`, onclick: () => buatTinjau(s) }, nomor.get(s.id)); }))),
       salah.length > 0 && h('h2', {}, t('soal.yangSalah')), salah.length > 0 && h('p', { class: 'redup' }, t('soal.masukBuku')),
-      salah.map((s) => h('section', { class: 'kartu soal' }, h('div', { class: 'baris soal-kepala' }, h('span', { class: 'nomor' }, nomor.get(s.id)), h('div', { class: 'tumbuh soal-tanya', lang: 'en' }, s.tanya)),
+      salah.map((s) => h('section', { class: 'kartu soal' }, h('div', { class: 'baris soal-kepala' }, h('span', { class: 'nomor' }, nomor.get(s.id)), h('div', { class: 'tumbuh soal-tanya', lang: 'en' }, teksTanya(s))),
         terjawab(d.jawab[s.id]) && h('p', { class: 'kecil' }, `${t('soal.jawabanAnda')} `, h('span', { lang: 'en' }, [d.jawab[s.id]].flat().join(' / '))),
         s.jenis !== 'lengkapi' && (s.pilihan || kelompokSoal(paket, s)?.pilihan || ['tfng', 'ynng'].includes(s.jenis)) && h('p', { class: 'kecil' }, `${t('soal.jawaban')} `, h('strong', { lang: 'en' }, s.jawab.join(' / '))),
         pembahasan({ paket, s, jawab: d.jawab[s.id], lihatBukti: () => buatTinjau(s, true), tambahan: s.jenis !== 'lengkapi' && (d.mode === 'tes' || terjawab(d.jawab[s.id])) && sebab(s) }))),

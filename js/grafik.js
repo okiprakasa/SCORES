@@ -74,7 +74,7 @@ export function grafikSkor({ skor, target, skala: [a, b], nama }) {
   const hari = (tgl) => new Date(`${tgl}T12:00:00Z`) / 864e5;
   const [t0, t1] = [hari(urut[0].tgl), hari(urut.at(-1).tgl)];
   const nilai = [...urut.map((s) => s.skor), ...(target ? [target] : [])];
-  const lebar = (b - a) / 9 || 1;
+  const lebar = b - a > 20 ? 5 : (b - a) / 9 || 1; // skala TOEFL ITP 31 sampai 68 memakai langkah 5
   const lo = Math.max(a, Math.floor((Math.min(...nilai) - lebar) / lebar) * lebar), hi = Math.min(b, Math.ceil((Math.max(...nilai) + lebar / 2) / lebar) * lebar);
   const x = (tgl) => (t1 === t0 ? (kiri + L - kanan) / 2 : kiri + 10 + ((L - kiri - kanan - 20) * (hari(tgl) - t0)) / (t1 - t0));
   const y = (n) => 10 + (T - bawah - 10) * (1 - (n - lo) / (hi - lo || 1));

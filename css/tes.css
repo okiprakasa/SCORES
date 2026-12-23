@@ -46,7 +46,8 @@ body.fokus .isi { padding-bottom: calc(28px + var(--bawah)); }
 .soal { display: grid; gap: 10px; min-width: 0; scroll-margin-top: 130px; }
 .panel-soal > .soal { padding-bottom: 14px; border-bottom: 1px solid var(--garis); }
 .soal-kepala { align-items: flex-start; } .soal-kepala .bulat { margin: -8px -8px -8px 0; }
-.soal-tanya { overflow-wrap: anywhere; }
+.soal-tanya { overflow-wrap: anywhere; } .bacaan .subjudul { font-weight: 700; } .bab { margin: 6px 0 -4px; font-size: 16px; }
+.bergaris { white-space: nowrap; } .bergaris u { text-underline-offset: 4px; text-decoration-thickness: 2px; } .bergaris sub { margin-left: 3px; font-size: 13px; font-weight: 750; color: var(--redup); }
 .nomor { min-width: 30px; font-weight: 750; font-variant-numeric: tabular-nums; }
 .bendera { color: var(--redup); } .bendera[aria-pressed="true"] { color: var(--di-aksen); background: var(--aksen); }
 .soal-tanya .isi-kosong { display: inline-block; width: 11em; max-width: 100%; min-height: 44px; margin: 2px 4px; padding: 6px 10px; vertical-align: middle; }

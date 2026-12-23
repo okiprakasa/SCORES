@@ -12,7 +12,7 @@ import { bukaSoal, paketKata, semuaKata } from './konten.js';
 import { nilaiSoal } from './nilai.js';
 import { pewaktu } from './pewaktu.js';
 import { tesKini } from './setelan.js';
-import { kartuSoal, kelompokSoal, kepalaKelompok, lengkapi, nomorAwal, nomorSoal, pembahasan, pilihSebab } from './soal-tampil.js';
+import { kartuSoal, kelompokSoal, kepalaKelompok, lengkapi, nomorAwal, nomorSoal, pembahasan, pilihSebab, teksTanya } from './soal-tampil.js';
 import { berhentiBicara, bicara, bisaBicara } from './suara.js';
 import { bahasa, t } from './teks.js';
 import { SEBAB, antreanKata, jawabKata, jawabSalah, jumlahKata, sebabTerbanyak, siapSalah, sudahHafal } from './ulang.js';
@@ -213,7 +213,7 @@ async function buku(isi) {
     const isiSoal = x.asal === 'nilai' ? null : await bukaSoal(x.paket, x.soal).catch(() => 'tunda');
     if (x.asal !== 'nilai' && !isiSoal) return null;
     return h('li', { class: 'kartu' }, h('div', { class: 'baris' }, h('span', { class: `label w b-${x.bagian}` }, t(`bagian.${x.bagian}`)), h('span', { class: 'kecil redup tumbuh' }, x.selesai ? t('salah.sudahSelesai') : t('kata.muncul', { tgl: tglPendek(x.ulang, bahasa()) }))),
-      x.asal === 'nilai' ? [h('p', { lang: 'en' }, h('s', {}, x.salah)), h('p', { lang: 'en' }, h('strong', {}, x.betul))] : isiSoal === 'tunda' ? h('p', { class: 'redup' }, t('salah.belumTerbuka')) : [h('p', { lang: 'en' }, isiSoal.s.tanya), h('p', { class: 'kecil redup' }, isiSoal.paket.judul)],
+      x.asal === 'nilai' ? [h('p', { lang: 'en' }, h('s', {}, x.salah)), h('p', { lang: 'en' }, h('strong', {}, x.betul))] : isiSoal === 'tunda' ? h('p', { class: 'redup' }, t('salah.belumTerbuka')) : [h('p', { lang: 'en' }, teksTanya(isiSoal.s)), h('p', { class: 'kecil redup' }, isiSoal.paket.judul)],
       !x.selesai && pilihSebab(x.sebab, (v) => db.ambil('salah', x.id).then((r) => r && db.simpan('salah', { ...r, sebab: v })), SEBAB));
   };
   const LANGKAH = 30;

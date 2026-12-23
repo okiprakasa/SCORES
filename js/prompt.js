@@ -50,7 +50,7 @@ function dataTeks(d) {
 }
 /** Soal sebagai teks biasa untuk satu tugas atau satu set. */
 export function soalTeks(soal) {
-  const satu = (s) => [s.tanya, s.poin && s.poin.map((p) => `- ${p}`).join('\n'), s.kepada && `To: ${s.kepada}\nSubject: ${s.perihal}`, s.teman && s.teman.map((x) => `${x.nama}: ${x.isi}`).join('\n\n'), s.data && `Data shown to the test taker:\n${dataTeks(s.data)}`].filter(Boolean).join('\n\n');
+  const satu = (s) => [s.tanya, s.jenis === 'surat' && s.tipe && `Expected register: ${s.tipe}`, s.poin && s.poin.map((p) => `- ${p}`).join('\n'), s.kepada && `To: ${s.kepada}\nSubject: ${s.perihal}`, s.teman && s.teman.map((x) => `${x.nama}: ${x.isi}`).join('\n\n'), s.data && `Data shown to the test taker:\n${dataTeks(s.data)}`].filter(Boolean).join('\n\n');
   return soal.length === 1 ? satu(soal[0]) : soal.map((s, i) => `${i + 1}. ${{ part1: '[Part 1] ', part2: '[Part 2] ', part3: '[Part 3] ' }[s.jenis] || ''}${satu(s)}`).join('\n');
 }
 const contohSkor = (daftar) => daftar.map((k) => `${k}=<score>`).join('; ');

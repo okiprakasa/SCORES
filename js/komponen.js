@@ -11,6 +11,8 @@ export const kepala = (judul, kembali) => h('div', { class: 'kepala' }, h('a', {
 /** Bilah atas saat mengerjakan soal. */
 export const bilah = (judul, kembali, ...kanan) => h('div', { class: 'bilah' }, h('button', { class: 'bulat', 'aria-label': t('umum.simpanKeluar'), onclick: () => buka(kembali) }, ikon('tutup')), h('h1', { class: 'judul' }, judul), kanan);
 export const butir = ({ href, bagian, gambar, judul, ket, kanan, selesai }) => h('a', { class: `butir ${selesai ? 'selesai' : ''}`, href }, h('span', { class: `lencana-bagian b-${bagian}` }, ikon(selesai ? 'centang' : gambar || bagian)), h('span', { class: 'tumbuh' }, h('strong', {}, judul), ket && h('span', { class: 'kecil redup' }, ket)), kanan && h('span', { class: 'kecil redup angka' }, kanan));
+/** Sebutan paket yang menjadi satu bagian dari satu set: "Part A", "Bagian 2". */
+export const namaKe = (tes, p) => TES[tes].bagian[p.bagian].nama?.[p.ke - 1] || t('latihan.ke', { n: p.ke });
 /** Paragraf bahasa Inggris dari teks berpemisah baris kosong. */
 export const paragraf = (teks) => String(teks).split(/\n{2,}/).map((p) => h('p', {}, p));
 export const angkaSkor = (n, tes) => (n == null ? '–' : Number(n).toFixed(TES[tes].desimal));

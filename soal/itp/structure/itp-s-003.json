@@ -1,0 +1,312 @@
+{
+  "skema": 1,
+  "id": "itp-s-003",
+  "tes": [
+    "itp"
+  ],
+  "bagian": "structure",
+  "ke": 1,
+  "judul": "Inventors, Oceans, and the Brain",
+  "tingkat": 2,
+  "menit": 9,
+  "status": "tayang",
+  "kelompok": [
+    {
+      "id": "s",
+      "petunjuk": "Choose the one word or phrase that best completes the sentence."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "_______ Benjamin Franklin is remembered for his experiments with electricity, he also founded one of the first lending libraries in America.",
+      "pilihan": [
+        "Despite",
+        "However",
+        "Although",
+        "Because of"
+      ],
+      "jawab": [
+        "Although"
+      ],
+      "bahas": {
+        "id": "\"Although\" menghubungkan anak kalimat yang punya subjek dan kata kerja. \"Despite\" hanya diikuti kata benda.",
+        "en": "\"Although\" introduces a clause with a subject and verb. \"Despite\" can only take a noun phrase."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "The Grand Canyon, _______ walls reveal many layers of rock, attracts millions of visitors each year.",
+      "pilihan": [
+        "whose",
+        "which",
+        "its",
+        "that the"
+      ],
+      "jawab": [
+        "whose"
+      ],
+      "bahas": {
+        "id": "\"Whose walls\" menyatakan kepemilikan dalam klausa relatif. \"Its\" membuat dua kalimat menempel tanpa penghubung.",
+        "en": "\"Whose walls\" shows possession in a relative clause. \"Its\" would join two clauses with no connector."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "Coral reefs, _______ cover less than one percent of the ocean floor, support about a quarter of all marine species.",
+      "pilihan": [
+        "they",
+        "what",
+        "where",
+        "which"
+      ],
+      "jawab": [
+        "which"
+      ],
+      "bahas": {
+        "id": "\"Which\" menjadi subjek klausa relatif yang menerangkan \"coral reefs\". \"Where\" tidak dapat menjadi subjek \"cover\".",
+        "en": "\"Which\" is the subject of the relative clause describing coral reefs. \"Where\" cannot be the subject of \"cover\"."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "_______ in 1903, the first powered airplane flight by the Wright brothers lasted only twelve seconds.",
+      "pilihan": [
+        "Making",
+        "Made",
+        "It was made",
+        "To make"
+      ],
+      "jawab": [
+        "Made"
+      ],
+      "bahas": {
+        "id": "Penerbangan itu dilakukan oleh orang, sehingga dipakai partisip pasif \"Made\". \"It was made\" menghasilkan dua kalimat tanpa penghubung.",
+        "en": "The flight was made by people, so the past participle \"Made\" fits. \"It was made\" would create two clauses with no connector."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "The more slowly molten rock cools, _______ the crystals that form within it.",
+      "pilihan": [
+        "larger are",
+        "the larger",
+        "the largest",
+        "larger than"
+      ],
+      "jawab": [
+        "the larger"
+      ],
+      "bahas": {
+        "id": "Pola perbandingan gandanya \"the more ..., the larger ...\". \"The largest\" adalah superlatif.",
+        "en": "The double comparative pattern is \"the more ..., the larger ...\". \"The largest\" is a superlative."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "Rarely _______ seen far from water, since they depend on it for both food and shelter.",
+      "pilihan": [
+        "beavers are",
+        "beavers they are",
+        "do beavers",
+        "are beavers"
+      ],
+      "jawab": [
+        "are beavers"
+      ],
+      "bahas": {
+        "id": "\"Rarely\" di awal kalimat menuntut inversi: \"are beavers seen\". \"Do beavers\" tidak dapat diikuti \"seen\".",
+        "en": "An opening \"Rarely\" requires inversion: \"are beavers seen\". \"Do beavers\" cannot be followed by \"seen\"."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "Jazz, _______ developed in New Orleans around the beginning of the twentieth century, drew on blues and ragtime.",
+      "pilihan": [
+        "a musical form that",
+        "a musical form it",
+        "that a musical form",
+        "which a musical form"
+      ],
+      "jawab": [
+        "a musical form that"
+      ],
+      "bahas": {
+        "id": "Aposisi \"a musical form\" diikuti \"that\" sebagai subjek \"developed\". \"A musical form it\" menambah subjek ganda.",
+        "en": "The appositive \"a musical form\" is followed by \"that\" as the subject of \"developed\". \"A musical form it\" adds an extra subject."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "The Great Lakes contain about one-fifth of the _______ fresh surface water.",
+      "pilihan": [
+        "world",
+        "worlds",
+        "world's",
+        "worldly"
+      ],
+      "jawab": [
+        "world's"
+      ],
+      "bahas": {
+        "id": "Bentuk kepemilikan \"the world's\" diperlukan sebelum kata benda. \"Worldly\" berarti bersifat duniawi.",
+        "en": "The possessive \"the world's\" is needed before the noun phrase. \"Worldly\" means something else."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "_______ in the deep ocean can produce their own light.",
+      "pilihan": [
+        "Many animals live",
+        "Many animals, they live",
+        "Living many animals",
+        "Many animals that live"
+      ],
+      "jawab": [
+        "Many animals that live"
+      ],
+      "bahas": {
+        "id": "Subjeknya \"Many animals\" dengan klausa \"that live\", lalu kata kerja utama \"can produce\". \"Many animals live\" membuat dua kata kerja utama.",
+        "en": "The subject \"Many animals\" takes the clause \"that live\", followed by the main verb \"can produce\". \"Many animals live\" gives two main verbs."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "The first transcontinental railroad in the United States, _______ completed in 1869, greatly reduced the time needed to cross the country.",
+      "pilihan": [
+        "which was",
+        "it was",
+        "was",
+        "being it"
+      ],
+      "jawab": [
+        "which was"
+      ],
+      "bahas": {
+        "id": "\"Which was completed\" adalah klausa relatif sisipan. \"It was\" membuat kalimat bertumpuk tanpa penghubung.",
+        "en": "\"Which was completed\" is a nonrestrictive relative clause. \"It was\" inserts a second sentence with no connector."
+      }
+    },
+    {
+      "id": 11,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "Unlike most metals, mercury _______ at ordinary room temperature.",
+      "pilihan": [
+        "being liquid",
+        "is liquid",
+        "a liquid",
+        "that is liquid"
+      ],
+      "jawab": [
+        "is liquid"
+      ],
+      "bahas": {
+        "id": "Kalimat ini memerlukan kata kerja utama, \"is liquid\". \"That is liquid\" hanya membentuk klausa relatif.",
+        "en": "The sentence needs a main verb, \"is liquid\". \"That is liquid\" forms only a relative clause."
+      }
+    },
+    {
+      "id": 12,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "The architect Frank Lloyd Wright believed that a building should be designed _______ harmony with its surroundings.",
+      "pilihan": [
+        "in",
+        "on",
+        "at",
+        "by"
+      ],
+      "jawab": [
+        "in"
+      ],
+      "bahas": {
+        "id": "Ungkapan tetapnya \"in harmony with\".",
+        "en": "The fixed expression is \"in harmony with\"."
+      }
+    },
+    {
+      "id": 13,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "Not only _______ the seeds of many plants, but they also pollinate their flowers.",
+      "pilihan": [
+        "bats spread",
+        "spreading bats",
+        "do bats spread",
+        "bats do spread"
+      ],
+      "jawab": [
+        "do bats spread"
+      ],
+      "bahas": {
+        "id": "\"Not only\" di awal kalimat menuntut inversi: \"do bats spread\". \"Bats do spread\" belum terbalik.",
+        "en": "An opening \"Not only\" requires inversion: \"do bats spread\". \"Bats do spread\" is not inverted."
+      }
+    },
+    {
+      "id": 14,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "If the Earth's axis were not tilted, the planet _______ distinct seasons as we know them.",
+      "pilihan": [
+        "will not have",
+        "has not",
+        "did not have",
+        "would not have"
+      ],
+      "jawab": [
+        "would not have"
+      ],
+      "bahas": {
+        "id": "Pengandaian yang berlawanan dengan kenyataan memakai \"were\" dan \"would\". \"Will not have\" dipakai untuk kemungkinan nyata.",
+        "en": "A contrary-to-fact condition pairs \"were\" with \"would\". \"Will not have\" is used for real possibilities."
+      }
+    },
+    {
+      "id": 15,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "The human brain uses about twenty percent of the body's energy, _______ it accounts for only about two percent of body weight.",
+      "pilihan": [
+        "in spite of",
+        "even though",
+        "so that",
+        "unless"
+      ],
+      "jawab": [
+        "even though"
+      ],
+      "bahas": {
+        "id": "Kedua gagasan bertentangan dan diikuti subjek serta kata kerja, sehingga dipakai \"even though\". \"In spite of\" hanya diikuti kata benda.",
+        "en": "The ideas contrast and a clause follows, so \"even though\" is correct. \"In spite of\" takes only a noun phrase."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "a4e3653d8df0f262"
+  }
+}

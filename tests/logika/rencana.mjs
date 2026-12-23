@@ -21,6 +21,9 @@ export default ({ sama, benar }) => {
   benar('tidak ada bagian yang sama dua hari berturut-turut', depan.every((r, i) => !i || r.bagian !== depan[i - 1].bagian), depan.map((r) => r.bagian[0]).join(''));
   benar('Task 2 penuh paling sedikit empat kali dalam delapan minggu', depan.filter((r) => r.tugas.some((t) => t.jenis === 'task2' && !t.langkah)).length >= 4, depan.filter((r) => r.panjang).map((r) => r.bagian).join());
   benar('hari biasa tidak lebih dari 34 menit', depan.every((r) => r.tugas.reduce((a, t) => a + t.menit, 0) <= (r.panjang ? 69 : 34.5)));
+  const ITP = ['listening', 'structure', 'reading'].flatMap((x) => [...Array(6)].map((_, i) => P(`${x}-${i}`, x, 'latihan', 'itp')));
+  const lamaItp = rencanaDepan({ hari: SENIN, tes: 'itp', lemah: [], paket: ITP, kata: 5, salah: 3 }, 14).filter((r) => !r.panjang).map((r) => r.tugas.reduce((a, t) => a + t.menit, 0));
+  benar('hari biasa TOEFL ITP tetap terisi walaupun ada kata dan Buku Kesalahan', lamaItp.every((n) => n >= 27 && n <= 34.5), lamaItp.join());
   sama('masukan sama, hasil sama', JSON.stringify(rencanaDepan(masuk, 20)), JSON.stringify(rencanaDepan(structuredClone(masuk), 20)));
 
   // hari yang terlewat tidak menumpuk

@@ -1,0 +1,263 @@
+{
+  "skema": 1,
+  "id": "itp-r-006",
+  "tes": [
+    "itp"
+  ],
+  "bagian": "reading",
+  "judul": "Popcorn in the Americas",
+  "tingkat": 1,
+  "menit": 11,
+  "status": "tayang",
+  "teks": [
+    {
+      "p": "1",
+      "isi": "Popcorn may seem a modern companion to the movie theater, but it has a very long history in the Americas. Corn was first domesticated in Mexico nearly 9,000 years ago from a wild grass called teosinte, and within a few thousand years it had reached South America. There, at two sites on the dry northern coast of Peru, archaeologists have found ancient cobs, husks, and stalks. The oldest cobs, some dating back about 6,700 years, show that people were already eating popcorn before they had begun to make pottery."
+    },
+    {
+      "p": "2",
+      "isi": "No pot was necessary. The early coastal residents may have roasted whole cobs over a flame or on hot coals, or baked them in an earthen oven. Even so, popcorn was probably not an important part of their daily diet. Corn had not yet become a major food in the region, and it may have been eaten as an occasional treat."
+    },
+    {
+      "p": "3",
+      "isi": "The secret of popcorn lies in the structure of its kernel. Unlike most other corn, each popcorn kernel is wrapped in a tough, nearly watertight outer layer. Inside are soft starch and a small amount of water. When the kernel is heated, the water turns to steam, and pressure builds because the steam cannot easily get out. At last the outer layer breaks. The starch expands suddenly and then cools into the light white shape familiar to snack lovers."
+    },
+    {
+      "p": "4",
+      "isi": "Success depends on the condition of the kernel. Popping works best when water makes up about fourteen percent of its weight. A kernel that is too dry may never produce enough pressure, while one with a cracked surface lets steam leak away. Such kernels are often found, hard and unopened, at the bottom of the bowl."
+    }
+  ],
+  "sumber": [
+    "https://www.eurekalert.org/news-releases/839261",
+    "https://www.nationalgeographic.com/adventure/article/120119-national-popcorn-day-corn-peru-archaeology-food-science",
+    "https://www.scientificamerican.com/article/explore-the-pop-in-popcorn"
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "pilihan",
+      "tanya": "What is the passage mainly about?",
+      "pilihan": [
+        "The growth of the snack business in movie theaters",
+        "The long history of popcorn and the reason it pops",
+        "The methods archaeologists use to date ancient pottery",
+        "The differences between farming in Mexico and in Peru"
+      ],
+      "jawab": [
+        "The long history of popcorn and the reason it pops"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "it has a very long history in the Americas"
+      },
+      "bahas": {
+        "id": "Dua paragraf pertama membahas sejarah popcorn dan dua berikutnya menjelaskan cara meletusnya. Bioskop hanya disebut sebagai pembuka.",
+        "en": "The first two paragraphs give popcorn's history and the last two explain popping. The movie theater is only an opening remark."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "pilihan",
+      "tanya": "According to paragraph 1, from what plant was corn developed?",
+      "pilihan": [
+        "A kind of bean",
+        "A coastal shrub",
+        "A type of rice",
+        "A wild grass"
+      ],
+      "jawab": [
+        "A wild grass"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "Corn was first domesticated in Mexico nearly 9,000 years ago from a wild grass called teosinte"
+      },
+      "bahas": {
+        "id": "Jagung dibudidayakan dari rumput liar bernama teosinte. Kacang, semak, dan padi tidak disebut.",
+        "en": "Corn was domesticated from a wild grass called teosinte. Beans, shrubs, and rice are not mentioned."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "pilihan",
+      "tanya": "Which of the following is NOT mentioned as something found at the sites in Peru?",
+      "pilihan": [
+        "Grinding stones",
+        "Cobs",
+        "Husks",
+        "Stalks"
+      ],
+      "jawab": [
+        "Grinding stones"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "archaeologists have found ancient cobs, husks, and stalks"
+      },
+      "bahas": {
+        "id": "Tongkol, kulit, dan batang jagung disebut. Batu giling tidak disebut sama sekali.",
+        "en": "Cobs, husks, and stalks are listed. Grinding stones are never mentioned."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "pilihan",
+      "tanya": "The word \"residents\" in paragraph 2 is closest in meaning to",
+      "pilihan": [
+        "visitors",
+        "farmers",
+        "inhabitants",
+        "traders"
+      ],
+      "jawab": [
+        "inhabitants"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "The early coastal residents may have roasted whole cobs over a flame"
+      },
+      "bahas": {
+        "id": "\"Residents\" berarti penduduk yang menetap di suatu tempat. Tidak semua penduduk harus petani.",
+        "en": "\"Residents\" means people who live in a place. Not every resident is necessarily a farmer."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "pilihan",
+      "tanya": "The word \"it\" in paragraph 2 refers to",
+      "pilihan": [
+        "the region",
+        "corn",
+        "pottery",
+        "the oven"
+      ],
+      "jawab": [
+        "corn"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "Corn had not yet become a major food in the region, and it may have been eaten as an occasional treat."
+      },
+      "bahas": {
+        "id": "Yang mungkin dimakan sebagai camilan sesekali adalah jagung. Wilayah dan oven tidak bisa dimakan.",
+        "en": "What may have been eaten as an occasional treat is corn. A region or an oven cannot be eaten."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "pilihan",
+      "tanya": "The word \"tough\" in paragraph 3 is closest in meaning to",
+      "pilihan": [
+        "strong",
+        "difficult",
+        "thin",
+        "rough"
+      ],
+      "jawab": [
+        "strong"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "wrapped in a tough, nearly watertight outer layer"
+      },
+      "bahas": {
+        "id": "Lapisan \"tough\" kuat sehingga bisa menahan tekanan uap. \"Difficult\" adalah arti lain dari \"tough\" yang tidak cocok untuk benda.",
+        "en": "A \"tough\" layer is strong enough to hold in pressure. \"Difficult\" is another meaning that does not fit an object."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "pilihan",
+      "tanya": "According to paragraph 3, why does pressure build inside a heated kernel?",
+      "pilihan": [
+        "Starch turns into a hard solid",
+        "Air enters through the outer layer",
+        "The outer layer shrinks rapidly",
+        "Steam is unable to escape easily"
+      ],
+      "jawab": [
+        "Steam is unable to escape easily"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "pressure builds because the steam cannot easily get out"
+      },
+      "bahas": {
+        "id": "Air berubah menjadi uap yang tertahan oleh lapisan luar. Udara tidak masuk dari luar karena lapisannya hampir kedap.",
+        "en": "Water becomes steam that the outer layer traps. Air does not enter, since the layer is nearly watertight."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "pilihan",
+      "tanya": "About how much of a kernel's weight should be water for the best popping?",
+      "pilihan": [
+        "About 4 percent",
+        "About 40 percent",
+        "About 14 percent",
+        "About 70 percent"
+      ],
+      "jawab": [
+        "About 14 percent"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "Popping works best when water makes up about fourteen percent of its weight."
+      },
+      "bahas": {
+        "id": "Bacaan menyebut sekitar empat belas persen. Angka lain tidak ada dalam bacaan.",
+        "en": "The passage states about fourteen percent. The other figures do not appear."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "pilihan",
+      "tanya": "It can be inferred that a kernel left unpopped at the bottom of a bowl may",
+      "pilihan": [
+        "have lost water or been damaged",
+        "have come from a different plant",
+        "have been heated far too quickly",
+        "have contained too much starch"
+      ],
+      "jawab": [
+        "have lost water or been damaged"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "A kernel that is too dry may never produce enough pressure, while one with a cracked surface lets steam leak away."
+      },
+      "bahas": {
+        "id": "Paragraf 4 menyebut dua penyebab: terlalu kering atau permukaannya retak. Pemanasan terlalu cepat dan terlalu banyak pati tidak dibahas.",
+        "en": "Paragraph 4 names two causes: dryness or a cracked surface. Heating speed and excess starch are not discussed."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "pilihan",
+      "tanya": "How is the passage organized?",
+      "pilihan": [
+        "A popular belief is stated and then shown to be entirely false",
+        "Historical background is followed by a scientific explanation",
+        "Two methods of cooking are compared point by point",
+        "A problem is described and several new inventions are proposed"
+      ],
+      "jawab": [
+        "Historical background is followed by a scientific explanation"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "The secret of popcorn lies in the structure of its kernel."
+      },
+      "bahas": {
+        "id": "Paragraf 1 dan 2 memberi latar sejarah, lalu paragraf 3 dan 4 menjelaskan sains meletusnya. Tidak ada keyakinan yang dibantah seluruhnya.",
+        "en": "Paragraphs 1 and 2 give history, then 3 and 4 explain the science. No belief is refuted."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "0a5e17faab38a7b3"
+  }
+}

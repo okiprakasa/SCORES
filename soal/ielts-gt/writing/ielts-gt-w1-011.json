@@ -1,0 +1,36 @@
+{
+  "skema": 1,
+  "id": "ielts-gt-w1-011",
+  "tes": [
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "Thanks for the House",
+  "tingkat": 1,
+  "menit": 20,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "surat",
+      "tipe": "informal",
+      "tanya": "A friend let you use his house for a holiday while he was away. You have now returned home.\n\nWrite a letter to your friend. Begin your letter with: Dear Ben,\n\nIn your letter, cover these points.",
+      "poin": [
+        "Thank your friend and say what you enjoyed about the house",
+        "Tell him about something that happened while you were there",
+        "Offer to do something for him in return"
+      ],
+      "contoh": "Dear Ben,\n\nWe got home last night, sunburnt and very happy, and I had to write straight away to say a huge thank you for lending us your cottage. It was exactly what we needed after such a long winter.\n\nWe loved everything about it, but the garden was the real winner. We ate every meal out there under the apple tree, and the kids spent hours looking for frogs around your pond. And that armchair by the window! I read two whole novels in it, which I haven't managed for years.\n\nYou should know that we had an unexpected visitor on Tuesday. I came downstairs to find next door's goat standing in the kitchen, calmly eating the shopping list. It took three of us and a bag of carrots to persuade it to leave. Your neighbour was very apologetic and gave us half a dozen eggs to make up for it.\n\nNow, it's our turn to do something for you. Why don't we look after your dog when you go to your conference in October? He'd have plenty of company, and you wouldn't have to pay for kennels.\n\nThanks again. You're a star.\n\nLove,\nCarla",
+      "bahas": {
+        "id": "Ucapan terima kasihnya disertai rincian, seperti makan di bawah pohon apel dan membaca di kursi dekat jendela. Cerita kambing di dapur menjawab poin kedua dengan hidup dan lucu, dan tawaran menjaga anjing terasa wajar. Kesalahan yang sering terjadi adalah mengulang \"thank you very much\" berkali-kali tanpa menyebut apa yang Anda nikmati.",
+        "en": "The thanks are backed by detail, such as meals under the apple tree and reading in the armchair. The story of the goat in the kitchen answers the second point in a lively way, and the offer to look after the dog is natural. A common mistake is repeating \"thank you very much\" without saying what you enjoyed."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "83c5488c11098545"
+  }
+}

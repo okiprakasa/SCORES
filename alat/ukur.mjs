@@ -1,6 +1,7 @@
 // Ukuran mutu (agen/MUTU.md): meluber, sasaran ketuk, kontras, unduhan awal, waktu buka, dan galat di semua layar.
 //   node alat/ukur.mjs           semua layar, 360 dan 1366 px, terang dan gelap
 //   node alat/ukur.mjs --singkat hanya angkanya
+import { cpus } from 'node:os';
 import { bukaBrowser, bukaLayar, mulaiServer, siapkan } from '../tests/layar.mjs';
 import { contoh } from '../tests/contoh.mjs';
 import { LAYAR } from '../tests/daftar-layar.mjs';
@@ -37,9 +38,10 @@ function periksa() {
 const temuan = { luber: new Map(), ketuk: new Map(), kontras: new Map(), galat: new Map() };
 const catat = (jenis, apa, di) => { const m = temuan[jenis]; if (!m.has(apa)) m.set(apa, []); m.get(apa).push(di); };
 let jumlah = 0;
-const kerja = Object.keys(LAYAR).flatMap((tes) => [[360, 'light'], [360, 'dark'], [1366, 'light']].map(([lebar, tema]) => ({ tes, lebar, tema })));
+const SEKALI = 9; // layar per konteks browser, supaya bisa dibagi rata
+const kerja = Object.keys(LAYAR).flatMap((tes) => [[360, 'light'], [360, 'dark'], [1366, 'light']].flatMap(([lebar, tema]) => Array.from({ length: Math.ceil(LAYAR[tes].length / SEKALI) }, (_, i) => ({ tes, lebar, tema, daftar: LAYAR[tes].slice(i * SEKALI, (i + 1) * SEKALI) }))));
 const antre = [...kerja];
-await Promise.all(Array.from({ length: 5 }, async () => {
+await Promise.all(Array.from({ length: Math.max(3, Math.min(8, cpus().length - 4)) }, async () => {
   for (let k; (k = antre.shift());) {
     const ctx = await browser.newContext({ viewport: { width: k.lebar, height: 740 }, colorScheme: k.tema, locale: 'id-ID', timezoneId: 'Asia/Jakarta', serviceWorkers: 'block' });
     const pg = await ctx.newPage();
@@ -47,7 +49,7 @@ await Promise.all(Array.from({ length: 5 }, async () => {
     pg.on('pageerror', (e) => catat('galat', e.message, di));
     pg.on('console', (m) => { if (m.type() === 'error' || /teks tidak ada/.test(m.text())) catat('galat', m.text().slice(0, 160), di); });
     await siapkan(pg, server.alamat, { tes: k.tes, ...contoh(k.tes) });
-    for (const jalur of LAYAR[k.tes]) {
+    for (const jalur of k.daftar) {
       di = `${jalur} ${k.lebar} ${k.tema} ${k.tes}`;
       await bukaLayar(pg, server.alamat, jalur).catch((e) => catat('galat', e.message.split('\n')[0], di));
       const h = await pg.evaluate(periksa);

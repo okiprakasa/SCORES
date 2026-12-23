@@ -23,6 +23,16 @@ export const PAKET_UJI = {
 };
 export const JALUR_UJI = 'ielts-ac/reading/uji-r-900.json';
 
+// ---- General Training: satu set tiga bagian. Bagian 1 dan 2 berisi teks praktis, bagian 3 satu bacaan
+const praktis = (p, nama) => ({ p, jenis: 'praktis', judul: nama, isi: `${nama} opens at nine.\n\nPrices\nTickets cost four pounds.\n\nB  Lost: grey cat\nPlease call the office.` });
+const gt = (n) => ({
+  skema: 1, id: `uji-g-90${n}`, tes: ['ielts-gt'], bagian: 'reading', ke: n, judul: `Section ${n}`, tingkat: 1, menit: 20, status: 'draf',
+  teks: n < 3 ? [praktis('a', `Pool ${n}`), praktis('b', `Museum ${n}`)] : [{ p: 'A', isi: 'The first noodles were fried in oil.' }, { p: 'B', isi: 'They were sold in cups later.' }],
+  kelompok: [{ id: 'k', petunjuk: 'Do the statements agree with the text? Choose TRUE, FALSE or NOT GIVEN.' }],
+  soal: (n < 3 ? ['a', 'b'] : ['A', 'B']).map((p, i) => ({ id: i + 1, jenis: 'tfng', kelompok: 'k', ...(n < 3 && { p }), tanya: `Statement ${n}${p}`, jawab: ['TRUE'], bukti: { p, kutip: n < 3 ? 'Tickets cost four pounds.' : ['The first noodles were fried in oil.', 'They were sold in cups later.'][i] }, bahas })),
+});
+export const GT_UJI = Object.fromEntries([1, 2, 3].map((n) => [`ielts-gt/reading/uji-g-90${n}.json`, gt(n)]));
+
 // ---- paket beraudio untuk uji. Audionya nada dua detik dari audioUji() di layar.mjs
 const NASKAH = ['Narrator: Part one.', 'Clerk: Good morning, Hill Farm.', 'Caller: I would like to visit on Friday.', 'Clerk: Bring some boots, please.'];
 const dengar = (n) => ({
@@ -47,3 +57,22 @@ export const ULANG_IBT = { 'ibt/speaking/uji-u-900.json': {
   teks: KALIMAT.map((k, i) => ({ p: String(i + 1), isi: `Speaker: ${k}`, suara: {}, detik: 2, waktu: [0] })),
   soal: KALIMAT.map((k, i) => ({ id: i + 1, jenis: 'ulang', p: String(i + 1), tanya: k, jawab: [k], bahas })),
 } };
+// ---- TOEFL ITP: pertanyaan Listening hanya diucapkan, dan Written Expression memakai empat bagian bergaris bawah
+const singkatItp = (p, tanya) => ({ p, jenis: 'singkat', suara: {}, detik: 2, waktu: [0, 0.4, 0.8, 1.2], isi: `Man: The museum was closed today.\nWoman: Then let us go on Friday.\nNarrator: ${tanya}\n(jeda 12)` });
+export const ITP_UJI = {
+  'itp/listening/uji-tl-901.json': {
+    skema: 1, id: 'uji-tl-901', tes: ['itp'], bagian: 'listening', ke: 1, judul: 'Around Campus', tingkat: 1, menit: 9, status: 'draf', audio: { kb: 100, sidik: 'x' },
+    teks: [singkatItp('a', 'What does the woman suggest?'), singkatItp('b', 'What will they probably do?')],
+    soal: ['a', 'b'].map((p, i) => ({ id: i + 1, jenis: 'pilihan', p, tanya: ['What does the woman suggest?', 'What will they probably do?'][i], pilihan: ['Going on Friday', 'Staying home', 'Calling the museum', 'Taking a bus'], jawab: ['Going on Friday'], bukti: { p, kutip: 'Then let us go on Friday.' }, bahas })),
+  },
+  'itp/structure/uji-ts-901.json': {
+    skema: 1, id: 'uji-ts-901', tes: ['itp'], bagian: 'structure', ke: 1, judul: 'Bridges and Boats', tingkat: 1, menit: 9, status: 'draf',
+    kelompok: [{ id: 'g', petunjuk: 'Choose the one word or phrase that best completes the sentence.' }],
+    soal: [{ id: 1, jenis: 'pilihan', kelompok: 'g', tanya: 'The bridge ___ in 1890.', pilihan: ['was built', 'built', 'building', 'to build'], jawab: ['was built'], bahas }],
+  },
+  'itp/structure/uji-ts-902.json': {
+    skema: 1, id: 'uji-ts-902', tes: ['itp'], bagian: 'structure', ke: 2, judul: 'Rivers and Roads', tingkat: 1, menit: 16, status: 'draf',
+    kelompok: [{ id: 'g', petunjuk: 'Choose the one underlined part that must be changed.' }],
+    soal: [{ id: 1, jenis: 'galat', kelompok: 'g', tanya: '[Rivers] in the north [flows] [slowly] because the land is [flat].', jawab: ['B'], betul: 'flow', bahas }, { id: 2, jenis: 'galat', kelompok: 'g', tanya: 'The [road] was [built] by [farmer] in the [valley].', jawab: ['C'], betul: 'farmers', bahas }],
+  },
+};

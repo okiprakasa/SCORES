@@ -20,6 +20,7 @@ export function gambarSoal(s) {
   return h('div', { class: 'soal-teks', lang: 'en' },
     s.guru && h('p', {}, h('strong', {}, s.guru)), paragraf(s.tanya),
     s.poin && h('ul', {}, s.poin.map((p) => h('li', {}, p))),
+    s.jenis === 'surat' && h('p', {}, 'You do not need to include any addresses.'),
     s.kepada && h('p', {}, h('strong', {}, 'To: '), s.kepada, h('br'), h('strong', {}, 'Subject: '), s.perihal),
     s.teman && s.teman.map((x) => h('p', { class: 'teman' }, h('strong', {}, `${x.nama}: `), x.isi)),
     s.data && gambarData(s.data));

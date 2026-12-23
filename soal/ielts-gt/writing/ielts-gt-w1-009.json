@@ -1,0 +1,36 @@
+{
+  "skema": 1,
+  "id": "ielts-gt-w1-009",
+  "tes": [
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "Late-Night Building Work",
+  "tingkat": 3,
+  "menit": 20,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "surat",
+      "tipe": "semi-formal",
+      "tanya": "Your neighbour, Ms Carter, is having work done on her home, and the noise has been continuing late into the evening. You know her a little and would like to stay on good terms.\n\nWrite a letter to her. Begin your letter with: Dear Ms Carter,\n\nIn your letter, cover these points.",
+      "poin": [
+        "Describe the noise and when you have been hearing it",
+        "Explain the difficulties it is causing in your household",
+        "Propose an arrangement that would suit you both"
+      ],
+      "contoh": "Dear Ms Carter,\n\nI hope the work on your house is going well. It looks as though the new kitchen will be impressive, so I feel a little awkward raising a problem, but I thought you would prefer to hear it from me directly.\n\nFor the past two weeks there has been drilling and hammering on most weekdays until about half past ten at night. Last Sunday it began again shortly before eight in the morning. Our bedrooms share a wall with your kitchen, so the sound carries through very clearly.\n\nThe main difficulty is that our son, who is six, cannot get to sleep and has been exhausted at school. My partner also works early shifts at the hospital and has to be up by five, which is hard after such a disturbed evening.\n\nI completely understand that you want the job finished, and that your builders may only be free at certain times. Would it be possible to stop the noisy tasks by eight on weeknights and to start no earlier than ten at weekends? Painting and other quiet jobs would not bother us at all. I'd be happy to talk it over, if you'd like to call round for a coffee.\n\nWith best wishes,\nHannah Lewis",
+      "bahas": {
+        "id": "Pembukaan yang memuji pekerjaan tetangga membuat keluhan terasa bersahabat. Waktu gangguan dan dampaknya rinci, dan usulan jam kerja memberi ruang kompromi, misalnya \"Painting and other quiet jobs would not bother us\". Kesalahan yang sering terjadi adalah langsung mengancam akan melapor, padahal soal meminta Anda menjaga hubungan baik.",
+        "en": "Opening with a kind remark about the work keeps the complaint friendly. The times and effects are detailed, and the suggested hours leave room for compromise, as in \"Painting and other quiet jobs would not bother us\". A common mistake is threatening to report the neighbour straight away when the task asks you to stay on good terms."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "cc37c132e5d728a3"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "skema": 1,
+  "id": "ielts-gt-w1-015",
+  "tes": [
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "Offering to Help",
+  "tingkat": 2,
+  "menit": 20,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "surat",
+      "tipe": "semi-formal",
+      "tanya": "A community event is being organised in your neighbourhood, and more helpers are needed. You know the chair of the organising committee, Mr Osei, only slightly.\n\nWrite a letter to him. Begin your letter with: Dear Mr Osei,\n\nIn your letter, cover these points.",
+      "poin": [
+        "Explain why you would like to help with the event",
+        "Describe what you could contribute",
+        "Ask for the information you need before you start"
+      ],
+      "contoh": "Dear Mr Osei,\n\nI read in the residents' newsletter that you are short of helpers for the summer street fair, and I would be delighted to lend a hand.\n\nMy family moved to Cedar Close just over a year ago, and last summer's fair was where we first got to know our neighbours. My children still talk about the tug of war. Having enjoyed it so much, I feel it is time I did more than turn up and eat cake.\n\nAs for what I can offer, I work as a graphic designer, so I could produce posters, a site map and signs for the stalls. I also have a van, which might be useful for collecting tables and chairs on the morning of the event. I'm not much of a cook, I'm afraid, but I'm perfectly happy to help put up tents or clear rubbish at the end of the day.\n\nBefore I begin, could you let me know when the committee next meets and whether volunteers are expected to attend? It would also help to know the date by which the posters must be printed and whether there is a budget for them.\n\nI look forward to working with you.\n\nYours sincerely,\nOlivia Grant",
+      "bahas": {
+        "id": "Alasan membantu bersifat pribadi dan hangat, lalu tawaran bantuannya konkret, yaitu poster, denah, dan mobil van. Gurauan ringan seperti \"more than turn up and eat cake\" cocok untuk kenalan tanpa melewati batas. Kesalahan yang sering terjadi adalah menulis \"I can help with anything\" sehingga panitia tidak tahu harus memberi Anda tugas apa.",
+        "en": "The reason for helping is warm and personal, and the offer is concrete: posters, a site map and a van. A light touch such as \"more than turn up and eat cake\" suits an acquaintance without going too far. A common mistake is writing \"I can help with anything\", which leaves the committee unsure what to give you."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "9b53cb399d26e923"
+  }
+}

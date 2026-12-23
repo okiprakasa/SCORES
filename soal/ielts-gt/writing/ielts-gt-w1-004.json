@@ -1,0 +1,36 @@
+{
+  "skema": 1,
+  "id": "ielts-gt-w1-004",
+  "tes": [
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "An Unsafe School Crossing",
+  "tingkat": 3,
+  "menit": 20,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "surat",
+      "tipe": "formal",
+      "tanya": "There is a pedestrian crossing near a primary school in your town that you believe is dangerous. You have decided to raise the matter with the city council.\n\nWrite a letter to the council. Begin your letter with: Dear Sir or Madam,\n\nIn your letter, cover these points.",
+      "poin": [
+        "Describe where the crossing is and what makes it dangerous",
+        "Explain why action is needed soon",
+        "Propose one or two improvements"
+      ],
+      "contoh": "Dear Sir or Madam,\n\nI would like to draw the council's attention to a dangerous crossing on Mill Road, directly outside Greenfield Primary School, where I take my daughter every morning.\n\nThe only help for pedestrians is a set of faded white lines just beyond a sharp bend. Drivers coming from the station cannot see anyone waiting until they are almost upon them, and many appear to be travelling well above the limit. Parents' cars parked along both kerbs make matters worse, because young children have to step into the road before they can see what is coming.\n\nThe situation has become urgent since the new housing estate opened in September. Traffic has increased noticeably, and many more families now cross here. Twice in the past month I have seen a car brake sharply to avoid a child, and the darker winter evenings will only add to the risk.\n\nTwo measures would make a considerable difference. A signal-controlled crossing would force vehicles to stop, and double yellow lines for twenty metres on either side would restore visibility. Until these can be installed, a crossing patrol at the start and end of the school day would be welcome.\n\nI hope the council will look into this promptly.\n\nYours faithfully,\nDaniel Okoro",
+      "bahas": {
+        "id": "Masalahnya digambarkan dengan jelas lewat lokasi, tikungan, dan mobil yang parkir, lalu urgensinya didukung kejadian nyata. Usulannya spesifik dan bertahap, misalnya \"A signal-controlled crossing\" serta petugas penyeberangan sebagai solusi sementara. Kesalahan yang sering terjadi adalah hanya menulis bahwa jalan itu \"very dangerous\" tanpa menjelaskan penyebab yang bisa ditindaklanjuti.",
+        "en": "The danger is made clear through the location, the bend and the parked cars, and the urgency is backed by real incidents. The proposals are specific and staged, such as \"A signal-controlled crossing\" with a crossing patrol in the meantime. A common mistake is simply calling the road \"very dangerous\" without giving causes that someone could act on."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "7197e15e762ec1b5"
+  }
+}

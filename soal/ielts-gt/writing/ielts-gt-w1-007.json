@@ -1,0 +1,36 @@
+{
+  "skema": 1,
+  "id": "ielts-gt-w1-007",
+  "tes": [
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "Museum Weekend Job",
+  "tingkat": 3,
+  "menit": 20,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "surat",
+      "tipe": "formal",
+      "tanya": "A museum in your town is looking for part-time staff to work with visitors at weekends. You would like to apply, and the advertisement asks applicants to write to the recruitment manager.\n\nWrite a letter of application. Begin your letter with: Dear Sir or Madam,\n\nIn your letter, cover these points.",
+      "poin": [
+        "Say which job you are applying for and how you learned about it",
+        "Describe the experience and qualities that make you suitable",
+        "Explain when you are available and why the job appeals to you"
+      ],
+      "contoh": "Dear Sir or Madam,\n\nPlease consider me for the post of weekend visitor assistant at the Harbour Museum, which I saw advertised on the noticeboard at Westbury Library last Thursday.\n\nI am currently in the second year of a history degree and have spent the past two summers working at the information desk of a busy railway station. That job taught me to stay patient with tired or confused travellers and to give clear directions, often dozens of times an hour. I also volunteer at a community centre, where I give a monthly talk on local history to older residents. I am punctual, comfortable speaking to groups and fluent in both English and Spanish, which could be useful with overseas visitors.\n\nI am free every Saturday and Sunday throughout the year and could also work on public holidays. The position appeals to me because I visited the museum many times as a child and still remember the guide who let me handle an old ship's compass. I would very much like to give other young visitors that sense of discovery.\n\nI enclose my curriculum vitae and would welcome the opportunity to discuss my application at an interview.\n\nYours faithfully,\nElena Morales",
+      "bahas": {
+        "id": "Jabatan dan sumber lowongan disebut di kalimat pertama, lalu setiap kemampuan dibuktikan dengan pengalaman, bukan sekadar daftar sifat. Kenangan tentang kompas kapal membuat motivasinya terasa pribadi tetapi tetap resmi. Kesalahan yang sering terjadi pada surat lamaran adalah menulis \"I am hardworking\" tanpa contoh apa pun.",
+        "en": "The first sentence states the post and where it was advertised, and each strength is supported by experience instead of a bare list of qualities. The memory of the ship's compass makes the motivation personal while staying formal. A common mistake in applications is writing \"I am hardworking\" with no example at all."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "7d506cfde544e628"
+  }
+}

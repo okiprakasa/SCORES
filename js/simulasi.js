@@ -1,7 +1,7 @@
 // Simulasi satu bagian atau seluruh tes: susunan langkah, dan kemajuannya di kv "simulasi". Pengerjaannya memakai layar latihan biasa.
 import { db } from './db.js';
 import { SIMULASI, TES, bagianTes, keluarga, tugas } from './format-tes.js';
-import { pilihBagian } from './gabung.js';
+import { menitGabungan, pilihBagian } from './gabung.js';
 import { geser, h, id, tanggal } from './util.js';
 import { t } from './teks.js';
 
@@ -15,7 +15,7 @@ export function langkahBagian(tes, bagian, paket, kerja) {
   if (aturan.gabung) {
     const pilih = pilihBagian(milik, aturan.gabung, kerja);
     if (!pilih) return null;
-    const x = { bagian, jenis: 'latihan', paket: pilih.join('+'), menit: TES[tes].bagian[bagian].menit };
+    const x = { bagian, jenis: 'latihan', paket: pilih.join('+'), menit: menitGabungan(pilih.map((i) => milik.find((p) => p.id === i)), bagian, TES[tes].bagian[bagian].menit) };
     return [{ ...x, jalur: jalur(x) }];
   }
   const langkah = [];

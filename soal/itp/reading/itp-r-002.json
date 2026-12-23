@@ -1,0 +1,262 @@
+{
+  "skema": 1,
+  "id": "itp-r-002",
+  "tes": [
+    "itp"
+  ],
+  "bagian": "reading",
+  "judul": "How Caves Form",
+  "tingkat": 2,
+  "menit": 11,
+  "status": "tayang",
+  "teks": [
+    {
+      "p": "1",
+      "isi": "Many of the world's caves begin with ordinary rain. As water soaks through soil, it picks up carbon dioxide and becomes a weak acid. This mildly acidic water seeps into cracks in rocks such as limestone, marble, and dolomite, slowly dissolving the stone along its path. Over very long periods, narrow openings widen until water can flow freely through them. Streams then enlarge the passages, aided by sand and other sediment that scours the rock. Openings created mainly in this way are known as solution caves. Gypsum and rock salt dissolve far more easily than limestone, so caves in these materials are typically found in drier climates."
+    },
+    {
+      "p": "2",
+      "isi": "The shape of a solution cave depends largely on how steeply water descends from the place where it enters to the place where it emerges again, often at a spring. Where the drop is sharp, deep vertical pits tend to form. Where it is gentle, passages are more likely to run horizontally, and some of them remain filled with water."
+    },
+    {
+      "p": "3",
+      "isi": "A cave's famous decorations appear only later. While its chambers still lie below the water table, mineral deposits cannot build up. Once the water table falls and air fills the space, water dripping from the ceiling begins to leave minerals behind. As carbon dioxide escapes from a hanging drop, a thin film of carbonate forms on it. When the drop falls, a tiny ring stays on the ceiling. Countless rings produce a hollow tube, the beginning of a stalactite."
+    },
+    {
+      "p": "4",
+      "isi": "Below, the falling drops construct a stalagmite, a mound rising from the floor. Because each drop splashes on landing, a stalagmite has no central channel. If a stalactite and the stalagmite beneath it keep growing, they may eventually meet and merge into a single column."
+    }
+  ],
+  "sumber": [
+    "https://www.nps.gov/subjects/caves/solution-caves.htm",
+    "https://www.nps.gov/subjects/caves/speleothems.htm"
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "pilihan",
+      "tanya": "What does the passage mainly discuss?",
+      "pilihan": [
+        "Why limestone is more useful than other kinds of rock",
+        "How solution caves and their mineral formations develop",
+        "Where the largest underground streams are located",
+        "How explorers measure the depth of vertical pits"
+      ],
+      "jawab": [
+        "How solution caves and their mineral formations develop"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "Openings created mainly in this way are known as solution caves."
+      },
+      "bahas": {
+        "id": "Bacaan menjelaskan terbentuknya gua pelarutan, bentuknya, lalu hiasan mineralnya. Batu gamping hanya disebut sebagai salah satu batuan.",
+        "en": "The passage explains how solution caves form, what shapes them, and how deposits grow. Limestone is only one of the rocks named."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "pilihan",
+      "tanya": "According to paragraph 1, rainwater becomes slightly acidic when it",
+      "pilihan": [
+        "mixes with sand carried by streams",
+        "comes into contact with marble",
+        "stands for long periods in cracks",
+        "takes in carbon dioxide from the soil"
+      ],
+      "jawab": [
+        "takes in carbon dioxide from the soil"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "As water soaks through soil, it picks up carbon dioxide and becomes a weak acid."
+      },
+      "bahas": {
+        "id": "Air menjadi asam lemah karena menyerap karbon dioksida dari tanah. Pasir hanya membantu mengikis batuan.",
+        "en": "Water turns weakly acidic by picking up carbon dioxide from soil. Sand only helps scour the rock."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "pilihan",
+      "tanya": "The word \"scours\" in paragraph 1 is closest in meaning to",
+      "pilihan": [
+        "wears away",
+        "covers over",
+        "holds together",
+        "colors lightly"
+      ],
+      "jawab": [
+        "wears away"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "aided by sand and other sediment that scours the rock"
+      },
+      "bahas": {
+        "id": "Sedimen yang terbawa arus menggerus batuan sehingga lorong membesar. \"Covers over\" berlawanan dengan pembesaran lorong.",
+        "en": "Sediment carried by streams grinds the rock and enlarges passages. \"Covers over\" would not enlarge them."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "pilihan",
+      "tanya": "The word \"them\" in paragraph 2 refers to",
+      "pilihan": [
+        "pits",
+        "caves' entrances",
+        "passages",
+        "springs"
+      ],
+      "jawab": [
+        "passages"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "passages are more likely to run horizontally, and some of them remain filled with water"
+      },
+      "bahas": {
+        "id": "\"Some of them\" merujuk pada lorong mendatar yang baru disebut. Lubang vertikal terbentuk pada turunan curam, bukan pada kalimat ini.",
+        "en": "\"Some of them\" refers to the horizontal passages just mentioned. Pits belong to the previous sentence about sharp drops."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "pilihan",
+      "tanya": "According to paragraph 2, deep vertical pits are most likely to form where",
+      "pilihan": [
+        "springs have stopped flowing",
+        "the passages are filled with water",
+        "water descends steeply",
+        "the rock contains few cracks"
+      ],
+      "jawab": [
+        "water descends steeply"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "Where the drop is sharp, deep vertical pits tend to form."
+      },
+      "bahas": {
+        "id": "Lubang vertikal terbentuk bila penurunan air curam. Lorong berisi air justru terkait penurunan yang landai.",
+        "en": "Pits form where the drop is sharp. Water-filled passages are linked to gentle drops."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "pilihan",
+      "tanya": "What must happen before mineral decorations can form in a cave?",
+      "pilihan": [
+        "A stream must deposit a layer of sand",
+        "Air must replace the water in its chambers",
+        "The ceiling must split into wide fractures",
+        "Acidic water must stop entering the rock"
+      ],
+      "jawab": [
+        "Air must replace the water in its chambers"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "Once the water table falls and air fills the space"
+      },
+      "bahas": {
+        "id": "Endapan baru bisa terbentuk setelah muka air tanah turun dan ruangan terisi udara. Air tetap harus menetes, jadi air tidak berhenti masuk.",
+        "en": "Deposits form only after the water table falls and air fills the space. Water must still drip in, so it does not stop entering."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "pilihan",
+      "tanya": "The word \"Countless\" in paragraph 3 is closest in meaning to",
+      "pilihan": [
+        "Very many",
+        "Very small",
+        "Unbroken",
+        "Unequal"
+      ],
+      "jawab": [
+        "Very many"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "Countless rings produce a hollow tube"
+      },
+      "bahas": {
+        "id": "\"Countless\" berarti terlalu banyak untuk dihitung. Ukurannya yang kecil sudah disebut dengan kata \"tiny\".",
+        "en": "\"Countless\" means too many to count. Small size is already expressed by \"tiny\"."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "pilihan",
+      "tanya": "According to the passage, how does a stalagmite differ from a young stalactite?",
+      "pilihan": [
+        "It is made of rock other than carbonate",
+        "It forms while the cave is under water",
+        "It grows downward toward the floor",
+        "It lacks a channel through its center"
+      ],
+      "jawab": [
+        "It lacks a channel through its center"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "Because each drop splashes on landing, a stalagmite has no central channel."
+      },
+      "bahas": {
+        "id": "Stalaktit muda berupa tabung berongga, sedangkan stalagmit tidak memiliki saluran tengah karena tetesan memercik. Keduanya tumbuh setelah ruangan berisi udara.",
+        "en": "A young stalactite is a hollow tube, while a stalagmite has no central channel because drops splash. Both grow after air fills the cave."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "pilihan",
+      "tanya": "Which of the following is NOT mentioned in the passage?",
+      "pilihan": [
+        "The temperature of the air inside caves",
+        "The role of cracks in admitting water",
+        "The formation of columns",
+        "The effect of the steepness of water flow"
+      ],
+      "jawab": [
+        "The temperature of the air inside caves"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "they may eventually meet and merge into a single column"
+      },
+      "bahas": {
+        "id": "Suhu udara di dalam gua tidak pernah dibahas. Retakan, pilar, dan kecuraman aliran air dibahas di paragraf 1, 4, dan 2.",
+        "en": "Air temperature is never discussed. Cracks, columns, and steepness appear in paragraphs 1, 4, and 2."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "pilihan",
+      "tanya": "How is the information in the passage mainly organized?",
+      "pilihan": [
+        "By comparing caves found on different continents",
+        "By presenting a theory and then evidence against it",
+        "By following stages of development from cave to decoration",
+        "By ranking formations from the most common to the rarest"
+      ],
+      "jawab": [
+        "By following stages of development from cave to decoration"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "A cave's famous decorations appear only later."
+      },
+      "bahas": {
+        "id": "Bacaan mengikuti urutan: pelarutan batuan, bentuk gua, lalu pertumbuhan hiasan mineral. Tidak ada perbandingan antarbenua.",
+        "en": "The passage follows stages: rock dissolving, cave shape, then deposits growing. No continents are compared."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "20e7c41f77405961"
+  }
+}

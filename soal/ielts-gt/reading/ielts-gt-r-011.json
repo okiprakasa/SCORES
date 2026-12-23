@@ -1,0 +1,329 @@
+{
+  "skema": 1,
+  "id": "ielts-gt-r-011",
+  "tes": [
+    "ielts-gt"
+  ],
+  "bagian": "reading",
+  "ke": 2,
+  "judul": "Covering letters and staff training",
+  "tingkat": 3,
+  "menit": 20,
+  "status": "tayang",
+  "teks": [
+    {
+      "p": "a",
+      "jenis": "praktis",
+      "judul": "Writing a covering letter: advice from our recruiters",
+      "isi": "At Meridian Recruitment we read several hundred applications a month. Here is what our consultants wish every candidate knew.\n\nIs a letter still needed?\nSome applicants assume that nobody reads covering letters any more. It is true that many employers look at the CV first. But when two CVs are much alike, the letter is often what decides who is invited to interview. If an advertisement says a letter is optional, send one.\n\nStart with the job, not yourself\nOpening lines such as \"I am a hard-working team player\" tell us nothing, because almost everyone writes them. Begin by naming the post and saying, in one sentence, what you would bring to it. If somebody at the company suggested that you apply, say so here, provided they have agreed to be mentioned.\n\nShow, don't claim\nPick two or three requirements from the advertisement and give a short example for each. \"I reorganised our stock cupboard, which cut ordering errors by a third\" is far more convincing than \"I have excellent organisational skills\". Resist the temptation to answer every requirement: your CV can do that.\n\nExplaining gaps\nYou do not have to account for every month of your life. A long break, however, is worth one calm sentence. There is no need to apologise, and personal medical details are best left out.\n\nLength and layout\nKeep to one page. Use the same font as your CV so that the two look like a pair. Address the letter to a named person whenever you can; a telephone call to the company will usually get you the name.\n\nBefore you send it\nSpelling software will not notice that you have typed the name of the last company you applied to. Read the letter aloud, or ask a friend to check it. Save it as a PDF unless the advertisement asks for another format, and put your own name in the file name. A file called \"letter final 3\" creates a poor impression."
+    },
+    {
+      "p": "b",
+      "jenis": "praktis",
+      "judul": "Orchard Care Group: staff training days",
+      "isi": "All employees of Orchard Care have five paid training days a year. Part-time staff receive a share in proportion to their hours. Days not used by 31 March are lost and cannot be carried into the following year.\n\nCompulsory courses\nEvery member of staff must complete fire safety and food hygiene training in their first month, and repeat both once a year. These are done online and do not count towards your five days. Anyone who helps residents to move must also attend a practical course in safe lifting before doing so unsupervised.\n\nOptional courses\nThe training calendar is published each January and July on the staff noticeboard and the intranet. Popular subjects include dementia care, first aid and dealing with complaints. You may also ask to attend a course run by an outside organisation, if you can show how it relates to your job.\n\nHow to book\n1. Discuss the course with your supervisor, ideally at your monthly one-to-one meeting.\n2. Complete a training request form and ask your supervisor to sign it.\n3. Send the signed form to the Training Coordinator at least three weeks before the course.\n4. Wait for your confirmation email before making any travel arrangements.\n\nIf you cannot attend\nTell the Training Coordinator as soon as possible. Places cancelled less than 48 hours in advance are still charged to your home's budget, unless you are ill.\n\nCosts\nThe company pays course fees in full. Travel to courses held away from your usual workplace is paid at the standard mileage rate. If an outside qualification costs more than £500, you will be asked to sign an agreement to repay part of the fee if you leave within a year.\n\nAfter the course\nHand a copy of your certificate to the office manager, who will add it to your training record. You may be asked to share what you learned at a team meeting."
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "petunjuk": "Read the advice about covering letters. Choose the correct answer, A, B, C or D."
+    },
+    {
+      "id": "b",
+      "petunjuk": "Complete the notes. Use NO MORE THAN TWO WORDS from the text for each answer.",
+      "judul": "Training at Orchard Care"
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "pilihan",
+      "kelompok": "a",
+      "p": "a",
+      "tanya": "According to the recruiters, a covering letter is especially important when",
+      "pilihan": [
+        "the advertisement says that it is optional.",
+        "applicants have very similar CVs.",
+        "the employer does not ask for a CV.",
+        "a candidate has little work experience."
+      ],
+      "jawab": [
+        "applicants have very similar CVs."
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "when two CVs are much alike, the letter is often what decides who is invited to interview"
+      },
+      "bahas": {
+        "id": "Bila dua CV sangat mirip, surat lamaranlah yang sering menentukan. Surat yang opsional disarankan dikirim, tetapi tidak disebut sebagai saat paling menentukan.",
+        "en": "The letter often decides between similar CVs. Optional letters should be sent, but that is not described as when the letter matters most."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "pilihan",
+      "kelompok": "a",
+      "p": "a",
+      "tanya": "What do the recruiters advise about the opening of the letter?",
+      "pilihan": [
+        "Describe your general qualities as a worker.",
+        "Explain why you are leaving your present job.",
+        "State which job you want and what you can offer it.",
+        "Name anyone you know who works at the company."
+      ],
+      "jawab": [
+        "State which job you want and what you can offer it."
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "Begin by naming the post and saying, in one sentence, what you would bring to it."
+      },
+      "bahas": {
+        "id": "Sebutkan posisinya dan apa yang Anda tawarkan. Nama orang hanya disebut bila orang itu menyarankan Anda melamar dan setuju disebut.",
+        "en": "Name the post and what you would bring. A person is mentioned only if they suggested you apply and agreed to it."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "pilihan",
+      "kelompok": "a",
+      "p": "a",
+      "tanya": "The example about the stock cupboard is given to show that",
+      "pilihan": [
+        "evidence is more persuasive than description.",
+        "office experience is valued by most employers.",
+        "every requirement in the advertisement needs an answer.",
+        "figures should be taken from your CV."
+      ],
+      "jawab": [
+        "evidence is more persuasive than description."
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "is far more convincing than \"I have excellent organisational skills\""
+      },
+      "bahas": {
+        "id": "Contoh konkret lebih meyakinkan daripada klaim. Menjawab semua persyaratan justru tidak disarankan.",
+        "en": "A concrete example persuades more than a claim. Answering every requirement is advised against."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "pilihan",
+      "kelompok": "a",
+      "p": "a",
+      "tanya": "What is recommended to someone who had a long period out of work?",
+      "pilihan": [
+        "Leave it out of the letter altogether.",
+        "Apologise briefly for the gap in employment.",
+        "Give full details of any health problem.",
+        "Mention it briefly and without apologising."
+      ],
+      "jawab": [
+        "Mention it briefly and without apologising."
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "A long break, however, is worth one calm sentence. There is no need to apologise"
+      },
+      "bahas": {
+        "id": "Cukup satu kalimat tenang, tanpa meminta maaf. Rincian medis sebaiknya tidak disertakan.",
+        "en": "One calm sentence is enough, with no apology, and medical details are best left out."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "pilihan",
+      "kelompok": "a",
+      "p": "a",
+      "tanya": "How can an applicant usually find out whom to write to?",
+      "pilihan": [
+        "by reading the advertisement again",
+        "by phoning the company",
+        "by looking at the company's website",
+        "by asking a recruitment consultant"
+      ],
+      "jawab": [
+        "by phoning the company"
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "a telephone call to the company will usually get you the name"
+      },
+      "bahas": {
+        "id": "Menelepon perusahaan biasanya cukup untuk mendapat namanya.",
+        "en": "A telephone call to the company will usually provide the name."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "pilihan",
+      "kelompok": "a",
+      "p": "a",
+      "tanya": "What point is made about spelling software?",
+      "pilihan": [
+        "It often changes the names of companies.",
+        "It works less well with PDF documents.",
+        "It can miss a mistake that matters.",
+        "It is better than asking a friend."
+      ],
+      "jawab": [
+        "It can miss a mistake that matters."
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "Spelling software will not notice that you have typed the name of the last company you applied to."
+      },
+      "bahas": {
+        "id": "Perangkat lunak ejaan tidak akan menyadari bila Anda salah menulis nama perusahaan lain. Ia tidak mengubah nama itu.",
+        "en": "The software will not notice a wrong company name. It is not said to change names."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "isian",
+      "kelompok": "b",
+      "p": "b",
+      "tanya": "Fire safety and ___ courses: in the first month, then every year",
+      "batasKata": 2,
+      "jawab": [
+        "food hygiene"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "must complete fire safety and food hygiene training in their first month"
+      },
+      "bahas": {
+        "id": "Pelatihan wajib pada bulan pertama adalah keselamatan kebakaran dan kebersihan makanan (food hygiene).",
+        "en": "Fire safety and food hygiene are both required in the first month."
+      },
+      "bab": "Compulsory training"
+    },
+    {
+      "id": 8,
+      "jenis": "isian",
+      "kelompok": "b",
+      "p": "b",
+      "tanya": "Staff who help to move residents also need a course in ___",
+      "batasKata": 2,
+      "jawab": [
+        "safe lifting"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "must also attend a practical course in safe lifting"
+      },
+      "bahas": {
+        "id": "Staf yang membantu memindahkan penghuni wajib ikut kursus safe lifting.",
+        "en": "Those who help residents move must attend a safe lifting course."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "isian",
+      "kelompok": "b",
+      "p": "b",
+      "tanya": "Talk to your ___ first",
+      "batasKata": 2,
+      "jawab": [
+        "supervisor"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "Discuss the course with your supervisor"
+      },
+      "bahas": {
+        "id": "Langkah pertama adalah membahas kursus dengan supervisor.",
+        "en": "The first step is to discuss the course with your supervisor."
+      },
+      "bab": "Booking an optional course"
+    },
+    {
+      "id": 10,
+      "jenis": "isian",
+      "kelompok": "b",
+      "p": "b",
+      "tanya": "Send the signed form to the ___ no later than three weeks beforehand",
+      "batasKata": 2,
+      "jawab": [
+        "Training Coordinator",
+        "coordinator"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "Send the signed form to the Training Coordinator at least three weeks before the course."
+      },
+      "bahas": {
+        "id": "Formulir yang sudah ditandatangani dikirim ke Training Coordinator.",
+        "en": "The signed form goes to the Training Coordinator."
+      }
+    },
+    {
+      "id": 11,
+      "jenis": "isian",
+      "kelompok": "b",
+      "p": "b",
+      "tanya": "Do not arrange travel until you receive a ___",
+      "batasKata": 2,
+      "jawab": [
+        "confirmation email",
+        "email",
+        "confirmation"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "Wait for your confirmation email before making any travel arrangements."
+      },
+      "bahas": {
+        "id": "Tunggu surel konfirmasi sebelum mengatur perjalanan.",
+        "en": "Wait for the confirmation email before arranging travel."
+      }
+    },
+    {
+      "id": 12,
+      "jenis": "isian",
+      "kelompok": "b",
+      "p": "b",
+      "tanya": "For an outside qualification costing over £500, you must sign an ___ about repayment",
+      "batasKata": 2,
+      "jawab": [
+        "agreement"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "you will be asked to sign an agreement to repay part of the fee"
+      },
+      "bahas": {
+        "id": "Anda diminta menandatangani perjanjian (agreement) pengembalian sebagian biaya.",
+        "en": "You are asked to sign an agreement to repay part of the fee."
+      },
+      "bab": "Costs and records"
+    },
+    {
+      "id": 13,
+      "jenis": "isian",
+      "kelompok": "b",
+      "p": "b",
+      "tanya": "After the course, give a copy of your certificate to the ___",
+      "batasKata": 2,
+      "jawab": [
+        "office manager"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "Hand a copy of your certificate to the office manager"
+      },
+      "bahas": {
+        "id": "Salinan sertifikat diserahkan kepada office manager, bukan Training Coordinator.",
+        "en": "The certificate copy goes to the office manager, not the Training Coordinator."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "03df43abde74bd0a"
+  }
+}

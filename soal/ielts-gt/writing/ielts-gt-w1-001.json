@@ -1,0 +1,36 @@
+{
+  "skema": 1,
+  "id": "ielts-gt-w1-001",
+  "tes": [
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "Damaged Speaker Delivery",
+  "tingkat": 2,
+  "menit": 20,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "surat",
+      "tipe": "formal",
+      "tanya": "Last week you ordered a wireless speaker from an online electronics shop, and it arrived today with serious damage. You have decided to contact the shop's customer service manager.\n\nWrite a letter to the manager. Begin your letter with: Dear Sir or Madam,\n\nIn your letter, cover these points.",
+      "poin": [
+        "Describe what you ordered and the condition it arrived in",
+        "Explain why the damage is a particular problem for you",
+        "Say what you want the shop to do, and by when"
+      ],
+      "contoh": "Dear Sir or Madam,\n\nThe wireless speaker I ordered from your website on 3 May reached me this morning badly damaged, and I would like you to replace it. The order number is BR-58214.\n\nWhen I opened the parcel, I found that the front panel was cracked from top to bottom and one of the control buttons had come off completely. The speaker does switch on, but it produces a loud buzzing noise. The outer box was crushed at one corner, and there was very little protective material inside, so I assume this happened in transit.\n\nThis is especially frustrating because I bought it as a retirement present for a colleague. Our team will be holding a farewell lunch for her on Friday 17 May, and I had hoped to hand it to her then.\n\nPlease send me an identical speaker, properly packed, no later than Wednesday 15 May, and arrange for a courier to collect the damaged one at no cost to me. If you cannot deliver by that date, I would prefer a full refund so that I can buy a gift elsewhere. I enclose photographs of the item and its packaging.\n\nYours faithfully,\nNadia Rahman",
+      "bahas": {
+        "id": "Kalimat pertama langsung menyebut barang, masalahnya, dan keinginan penulis, sehingga pembaca tidak perlu menebak. Permintaannya tegas tetapi sopan, lengkap dengan tenggat dan pilihan cadangan, misalnya \"no later than Wednesday 15 May\" dan \"I would prefer a full refund\". Kesalahan yang sering terjadi pada surat keluhan adalah meluapkan kekesalan panjang-panjang tetapi tidak pernah menyebut apa yang Anda inginkan.",
+        "en": "The first sentence names the item, the problem and what the writer wants, so the reader never has to guess. The request is firm but polite, with a deadline and a fallback, as in \"no later than Wednesday 15 May\" and \"I would prefer a full refund\". A common mistake in complaint letters is venting at length without ever saying what you want done."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "a4e842127d4ff14c"
+  }
+}

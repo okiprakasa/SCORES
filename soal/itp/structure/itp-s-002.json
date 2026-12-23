@@ -1,0 +1,377 @@
+{
+  "skema": 1,
+  "id": "itp-s-002",
+  "tes": [
+    "itp"
+  ],
+  "bagian": "structure",
+  "ke": 2,
+  "judul": "Scientists, Cities, and Animals",
+  "tingkat": 1,
+  "menit": 16,
+  "status": "tayang",
+  "kelompok": [
+    {
+      "id": "w",
+      "petunjuk": "Each sentence has four underlined parts. Choose the one underlined part that must be changed for the sentence to be correct."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "The [number] of visitors to national parks [have] risen [steadily] [since] the 1950s.",
+      "jawab": [
+        "B"
+      ],
+      "betul": "has",
+      "bahas": {
+        "id": "Subjeknya \"the number\", yang tunggal, sehingga dipakai \"has\". Kata \"visitors\" hanya bagian dari keterangan.",
+        "en": "The subject is \"the number\", which is singular, so \"has\" is needed. \"Visitors\" only modifies it."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "Marie Curie was [the first] person [to receive] Nobel Prizes [in] two different [science].",
+      "jawab": [
+        "D"
+      ],
+      "betul": "sciences",
+      "bahas": {
+        "id": "Setelah \"two\" kata benda harus jamak: \"sciences\". Bagian \"to receive\" sudah tepat setelah \"the first person\".",
+        "en": "A plural noun, \"sciences\", must follow \"two\". \"To receive\" is correct after \"the first person\"."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "Wetlands are [extreme] important [because they] filter water and [provide] homes for [wildlife].",
+      "jawab": [
+        "A"
+      ],
+      "betul": "extremely",
+      "bahas": {
+        "id": "Kata yang menerangkan kata sifat \"important\" harus berupa kata keterangan, \"extremely\".",
+        "en": "A word that modifies the adjective \"important\" must be an adverb, \"extremely\"."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "A mature oak tree sheds [thousands of] acorns, and [many of] [it] are eaten by [animals].",
+      "jawab": [
+        "C"
+      ],
+      "betul": "them",
+      "bahas": {
+        "id": "Kata ganti ini merujuk ke \"acorns\" yang jamak, sehingga dipakai \"them\".",
+        "en": "The pronoun refers to the plural \"acorns\", so it must be \"them\"."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "Early settlers on the prairie [built] houses of sod, [dug] wells, and [planting] [crops].",
+      "jawab": [
+        "C"
+      ],
+      "betul": "planted",
+      "bahas": {
+        "id": "Tiga kata kerja dalam daftar harus sejajar: \"built\", \"dug\", dan \"planted\".",
+        "en": "The three verbs in the series must be parallel: \"built\", \"dug\", and \"planted\"."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "[A] hour of [moderate] exercise each day [is] [often] recommended for children.",
+      "jawab": [
+        "A"
+      ],
+      "betul": "An",
+      "bahas": {
+        "id": "\"Hour\" diawali bunyi vokal karena h tidak dibaca, sehingga dipakai \"an\".",
+        "en": "\"Hour\" begins with a vowel sound because the h is silent, so \"an\" is required."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "The city of San Francisco is [famous] [of] its steep hills and [its] [frequent] fog.",
+      "jawab": [
+        "B"
+      ],
+      "betul": "for",
+      "bahas": {
+        "id": "Ungkapan tetapnya \"famous for\", bukan \"famous of\".",
+        "en": "The fixed expression is \"famous for\", not \"famous of\"."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "Although penguins [have] wings, they [cannot] use [them] [for fly].",
+      "jawab": [
+        "D"
+      ],
+      "betul": "to fly",
+      "bahas": {
+        "id": "Tujuan dinyatakan dengan \"to\" diikuti kata kerja dasar. \"For\" tidak diikuti kata kerja dasar.",
+        "en": "Purpose is expressed with \"to\" plus the base verb. \"For\" cannot be followed by a base verb."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "Alaska [became] [the] forty-ninth state [on] 1959 [after] years of debate.",
+      "jawab": [
+        "C"
+      ],
+      "betul": "in",
+      "bahas": {
+        "id": "Untuk tahun dipakai preposisi \"in\". \"On\" dipakai untuk hari atau tanggal.",
+        "en": "A year takes \"in\". \"On\" is used with days and dates."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "In 1969, astronauts [have walked] on the Moon [for the first time] [and] collected [samples] of rock.",
+      "jawab": [
+        "A"
+      ],
+      "betul": "walked",
+      "bahas": {
+        "id": "Waktu lampau yang jelas, \"In 1969\", menuntut bentuk lampau sederhana \"walked\".",
+        "en": "A definite past time, \"In 1969\", calls for the simple past \"walked\"."
+      }
+    },
+    {
+      "id": 11,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "Light [travels] [much] faster through air [than] sound [do].",
+      "jawab": [
+        "D"
+      ],
+      "betul": "does",
+      "bahas": {
+        "id": "Subjek \"sound\" tunggal, sehingga kata kerja bantunya \"does\".",
+        "en": "The subject \"sound\" is singular, so the auxiliary must be \"does\"."
+      }
+    },
+    {
+      "id": 12,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "The museum offers [a great deal of] [informations] about the [history] of [American] aviation.",
+      "jawab": [
+        "B"
+      ],
+      "betul": "information",
+      "bahas": {
+        "id": "\"Information\" tidak dapat dihitung sehingga tidak punya bentuk jamak.",
+        "en": "\"Information\" is uncountable and has no plural form."
+      }
+    },
+    {
+      "id": 13,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "The Nile [River it] flows [north] [through] [several] countries.",
+      "jawab": [
+        "A"
+      ],
+      "betul": "River",
+      "bahas": {
+        "id": "Subjek sudah disebut, sehingga kata ganti \"it\" berlebihan.",
+        "en": "The subject is already stated, so the extra pronoun \"it\" must be removed."
+      }
+    },
+    {
+      "id": 14,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "Owls can fly [almost] [silently] because their feathers have [softly] edges that [reduce] noise.",
+      "jawab": [
+        "C"
+      ],
+      "betul": "soft",
+      "bahas": {
+        "id": "Kata yang menerangkan kata benda \"edges\" harus kata sifat, \"soft\".",
+        "en": "A word describing the noun \"edges\" must be the adjective \"soft\"."
+      }
+    },
+    {
+      "id": 15,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "Thomas Jefferson designed Monticello, [a house] [that] still [attracts] visitors [which] admire its design.",
+      "jawab": [
+        "D"
+      ],
+      "betul": "who",
+      "bahas": {
+        "id": "Untuk orang (\"visitors\") dipakai kata ganti relatif \"who\", bukan \"which\".",
+        "en": "The relative pronoun for people (\"visitors\") is \"who\", not \"which\"."
+      }
+    },
+    {
+      "id": 16,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "The leaves [of] this plant [closes] [when] [they are] touched.",
+      "jawab": [
+        "B"
+      ],
+      "betul": "close",
+      "bahas": {
+        "id": "Subjeknya \"the leaves\" yang jamak, sehingga kata kerjanya \"close\".",
+        "en": "The subject \"the leaves\" is plural, so the verb is \"close\"."
+      }
+    },
+    {
+      "id": 17,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "The [invent] of the printing press [made] books [far] [more] affordable.",
+      "jawab": [
+        "A"
+      ],
+      "betul": "invention",
+      "bahas": {
+        "id": "Setelah \"the\" dan sebelum \"of\" diperlukan kata benda, \"invention\".",
+        "en": "A noun, \"invention\", is needed between \"the\" and \"of\"."
+      }
+    },
+    {
+      "id": 18,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "Most of the Earth's fresh water [is] [stored] in glaciers and [enormous] sheets of [ices].",
+      "jawab": [
+        "D"
+      ],
+      "betul": "ice",
+      "bahas": {
+        "id": "\"Ice\" di sini tidak dapat dihitung, sehingga tidak dijamakkan.",
+        "en": "\"Ice\" is uncountable here and takes no plural."
+      }
+    },
+    {
+      "id": 19,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "The Liberty Bell, [which] has a [famous] crack, is [displaying] [in] Philadelphia.",
+      "jawab": [
+        "C"
+      ],
+      "betul": "displayed",
+      "bahas": {
+        "id": "Lonceng itu dipajang oleh orang lain, sehingga bentuk pasifnya \"is displayed\".",
+        "en": "The bell is shown by others, so the passive \"is displayed\" is needed."
+      }
+    },
+    {
+      "id": 20,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "A chameleon can move [each of] [it's] eyes [independently] of [the other].",
+      "jawab": [
+        "B"
+      ],
+      "betul": "its",
+      "bahas": {
+        "id": "Kata ganti milik ditulis \"its\". \"It's\" adalah singkatan dari \"it is\".",
+        "en": "The possessive is \"its\". \"It's\" is short for \"it is\"."
+      }
+    },
+    {
+      "id": 21,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "Yellowstone, [established] in 1872, [is] [generally] considered the first national park in [world].",
+      "jawab": [
+        "D"
+      ],
+      "betul": "the world",
+      "bahas": {
+        "id": "Ungkapan \"in the world\" memerlukan kata sandang \"the\".",
+        "en": "The phrase \"in the world\" requires the article \"the\"."
+      }
+    },
+    {
+      "id": 22,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "The artist was admired [both] for her paintings [or] for her [generous] support of [young] painters.",
+      "jawab": [
+        "B"
+      ],
+      "betul": "and",
+      "bahas": {
+        "id": "\"Both\" berpasangan dengan \"and\", bukan \"or\".",
+        "en": "\"Both\" pairs with \"and\", not \"or\"."
+      }
+    },
+    {
+      "id": 23,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "[Much] bridges in New England [were] once [covered] [to protect] their wooden frames.",
+      "jawab": [
+        "A"
+      ],
+      "betul": "Many",
+      "bahas": {
+        "id": "\"Bridges\" dapat dihitung dan jamak, sehingga dipakai \"many\".",
+        "en": "\"Bridges\" is a plural count noun, so \"many\" is needed."
+      }
+    },
+    {
+      "id": 24,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "Farmers [often] rotate crops [in order] [keeping] the soil [healthy].",
+      "jawab": [
+        "C"
+      ],
+      "betul": "to keep",
+      "bahas": {
+        "id": "Sesudah \"in order\" dipakai \"to\" dan kata kerja dasar: \"in order to keep\".",
+        "en": "\"In order\" is followed by an infinitive: \"in order to keep\"."
+      }
+    },
+    {
+      "id": 25,
+      "jenis": "galat",
+      "kelompok": "w",
+      "tanya": "Bats [are] the only mammals [that] can [truly] [flies].",
+      "jawab": [
+        "D"
+      ],
+      "betul": "fly",
+      "bahas": {
+        "id": "Sesudah kata kerja bantu \"can\" dipakai bentuk dasar, \"fly\".",
+        "en": "The modal \"can\" is followed by the base form, \"fly\"."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "168d9526816e4b76"
+  }
+}

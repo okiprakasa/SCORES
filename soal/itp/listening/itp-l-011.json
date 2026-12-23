@@ -1,0 +1,278 @@
+{
+  "skema": 1,
+  "id": "itp-l-011",
+  "tes": [
+    "itp"
+  ],
+  "bagian": "listening",
+  "judul": "A Research Project and a Greenhouse Job",
+  "tingkat": 3,
+  "menit": 6,
+  "ke": 3,
+  "status": "tayang",
+  "teks": [
+    {
+      "p": "a",
+      "jenis": "percakapan",
+      "judul": "A Sociology Project",
+      "suara": {
+        "Man": "am_puck",
+        "Woman": "af_nicole",
+        "Narrator": "am_fenrir"
+      },
+      "isi": "Narrator: Questions thirty-one to thirty-four. Listen to a conversation between two students.\nWoman: Hi, Kevin. You look worried. Is it the sociology project?\nMan: Yes. I planned to study how students use the library, based on the entry records. But the library won't release them, not even with the names removed.\nWoman: That's frustrating. The proposal is due Friday, isn't it?\nMan: Right. So now I'm thinking of just handing out a questionnaire.\nWoman: You could, but half the class is doing surveys, and people are tired of filling them out. Why not observe? Sit on each floor at different times and note what people are actually doing.\nMan: Hmm. That might show more than a questionnaire. People say they study for hours when they're really looking at their phones.\nWoman: Exactly. Just check with Doctor Alvarez first. My cousin took the course last year and had to get approval before watching anybody, even in a public place.\nMan: I didn't think of that. Her office hours are this afternoon.\nWoman: Then go today. And bring a simple chart showing when and where you'd sit. She likes to see that you've thought it through.\nMan: Good idea. I'll draw one up over lunch.\nNarrator: Number thirty-one. What are the speakers mainly discussing?\n(jeda 12)\nNarrator: Number thirty-two. Why does the man have to change his plan?\n(jeda 12)\nNarrator: Number thirty-three. What does the woman suggest the man do instead of a survey?\n(jeda 12)\nNarrator: Number thirty-four. What will the man probably do this afternoon?\n(jeda 12)",
+      "detik": 149.4,
+      "waktu": [
+        0,
+        5.5,
+        11.6,
+        20.5,
+        26.3,
+        29.6,
+        47.1,
+        53.9,
+        70.1,
+        73.5,
+        83.9,
+        86.4,
+        89.5,
+        101.5,
+        104.8,
+        116.8,
+        121.5,
+        133.5,
+        137
+      ]
+    },
+    {
+      "p": "b",
+      "jenis": "percakapan",
+      "judul": "Working at the Greenhouse",
+      "suara": {
+        "Man": "am_michael",
+        "Woman": "af_kore",
+        "Narrator": "am_fenrir"
+      },
+      "isi": "Narrator: Questions thirty-five to thirty-eight. Listen to a conversation between two students.\nMan: Rosa, I heard you got a summer job at the campus greenhouse. How did you manage that?\nWoman: Actually, I started as a volunteer last fall. I just watered seedlings on Saturday mornings. When a paid position opened, the manager already knew me.\nMan: I wish I'd thought of that. I want to apply too, but I've never taken a botany course.\nWoman: That's not a requirement. What matters most to her is that people show up on time. Last year a student kept missing weekend shifts, and a whole tray of plants dried out.\nMan: I can be reliable. What's the work like?\nWoman: Mostly repotting and checking for insects. It gets really hot in there by noon, so we start at seven.\nMan: Seven? Well, I suppose I could get used to it. Is there a form?\nWoman: There's one on the student employment page, but don't just submit it. Drop by the greenhouse on Wednesday, when she's not too busy, and introduce yourself.\nMan: Should I bring a résumé?\nWoman: It wouldn't hurt. And wear old shoes. She may ask you to help right then.\nNarrator: Number thirty-five. What is the conversation mainly about?\n(jeda 12)\nNarrator: Number thirty-six. How did the woman get her position?\n(jeda 12)\nNarrator: Number thirty-seven. What does the manager consider most important?\n(jeda 12)\nNarrator: Number thirty-eight. What does the woman advise the man to do on Wednesday?\n(jeda 12)",
+      "detik": 130.5,
+      "waktu": [
+        0,
+        5.6,
+        11.5,
+        21.6,
+        27.3,
+        38.1,
+        41.2,
+        47.7,
+        51.9,
+        61.3,
+        63.2,
+        67.6,
+        70.9,
+        82.9,
+        85.9,
+        97.9,
+        101.9,
+        113.9,
+        118.1
+      ]
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "pilihan",
+      "p": "a",
+      "tanya": "What are the speakers mainly discussing?",
+      "pilihan": [
+        "How to carry out a class research project",
+        "How to borrow materials from the library",
+        "How to prepare for a sociology test",
+        "How to apply for a job on campus"
+      ],
+      "jawab": [
+        "How to carry out a class research project"
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "Yes. I planned to study how students use the library, based on the entry records."
+      },
+      "bahas": {
+        "id": "Percakapan membahas cara mengerjakan proyek penelitian sosiologi. Perpustakaan hanya menjadi objek penelitiannya.",
+        "en": "They discuss how to do a sociology research project. The library is only its subject."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "pilihan",
+      "p": "a",
+      "tanya": "Why does the man have to change his plan?",
+      "pilihan": [
+        "He missed the date for the proposal.",
+        "His classmates chose the same topic.",
+        "He cannot get the records he wanted.",
+        "The library is closing for repairs."
+      ],
+      "jawab": [
+        "He cannot get the records he wanted."
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "But the library won't release them, not even with the names removed."
+      },
+      "bahas": {
+        "id": "Perpustakaan tidak mau menyerahkan catatan masuk. Tenggat proposalnya belum lewat, yaitu hari Jumat.",
+        "en": "The library will not release the entry records. The proposal deadline is Friday and has not passed."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "pilihan",
+      "p": "a",
+      "tanya": "What does the woman suggest the man do instead of a survey?",
+      "pilihan": [
+        "Interview the people who run the library",
+        "Ask her cousin for last year's results",
+        "Count the books that students check out",
+        "Watch how people behave in the library"
+      ],
+      "jawab": [
+        "Watch how people behave in the library"
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "Why not observe? Sit on each floor at different times and note what people are actually doing."
+      },
+      "bahas": {
+        "id": "Ia menyarankan pengamatan langsung di tiap lantai. Sepupunya disebut hanya untuk mengingatkan soal izin.",
+        "en": "She suggests observing people on each floor. Her cousin is mentioned only regarding approval."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "pilihan",
+      "p": "a",
+      "tanya": "What will the man probably do this afternoon?",
+      "pilihan": [
+        "Begin observing students on each floor",
+        "Visit Doctor Alvarez during office hours",
+        "Hand out questionnaires to his classmates",
+        "Have lunch with the woman's cousin"
+      ],
+      "jawab": [
+        "Visit Doctor Alvarez during office hours"
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "I didn't think of that. Her office hours are this afternoon."
+      },
+      "bahas": {
+        "id": "Ia akan menemui Doktor Alvarez untuk meminta persetujuan. Pengamatan baru dilakukan setelah disetujui.",
+        "en": "He will see Doctor Alvarez to get approval. Observing has to wait until then."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "pilihan",
+      "p": "b",
+      "tanya": "What is the conversation mainly about?",
+      "pilihan": [
+        "Choosing a course in the botany department",
+        "Getting a job at the campus greenhouse",
+        "Saving plants that were damaged by insects",
+        "Organizing volunteers for a weekend event"
+      ],
+      "jawab": [
+        "Getting a job at the campus greenhouse"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "Rosa, I heard you got a summer job at the campus greenhouse."
+      },
+      "bahas": {
+        "id": "Pria itu ingin melamar pekerjaan di rumah kaca dan meminta saran. Mata kuliah botani hanya disebut sekilas.",
+        "en": "The man wants to work at the greenhouse and asks for advice. A botany course is mentioned only in passing."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "pilihan",
+      "p": "b",
+      "tanya": "How did the woman get her position?",
+      "pilihan": [
+        "She had already been volunteering there.",
+        "She had done well in a botany course.",
+        "She answered an advertisement in the fall.",
+        "She was recommended by another student."
+      ],
+      "jawab": [
+        "She had already been volunteering there."
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "Actually, I started as a volunteer last fall."
+      },
+      "bahas": {
+        "id": "Ia mulai sebagai sukarelawan sehingga manajer sudah mengenalnya saat ada lowongan berbayar.",
+        "en": "She began as a volunteer, so the manager knew her when a paid job opened."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "pilihan",
+      "p": "b",
+      "tanya": "What does the manager consider most important?",
+      "pilihan": [
+        "That workers know the names of the plants",
+        "That workers can stand very high temperatures",
+        "That workers have studied plant science",
+        "That workers arrive when they are expected"
+      ],
+      "jawab": [
+        "That workers arrive when they are expected"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "What matters most to her is that people show up on time."
+      },
+      "bahas": {
+        "id": "Yang paling penting bagi manajer adalah ketepatan waktu. Mata kuliah botani bukan syarat.",
+        "en": "The manager cares most about punctuality. Studying botany is not required."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "pilihan",
+      "p": "b",
+      "tanya": "What does the woman advise the man to do on Wednesday?",
+      "pilihan": [
+        "Submit the form and wait for a call",
+        "Start a shift at seven in the morning",
+        "Meet the manager at the greenhouse",
+        "Buy new shoes to wear to an interview"
+      ],
+      "jawab": [
+        "Meet the manager at the greenhouse"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "Drop by the greenhouse on Wednesday, when she's not too busy, and introduce yourself."
+      },
+      "bahas": {
+        "id": "Ia menyarankan datang dan memperkenalkan diri, bukan hanya mengirim formulir. Sepatu yang dipakai sebaiknya sepatu lama.",
+        "en": "She advises him to visit and introduce himself rather than only submit the form. She says to wear old shoes, not new ones."
+      }
+    }
+  ],
+  "audio": {
+    "kb": 1641,
+    "sidik": "5c44df2851d30229"
+  },
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "dc4dd2e05db4217a",
+    "didengar": "mesin 2026-12-24"
+  }
+}

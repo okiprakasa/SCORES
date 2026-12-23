@@ -1,0 +1,36 @@
+{
+  "skema": 1,
+  "id": "ielts-gt-w1-014",
+  "tes": [
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "Join My Exercise Class",
+  "tingkat": 2,
+  "menit": 20,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "surat",
+      "tipe": "informal",
+      "tanya": "You have recently found an exercise class that you think one of your friends would enjoy. You would like her to come with you.\n\nWrite a letter to your friend. Begin your letter with: Dear Lina,\n\nIn your letter, cover these points.",
+      "poin": [
+        "Tell your friend about the class",
+        "Explain why you think it would be good for her",
+        "Arrange how the two of you could go together"
+      ],
+      "contoh": "Dear Lina,\n\nGuess who has taken up dancing? Me, the person who used to hide in the toilets during school sports day! I've been going to a dance fitness class at the Riverside Hall for three weeks now, and you absolutely have to try it with me.\n\nIt's on Thursdays from seven to eight. The teacher plays music from all over the world and shows us some simple steps, and then we just go for it. Nobody cares if you turn the wrong way, which I do constantly. The first lesson is free, and after that it's only a few pounds.\n\nI thought of you because you said you're stuck at your desk all day and your back's been complaining. This would get you moving without the boredom of a treadmill. You've also got far better rhythm than I have, so you'd probably be the star within a week.\n\nHow about this Thursday? I could pick you up at half six, as your road is on my way. Just wear something comfy and bring a bottle of water. Afterwards we can undo all our good work with a curry. Text me by Wednesday, and no excuses!\n\nBig hugs,\nZoe",
+      "bahas": {
+        "id": "Pembukaan berupa pertanyaan yang mengejutkan langsung menarik teman, dan humornya konsisten sampai akhir. Alasan mengajak dikaitkan dengan keadaan teman itu sendiri, yaitu \"your back's been complaining\". Kesalahan yang sering terjadi adalah hanya menggambarkan kelasnya lalu lupa mengatur kapan dan bagaimana pergi bersama.",
+        "en": "The surprising opening question draws the friend in, and the humour lasts to the end. The reason for inviting her is tied to her own situation: \"your back's been complaining\". A common mistake is describing the class and then forgetting to arrange when and how to go together."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "9c606777afcb3174"
+  }
+}

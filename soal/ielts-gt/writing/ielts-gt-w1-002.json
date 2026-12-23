@@ -1,0 +1,36 @@
+{
+  "skema": 1,
+  "id": "ielts-gt-w1-002",
+  "tes": [
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "Weekend with an Old Friend",
+  "tingkat": 1,
+  "menit": 20,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "surat",
+      "tipe": "informal",
+      "tanya": "A friend you have not seen for a long time now lives a few hours away from you. You would like this friend to come and stay at your home for a weekend.\n\nWrite a letter to your friend. Begin your letter with: Dear Tom,\n\nIn your letter, cover these points.",
+      "poin": [
+        "Invite your friend and suggest when to come",
+        "Describe what the two of you could do during the visit",
+        "Explain how to get to your home"
+      ],
+      "contoh": "Dear Tom,\n\nCan you believe it's been almost three years since we last sat down and had a proper chat? I think that's far too long, so why don't you come and stay with me for a weekend? The second weekend in June would be perfect, as I'm not working that Saturday and the spare room will finally be free.\n\nI've already got a few ideas. On Saturday morning we could cycle along the river to the old mill, where there's a little café that does enormous breakfasts. In the evening there's a food market in the square with live music. If it pours with rain, which is quite likely, we can stay in and you can try to beat me at chess again. Good luck with that!\n\nGetting here is easy. Take the train to Elmsford and then hop on the number 8 bus outside the station. Get off at the stop opposite the library, and my flat is the one with the green door, just above the bakery. If you'd rather drive, let me know and I'll save you a parking space.\n\nDo say you'll come. I can't wait to hear all your news.\n\nLots of love,\nSam",
+      "bahas": {
+        "id": "Nadanya hangat dan santai dari awal sampai akhir, dengan singkatan seperti \"it's\" dan ajakan seperti \"Do say you'll come\". Setiap poin diberi rincian yang hidup, misalnya kafe di dekat kincir tua dan bus nomor 8. Kesalahan yang sering terjadi pada surat untuk teman adalah memakai bahasa kaku seperti surat resmi, sehingga kedengarannya Anda tidak akrab.",
+        "en": "The tone stays warm and relaxed throughout, with contractions such as \"it's\" and friendly pushes like \"Do say you'll come\". Each point gets vivid detail, such as the café by the old mill and the number 8 bus. A common mistake with letters to friends is using stiff, official language that sounds as if you barely know each other."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "58467b69f20fc204"
+  }
+}

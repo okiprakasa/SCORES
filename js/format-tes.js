@@ -7,8 +7,9 @@ export const SUMBER = {
   itp: ['https://www.ets.org/toefl/itp/test-content.html', 'https://www.ets.org/content/dam/ets-org/pdfs/toefl-itp-test-taker-handbook.pdf'],
 };
 
-// sambung: audio bagian berikutnya langsung diputar setelah yang ini selesai
-const IELTS_LISTENING = { soal: 40, menit: 30, kelompok: 4, perBagian: 10, aksenLain: true, sambung: true, periksa: { menit: 2, pasti: false } };
+// sambung: audio bagian berikutnya langsung diputar setelah yang ini selesai. awal: nomor soal pertama tiap paket ber-ke, nama: sebutannya di tes.
+// tanyaDiAudio: pertanyaannya hanya diucapkan, yang tercetak cuma pilihannya
+const IELTS_LISTENING = { soal: 40, menit: 30, kelompok: 4, awal: [1, 11, 21, 31], aksenLain: true, sambung: true, periksa: { menit: 2, pasti: false } };
 const IELTS_SPEAKING = {
   menit: 14,
   tugas: {
@@ -36,7 +37,7 @@ export const TES = {
   'ielts-gt': {
     nama: 'IELTS General Training', keluarga: 'ielts', aksen: 'en-GB', desimal: 1, hitung: 'band', skala: SKALA_IELTS, kriteria: { min: 0, max: 9, langkah: 0.5 },
     urutan: ['listening', 'reading', 'writing', 'speaking'],
-    bagian: { listening: IELTS_LISTENING, reading: { tabel: 'reading-gt', soal: 40, menit: 60, teks: [5, 6], kelompok: 3 }, writing: ieltsWriting('surat'), speaking: IELTS_SPEAKING },
+    bagian: { listening: IELTS_LISTENING, reading: { tabel: 'reading-gt', soal: 40, menit: 60, teks: [5, 6], kelompok: 3, awal: [1, 15, 28] }, writing: ieltsWriting('surat'), speaking: IELTS_SPEAKING },
   },
   ibt: {
     nama: 'TOEFL iBT', keluarga: 'ibt', aksen: 'en-US', desimal: 1, holistik: true, hanyaSuara: true, skalaLama: true, hitung: 'skala6', skala: { min: 1, max: 6, langkah: 0.5 }, kriteria: { min: 0, max: 5, langkah: 0.5 },
@@ -57,8 +58,8 @@ export const TES = {
     nama: 'TOEFL ITP', keluarga: 'itp', aksen: 'en-US', desimal: 0, hitung: 'jumlah', skala: { min: 310, max: 677, langkah: 1 },
     urutan: ['listening', 'structure', 'reading'],
     bagian: {
-      listening: { soal: 50, menit: 35, skala: [31, 68], sub: { A: 30, B: 8, C: 12 }, pasti: false },
-      structure: { soal: 40, menit: 25, skala: [31, 68], sub: { kalimat: 15, galat: 25 }, pasti: false },
+      listening: { soal: 50, menit: 35, skala: [31, 68], sub: { A: 30, B: 8, C: 12 }, awal: [1, 16, 31, 39], nama: ['Part A', 'Part A', 'Part B', 'Part C'], sambung: true, tanyaDiAudio: true, pasti: false },
+      structure: { soal: 40, menit: 25, skala: [31, 68], sub: { kalimat: 15, galat: 25 }, awal: [1, 16], nama: ['Structure', 'Written Expression'], pasti: false },
       reading: { soal: 50, menit: 55, skala: [31, 67], teks: 5, pasti: false },
     },
   },
@@ -90,7 +91,7 @@ export const AKTIVITAS = {
     reading: LISTENING_READING(20),
     listening: LISTENING_READING(20),
   },
-  itp: { listening: LISTENING_READING(12), structure: LISTENING_READING(12), reading: LISTENING_READING(12) },
+  itp: { listening: LISTENING_READING(11), structure: LISTENING_READING(11), reading: LISTENING_READING(11) },
 };
 
 /**
@@ -99,13 +100,19 @@ export const AKTIVITAS = {
 export const SIMULASI = {
   ielts: { listening: { gabung: 4 }, reading: { gabung: 3 }, writing: { urut: ['task1', 'surat', 'task2'] }, speaking: { urut: ['set'] } },
   ibt: { reading: { gabung: 1 }, listening: { gabung: 1 }, writing: { urut: ['susun', 'email', 'diskusi'] }, speaking: { urut: ['ulang', 'interview'] } },
-  itp: {},
+  itp: { listening: { gabung: 4 }, structure: { gabung: 2 }, reading: { gabung: 5 } },
 };
 
 /** Batas panjang teks per jenis, dipakai tests/cek-soal.mjs. Satu bacaan IELTS = sepertiga total resmi, dilonggarkan. */
 export const PANJANG = {
   'ielts-ac/reading': { kata: [650, 1000], soal: [12, 14] },
+  'ielts-gt/reading': { kata: [550, 1000], soal: [13, 14] }, // satu dari tiga bagiannya
+  'ielts/reading/praktis': { kata: [120, 550] },
   'ielts/listening': { kata: [450, 950], soal: [10, 10] }, // satu bagian, tanpa narator
+  'itp/reading': { kata: [250, 380], soal: [10, 10] },
+  'itp/listening/singkat': { kata: [15, 75], soal: [1, 1] }, // termasuk pertanyaan narator
+  'itp/listening/percakapan': { kata: [190, 360], soal: [4, 4] },
+  'itp/listening/kuliah': { kata: [220, 400], soal: [4, 4] },
   'ibt/reading/lengkapi': { kata: [70, 100] },
   'ibt/reading/harian': { kata: [15, 150] },
   'ibt/reading/akademik': { kata: [160, 240] },

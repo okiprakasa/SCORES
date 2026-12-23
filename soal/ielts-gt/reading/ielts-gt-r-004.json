@@ -1,0 +1,315 @@
+{
+  "skema": 1,
+  "id": "ielts-gt-r-004",
+  "tes": [
+    "ielts-gt"
+  ],
+  "bagian": "reading",
+  "ke": 1,
+  "judul": "Moving Out and the Community Noticeboard",
+  "tingkat": 2,
+  "menit": 20,
+  "status": "tayang",
+  "teks": [
+    {
+      "p": "a",
+      "jenis": "praktis",
+      "judul": "Moving out: a guide for tenants",
+      "isi": "Moving out of a Greenway Lettings property\n\nWe want your move to go smoothly and your deposit to come back quickly. Please read this a month before you leave.\n\nGiving notice\nTell us in writing at least one month before your intended leaving date. A text message is not accepted. We will reply with the date and time of your checkout inspection.\n\nBefore the inspection\n• Clean the whole property, including the inside of the oven and the fridge. If the carpets were professionally cleaned before you arrived, you must have them cleaned again and show us the invoice.\n• Remove all your belongings. Anything left behind will be stored for 14 days and then thrown away.\n• Replace any broken light bulbs.\n• Small picture hooks may stay, but large holes in walls must be filled.\n• Cut the grass if the property has a garden.\n• Take away any furniture that you added. The council will collect large items for a fee.\n• Do not repaint walls in a new colour without our written permission.\n\nOn the day\nTake a meter reading for gas and electricity and send it to your supplier. You should also arrange for your post to be redirected; we cannot forward letters for you. Return every set of keys to our office by 12 noon. If a key is missing, we will charge for a new lock.\n\nThe inspection\nYou are welcome to attend. The inspector compares the property with the inventory, which is the list of contents and their condition that you signed when you moved in. Normal wear, such as slightly faded paint, will not cost you anything.\n\nYour deposit\nWe aim to return it within ten working days. If we propose to take money from it, you will receive a written list of the deductions. Should you disagree, reply within seven days. If we cannot reach agreement, either side may ask the independent deposit scheme to decide, and this service is free."
+    },
+    {
+      "p": "b",
+      "jenis": "praktis",
+      "judul": "Community noticeboard",
+      "isi": "Thornby Community Noticeboard\n\nA  Wanted: dog walker\nOur elderly spaniel needs a gentle half-hour walk on Tuesdays and Thursdays while we are at work. £8 a visit. Would suit a retired person. You must live within walking distance, as we would like you to collect him from the house. He is friendly but a little deaf, so he must stay on his lead.\n\nB  Free to a good home\nUpright piano, in need of tuning. We are moving to a flat at the end of the month and cannot take it. You will have to arrange transport and bring at least three strong friends.\n\nC  Community allotment\nWant to grow vegetables but have no garden? Join us on Saturday mornings. Beginners are very welcome and tools are shared. We meet at the gate at the end of Mill Lane, and there is a kettle in the shed. There is no charge, and everyone takes home a share of whatever is picked.\n\nD  Guitar lessons\nQualified teacher offers lessons for all ages in your own home. Complete beginners and people returning after a long break are equally welcome. £22 an hour. The first half-hour meeting is free, so you can decide whether we get on. Sorry, no evenings.\n\nE  Lost: grey cat\nMisty has not been seen since Sunday night near Station Road. She is shy and will not come to strangers, so please do not try to catch her; just phone us. She was wearing a blue collar without a name tag. Reward offered. Please look in your sheds and garages.\n\nF  Repair evening\nFirst Monday of the month at the library, 6 pm to 8 pm. Bring along a broken lamp, toaster or torn coat and our volunteers will try to fix it while you watch and learn. Last month we mended two radios and a child's scooter. No appointment necessary. Donations towards spare parts are welcome but not expected."
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "petunjuk": "Complete the sentences. Use NO MORE THAN TWO WORDS from the text for each answer."
+    },
+    {
+      "id": "b",
+      "petunjuk": "Look at the six notices, A to F. For which notice are the following statements true? You may use any letter more than once.",
+      "pilihan": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "p": "a",
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Tenants must give notice in writing; a ___ will not be enough.",
+      "jawab": [
+        "text message",
+        "text"
+      ],
+      "batasKata": 2,
+      "bukti": {
+        "p": "a",
+        "kutip": "A text message is not accepted."
+      },
+      "bahas": {
+        "id": "Pesan singkat (text message) tidak diterima sebagai pemberitahuan.",
+        "en": "A text message is not accepted as notice."
+      }
+    },
+    {
+      "id": 2,
+      "p": "a",
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Where carpets were cleaned by professionals before a tenancy began, the departing tenant has to show an ___ as proof of cleaning.",
+      "jawab": [
+        "invoice"
+      ],
+      "batasKata": 2,
+      "bukti": {
+        "p": "a",
+        "kutip": "you must have them cleaned again and show us the invoice"
+      },
+      "bahas": {
+        "id": "Penyewa harus memperlihatkan tagihan (invoice) pembersihan karpet.",
+        "en": "The tenant must show the invoice for the carpet cleaning."
+      }
+    },
+    {
+      "id": 3,
+      "p": "a",
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Possessions that are not removed will be kept for a fortnight before being ___.",
+      "jawab": [
+        "thrown away"
+      ],
+      "batasKata": 2,
+      "bukti": {
+        "p": "a",
+        "kutip": "Anything left behind will be stored for 14 days and then thrown away."
+      },
+      "bahas": {
+        "id": "Barang yang tertinggal disimpan 14 hari lalu dibuang.",
+        "en": "Belongings left behind are stored for 14 days and then thrown away."
+      }
+    },
+    {
+      "id": 4,
+      "p": "a",
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "Tenants have to organise the redirection of their own ___.",
+      "jawab": [
+        "post"
+      ],
+      "batasKata": 2,
+      "bukti": {
+        "p": "a",
+        "kutip": "arrange for your post to be redirected"
+      },
+      "bahas": {
+        "id": "Penyewa sendiri yang mengurus pengalihan surat (post).",
+        "en": "Tenants must arrange for their post to be redirected."
+      }
+    },
+    {
+      "id": 5,
+      "p": "a",
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "The cost of a ___ will be charged if not all the keys are handed back.",
+      "jawab": [
+        "new lock",
+        "lock"
+      ],
+      "batasKata": 2,
+      "bukti": {
+        "p": "a",
+        "kutip": "If a key is missing, we will charge for a new lock."
+      },
+      "bahas": {
+        "id": "Bila ada kunci yang hilang, biaya penggantian gembok baru dibebankan.",
+        "en": "A missing key means a charge for a new lock."
+      }
+    },
+    {
+      "id": 6,
+      "p": "a",
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "The condition of the property is checked against the ___ signed at the start of the tenancy.",
+      "jawab": [
+        "inventory"
+      ],
+      "batasKata": 2,
+      "bukti": {
+        "p": "a",
+        "kutip": "The inspector compares the property with the inventory"
+      },
+      "bahas": {
+        "id": "Pemeriksa membandingkan keadaan rumah dengan daftar inventaris (inventory).",
+        "en": "The inspector compares the property with the inventory."
+      }
+    },
+    {
+      "id": 7,
+      "p": "a",
+      "jenis": "isian",
+      "kelompok": "a",
+      "tanya": "A dispute that cannot be settled may be taken to the independent ___.",
+      "jawab": [
+        "deposit scheme",
+        "scheme"
+      ],
+      "batasKata": 2,
+      "bukti": {
+        "p": "a",
+        "kutip": "either side may ask the independent deposit scheme to decide"
+      },
+      "bahas": {
+        "id": "Perselisihan dapat diputuskan oleh skema deposit independen.",
+        "en": "Either side may ask the independent deposit scheme to decide."
+      }
+    },
+    {
+      "id": 8,
+      "p": "b",
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "You can learn a practical skill from people who give their time without being paid.",
+      "jawab": [
+        "F"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "our volunteers will try to fix it while you watch and learn"
+      },
+      "bahas": {
+        "id": "Di F, relawan memperbaiki barang sambil Anda menonton dan belajar. C tidak menyebut relawan yang mengajar.",
+        "en": "In F volunteers repair things while you watch and learn. C does not mention volunteers teaching."
+      }
+    },
+    {
+      "id": 9,
+      "p": "b",
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "There is a deadline for giving something away.",
+      "jawab": [
+        "B"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "We are moving to a flat at the end of the month and cannot take it."
+      },
+      "bahas": {
+        "id": "Piano di B harus keluar sebelum pemiliknya pindah pada akhir bulan.",
+        "en": "The piano in B has to go before the owners move at the end of the month."
+      }
+    },
+    {
+      "id": 10,
+      "p": "b",
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "You can try the service once at no cost before committing yourself.",
+      "jawab": [
+        "D"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "The first half-hour meeting is free, so you can decide whether we get on."
+      },
+      "bahas": {
+        "id": "Guru gitar di D menawarkan pertemuan pertama gratis untuk mencoba. F juga tidak wajib membayar, tetapi bukan percobaan sebelum berkomitmen.",
+        "en": "The guitar teacher in D offers a free first meeting. F does not require payment at all and involves no commitment."
+      }
+    },
+    {
+      "id": 11,
+      "p": "b",
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "People are asked not to take action themselves beyond making contact.",
+      "jawab": [
+        "E"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "please do not try to catch her; just phone us"
+      },
+      "bahas": {
+        "id": "Di E, orang diminta tidak menangkap kucingnya, cukup menelepon.",
+        "en": "In E people should not try to catch the cat, only phone."
+      }
+    },
+    {
+      "id": 12,
+      "p": "b",
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "The person who responds needs to live close by.",
+      "jawab": [
+        "A"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "You must live within walking distance"
+      },
+      "bahas": {
+        "id": "Iklan A mensyaratkan tinggal dalam jarak jalan kaki.",
+        "en": "Notice A requires you to live within walking distance."
+      }
+    },
+    {
+      "id": 13,
+      "p": "b",
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "People who take part receive some of what is produced.",
+      "jawab": [
+        "C"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "everyone takes home a share of whatever is picked"
+      },
+      "bahas": {
+        "id": "Peserta kebun di C membawa pulang sebagian hasil panen.",
+        "en": "Allotment members in C take home a share of the produce."
+      }
+    },
+    {
+      "id": 14,
+      "p": "b",
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "You will need help from other people to collect the item.",
+      "jawab": [
+        "B"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "bring at least three strong friends"
+      },
+      "bahas": {
+        "id": "Piano di B memerlukan setidaknya tiga teman yang kuat.",
+        "en": "Collecting the piano in B needs at least three strong friends."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "20f11d856b4af407"
+  }
+}

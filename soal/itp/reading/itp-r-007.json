@@ -1,0 +1,263 @@
+{
+  "skema": 1,
+  "id": "itp-r-007",
+  "tes": [
+    "itp"
+  ],
+  "bagian": "reading",
+  "judul": "Coral Reefs",
+  "tingkat": 2,
+  "menit": 11,
+  "status": "tayang",
+  "teks": [
+    {
+      "p": "1",
+      "isi": "A coral reef may look like a garden of colorful stones, but it is built by animals. The main builders are hard corals, whose tiny individuals, called polyps, produce calcium carbonate. A reef begins when free-swimming coral larvae attach themselves to submerged rock or another firm surface along the edge of an island or a continent. Growth is slow. Large, rounded corals may add only a few millimeters to two centimeters a year, although branching forms can grow considerably faster."
+    },
+    {
+      "p": "2",
+      "isi": "Most reef-building corals do not work alone. Inside their tissues live microscopic algae known as zooxanthellae. The coral offers the algae shelter, along with carbon dioxide and water needed for photosynthesis. In return, the algae supply sugars and other nutrients and are responsible for the color of many corals. This partnership helps explain why reefs can flourish in water that is poor in nutrients. It also explains why they are usually found where the water is clear enough for sunlight to reach the algae."
+    },
+    {
+      "p": "3",
+      "isi": "Scientists commonly recognize three kinds of reef. A fringing reef, the most common kind, grows outward directly from the shore. A barrier reef lies farther out, separated from the land by a lagoon. An atoll is a ring of coral surrounding a central lagoon. It can develop when a reef around a volcanic island keeps growing upward while the island itself slowly sinks beneath the sea."
+    },
+    {
+      "p": "4",
+      "isi": "The partnership that sustains reefs is also fragile. When water becomes unusually warm, or occasionally unusually cold, stressed corals may expel their algae. Their white skeletons then show through, a condition called bleaching. A bleached coral is not necessarily dead and may recover if the stress is brief. If it lasts too long, however, the coral can starve."
+    }
+  ],
+  "sumber": [
+    "https://oceanservice.noaa.gov/education/tutorial_corals/coral04_reefs.html",
+    "https://oceanservice.noaa.gov/education/tutorial_corals/coral02_zooxanthellae.html",
+    "https://oceanservice.noaa.gov/facts/coral_bleach.html"
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "pilihan",
+      "tanya": "What does the passage mainly discuss?",
+      "pilihan": [
+        "How coral reefs are built, sustained, and endangered",
+        "How divers can identify different colors of coral",
+        "Why volcanic islands eventually sink into the sea",
+        "Which oceans contain the largest number of reefs"
+      ],
+      "jawab": [
+        "How coral reefs are built, sustained, and endangered"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "but it is built by animals"
+      },
+      "bahas": {
+        "id": "Bacaan mencakup pembentukan terumbu, kemitraan dengan alga, jenis terumbu, dan pemutihan. Pulau vulkanik hanya disebut untuk menjelaskan atol.",
+        "en": "The passage covers reef building, the algae partnership, reef types, and bleaching. Sinking islands only help explain atolls."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "pilihan",
+      "tanya": "The word \"submerged\" in paragraph 1 is closest in meaning to",
+      "pilihan": [
+        "volcanic",
+        "exposed",
+        "underwater",
+        "smooth"
+      ],
+      "jawab": [
+        "underwater"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "attach themselves to submerged rock or another firm surface"
+      },
+      "bahas": {
+        "id": "\"Submerged\" berarti berada di bawah permukaan air. \"Exposed\" berlawanan artinya.",
+        "en": "\"Submerged\" means under the water. \"Exposed\" is the opposite."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "pilihan",
+      "tanya": "According to paragraph 1, which corals can grow relatively quickly?",
+      "pilihan": [
+        "Those with a large, rounded form",
+        "Those attached to continents",
+        "Those still in the larval stage",
+        "Those with a branching form"
+      ],
+      "jawab": [
+        "Those with a branching form"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "although branching forms can grow considerably faster"
+      },
+      "bahas": {
+        "id": "Karang bercabang tumbuh jauh lebih cepat daripada karang bulat besar. Larva masih berenang bebas dan belum membentuk terumbu.",
+        "en": "Branching forms grow considerably faster than rounded ones. Larvae are still free-swimming."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "pilihan",
+      "tanya": "Which of the following is NOT mentioned as part of the relationship between corals and zooxanthellae?",
+      "pilihan": [
+        "The coral provides the algae with a sheltered home",
+        "The algae protect the coral from fish that eat it",
+        "The algae supply the coral with sugars",
+        "The coral provides carbon dioxide to the algae"
+      ],
+      "jawab": [
+        "The algae protect the coral from fish that eat it"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "The coral offers the algae shelter, along with carbon dioxide and water needed for photosynthesis."
+      },
+      "bahas": {
+        "id": "Perlindungan dari ikan pemakan karang tidak disebut. Tempat berlindung, gula, dan karbon dioksida disebut di paragraf 2.",
+        "en": "Protection from coral-eating fish is never mentioned. Shelter, sugars, and carbon dioxide all appear in paragraph 2."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "pilihan",
+      "tanya": "The word \"flourish\" in paragraph 2 is closest in meaning to",
+      "pilihan": [
+        "thrive",
+        "float",
+        "hide",
+        "shrink"
+      ],
+      "jawab": [
+        "thrive"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "why reefs can flourish in water that is poor in nutrients"
+      },
+      "bahas": {
+        "id": "\"Flourish\" berarti tumbuh subur. \"Shrink\" berlawanan dengan konteksnya.",
+        "en": "\"Flourish\" means to grow well. \"Shrink\" contradicts the context."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "pilihan",
+      "tanya": "The word \"they\" in the last sentence of paragraph 2 refers to",
+      "pilihan": [
+        "algae",
+        "nutrients",
+        "reefs",
+        "sugars"
+      ],
+      "jawab": [
+        "reefs"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "It also explains why they are usually found where the water is clear enough for sunlight to reach the algae."
+      },
+      "bahas": {
+        "id": "Yang biasanya ditemukan di air jernih adalah terumbu. Alga disebut lagi di akhir kalimat yang sama, jadi bukan rujukan \"they\".",
+        "en": "What is usually found in clear water is the reefs. The algae are named again later in the same sentence."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "pilihan",
+      "tanya": "According to paragraph 3, how does a barrier reef differ from a fringing reef?",
+      "pilihan": [
+        "It is by far the most common type of reef",
+        "It is separated from the shore by a lagoon",
+        "It forms a complete ring with no land inside",
+        "It is made mainly of soft rather than hard corals"
+      ],
+      "jawab": [
+        "It is separated from the shore by a lagoon"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "A barrier reef lies farther out, separated from the land by a lagoon."
+      },
+      "bahas": {
+        "id": "Terumbu penghalang berada lebih jauh dan dipisahkan laguna. Terumbu tepilah yang paling umum, dan bentuk cincin adalah atol.",
+        "en": "A barrier reef lies farther out beyond a lagoon. Fringing reefs are the most common, and a ring is an atoll."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "pilihan",
+      "tanya": "It can be inferred from paragraph 3 that some atolls mark places where",
+      "pilihan": [
+        "continents have recently split apart",
+        "rivers used to flow into the ocean",
+        "the sea floor is now too deep for coral larvae",
+        "volcanic islands once rose above the sea"
+      ],
+      "jawab": [
+        "volcanic islands once rose above the sea"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "while the island itself slowly sinks beneath the sea"
+      },
+      "bahas": {
+        "id": "Atol bisa terbentuk di sekeliling pulau vulkanik yang tenggelam, jadi cincinnya menandai bekas pulau itu. Benua yang terbelah tidak dibahas.",
+        "en": "An atoll can form around a sinking volcanic island, so the ring marks where it stood. Splitting continents are not discussed."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "pilihan",
+      "tanya": "According to paragraph 4, why does a bleached coral appear white?",
+      "pilihan": [
+        "Its polyps produce an unusual amount of new material",
+        "A layer of white sand settles over its surface",
+        "Its skeleton becomes visible after the algae are gone",
+        "Cold water freezes the outer part of its tissue"
+      ],
+      "jawab": [
+        "Its skeleton becomes visible after the algae are gone"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "Their white skeletons then show through, a condition called bleaching."
+      },
+      "bahas": {
+        "id": "Setelah alga pemberi warna dikeluarkan, kerangka putih karang terlihat. Air dingin bisa memicu stres, tetapi tidak membekukan jaringan.",
+        "en": "Once the colorful algae are expelled, the white skeleton shows. Cold can cause stress but does not freeze tissue."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "pilihan",
+      "tanya": "Why does the author say that a bleached coral \"is not necessarily dead\"?",
+      "pilihan": [
+        "To indicate that recovery is still possible",
+        "To suggest that bleaching is a harmless process",
+        "To show that corals do not actually need algae",
+        "To argue that warm water benefits some reefs"
+      ],
+      "jawab": [
+        "To indicate that recovery is still possible"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "A bleached coral is not necessarily dead and may recover if the stress is brief."
+      },
+      "bahas": {
+        "id": "Penulis menekankan bahwa karang bisa pulih bila stresnya singkat. Pemutihan tetap berbahaya karena stres panjang membuatnya kelaparan.",
+        "en": "The author stresses that brief stress can be survived. Bleaching is still harmful, since long stress starves coral."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "287e427944e8d51b"
+  }
+}

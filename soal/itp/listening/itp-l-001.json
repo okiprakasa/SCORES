@@ -1,0 +1,643 @@
+{
+  "skema": 1,
+  "id": "itp-l-001",
+  "tes": [
+    "itp"
+  ],
+  "bagian": "listening",
+  "judul": "Campus Errands and Plans",
+  "tingkat": 1,
+  "menit": 7,
+  "ke": 1,
+  "status": "tayang",
+  "teks": [
+    {
+      "p": "a",
+      "jenis": "singkat",
+      "judul": "Conversation 1",
+      "suara": {
+        "Man": "am_michael",
+        "Woman": "af_heart",
+        "Narrator": "am_fenrir"
+      },
+      "isi": "Man: Are you coming to the study group tonight? It starts at seven.\nWoman: I'd love to, but I have to work a double shift at the dining hall, so count me out this time.\nNarrator: What does the woman mean?\n(jeda 12)",
+      "detik": 23.2,
+      "waktu": [
+        0,
+        4.1,
+        9.6,
+        10.8
+      ]
+    },
+    {
+      "p": "b",
+      "jenis": "singkat",
+      "judul": "Conversation 2",
+      "suara": {
+        "Man": "am_puck",
+        "Woman": "af_bella",
+        "Narrator": "am_fenrir"
+      },
+      "isi": "Woman: I can't get this printer to work, and my paper is due in an hour.\nMan: Why don't you try the one on the second floor of the library? It's usually free.\nNarrator: What does the man suggest the woman do?\n(jeda 12)",
+      "detik": 23.5,
+      "waktu": [
+        0,
+        4.2,
+        9.1,
+        11.1
+      ]
+    },
+    {
+      "p": "c",
+      "jenis": "singkat",
+      "judul": "Conversation 3",
+      "suara": {
+        "Man": "am_michael",
+        "Woman": "af_sarah",
+        "Narrator": "am_fenrir"
+      },
+      "isi": "Man: That chemistry midterm was a lot harder than I expected.\nWoman: You can say that again. I didn't even get to the last page.\nNarrator: What does the woman mean?\n(jeda 12)",
+      "detik": 21.7,
+      "waktu": [
+        0,
+        4.4,
+        8.1,
+        9.3
+      ]
+    },
+    {
+      "p": "d",
+      "jenis": "singkat",
+      "judul": "Conversation 4",
+      "suara": {
+        "Man": "am_puck",
+        "Woman": "af_kore",
+        "Narrator": "am_fenrir"
+      },
+      "isi": "Woman: Did you remember to return those books? They were due yesterday.\nMan: Oh, no. It completely slipped my mind. I'd better run over there right now.\nNarrator: What will the man probably do next?\n(jeda 12)",
+      "detik": 22.8,
+      "waktu": [
+        0,
+        3.9,
+        8.6,
+        10.4
+      ]
+    },
+    {
+      "p": "e",
+      "jenis": "singkat",
+      "judul": "Conversation 5",
+      "suara": {
+        "Man": "am_michael",
+        "Woman": "af_heart",
+        "Narrator": "am_fenrir"
+      },
+      "isi": "Man: Do you want to take the bus downtown, or should we walk?\nWoman: It's such a beautiful day. Let's stretch our legs.\nNarrator: What does the woman mean?\n(jeda 12)",
+      "detik": 20.5,
+      "waktu": [
+        0,
+        3.6,
+        6.9,
+        8.1
+      ]
+    },
+    {
+      "p": "f",
+      "jenis": "singkat",
+      "judul": "Conversation 6",
+      "suara": {
+        "Man": "am_puck",
+        "Woman": "af_bella",
+        "Narrator": "am_fenrir"
+      },
+      "isi": "Woman: I heard you're looking for a roommate. Have you found anyone yet?\nMan: Not yet. I put up a notice last week, but so far nobody has called.\nNarrator: What does the man mean?\n(jeda 12)",
+      "detik": 21.6,
+      "waktu": [
+        0,
+        3.7,
+        8,
+        9.2
+      ]
+    },
+    {
+      "p": "g",
+      "jenis": "singkat",
+      "judul": "Conversation 7",
+      "suara": {
+        "Man": "am_michael",
+        "Woman": "af_sarah",
+        "Narrator": "am_fenrir"
+      },
+      "isi": "Man: I'm really sorry, but I spilled some coffee on your lecture notes.\nWoman: Don't worry about it. I've already typed them up on my computer.\nNarrator: What does the woman mean?\n(jeda 12)",
+      "detik": 21.9,
+      "waktu": [
+        0,
+        4.4,
+        8.3,
+        9.5
+      ]
+    },
+    {
+      "p": "h",
+      "jenis": "singkat",
+      "judul": "Conversation 8",
+      "suara": {
+        "Man": "am_puck",
+        "Woman": "af_kore",
+        "Narrator": "am_fenrir"
+      },
+      "isi": "Woman: Are you still planning to take Professor Grant's history seminar?\nMan: I was, until I saw the reading list. Now I'm having second thoughts.\nNarrator: What does the man mean?\n(jeda 12)",
+      "detik": 21.6,
+      "waktu": [
+        0,
+        3.9,
+        8.1,
+        9.2
+      ]
+    },
+    {
+      "p": "i",
+      "jenis": "singkat",
+      "judul": "Conversation 9",
+      "suara": {
+        "Man": "am_michael",
+        "Woman": "af_heart",
+        "Narrator": "am_fenrir"
+      },
+      "isi": "Man: The museum trip is Saturday. Should I buy our tickets today?\nWoman: Hold off until tomorrow. My cousin might have some free passes for us.\nNarrator: What does the woman suggest the man do?\n(jeda 12)",
+      "detik": 23.1,
+      "waktu": [
+        0,
+        4.3,
+        8.8,
+        10.7
+      ]
+    },
+    {
+      "p": "j",
+      "jenis": "singkat",
+      "judul": "Conversation 10",
+      "suara": {
+        "Man": "am_puck",
+        "Woman": "af_bella",
+        "Narrator": "am_fenrir"
+      },
+      "isi": "Woman: How was the concert last night? I heard the orchestra was wonderful.\nMan: I wouldn't know. I ended up staying home with a bad cold.\nNarrator: What can be inferred about the man?\n(jeda 12)",
+      "detik": 22,
+      "waktu": [
+        0,
+        4.5,
+        7.9,
+        9.6
+      ]
+    },
+    {
+      "p": "k",
+      "jenis": "singkat",
+      "judul": "Conversation 11",
+      "suara": {
+        "Man": "am_michael",
+        "Woman": "af_sarah",
+        "Narrator": "am_fenrir"
+      },
+      "isi": "Man: Could you give me a hand with these boxes? I need to get them up to my dorm room.\nWoman: Sure. Just let me put my bag down first.\nNarrator: What does the woman mean?\n(jeda 12)",
+      "detik": 21.7,
+      "waktu": [
+        0,
+        5.3,
+        8.1,
+        9.3
+      ]
+    },
+    {
+      "p": "l",
+      "jenis": "singkat",
+      "judul": "Conversation 12",
+      "suara": {
+        "Man": "am_puck",
+        "Woman": "af_kore",
+        "Narrator": "am_fenrir"
+      },
+      "isi": "Woman: I've been staring at this math problem for an hour, and I still can't solve it.\nMan: Maybe you should sleep on it and look at it again in the morning.\nNarrator: What does the man suggest the woman do?\n(jeda 12)",
+      "detik": 22.6,
+      "waktu": [
+        0,
+        4.8,
+        8.3,
+        10.2
+      ]
+    },
+    {
+      "p": "m",
+      "jenis": "singkat",
+      "judul": "Conversation 13",
+      "suara": {
+        "Man": "am_michael",
+        "Woman": "af_heart",
+        "Narrator": "am_fenrir"
+      },
+      "isi": "Man: This sweater was on sale at the mall. I only paid ten dollars for it.\nWoman: Only ten dollars? What a bargain!\nNarrator: What does the woman mean?\n(jeda 12)",
+      "detik": 21,
+      "waktu": [
+        0,
+        4.9,
+        7.4,
+        8.6
+      ]
+    },
+    {
+      "p": "n",
+      "jenis": "singkat",
+      "judul": "Conversation 14",
+      "suara": {
+        "Man": "am_puck",
+        "Woman": "af_bella",
+        "Narrator": "am_fenrir"
+      },
+      "isi": "Woman: Is Tom going to help us set up for the science fair?\nMan: He said he would, and when Tom gives his word, you can count on it.\nNarrator: What does the man mean?\n(jeda 12)",
+      "detik": 20.6,
+      "waktu": [
+        0,
+        3.1,
+        7,
+        8.2
+      ]
+    },
+    {
+      "p": "o",
+      "jenis": "singkat",
+      "judul": "Conversation 15",
+      "suara": {
+        "Man": "am_michael",
+        "Woman": "af_sarah",
+        "Narrator": "am_fenrir"
+      },
+      "isi": "Man: I think I'll drop by Professor Alvarez's office this afternoon.\nWoman: You might want to wait. She only holds office hours on Mondays and Wednesdays, and today's Thursday.\nNarrator: What does the woman mean?\n(jeda 12)",
+      "detik": 24.4,
+      "waktu": [
+        0,
+        4.6,
+        10.8,
+        12
+      ]
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "pilihan",
+      "p": "a",
+      "tanya": "What does the woman mean?",
+      "pilihan": [
+        "She will count the people who come.",
+        "She cannot join the group tonight.",
+        "She will arrive a little after seven.",
+        "She wants to meet in the dining hall."
+      ],
+      "jawab": [
+        "She cannot join the group tonight."
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "count me out this time"
+      },
+      "bahas": {
+        "id": "Ungkapan \"count me out\" berarti jangan memasukkan saya; ia harus bekerja. Kata \"count\" tidak berarti ia akan menghitung orang.",
+        "en": "\"Count me out\" means she will not take part because she has to work. It has nothing to do with counting people."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "pilihan",
+      "p": "b",
+      "tanya": "What does the man suggest the woman do?",
+      "pilihan": [
+        "Ask to hand in her paper later.",
+        "Repair the printer on the second floor.",
+        "Look for a printer that costs less.",
+        "Use a printer in the library."
+      ],
+      "jawab": [
+        "Use a printer in the library."
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "try the one on the second floor of the library"
+      },
+      "bahas": {
+        "id": "Ia menyarankan mencoba printer lain di lantai dua perpustakaan. Kata \"free\" berarti printer itu sedang tidak dipakai, bukan soal biaya.",
+        "en": "He suggests trying another printer in the library. \"Free\" here means not in use, not less expensive."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "pilihan",
+      "p": "c",
+      "tanya": "What does the woman mean?",
+      "pilihan": [
+        "She agrees that the test was hard.",
+        "She wants the man to repeat himself.",
+        "She did not hear what the man said.",
+        "She finished the test before he did."
+      ],
+      "jawab": [
+        "She agrees that the test was hard."
+      ],
+      "bukti": {
+        "p": "c",
+        "kutip": "You can say that again."
+      },
+      "bahas": {
+        "id": "\"You can say that again\" adalah cara menyatakan setuju sepenuhnya. Ungkapan itu bukan permintaan untuk mengulang.",
+        "en": "\"You can say that again\" expresses strong agreement. It is not a request to repeat anything."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "pilihan",
+      "p": "d",
+      "tanya": "What will the man probably do next?",
+      "pilihan": [
+        "Go for a run around the campus.",
+        "Borrow more books for his class.",
+        "Take the books back to the library.",
+        "Ask her to remind him tomorrow."
+      ],
+      "jawab": [
+        "Take the books back to the library."
+      ],
+      "bukti": {
+        "p": "d",
+        "kutip": "I'd better run over there right now."
+      },
+      "bahas": {
+        "id": "Ia lupa mengembalikan buku dan akan segera ke sana. \"Run over there\" berarti pergi cepat, bukan berolahraga lari.",
+        "en": "He forgot and will go right away to return the books. \"Run over there\" means hurry there, not go jogging."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "pilihan",
+      "p": "e",
+      "tanya": "What does the woman mean?",
+      "pilihan": [
+        "She would rather walk downtown.",
+        "She wants a seat with more legroom.",
+        "She needs to exercise before the bus.",
+        "Her legs are too tired for walking."
+      ],
+      "jawab": [
+        "She would rather walk downtown."
+      ],
+      "bukti": {
+        "p": "e",
+        "kutip": "Let's stretch our legs."
+      },
+      "bahas": {
+        "id": "\"Stretch our legs\" berarti berjalan kaki. Ia tidak sedang meminta ruang kaki yang lebih luas di bus.",
+        "en": "\"Stretch our legs\" means take a walk. She is not asking for more legroom on the bus."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "pilihan",
+      "p": "f",
+      "tanya": "What does the man mean?",
+      "pilihan": [
+        "He did not notice the woman's call.",
+        "He has decided to live by himself.",
+        "He is still searching for a roommate.",
+        "Someone moved in with him last week."
+      ],
+      "jawab": [
+        "He is still searching for a roommate."
+      ],
+      "bukti": {
+        "p": "f",
+        "kutip": "so far nobody has called"
+      },
+      "bahas": {
+        "id": "Belum ada yang menelepon, jadi ia masih mencari. \"Notice\" di sini berarti pengumuman, bukan memperhatikan.",
+        "en": "Nobody has answered yet, so he is still looking. \"Notice\" means an announcement he posted."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "pilihan",
+      "p": "g",
+      "tanya": "What does the woman mean?",
+      "pilihan": [
+        "The man should type the notes for her.",
+        "She is worried about her computer.",
+        "The man owes her a cup of coffee.",
+        "The damaged notes are not a problem."
+      ],
+      "jawab": [
+        "The damaged notes are not a problem."
+      ],
+      "bukti": {
+        "p": "g",
+        "kutip": "I've already typed them up on my computer."
+      },
+      "bahas": {
+        "id": "Ia sudah punya salinan ketikan, jadi catatan yang terkena kopi tidak menjadi masalah. Ia tidak meminta laki-laki itu mengetik.",
+        "en": "She already has a typed copy, so the spill does not matter. She does not ask him to type anything."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "pilihan",
+      "p": "h",
+      "tanya": "What does the man mean?",
+      "pilihan": [
+        "He has thought of a second course.",
+        "He is no longer sure about the course.",
+        "He is taking the seminar once again.",
+        "He has finished the reading list."
+      ],
+      "jawab": [
+        "He is no longer sure about the course."
+      ],
+      "bukti": {
+        "p": "h",
+        "kutip": "Now I'm having second thoughts."
+      },
+      "bahas": {
+        "id": "\"Having second thoughts\" berarti mulai ragu. Kata \"second\" tidak berarti mata kuliah kedua atau mengulang.",
+        "en": "\"Having second thoughts\" means he is now doubtful. It does not refer to a second course."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "pilihan",
+      "p": "i",
+      "tanya": "What does the woman suggest the man do?",
+      "pilihan": [
+        "Wait before buying the tickets.",
+        "Keep the tickets for her cousin.",
+        "Give her cousin a free pass.",
+        "Visit the museum tomorrow."
+      ],
+      "jawab": [
+        "Wait before buying the tickets."
+      ],
+      "bukti": {
+        "p": "i",
+        "kutip": "Hold off until tomorrow."
+      },
+      "bahas": {
+        "id": "\"Hold off\" berarti menunda, karena mungkin ada tiket gratis. Ia tidak meminta tiket disimpan untuk sepupunya.",
+        "en": "\"Hold off\" means wait, since they may get free passes. She does not ask him to hold tickets for anyone."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "pilihan",
+      "p": "j",
+      "tanya": "What can be inferred about the man?",
+      "pilihan": [
+        "He did not enjoy the orchestra.",
+        "He caught a cold at the concert.",
+        "He heard the concert from home.",
+        "He did not go to the concert."
+      ],
+      "jawab": [
+        "He did not go to the concert."
+      ],
+      "bukti": {
+        "p": "j",
+        "kutip": "I ended up staying home with a bad cold."
+      },
+      "bahas": {
+        "id": "Ia tinggal di rumah karena pilek, jadi ia tidak menonton. \"I wouldn't know\" berarti ia tidak bisa menilai, bukan tidak menyukainya.",
+        "en": "He stayed home sick, so he did not attend. \"I wouldn't know\" means he cannot judge, not that he disliked it."
+      }
+    },
+    {
+      "id": 11,
+      "jenis": "pilihan",
+      "p": "k",
+      "tanya": "What does the woman mean?",
+      "pilihan": [
+        "She wants the man to hold her bag.",
+        "She is willing to help with the boxes.",
+        "She will put the boxes in her bag.",
+        "Her hands are too full to help him."
+      ],
+      "jawab": [
+        "She is willing to help with the boxes."
+      ],
+      "bukti": {
+        "p": "k",
+        "kutip": "Sure. Just let me put my bag down first."
+      },
+      "bahas": {
+        "id": "\"Sure\" menunjukkan ia bersedia membantu setelah meletakkan tasnya. Ia tidak meminta laki-laki itu memegang tas.",
+        "en": "\"Sure\" shows she will help once she puts her bag down. She does not ask him to hold it."
+      }
+    },
+    {
+      "id": 12,
+      "jenis": "pilihan",
+      "p": "l",
+      "tanya": "What does the man suggest the woman do?",
+      "pilihan": [
+        "Keep her math book under her pillow.",
+        "Work on the problem all night long.",
+        "Come back to the problem tomorrow.",
+        "Get someone else to solve it for her."
+      ],
+      "jawab": [
+        "Come back to the problem tomorrow."
+      ],
+      "bukti": {
+        "p": "l",
+        "kutip": "sleep on it and look at it again in the morning"
+      },
+      "bahas": {
+        "id": "\"Sleep on it\" berarti menunda sampai besok agar pikiran segar. Ungkapan itu tidak dimaksudkan secara harfiah soal buku.",
+        "en": "\"Sleep on it\" means put it aside until the next day. It has nothing to do with sleeping on a book."
+      }
+    },
+    {
+      "id": 13,
+      "jenis": "pilihan",
+      "p": "m",
+      "tanya": "What does the woman mean?",
+      "pilihan": [
+        "The man got a very good price.",
+        "The sweater was not worth the money.",
+        "The man should have bargained more.",
+        "She would like to borrow the sweater."
+      ],
+      "jawab": [
+        "The man got a very good price."
+      ],
+      "bukti": {
+        "p": "m",
+        "kutip": "What a bargain!"
+      },
+      "bahas": {
+        "id": "\"What a bargain\" berarti harganya sangat murah dibanding nilainya. Ia tidak menyuruh laki-laki itu menawar.",
+        "en": "\"What a bargain\" means it was a great deal. She is not telling him to negotiate."
+      }
+    },
+    {
+      "id": 14,
+      "jenis": "pilihan",
+      "p": "n",
+      "tanya": "What does the man mean?",
+      "pilihan": [
+        "Tom will count the science projects.",
+        "Tom gave the man a message to pass on.",
+        "Tom is not certain that he can come.",
+        "Tom will surely keep his promise."
+      ],
+      "jawab": [
+        "Tom will surely keep his promise."
+      ],
+      "bukti": {
+        "p": "n",
+        "kutip": "when Tom gives his word, you can count on it"
+      },
+      "bahas": {
+        "id": "\"Gives his word\" berarti berjanji, dan \"count on it\" berarti bisa diandalkan. Ini bukan tentang menghitung atau menyampaikan pesan.",
+        "en": "\"Gives his word\" means promises, and you can \"count on\" it. It is not about counting or messages."
+      }
+    },
+    {
+      "id": 15,
+      "jenis": "pilihan",
+      "p": "o",
+      "tanya": "What does the woman mean?",
+      "pilihan": [
+        "The man should visit on Thursdays.",
+        "The professor has moved to a new office.",
+        "The professor is probably not there today.",
+        "The man will have to wait outside."
+      ],
+      "jawab": [
+        "The professor is probably not there today."
+      ],
+      "bukti": {
+        "p": "o",
+        "kutip": "She only holds office hours on Mondays and Wednesdays, and today's Thursday."
+      },
+      "bahas": {
+        "id": "Hari ini Kamis, di luar jam konsultasi, jadi dosennya kemungkinan tidak ada. Kamis justru bukan harinya.",
+        "en": "Today is not one of the professor's office-hour days. Thursday is exactly when she does not hold them."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "8524b6a238295277",
+    "didengar": "mesin 2026-12-24"
+  },
+  "audio": {
+    "kb": 1952,
+    "sidik": "af83174126560b67"
+  }
+}

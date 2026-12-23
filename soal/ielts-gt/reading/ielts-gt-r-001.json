@@ -1,0 +1,304 @@
+{
+  "skema": 1,
+  "id": "ielts-gt-r-001",
+  "tes": [
+    "ielts-gt"
+  ],
+  "bagian": "reading",
+  "ke": 1,
+  "judul": "Aqua Centre and Weekend Courses",
+  "tingkat": 1,
+  "menit": 20,
+  "status": "tayang",
+  "teks": [
+    {
+      "p": "a",
+      "jenis": "praktis",
+      "judul": "Harbourside Aqua Centre",
+      "isi": "Come for a swim, a class or simply a warm shower after your run. The centre has a 25-metre main pool with six lanes, a shallow teaching pool and a small steam room.\n\nOpening hours\nMonday to Friday: 6.30 am to 9.30 pm\nSaturday and Sunday: 8 am to 6 pm\nOn public holidays we follow weekend hours. The centre is closed on 25 December only.\n\nSessions\n• Lane swimming: every morning until 9 am. All lanes are divided by speed, and floats and inflatables are not allowed.\n• Family splash: Saturdays and Sundays, 1 pm to 4 pm. The large inflatable course is set up in the main pool. Children must pass a 25-metre swim test before using it, even if they hold a certificate from another pool.\n• Quiet swim: Wednesdays, 7.30 pm to 9 pm. The music is switched off and the lights are turned down.\n\nPrices\nAdult £6.20, child (5 to 15) £3.80, under-5s free. Students and people over 65 pay the child price on weekdays before 4 pm, on showing a card. A monthly pass costs £34 and covers all swimming sessions, but not lessons or the steam room.\n\nBooking\nYou can simply turn up for lane swimming. Family splash sessions fill quickly and must be booked online, up to seven days in advance. If you cannot come, cancel at least two hours before the start and the money will be returned to your account. Later cancellations are not refunded.\n\nPool rules\nChildren under 8 must be accompanied in the water by an adult aged 18 or over. One adult may look after no more than two of them. Lockers take a £1 coin, which you get back. Photographs may not be taken anywhere in the pool area or changing rooms. Please shower before swimming. Food is allowed only in the café on the first floor, which is also open to people who are not swimming."
+    },
+    {
+      "p": "b",
+      "jenis": "praktis",
+      "judul": "Five weekend courses",
+      "isi": "Millbrook Weekend Courses\nAll courses run at the Old Dairy Arts Centre. Book at the front desk or by phone.\n\nA  Bread for Beginners\nOne Saturday, 9.30 am to 3.30 pm. £48, including flour and all other ingredients. Learn to mix, knead and shape three kinds of loaf, and take them home still warm. Please bring a tea towel and a large bag. Not suitable for anyone with a wheat allergy. Under-16s cannot attend.\n\nB  Phone Photography\nTwo Sunday mornings. £30. All you need is your own phone with a camera. The first week covers light and framing indoors; on the second we walk along the canal, so dress for the weather. Open to anyone aged 12 and over. Those under 16 must come with a paying adult.\n\nC  Repair Your Bike\nOne Sunday, 10 am to 4 pm. £35. Fix punctures, adjust brakes and replace a chain. Bring your own bicycle, or borrow one of ours if you tell us when you book. Tools are provided. Lunch is included in the price.\n\nD  Watercolour Gardens\nThree Saturday afternoons. £54. Paint outdoors in the walled garden, or in the studio if it rains. The fee does not cover paints and brushes; a list will be sent to you. Some experience of drawing is helpful but not essential. At the end, everyone's best picture is shown in the centre's entrance hall for a month.\n\nE  First Aid for Families\nOne Saturday, 10 am to 1 pm. Free to residents of Millbrook; £15 for others. Practise what to do when someone is choking, burned or unconscious. This is an introduction only and does not lead to a certificate. Parents may bring babies under one."
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "petunjuk": "Do the following statements agree with the information given in the notice about the aqua centre? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this."
+    },
+    {
+      "id": "b",
+      "petunjuk": "Look at the five weekend courses, A to E. For which course are the following statements true? You may use any letter more than once.",
+      "pilihan": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "p": "a",
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "The centre stays open on every public holiday except Christmas Day.",
+      "jawab": [
+        "TRUE"
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "The centre is closed on 25 December only."
+      },
+      "bahas": {
+        "id": "Benar: hanya tanggal 25 Desember pusat ini tutup, sedangkan hari libur lain mengikuti jam akhir pekan.",
+        "en": "True: 25 December is the only day the centre closes; other public holidays follow weekend hours."
+      }
+    },
+    {
+      "id": 2,
+      "p": "a",
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "A child with a swimming certificate from elsewhere can use the inflatable course without being tested.",
+      "jawab": [
+        "FALSE"
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "Children must pass a 25-metre swim test before using it, even if they hold a certificate from another pool."
+      },
+      "bahas": {
+        "id": "Salah: anak tetap harus lulus tes renang 25 meter walaupun punya sertifikat dari kolam lain.",
+        "en": "False: children must pass the test even if they hold a certificate from another pool."
+      }
+    },
+    {
+      "id": 3,
+      "p": "a",
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "Quiet swim sessions are the least crowded sessions of the week.",
+      "jawab": [
+        "NOT GIVEN"
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "The music is switched off and the lights are turned down."
+      },
+      "bahas": {
+        "id": "Pengumuman hanya menyebut musik dimatikan dan lampu diredupkan, bukan seberapa ramai sesinya.",
+        "en": "The notice mentions no music and low lights, but says nothing about how many people come."
+      }
+    },
+    {
+      "id": 4,
+      "p": "a",
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "A student swimming on a Saturday morning pays the same price as a child.",
+      "jawab": [
+        "FALSE"
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "Students and people over 65 pay the child price on weekdays before 4 pm, on showing a card."
+      },
+      "bahas": {
+        "id": "Salah: harga anak untuk pelajar hanya berlaku pada hari kerja sebelum pukul 16.00.",
+        "en": "False: students get the child price only on weekdays before 4 pm."
+      }
+    },
+    {
+      "id": 5,
+      "p": "a",
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "Holders of a monthly pass must pay extra to use the steam room.",
+      "jawab": [
+        "TRUE"
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "covers all swimming sessions, but not lessons or the steam room"
+      },
+      "bahas": {
+        "id": "Benar: kartu bulanan tidak mencakup ruang uap.",
+        "en": "True: the monthly pass does not cover the steam room."
+      }
+    },
+    {
+      "id": 6,
+      "p": "a",
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "An adult may take three six-year-old children into the water.",
+      "jawab": [
+        "FALSE"
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "One adult may look after no more than two of them."
+      },
+      "bahas": {
+        "id": "Salah: satu orang dewasa paling banyak mendampingi dua anak di bawah 8 tahun.",
+        "en": "False: one adult may look after no more than two children under 8."
+      }
+    },
+    {
+      "id": 7,
+      "p": "a",
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "Prices in the café are lower for people who have been swimming.",
+      "jawab": [
+        "NOT GIVEN"
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "the café on the first floor, which is also open to people who are not swimming"
+      },
+      "bahas": {
+        "id": "Kafe disebut terbuka juga untuk yang tidak berenang, tetapi harganya tidak dibahas.",
+        "en": "The notice says non-swimmers may use the café but gives no information about its prices."
+      }
+    },
+    {
+      "id": 8,
+      "p": "b",
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "You can get the use of the main piece of equipment if you ask in advance.",
+      "jawab": [
+        "C"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "Bring your own bicycle, or borrow one of ours if you tell us when you book."
+      },
+      "bahas": {
+        "id": "Kursus C meminjamkan sepeda bila Anda memberi tahu saat mendaftar. Di B, ponsel harus milik sendiri.",
+        "en": "Course C lends a bicycle if you ask when booking. In B you need your own phone."
+      }
+    },
+    {
+      "id": 9,
+      "p": "b",
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "Your work will be on public display afterwards.",
+      "jawab": [
+        "D"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "everyone's best picture is shown in the centre's entrance hall for a month"
+      },
+      "bahas": {
+        "id": "Di kursus D, gambar terbaik setiap peserta dipajang di lobi selama sebulan.",
+        "en": "In course D each person's best picture is shown in the entrance hall."
+      }
+    },
+    {
+      "id": 10,
+      "p": "b",
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "The price depends on where you live.",
+      "jawab": [
+        "E"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "Free to residents of Millbrook; £15 for others."
+      },
+      "bahas": {
+        "id": "Kursus E gratis bagi warga Millbrook, sedangkan yang lain membayar.",
+        "en": "Course E is free for Millbrook residents but costs £15 for others."
+      }
+    },
+    {
+      "id": 11,
+      "p": "b",
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "A meal is provided as part of the fee.",
+      "jawab": [
+        "C"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "Lunch is included in the price."
+      },
+      "bahas": {
+        "id": "Hanya kursus C yang menyebut makan siang termasuk. A hanya menyediakan bahan roti.",
+        "en": "Only course C includes lunch. Course A includes ingredients, not a meal."
+      }
+    },
+    {
+      "id": 12,
+      "p": "b",
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "You will be told later what you need to get.",
+      "jawab": [
+        "D"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "a list will be sent to you"
+      },
+      "bahas": {
+        "id": "Peserta kursus D akan dikirimi daftar cat dan kuas yang harus disiapkan. Di A, barang yang perlu dibawa sudah disebut di iklan.",
+        "en": "Course D sends a list of the paints and brushes to get. In A the things to bring are already named in the notice."
+      }
+    },
+    {
+      "id": 13,
+      "p": "b",
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "Part of the course takes place away from the arts centre.",
+      "jawab": [
+        "B"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "on the second we walk along the canal"
+      },
+      "bahas": {
+        "id": "Minggu kedua kursus B berupa jalan kaki menyusuri kanal. Taman berdinding di D tidak disebut berada di luar pusat seni.",
+        "en": "In the second week of course B the group walks along the canal."
+      }
+    },
+    {
+      "id": 14,
+      "p": "b",
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "Young teenagers may join if an adult enrols with them.",
+      "jawab": [
+        "B"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "Those under 16 must come with a paying adult."
+      },
+      "bahas": {
+        "id": "Kursus B menerima usia 12 tahun ke atas, dengan syarat yang di bawah 16 datang bersama orang dewasa yang membayar. A sama sekali tidak menerima di bawah 16.",
+        "en": "Course B takes under-16s with a paying adult. Course A does not take them at all."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "aa2bdafc9031d868"
+  }
+}

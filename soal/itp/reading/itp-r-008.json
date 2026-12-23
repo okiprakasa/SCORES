@@ -1,0 +1,262 @@
+{
+  "skema": 1,
+  "id": "itp-r-008",
+  "tes": [
+    "itp"
+  ],
+  "bagian": "reading",
+  "judul": "The Erie Canal",
+  "tingkat": 2,
+  "menit": 11,
+  "status": "tayang",
+  "teks": [
+    {
+      "p": "1",
+      "isi": "In the early nineteenth century, moving heavy goods overland in the United States was slow and expensive. Farmers west of the Appalachian Mountains had difficulty sending their crops to eastern markets. A waterway across New York State, linking the Hudson River with Lake Erie, offered a possible answer. DeWitt Clinton became its leading champion, but critics objected to the enormous cost and to the taxes and loans it would require. The state legislature finally approved the project in April 1817."
+    },
+    {
+      "p": "2",
+      "isi": "The task was daunting. The canal was to stretch 363 miles, far longer than any canal previously built in the country. Few of those in charge had formal training in engineering, so they had to learn on the job. More than 9,000 laborers dug the channel, relying on their own muscles and on animals. Because the land rose several hundred feet between the river and the lake, the builders needed dozens of locks, enclosed chambers in which the water level could be raised or lowered to move boats up or down."
+    },
+    {
+      "p": "3",
+      "isi": "After eight years of construction, the canal opened in 1825. Clinton, by then governor, traveled along it aboard a boat called the Seneca Chief. To celebrate the new connection, water from Lake Erie was later poured into the Atlantic Ocean."
+    },
+    {
+      "p": "4",
+      "isi": "The results exceeded many expectations. Shipping costs fell sharply, so that farmers could reach distant buyers and inland families could afford goods that had once been out of reach. Tolls paid back the cost of construction within nine years. New York City, at the southern end of the Hudson, soon became the busiest port in the nation. The canal's success also encouraged other states to build canals, though many of these proved far less profitable."
+    }
+  ],
+  "sumber": [
+    "https://www.canals.ny.gov/About/History",
+    "https://billofrightsinstitute.org/essays/the-building-of-the-erie-canal/"
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "pilihan",
+      "tanya": "What is the main idea of the passage?",
+      "pilihan": [
+        "Canals were the only practical form of transportation in early America",
+        "DeWitt Clinton owed his career as governor to skilled engineers",
+        "Farmers west of the mountains opposed the building of a canal",
+        "A difficult and disputed canal project brought large economic rewards"
+      ],
+      "jawab": [
+        "A difficult and disputed canal project brought large economic rewards"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "The results exceeded many expectations."
+      },
+      "bahas": {
+        "id": "Bacaan mengikuti proyek yang diperdebatkan dan sulit, lalu manfaat ekonominya yang besar. Petani justru diuntungkan, bukan menentang.",
+        "en": "The passage follows a disputed, difficult project to its large economic payoff. Farmers benefited and are not said to oppose it."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "pilihan",
+      "tanya": "According to paragraph 1, why did some people oppose the canal?",
+      "pilihan": [
+        "They thought it would cost too much",
+        "They preferred a route through another state",
+        "They feared it would harm farming",
+        "They believed the Hudson was too shallow"
+      ],
+      "jawab": [
+        "They thought it would cost too much"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "critics objected to the enormous cost and to the taxes and loans it would require"
+      },
+      "bahas": {
+        "id": "Para pengkritik keberatan pada biaya besar serta pajak dan pinjaman yang dibutuhkan. Alasan lain tidak disebut.",
+        "en": "Critics objected to the cost and the taxes and loans needed. No other reason is given."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "pilihan",
+      "tanya": "The word \"champion\" in paragraph 1 is closest in meaning to",
+      "pilihan": [
+        "winner",
+        "designer",
+        "supporter",
+        "opponent"
+      ],
+      "jawab": [
+        "supporter"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "DeWitt Clinton became its leading champion"
+      },
+      "bahas": {
+        "id": "\"Champion\" di sini berarti pembela atau pendukung suatu gagasan. \"Winner\" adalah arti yang dipakai dalam perlombaan.",
+        "en": "Here \"champion\" means an advocate of an idea. \"Winner\" is the sports sense."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "pilihan",
+      "tanya": "The word \"daunting\" in paragraph 2 is closest in meaning to",
+      "pilihan": [
+        "surprising",
+        "intimidating",
+        "dangerous",
+        "tedious"
+      ],
+      "jawab": [
+        "intimidating"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "The task was daunting."
+      },
+      "bahas": {
+        "id": "\"Daunting\" berarti terasa berat dan menggentarkan karena besarnya. Kalimat sesudahnya menekankan skala dan minimnya pengalaman, bukan kebosanan atau bahaya.",
+        "en": "\"Daunting\" means intimidating because of difficulty. The following sentences stress scale and inexperience, not boredom or danger."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "pilihan",
+      "tanya": "The word \"they\" in the phrase \"so they had to learn on the job\" in paragraph 2 refers to",
+      "pilihan": [
+        "those in charge",
+        "the laborers' animals",
+        "earlier canals",
+        "the locks"
+      ],
+      "jawab": [
+        "those in charge"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "Few of those in charge had formal training in engineering, so they had to learn on the job."
+      },
+      "bahas": {
+        "id": "\"They\" merujuk pada para penanggung jawab proyek yang tidak dididik sebagai insinyur. Pekerja dan hewan baru disebut sesudahnya.",
+        "en": "\"They\" refers to those in charge, who lacked engineering training. Laborers and animals come afterward."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "pilihan",
+      "tanya": "According to paragraph 2, what was the purpose of the locks?",
+      "pilihan": [
+        "To stop water from leaking into nearby farms",
+        "To collect tolls from the owners of boats",
+        "To protect laborers while they were digging",
+        "To move boats between different water levels"
+      ],
+      "jawab": [
+        "To move boats between different water levels"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "enclosed chambers in which the water level could be raised or lowered to move boats up or down"
+      },
+      "bahas": {
+        "id": "Pintu air adalah ruang tempat permukaan air dinaikkan atau diturunkan agar kapal bisa naik turun. Pemungutan tol tidak dikaitkan dengan pintu air.",
+        "en": "Locks raise or lower water so boats can move up or down. Toll collection is not linked to them."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "pilihan",
+      "tanya": "Which of the following is NOT mentioned as a feature of the canal's construction?",
+      "pilihan": [
+        "The work of animals",
+        "The building of many locks",
+        "The use of steam-powered digging machines",
+        "The limited training of those in charge"
+      ],
+      "jawab": [
+        "The use of steam-powered digging machines"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "More than 9,000 laborers dug the channel, relying on their own muscles and on animals."
+      },
+      "bahas": {
+        "id": "Mesin gali bertenaga uap tidak disebut; penggalian memakai tenaga manusia dan hewan. Tiga hal lain ada di paragraf 2.",
+        "en": "No steam machines are mentioned; digging used human and animal power. The other three appear in paragraph 2."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "pilihan",
+      "tanya": "Why does the author mention that lake water was poured into the ocean?",
+      "pilihan": [
+        "To show how the water level in the locks was controlled",
+        "To describe how the new link was celebrated",
+        "To explain why the port of New York flooded",
+        "To prove that the canal carried salt water inland"
+      ],
+      "jawab": [
+        "To describe how the new link was celebrated"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "To celebrate the new connection, water from Lake Erie was later poured into the Atlantic Ocean."
+      },
+      "bahas": {
+        "id": "Tindakan itu adalah upacara simbolis untuk merayakan hubungan baru antara danau dan laut. Itu tidak berkaitan dengan cara kerja pintu air.",
+        "en": "It was a symbolic ceremony celebrating the new link between lake and sea. It has nothing to do with how locks work."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "pilihan",
+      "tanya": "It can be inferred from paragraph 4 that before the canal opened, some goods were",
+      "pilihan": [
+        "too expensive for many families living inland",
+        "forbidden to be sold outside New York City",
+        "produced only by farmers in western states",
+        "usually shipped to the interior by sea"
+      ],
+      "jawab": [
+        "too expensive for many families living inland"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "inland families could afford goods that had once been out of reach"
+      },
+      "bahas": {
+        "id": "Barang yang tadinya \"out of reach\" menjadi terjangkau setelah ongkos kirim turun. Larangan penjualan tidak disebut.",
+        "en": "Goods once \"out of reach\" became affordable when shipping costs fell. No sales ban is mentioned."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "pilihan",
+      "tanya": "What does the author say about canals built later by other states?",
+      "pilihan": [
+        "Most of them were longer than the Erie Canal",
+        "They were paid for by New York tolls",
+        "Many of them earned much less money",
+        "They quickly replaced the Erie Canal"
+      ],
+      "jawab": [
+        "Many of them earned much less money"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "though many of these proved far less profitable"
+      },
+      "bahas": {
+        "id": "Banyak kanal tersebut jauh kurang menguntungkan. Panjangnya dan sumber dananya tidak dibahas.",
+        "en": "Many proved far less profitable. Their length and funding are not discussed."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "62c679900c6150be"
+  }
+}

@@ -1,0 +1,312 @@
+{
+  "skema": 1,
+  "id": "ielts-gt-r-010",
+  "tes": [
+    "ielts-gt"
+  ],
+  "bagian": "reading",
+  "ke": 1,
+  "judul": "Recycling services and hall hire",
+  "tingkat": 2,
+  "menit": 20,
+  "status": "tayang",
+  "teks": [
+    {
+      "p": "a",
+      "jenis": "praktis",
+      "judul": "Northam District Council: recycling and bulky waste",
+      "isi": "Your two bins\nEvery household has a blue bin for recycling and a black bin for general waste. They are emptied on alternate weeks. Put your bin at the edge of your property by 6.30 a.m. on collection day, or the evening before, and take it back in by the end of the day. Collection days may change around public holidays, so check the council website in advance.\n\nWhat goes in the blue bin\n• paper and cardboard (flatten large boxes)\n• food tins and drink cans\n• plastic bottles, tubs and trays\n• glass bottles and jars\nRinse containers before you put them in. Leave the lids on plastic bottles, but take metal lids off glass jars and put them in the bin loose. Please do not put recycling in plastic bags: our sorting machines cannot open them, and the whole bag will be thrown away.\n\nNot accepted\nFood, nappies, clothing, batteries and electrical items must never go in the blue bin. Batteries can be left in the collection boxes at most supermarkets. If a blue bin contains the wrong items, the crew will attach a yellow tag and leave it unemptied. Remove the items and it will be emptied on the next recycling day.\n\nExtra waste\nWe collect only what is inside your bins with the lid closed. Households of six or more people may apply for a larger black bin at no charge.\n\nBulky items\nWe will collect furniture, mattresses and large appliances such as fridges. The charge is £25 for up to three items and £8 for each additional one, up to a maximum of six. Residents receiving certain benefits pay half price. Book online or by phone. Leave the items outside, where the crew can reach them without entering your home. We cannot take building rubble, car parts or paint.\n\nHousehold Recycling Centre\nThe centre on Mill Road is open from 9 a.m. to 5 p.m. every day except Wednesday. It is free to residents, who should bring proof of address. Vans may be used only with a permit, obtained in advance."
+    },
+    {
+      "p": "b",
+      "jenis": "praktis",
+      "judul": "Elmfield Community Hall: room hire",
+      "isi": "Our rooms\nThe Main Hall holds up to 120 people seated at tables and has a small stage. The Garden Room, which takes 30, opens onto the lawn and is popular for children's parties. The Committee Room seats 12 and has a large screen for presentations.\n\nCharges\nMain Hall: £30 an hour on weekdays and £45 an hour at weekends. Garden Room: £18 an hour. Committee Room: £12 an hour. Registered charities receive a 20 per cent discount on weekday bookings. The minimum booking is two hours. Your time must include setting up and clearing away.\n\nHow to book\nCheck the calendar on our website, then send a booking form to the Hall Manager. A date is not held for you until we have received a deposit of £50. The balance is due 14 days before your event. The deposit is returned within a week afterwards, provided that nothing has been damaged and the room has been left clean.\n\nCancelling\nIf you cancel more than 28 days ahead, all money paid is refunded. With less notice, we keep the deposit.\n\nKitchen\nThe kitchen may be used with the Main Hall for an extra £25. It has a cooker, a fridge and a dishwasher. Crockery is provided, but you must bring your own tea towels.\n\nConditions\nMusic must stop at 11 p.m., and everyone must have left by 11.30. Candles are not allowed, except those on a birthday cake. Decorations may be fixed with removable putty but never with tape, which damages the paint. There are 20 parking spaces behind the building; please ask guests not to park in Church Lane."
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "petunjuk": "Do the following statements agree with the information in the council leaflet? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this."
+    },
+    {
+      "id": "b",
+      "petunjuk": "Complete the sentences. Use ONE WORD AND/OR A NUMBER from the text for each answer."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "p": "a",
+      "tanya": "Bins may be put out on the night before they are due to be emptied.",
+      "jawab": [
+        "TRUE"
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "by 6.30 a.m. on collection day, or the evening before"
+      },
+      "bahas": {
+        "id": "Benar: tempat sampah boleh dikeluarkan malam sebelumnya.",
+        "en": "True: bins may be put out the evening before."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "p": "a",
+      "tanya": "Lids should be removed from plastic bottles before recycling.",
+      "jawab": [
+        "FALSE"
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "Leave the lids on plastic bottles, but take metal lids off glass jars"
+      },
+      "bahas": {
+        "id": "Salah: tutup botol plastik dibiarkan terpasang. Yang dilepas adalah tutup logam stoples kaca.",
+        "en": "False: lids stay on plastic bottles; it is the metal lids of glass jars that come off."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "p": "a",
+      "tanya": "A blue bin with the wrong things in it will be emptied later the same week if they are taken out.",
+      "jawab": [
+        "FALSE"
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "Remove the items and it will be emptied on the next recycling day."
+      },
+      "bahas": {
+        "id": "Salah: tempat sampah itu baru dikosongkan pada hari daur ulang berikutnya.",
+        "en": "False: it is emptied on the next recycling day, not later that week."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "p": "a",
+      "tanya": "More supermarkets now have battery collection boxes than in the past.",
+      "jawab": [
+        "NOT GIVEN"
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "Batteries can be left in the collection boxes at most supermarkets."
+      },
+      "bahas": {
+        "id": "Teks menyebut sebagian besar pasar swalayan punya kotak baterai, tetapi tidak membandingkannya dengan masa lalu.",
+        "en": "The leaflet says most supermarkets have boxes but makes no comparison with the past."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "p": "a",
+      "tanya": "Some people can have their bulky items collected for less than the usual price.",
+      "jawab": [
+        "TRUE"
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "Residents receiving certain benefits pay half price."
+      },
+      "bahas": {
+        "id": "Benar: penerima tunjangan tertentu membayar setengah harga.",
+        "en": "True: residents receiving certain benefits pay half."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "p": "a",
+      "tanya": "Bulky items are usually collected within a week of booking.",
+      "jawab": [
+        "NOT GIVEN"
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "Book online or by phone."
+      },
+      "bahas": {
+        "id": "Teks menjelaskan cara memesan, tetapi tidak menyebut berapa lama sampai barang diambil.",
+        "en": "The leaflet explains how to book but gives no waiting time."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "p": "a",
+      "tanya": "Residents can take waste to the Mill Road centre on any day of the week.",
+      "jawab": [
+        "FALSE"
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "open from 9 a.m. to 5 p.m. every day except Wednesday"
+      },
+      "bahas": {
+        "id": "Salah: pusat daur ulang tutup pada hari Rabu.",
+        "en": "False: the centre is closed on Wednesdays."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "isian",
+      "kelompok": "b",
+      "p": "b",
+      "tanya": "The room most often chosen for children's parties is the ___ Room.",
+      "batasKata": 1,
+      "angka": true,
+      "jawab": [
+        "Garden"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "The Garden Room, which takes 30, opens onto the lawn and is popular for children's parties."
+      },
+      "bahas": {
+        "id": "Garden Room disebut populer untuk pesta anak.",
+        "en": "The Garden Room is described as popular for children's parties."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "isian",
+      "kelompok": "b",
+      "p": "b",
+      "tanya": "On weekdays, ___ can hire rooms more cheaply.",
+      "batasKata": 1,
+      "angka": true,
+      "jawab": [
+        "charities"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "Registered charities receive a 20 per cent discount on weekday bookings."
+      },
+      "bahas": {
+        "id": "Badan amal terdaftar (charities) mendapat potongan 20 persen pada hari kerja.",
+        "en": "Registered charities get 20 per cent off on weekdays."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "isian",
+      "kelompok": "b",
+      "p": "b",
+      "tanya": "A room cannot be hired for less than ___ hours.",
+      "batasKata": 1,
+      "angka": true,
+      "jawab": [
+        "two",
+        "2"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "The minimum booking is two hours."
+      },
+      "bahas": {
+        "id": "Pemesanan minimal dua jam.",
+        "en": "The minimum booking is two hours."
+      }
+    },
+    {
+      "id": 11,
+      "jenis": "isian",
+      "kelompok": "b",
+      "p": "b",
+      "tanya": "To keep a date, hirers must first pay a ___.",
+      "batasKata": 1,
+      "angka": true,
+      "jawab": [
+        "deposit"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "A date is not held for you until we have received a deposit of £50."
+      },
+      "bahas": {
+        "id": "Tanggal baru disimpan setelah uang jaminan (deposit) diterima.",
+        "en": "The date is held only once the deposit has arrived."
+      }
+    },
+    {
+      "id": 12,
+      "jenis": "isian",
+      "kelompok": "b",
+      "p": "b",
+      "tanya": "A full refund is given if a booking is cancelled more than ___ days in advance.",
+      "batasKata": 1,
+      "angka": true,
+      "jawab": [
+        "28"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "If you cancel more than 28 days ahead, all money paid is refunded."
+      },
+      "bahas": {
+        "id": "Pembatalan lebih dari 28 hari sebelumnya mendapat pengembalian penuh. Angka 14 adalah batas pelunasan.",
+        "en": "A full refund needs more than 28 days' notice; 14 days is when the balance is due."
+      }
+    },
+    {
+      "id": 13,
+      "jenis": "isian",
+      "kelompok": "b",
+      "p": "b",
+      "tanya": "Crockery is supplied, but kitchen users must bring their own tea ___.",
+      "batasKata": 1,
+      "angka": true,
+      "jawab": [
+        "towels"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "Crockery is provided, but you must bring your own tea towels."
+      },
+      "bahas": {
+        "id": "Peralatan makan disediakan, tetapi lap (tea towels) harus dibawa sendiri.",
+        "en": "Crockery is provided but hirers bring their own tea towels."
+      }
+    },
+    {
+      "id": 14,
+      "jenis": "isian",
+      "kelompok": "b",
+      "p": "b",
+      "tanya": "Hirers must not use ___ to put up decorations.",
+      "batasKata": 1,
+      "angka": true,
+      "jawab": [
+        "tape"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "never with tape, which damages the paint"
+      },
+      "bahas": {
+        "id": "Selotip (tape) dilarang karena merusak cat.",
+        "en": "Tape is forbidden because it damages the paint."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "42504ff8c49996ca"
+  }
+}

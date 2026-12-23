@@ -1,0 +1,312 @@
+{
+  "skema": 1,
+  "id": "itp-s-001",
+  "tes": [
+    "itp"
+  ],
+  "bagian": "structure",
+  "ke": 1,
+  "judul": "Rivers, Planets, and Poets",
+  "tingkat": 1,
+  "menit": 9,
+  "status": "tayang",
+  "kelompok": [
+    {
+      "id": "s",
+      "petunjuk": "Choose the one word or phrase that best completes the sentence."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "The Mississippi River _______ from northern Minnesota to the Gulf of Mexico.",
+      "pilihan": [
+        "flowing",
+        "flows",
+        "to flow",
+        "which flows"
+      ],
+      "jawab": [
+        "flows"
+      ],
+      "bahas": {
+        "id": "Kalimat ini memerlukan kata kerja utama, yaitu \"flows\". Bentuk \"which flows\" menjadikannya anak kalimat sehingga kalimat utamanya tidak punya kata kerja.",
+        "en": "The sentence needs a main verb, \"flows\". \"Which flows\" would create a relative clause and leave the sentence without a main verb."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "_______ the largest planet in the solar system, has dozens of known moons.",
+      "pilihan": [
+        "Jupiter is",
+        "It is Jupiter",
+        "Although Jupiter,",
+        "Jupiter,"
+      ],
+      "jawab": [
+        "Jupiter,"
+      ],
+      "bahas": {
+        "id": "\"Jupiter,\" diikuti aposisi, lalu kata kerja utama \"has\". Jika Anda memilih \"Jupiter is\", ada dua kata kerja utama tanpa penghubung.",
+        "en": "\"Jupiter,\" is followed by an appositive and then the main verb \"has\". \"Jupiter is\" would give two main verbs with nothing to join them."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "Honeybees can tell other bees where to find food _______ performing a movement known as the waggle dance.",
+      "pilihan": [
+        "by",
+        "to",
+        "at",
+        "of"
+      ],
+      "jawab": [
+        "by"
+      ],
+      "bahas": {
+        "id": "\"By\" diikuti bentuk -ing untuk menyatakan cara. \"To\" tidak diikuti \"performing\" dengan makna ini.",
+        "en": "\"By\" plus an -ing form expresses the means. \"To\" cannot take \"performing\" with this meaning."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "The Statue of Liberty, _______ to the United States by the people of France, was dedicated in 1886.",
+      "pilihan": [
+        "gave",
+        "was given",
+        "given",
+        "giving"
+      ],
+      "jawab": [
+        "given"
+      ],
+      "bahas": {
+        "id": "Patung itu menerima tindakan, sehingga diperlukan partisip pasif \"given\". \"Was given\" menambah kata kerja utama kedua tanpa penghubung.",
+        "en": "The statue receives the action, so the past participle \"given\" is needed. \"Was given\" would add a second main verb."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "_______ water freezes, it expands by about nine percent.",
+      "pilihan": [
+        "When",
+        "During",
+        "Despite",
+        "Because of"
+      ],
+      "jawab": [
+        "When"
+      ],
+      "bahas": {
+        "id": "Diperlukan kata hubung yang dapat diikuti subjek dan kata kerja, yaitu \"when\". \"During\" hanya diikuti kata benda.",
+        "en": "A conjunction is needed before a subject and verb, so \"when\" is correct. \"During\" can only be followed by a noun phrase."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "Emily Dickinson wrote nearly 1,800 poems, but only a few of them _______ during her lifetime.",
+      "pilihan": [
+        "published",
+        "were publishing",
+        "have published",
+        "were published"
+      ],
+      "jawab": [
+        "were published"
+      ],
+      "bahas": {
+        "id": "Puisi diterbitkan oleh orang lain, jadi diperlukan bentuk pasif lampau \"were published\". \"Published\" menjadikan puisi sebagai pelaku.",
+        "en": "Poems are published by someone, so the past passive \"were published\" is required. \"Published\" would make the poems the ones doing the publishing."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "The giant sequoia is one of _______ trees on Earth.",
+      "pilihan": [
+        "larger",
+        "the most large",
+        "the largest",
+        "largest than"
+      ],
+      "jawab": [
+        "the largest"
+      ],
+      "bahas": {
+        "id": "Setelah \"one of\" dipakai superlatif \"the largest\" diikuti kata benda jamak. \"The most large\" bukan bentuk superlatif yang benar.",
+        "en": "\"One of\" is followed by a superlative and a plural noun, \"the largest trees\". \"The most large\" is not a correct superlative."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "Neither the Moon _______ Mercury has a thick atmosphere.",
+      "pilihan": [
+        "or",
+        "nor",
+        "and",
+        "but"
+      ],
+      "jawab": [
+        "nor"
+      ],
+      "bahas": {
+        "id": "\"Neither\" berpasangan dengan \"nor\". \"Or\" berpasangan dengan \"either\".",
+        "en": "\"Neither\" pairs with \"nor\". \"Or\" pairs with \"either\"."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "Not until 1920 _______ a constitutional guarantee of the right to vote.",
+      "pilihan": [
+        "did American women gain",
+        "American women gained",
+        "American women did gain",
+        "gained American women"
+      ],
+      "jawab": [
+        "did American women gain"
+      ],
+      "bahas": {
+        "id": "Ungkapan \"Not until\" di awal kalimat menuntut inversi: kata bantu \"did\" mendahului subjek. \"American women gained\" tidak memakai inversi.",
+        "en": "An opening \"Not until\" phrase requires inversion, with \"did\" before the subject. \"American women gained\" lacks inversion."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "Georgia O'Keeffe is best known for paintings _______ enlarged flowers and desert landscapes.",
+      "pilihan": [
+        "they show",
+        "show",
+        "that show",
+        "which showing"
+      ],
+      "jawab": [
+        "that show"
+      ],
+      "bahas": {
+        "id": "Klausa relatif \"that show\" menerangkan \"paintings\". \"Which showing\" tidak punya kata kerja yang lengkap.",
+        "en": "The relative clause \"that show\" describes \"paintings\". \"Which showing\" has no complete verb."
+      }
+    },
+    {
+      "id": 11,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "The invention of the telephone changed the way _______ conducted business.",
+      "pilihan": [
+        "of people",
+        "for people to",
+        "people's",
+        "people"
+      ],
+      "jawab": [
+        "people"
+      ],
+      "bahas": {
+        "id": "\"The way\" diikuti subjek dan kata kerja: \"people conducted\". \"For people to\" tidak dapat diikuti bentuk lampau \"conducted\".",
+        "en": "\"The way\" is followed by a subject and verb, \"people conducted\". \"For people to\" cannot be followed by the past form \"conducted\"."
+      }
+    },
+    {
+      "id": 12,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "Because granite is hard and durable, _______ widely used in buildings and monuments.",
+      "pilihan": [
+        "it is",
+        "is",
+        "that is",
+        "being"
+      ],
+      "jawab": [
+        "it is"
+      ],
+      "bahas": {
+        "id": "Kalimat utama memerlukan subjek dan kata kerja, yaitu \"it is\". \"Is\" saja tidak punya subjek.",
+        "en": "The main clause needs both a subject and a verb, \"it is\". \"Is\" alone has no subject."
+      }
+    },
+    {
+      "id": 13,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "Before the first transcontinental railroad was completed, travel across the United States was slow, expensive, and _______.",
+      "pilihan": [
+        "danger",
+        "dangerous",
+        "dangerously",
+        "endangering"
+      ],
+      "jawab": [
+        "dangerous"
+      ],
+      "bahas": {
+        "id": "Susunan paralel setelah \"was\" menuntut kata sifat seperti \"slow\" dan \"expensive\". \"Danger\" adalah kata benda.",
+        "en": "The series after \"was\" needs parallel adjectives like \"slow\" and \"expensive\". \"Danger\" is a noun."
+      }
+    },
+    {
+      "id": 14,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "Some species of bamboo can grow _______ ninety centimeters in a single day.",
+      "pilihan": [
+        "so much that",
+        "the most",
+        "as much as",
+        "as more as"
+      ],
+      "jawab": [
+        "as much as"
+      ],
+      "bahas": {
+        "id": "\"As much as\" berarti hingga sebanyak ukuran itu. \"As more as\" bukan bentuk yang benar.",
+        "en": "\"As much as\" means up to that measurement. \"As more as\" is not a correct form."
+      }
+    },
+    {
+      "id": 15,
+      "jenis": "pilihan",
+      "kelompok": "s",
+      "tanya": "_______ many desert plants survive long dry periods is by storing water in their stems.",
+      "pilihan": [
+        "One way is that",
+        "One way",
+        "It is one way",
+        "By one way"
+      ],
+      "jawab": [
+        "One way"
+      ],
+      "bahas": {
+        "id": "\"One way many desert plants survive long dry periods\" menjadi subjek untuk \"is\". Pilihan lain menambah kata kerja atau preposisi yang merusak susunan.",
+        "en": "\"One way many desert plants survive long dry periods\" is the subject of \"is\". The other choices add a verb or preposition that breaks the structure."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "b9fa02378bb320ae"
+  }
+}

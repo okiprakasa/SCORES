@@ -1,0 +1,263 @@
+{
+  "skema": 1,
+  "id": "itp-r-001",
+  "tes": [
+    "itp"
+  ],
+  "bagian": "reading",
+  "judul": "The Pony Express",
+  "tingkat": 1,
+  "menit": 11,
+  "status": "tayang",
+  "teks": [
+    {
+      "p": "1",
+      "isi": "In the middle of the nineteenth century, news traveled slowly between the eastern United States and California. The Gold Rush of 1849 and a steady westward movement of settlers had created a large population beyond the Rocky Mountains that was eager for faster mail. In response, the businessmen William Russell, Alexander Majors, and William Waddell organized a horseback service that became known as the Pony Express. It linked St. Joseph, Missouri, with Sacramento, California, a route of more than 1,800 miles, and its first riders set out in April 1860."
+    },
+    {
+      "p": "2",
+      "isi": "The system depended on relays rather than on the endurance of any single animal. Riders exchanged a tired horse for a fresh one every ten to fifteen miles, and each rider covered roughly seventy-five to one hundred miles before handing the mail to another. Setting up such a chain was a considerable undertaking: it called for more than one hundred stations and several hundred horses. The reward was speed. A westbound delivery could cross the country's western half in about ten days."
+    },
+    {
+      "p": "3",
+      "isi": "Despite its fame, the service was short-lived. Only weeks after the first riders set out, Congress approved a bill to help pay for a telegraph line across the continent. A telegraph message needed no horse, rider, or station stop, and once the line was completed in October 1861, the Pony Express was brought to an end. It had operated for only about eighteen months."
+    },
+    {
+      "p": "4",
+      "isi": "Little of the original trail survives today, and intact segments can be seen in only a few places. Nevertheless, the enterprise holds a place in the American imagination far larger than its brief career would suggest. The image of a lone rider racing across open country has come to stand for determination and for the effort to bind a distant West to the rest of the nation."
+    }
+  ],
+  "sumber": [
+    "https://www.nps.gov/poex/learn/historyculture/index.htm",
+    "https://www.nps.gov/poex/learn/historyculture/the-first-ride.htm",
+    "https://facts.usps.com/pony-express-history/"
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "pilihan",
+      "tanya": "What is the passage mainly about?",
+      "pilihan": [
+        "The reasons settlers moved to California after 1849",
+        "How the telegraph changed business in the eastern states",
+        "A brief but famous system for carrying mail to the West",
+        "The care and training of horses used on long journeys"
+      ],
+      "jawab": [
+        "A brief but famous system for carrying mail to the West"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "organized a horseback service that became known as the Pony Express"
+      },
+      "bahas": {
+        "id": "Seluruh bacaan membahas pembentukan, cara kerja, dan akhir Pony Express. Perpindahan pemukim hanya disebut sebagai latar belakang.",
+        "en": "The whole passage covers the founding, operation, and end of the Pony Express. Westward settlement is only background."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "pilihan",
+      "tanya": "According to paragraph 1, why was faster mail service wanted?",
+      "pilihan": [
+        "Many people now lived far to the west of the Rockies",
+        "The government had stopped carrying letters to Missouri",
+        "Gold had to be shipped quickly to eastern banks",
+        "Telegraph lines in California had repeatedly failed"
+      ],
+      "jawab": [
+        "Many people now lived far to the west of the Rockies"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "created a large population beyond the Rocky Mountains that was eager for faster mail"
+      },
+      "bahas": {
+        "id": "Paragraf 1 menyebut banyaknya penduduk di seberang Pegunungan Rocky yang menginginkan surat lebih cepat. Gold Rush disebut, tetapi pengiriman emas tidak.",
+        "en": "Paragraph 1 says a large population beyond the Rockies wanted faster mail. The Gold Rush is mentioned, but shipping gold is not."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "pilihan",
+      "tanya": "The word \"eager\" in paragraph 1 is closest in meaning to",
+      "pilihan": [
+        "able to afford",
+        "unwilling to use",
+        "slow to request",
+        "anxious to have"
+      ],
+      "jawab": [
+        "anxious to have"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "that was eager for faster mail"
+      },
+      "bahas": {
+        "id": "\"Eager for\" berarti sangat menginginkan, sama dengan \"anxious to have\". Kemampuan membayar tidak dibahas.",
+        "en": "\"Eager for\" means strongly wanting, like \"anxious to have\". Ability to pay is not discussed."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "pilihan",
+      "tanya": "How often did a rider get a fresh horse?",
+      "pilihan": [
+        "Every 75 to 100 miles",
+        "Every 10 to 15 miles",
+        "Once each day of the trip",
+        "Only at the end of a shift"
+      ],
+      "jawab": [
+        "Every 10 to 15 miles"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "Riders exchanged a tired horse for a fresh one every ten to fifteen miles"
+      },
+      "bahas": {
+        "id": "Kuda diganti setiap 10 sampai 15 mil. Jarak 75 sampai 100 mil adalah jarak tempuh satu penunggang.",
+        "en": "Horses were changed every 10 to 15 miles. The 75-to-100-mile figure is the distance one rider covered."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "pilihan",
+      "tanya": "The word \"undertaking\" in paragraph 2 is closest in meaning to",
+      "pilihan": [
+        "project",
+        "payment",
+        "promise",
+        "journey"
+      ],
+      "jawab": [
+        "project"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "Setting up such a chain was a considerable undertaking"
+      },
+      "bahas": {
+        "id": "\"Undertaking\" di sini berarti pekerjaan atau proyek besar. \"Journey\" keliru karena yang dibicarakan adalah penyiapan stasiun dan kuda.",
+        "en": "\"Undertaking\" here means a large task or project. \"Journey\" is wrong because the sentence is about setting up stations and horses."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "pilihan",
+      "tanya": "Which of the following is NOT mentioned in the passage as part of the Pony Express system?",
+      "pilihan": [
+        "Stations placed along the route",
+        "Several hundred horses",
+        "Riders who passed the mail to one another",
+        "Armed guards who rode along with the mail"
+      ],
+      "jawab": [
+        "Armed guards who rode along with the mail"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "it called for more than one hundred stations and several hundred horses"
+      },
+      "bahas": {
+        "id": "Pengawal bersenjata tidak disebut sama sekali. Stasiun, kuda, dan pergantian penunggang semuanya ada di paragraf 2.",
+        "en": "Armed guards are never mentioned. Stations, horses, and rider relays all appear in paragraph 2."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "pilihan",
+      "tanya": "The word \"It\" in paragraph 3 refers to",
+      "pilihan": [
+        "the telegraph line",
+        "the bill passed by Congress",
+        "the Pony Express",
+        "a telegraph message"
+      ],
+      "jawab": [
+        "the Pony Express"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "It had operated for only about eighteen months."
+      },
+      "bahas": {
+        "id": "Yang beroperasi sekitar 18 bulan adalah Pony Express. Jalur telegraf justru baru selesai saat layanan itu berakhir.",
+        "en": "What operated for about eighteen months was the Pony Express. The telegraph line was only completed when the service ended."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "pilihan",
+      "tanya": "Why did the Pony Express come to an end?",
+      "pilihan": [
+        "Congress refused to let it cross federal land",
+        "A faster means of sending messages became available",
+        "The company could no longer find enough riders",
+        "Settlers in California stopped sending letters"
+      ],
+      "jawab": [
+        "A faster means of sending messages became available"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "once the line was completed in October 1861, the Pony Express was brought to an end"
+      },
+      "bahas": {
+        "id": "Layanan dihentikan setelah jalur telegraf lintas benua selesai. Kekurangan penunggang tidak disebut.",
+        "en": "The service ended once the transcontinental telegraph was completed. A shortage of riders is not mentioned."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "pilihan",
+      "tanya": "What can be inferred about the Pony Express from paragraph 4?",
+      "pilihan": [
+        "Its reputation is greater than its length of operation would predict",
+        "Most of its route has been rebuilt for modern visitors to follow",
+        "Its riders were better known in their own day than they are now",
+        "It remained profitable until the final weeks of its existence"
+      ],
+      "jawab": [
+        "Its reputation is greater than its length of operation would predict"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "a place in the American imagination far larger than its brief career would suggest"
+      },
+      "bahas": {
+        "id": "Paragraf 4 menyatakan ketenarannya jauh lebih besar daripada yang diduga dari masa operasinya yang singkat. Jejak aslinya justru sebagian besar sudah hilang.",
+        "en": "Paragraph 4 says its fame is far larger than its brief career would suggest. Most of the original trail is in fact gone."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "pilihan",
+      "tanya": "How is the passage organized?",
+      "pilihan": [
+        "As a comparison of two rival companies that carried mail to the West",
+        "As a list of problems, each followed by the solution that was adopted",
+        "In roughly the order in which events occurred, followed by the legacy",
+        "As an argument for one historical theory, followed by objections to it"
+      ],
+      "jawab": [
+        "In roughly the order in which events occurred, followed by the legacy"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "Little of the original trail survives today"
+      },
+      "bahas": {
+        "id": "Bacaan bergerak dari latar belakang, cara kerja, dan akhir layanan ke warisannya. Tidak ada perusahaan pesaing yang dibandingkan.",
+        "en": "The passage moves from background to operation to ending, then to legacy. No rival companies are compared."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "2ef5cc9bbec23e4c"
+  }
+}

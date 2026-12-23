@@ -1,0 +1,36 @@
+{
+  "skema": 1,
+  "id": "ielts-gt-w1-003",
+  "tes": [
+    "ielts-gt"
+  ],
+  "bagian": "writing",
+  "judul": "A Cold Flat",
+  "tingkat": 2,
+  "menit": 20,
+  "status": "tayang",
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "surat",
+      "tipe": "semi-formal",
+      "tanya": "You rent a flat, and the heating stopped working a few days ago. Your landlady, Mrs Hughes, lives in another town.\n\nWrite a letter to her. Begin your letter with: Dear Mrs Hughes,\n\nIn your letter, cover these points.",
+      "poin": [
+        "Explain what is wrong with the heating",
+        "Describe how this is affecting you",
+        "Suggest how and when it could be repaired"
+      ],
+      "contoh": "Dear Mrs Hughes,\n\nI'm sorry to bother you, but the heating in the flat has stopped working and I need your help to get it fixed.\n\nThe trouble started on Monday evening. The boiler makes a clicking sound for a minute or so and then switches itself off, and a red light flashes on the front panel. None of the radiators warm up at all. I've tried resetting it by following the instructions in the kitchen drawer, and I've checked that the gas supply is on, but nothing has changed.\n\nAs you can imagine, the flat is now extremely cold, particularly at night. I work from home three days a week and have been typing in my coat and gloves. There is still hot water from the electric shower, fortunately, but the bedroom window is covered in condensation every morning.\n\nWould you be able to send an engineer this week? I can be at home all day on Thursday and Friday, and after five o'clock on other days. If it's easier, I could contact a local heating company myself and send you the bill, although I wouldn't do that without your permission.\n\nI look forward to hearing from you.\n\nKind regards,\nPriya Nair",
+      "bahas": {
+        "id": "Surat ini sopan dan bersahabat tanpa menjadi santai berlebihan, terlihat dari \"I'm sorry to bother you\" dan \"Would you be able to\". Gejala kerusakan dijelaskan secara konkret, lalu penulis menawarkan waktu dan jalan keluar. Kesalahan yang sering terjadi pada surat semi-formal adalah nada memerintah seperti \"Fix it immediately\", padahal hubungan dengan pemilik rumah perlu tetap baik.",
+        "en": "The letter is polite and friendly without becoming chatty, as in \"I'm sorry to bother you\" and \"Would you be able to\". The fault is described concretely, and the writer offers times and a way forward. A common mistake in semi-formal letters is issuing orders such as \"Fix it immediately\", when you need to stay on good terms with your landlord."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "34c80cf4fc21b91f"
+  }
+}

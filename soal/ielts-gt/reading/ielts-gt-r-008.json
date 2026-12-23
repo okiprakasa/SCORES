@@ -1,0 +1,290 @@
+{
+  "skema": 1,
+  "id": "ielts-gt-r-008",
+  "tes": [
+    "ielts-gt"
+  ],
+  "bagian": "reading",
+  "ke": 2,
+  "judul": "Mentoring and company vehicles",
+  "tingkat": 3,
+  "menit": 20,
+  "status": "tayang",
+  "teks": [
+    {
+      "p": "a",
+      "jenis": "praktis",
+      "judul": "Brightwater Foods: mentoring for new employees",
+      "isi": "Every person who joins Brightwater Foods on a permanent contract, or on a fixed-term contract of six months or longer, is offered a mentor. Taking part is voluntary. A mentor is not your line manager: your manager sets your objectives and judges your performance, while your mentor is there to help you find your feet and to think about where you want to go.\n\nHow mentors are chosen\nThe People Team matches each new starter with a mentor from a different department, so that you can speak freely and learn how other parts of the business work. All mentors have been with the company for at least two years and have attended a one-day preparation course. You will be told your mentor's name by the end of your second week. If the pairing does not work, either of you may ask the People Team for a change. You will not be asked to explain why, and nothing will be recorded on your file.\n\nMeetings\nThe scheme runs for nine months. Your mentor will arrange the first meeting; after that, it is your job to set the dates and to decide what you would like to discuss. We suggest one hour every three weeks. Meetings count as working time. Many pairs prefer to meet away from their desks, and the company will pay for refreshments up to £8 per person on presentation of a receipt.\n\nConfidentiality\nWhat you say to your mentor stays between the two of you. The only exception is a concern about someone's safety or a serious breach of company rules, which the mentor must report. Before doing so, your mentor will tell you.\n\nRecording your progress\nAt the first meeting you and your mentor complete a short learning agreement listing two or three goals. Keep your own notes after each session; they are not sent to anyone. In the fourth month the People Team will email you a brief survey about the scheme. At the end, both of you attend a closing lunch, and those who wish to carry on meeting informally are welcome to do so."
+    },
+    {
+      "p": "b",
+      "jenis": "praktis",
+      "judul": "Kestrel Surveys: using a company vehicle",
+      "isi": "Who may drive\nCompany vehicles may be driven only by employees who are at least 21, have held a full licence for two years or more, and have been added to the insurance list by Fleet Services. Sharing the driving with a colleague who is not on the list is not permitted, even in an emergency. Family members may never drive or travel in a company vehicle.\n\nBooking\nPool cars are booked through the staff portal. Bookings open four weeks in advance. A car not collected within 45 minutes of the booked time may be given to someone else.\n\nBefore you set off\nWalk around the vehicle and check the tyres, lights, mirrors and windscreen. Report any damage you find, however small, using the photo form on the portal. Damage that has not been reported may be treated as yours.\n\nFuel and charging\nEach vehicle has a fuel or charging card in the glovebox. Use it only for that vehicle. If a card is refused, pay yourself and claim the money back with the receipt. Electric cars must be returned with at least 40 per cent charge, and petrol cars with at least a quarter of a tank.\n\nPrivate use\nPool cars are for business journeys only. Staff who are allocated a van to take home may drive it between home and work, but not for shopping, holidays or any other personal purpose.\n\nFines and accidents\nDrivers pay their own parking and speeding fines. The company pays road tolls and city congestion charges incurred on business. After any collision, stop, exchange details and telephone Fleet Services the same day. Do not tell the other driver that the accident was your fault, even if you believe it was.\n\nMobile phones\nHandheld phones must never be used while driving. Hands-free calls are allowed, but we ask you to keep them short and to end them if road conditions become difficult."
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "petunjuk": "Complete the summary. Use NO MORE THAN TWO WORDS from the text for each answer.",
+      "judul": "Mentoring at Brightwater Foods"
+    },
+    {
+      "id": "b",
+      "petunjuk": "Do the following statements agree with the information in the text about company vehicles? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "isian",
+      "kelompok": "a",
+      "p": "a",
+      "tanya": "New employees do not have to join the scheme. A mentor has a different role from a ___, who is responsible for assessing your work.",
+      "batasKata": 2,
+      "jawab": [
+        "line manager",
+        "manager"
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "A mentor is not your line manager"
+      },
+      "bahas": {
+        "id": "Penilaian kinerja dilakukan atasan langsung (line manager), bukan mentor.",
+        "en": "Performance is judged by your line manager, not your mentor."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "isian",
+      "kelompok": "a",
+      "p": "a",
+      "tanya": "Mentors come from another ___ and have some experience of the company.",
+      "batasKata": 2,
+      "jawab": [
+        "department"
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "matches each new starter with a mentor from a different department"
+      },
+      "bahas": {
+        "id": "Mentor berasal dari departemen lain (department) supaya Anda bisa berbicara dengan bebas.",
+        "en": "Mentors are taken from a different department."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "isian",
+      "kelompok": "a",
+      "p": "a",
+      "tanya": "They have also completed a one-day ___ to prepare them for the role.",
+      "batasKata": 2,
+      "jawab": [
+        "preparation course",
+        "course"
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "have attended a one-day preparation course"
+      },
+      "bahas": {
+        "id": "Mentor sudah mengikuti kursus persiapan sehari (preparation course).",
+        "en": "Mentors have attended a one-day preparation course."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "isian",
+      "kelompok": "a",
+      "p": "a",
+      "tanya": "After the first meeting, the new employee chooses when to meet and what to talk about. Meetings take place during ___, so no time has to be made up.",
+      "batasKata": 2,
+      "jawab": [
+        "working time"
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "Meetings count as working time."
+      },
+      "bahas": {
+        "id": "Pertemuan dihitung sebagai jam kerja (working time).",
+        "en": "Meetings count as working time."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "isian",
+      "kelompok": "a",
+      "p": "a",
+      "tanya": "Conversations are private unless they raise a worry about safety or a serious failure to follow ___, which the mentor has to pass on.",
+      "batasKata": 2,
+      "jawab": [
+        "company rules",
+        "rules"
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "a concern about someone's safety or a serious breach of company rules"
+      },
+      "bahas": {
+        "id": "Pengecualiannya adalah keselamatan atau pelanggaran serius terhadap peraturan perusahaan (company rules).",
+        "en": "The exception covers safety and serious breaches of company rules."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "isian",
+      "kelompok": "a",
+      "p": "a",
+      "tanya": "The goals of the mentoring are written down in a short ___ when the pair first meet.",
+      "batasKata": 2,
+      "jawab": [
+        "learning agreement",
+        "agreement"
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "complete a short learning agreement listing two or three goals"
+      },
+      "bahas": {
+        "id": "Tujuan dicatat dalam learning agreement pada pertemuan pertama. Catatan setiap sesi adalah hal lain yang Anda simpan sendiri.",
+        "en": "The goals are listed in a learning agreement at the first meeting, not in the personal notes."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "tfng",
+      "kelompok": "b",
+      "p": "b",
+      "tanya": "In an emergency, a colleague who is not on the insurance list may take over the driving.",
+      "jawab": [
+        "FALSE"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "is not permitted, even in an emergency"
+      },
+      "bahas": {
+        "id": "Salah: rekan yang tidak ada di daftar asuransi tidak boleh mengemudi, bahkan dalam keadaan darurat.",
+        "en": "False: it is not permitted, even in an emergency."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "tfng",
+      "kelompok": "b",
+      "p": "b",
+      "tanya": "A pool car may be offered to another person if it is not picked up on time.",
+      "jawab": [
+        "TRUE"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "A car not collected within 45 minutes of the booked time may be given to someone else."
+      },
+      "bahas": {
+        "id": "Benar: mobil yang tidak diambil dalam 45 menit dari waktu pemesanan boleh diberikan kepada orang lain.",
+        "en": "True: after 45 minutes the car may be given to someone else."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "tfng",
+      "kelompok": "b",
+      "p": "b",
+      "tanya": "Small marks on a vehicle need to be reported only if the driver caused them.",
+      "jawab": [
+        "FALSE"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "Report any damage you find, however small, using the photo form on the portal."
+      },
+      "bahas": {
+        "id": "Salah: setiap kerusakan yang Anda temukan, sekecil apa pun, harus dilaporkan, siapa pun penyebabnya.",
+        "en": "False: any damage you find must be reported, however small."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "tfng",
+      "kelompok": "b",
+      "p": "b",
+      "tanya": "Electric pool cars use more energy on business journeys than petrol cars do.",
+      "jawab": [
+        "NOT GIVEN"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "Electric cars must be returned with at least 40 per cent charge, and petrol cars with at least a quarter of a tank."
+      },
+      "bahas": {
+        "id": "Teks hanya menyebut sisa daya dan bahan bakar saat mobil dikembalikan, tidak membandingkan pemakaian energinya.",
+        "en": "The text gives minimum levels on return but does not compare energy use."
+      }
+    },
+    {
+      "id": 11,
+      "jenis": "tfng",
+      "kelompok": "b",
+      "p": "b",
+      "tanya": "An employee with a take-home van may use it to do the weekly shopping.",
+      "jawab": [
+        "FALSE"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "may drive it between home and work, but not for shopping, holidays or any other personal purpose"
+      },
+      "bahas": {
+        "id": "Salah: van boleh dipakai antara rumah dan tempat kerja, tidak untuk berbelanja.",
+        "en": "False: the van may not be used for shopping."
+      }
+    },
+    {
+      "id": 12,
+      "jenis": "tfng",
+      "kelompok": "b",
+      "p": "b",
+      "tanya": "The company has recently had to pay a large number of drivers' speeding fines.",
+      "jawab": [
+        "NOT GIVEN"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "Drivers pay their own parking and speeding fines."
+      },
+      "bahas": {
+        "id": "Teks hanya menyatakan pengemudi membayar dendanya sendiri. Tidak ada keterangan tentang denda yang pernah dibayar perusahaan.",
+        "en": "The text says drivers pay their own fines but says nothing about past payments by the company."
+      }
+    },
+    {
+      "id": 13,
+      "jenis": "tfng",
+      "kelompok": "b",
+      "p": "b",
+      "tanya": "Fleet Services should be told about a collision on the day it happens.",
+      "jawab": [
+        "TRUE"
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "After any collision, stop, exchange details and telephone Fleet Services the same day."
+      },
+      "bahas": {
+        "id": "Benar: setelah tabrakan, pengemudi harus menelepon Fleet Services pada hari yang sama.",
+        "en": "True: drivers must telephone Fleet Services the same day."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "d2732ca80d1146e5"
+  }
+}

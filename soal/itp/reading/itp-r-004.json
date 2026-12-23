@@ -1,0 +1,262 @@
+{
+  "skema": 1,
+  "id": "itp-r-004",
+  "tes": [
+    "itp"
+  ],
+  "bagian": "reading",
+  "judul": "The Safety Elevator",
+  "tingkat": 2,
+  "menit": 11,
+  "status": "tayang",
+  "teks": [
+    {
+      "p": "1",
+      "isi": "Devices for lifting people and goods are far older than the modern city. The Roman writer Vitruvius credited Archimedes with building an early elevator, and the Colosseum used about twenty-five lifts, worked by human muscle, to raise animals to the arena. By the middle of the nineteenth century, steam-powered hoists were moving materials in mines and factories. Yet riding on such machines was risky, because a broken rope could send the platform and everything on it crashing to the bottom."
+    },
+    {
+      "p": "2",
+      "isi": "Elisha Otis addressed this danger in the early 1850s, while converting a sawmill in Yonkers, New York, into a factory. His solution was strikingly simple. He attached a wagon spring to the platform and the lifting cable. As long as the cable held the weight, the spring stayed bent. If the cable broke, the spring snapped open and caught against toothed bars running along the shaft, stopping the fall."
+    },
+    {
+      "p": "3",
+      "isi": "An invention that prevents accidents is difficult to advertise, but Otis found a vivid method. In 1854, at the Crystal Palace exhibition in New York, he stood on a raised platform and had its rope cut. The platform dropped only a few inches before the safety device held it. Orders soon increased. In 1857 the first passenger elevator was installed in a building on Broadway."
+    },
+    {
+      "p": "4",
+      "isi": "The consequences reached well beyond one building. In a city without elevators, the upper floors of a building were tiring to reach and therefore less desirable. Safe lifts made height practical, and, together with the later use of steel frames, helped make very tall buildings possible. Electric elevators, first built in Germany in 1880, carried the change further still. Otis did not live to see most of this development. He died in 1861, and his sons expanded the company he had founded into a global business."
+    }
+  ],
+  "sumber": [
+    "https://www.asme.org/topics-resources/content/elisha-graves-otis",
+    "https://en.wikipedia.org/wiki/Elevator"
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "pilihan",
+      "tanya": "What is the passage mainly about?",
+      "pilihan": [
+        "How ancient Roman engineers moved animals into arenas",
+        "Why steam power was replaced by electricity in factories",
+        "How Elisha Otis managed a large international business",
+        "How improved safety helped the elevator transform building"
+      ],
+      "jawab": [
+        "How improved safety helped the elevator transform building"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "Elisha Otis addressed this danger in the early 1850s"
+      },
+      "bahas": {
+        "id": "Bacaan bergerak dari bahaya alat angkat, alat pengaman Otis, hingga dampaknya pada gedung tinggi. Bisnis internasional Otis tidak dibahas.",
+        "en": "The passage moves from the danger of lifts to Otis's safety device and its effect on tall buildings. His business management is not discussed."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "pilihan",
+      "tanya": "According to paragraph 1, what powered the lifts in the Colosseum?",
+      "pilihan": [
+        "The strength of people",
+        "Steam from boilers",
+        "Animals walking in circles",
+        "Water under pressure"
+      ],
+      "jawab": [
+        "The strength of people"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "about twenty-five lifts, worked by human muscle, to raise animals to the arena"
+      },
+      "bahas": {
+        "id": "Lift di Colosseum digerakkan tenaga manusia. Hewan adalah muatan yang diangkat, bukan penggeraknya.",
+        "en": "The Colosseum lifts were worked by human muscle. Animals were what was lifted, not the power source."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "pilihan",
+      "tanya": "The word \"risky\" in paragraph 1 is closest in meaning to",
+      "pilihan": [
+        "expensive",
+        "uncommon",
+        "dangerous",
+        "uncomfortable"
+      ],
+      "jawab": [
+        "dangerous"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "Yet riding on such machines was risky"
+      },
+      "bahas": {
+        "id": "\"Risky\" berarti berbahaya, sesuai penjelasan bahwa tali putus bisa membuat lantai angkat jatuh. Biaya tidak dibahas.",
+        "en": "\"Risky\" means dangerous, as the broken-rope example shows. Cost is not discussed."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "pilihan",
+      "tanya": "What kept Otis's spring bent during normal operation?",
+      "pilihan": [
+        "The pressure of the toothed bars",
+        "The weight pulling on the cable",
+        "A lock operated by the passenger",
+        "The force of a steam engine"
+      ],
+      "jawab": [
+        "The weight pulling on the cable"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "As long as the cable held the weight, the spring stayed bent."
+      },
+      "bahas": {
+        "id": "Selama kabel menahan beban, pegas tetap tertekuk. Batang bergerigi baru berperan setelah kabel putus.",
+        "en": "The spring stayed bent as long as the cable held the weight. The toothed bars act only after a break."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "pilihan",
+      "tanya": "The word \"vivid\" in paragraph 3 is closest in meaning to",
+      "pilihan": [
+        "colorful",
+        "secret",
+        "costly",
+        "memorable"
+      ],
+      "jawab": [
+        "memorable"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "but Otis found a vivid method"
+      },
+      "bahas": {
+        "id": "\"Vivid\" di sini berarti mencolok dan mudah diingat, yaitu peragaan memotong tali. \"Colorful\" dalam arti berwarna tidak relevan.",
+        "en": "Here \"vivid\" means striking and memorable, referring to the rope-cutting demonstration. Literal color is irrelevant."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "pilihan",
+      "tanya": "What happened when the rope was cut during the 1854 demonstration?",
+      "pilihan": [
+        "The platform fell a short distance and stopped",
+        "The platform stayed exactly where it had been",
+        "A second rope took over the weight of the platform",
+        "Otis jumped from the platform before it fell"
+      ],
+      "jawab": [
+        "The platform fell a short distance and stopped"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "The platform dropped only a few inches before the safety device held it."
+      },
+      "bahas": {
+        "id": "Lantai angkat turun hanya beberapa inci lalu ditahan alat pengaman. Tidak ada tali cadangan.",
+        "en": "The platform dropped only a few inches and was held by the safety device. There was no second rope."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "pilihan",
+      "tanya": "The word \"it\" in the sentence \"The platform dropped only a few inches before the safety device held it\" in paragraph 3 refers to",
+      "pilihan": [
+        "the safety device",
+        "the rope",
+        "the platform",
+        "the exhibition"
+      ],
+      "jawab": [
+        "the platform"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "The platform dropped only a few inches before the safety device held it."
+      },
+      "bahas": {
+        "id": "Yang ditahan alat pengaman adalah lantai angkat. Tali sudah dipotong sehingga tidak bisa ditahan.",
+        "en": "What the device held was the platform. The rope had already been cut."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "pilihan",
+      "tanya": "It can be inferred from paragraph 4 that before elevators were common,",
+      "pilihan": [
+        "most city buildings were constructed with steel frames",
+        "rooms on high floors were less sought after than lower ones",
+        "shops were usually located on the top floors of buildings",
+        "laws prevented owners from building more than two stories"
+      ],
+      "jawab": [
+        "rooms on high floors were less sought after than lower ones"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "the upper floors of a building were tiring to reach and therefore less desirable"
+      },
+      "bahas": {
+        "id": "Lantai atas melelahkan untuk dicapai sehingga kurang diminati. Bacaan tidak menyebut undang-undang pembatas tinggi.",
+        "en": "Upper floors were tiring to reach and so less desirable. No height laws are mentioned."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "pilihan",
+      "tanya": "Which of the following is NOT mentioned in the passage?",
+      "pilihan": [
+        "The use of hoists in mines",
+        "The place where electric elevators were first built",
+        "The price that Otis charged for an elevator",
+        "The use of toothed bars in the shaft"
+      ],
+      "jawab": [
+        "The price that Otis charged for an elevator"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "Orders soon increased."
+      },
+      "bahas": {
+        "id": "Harga elevator Otis tidak pernah disebut. Tambang, Jerman, dan batang bergerigi ada di paragraf 1, 4, dan 2.",
+        "en": "No price is ever given. Mines, Germany, and toothed bars appear in paragraphs 1, 4, and 2."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "pilihan",
+      "tanya": "Why does the author mention steel frames in paragraph 4?",
+      "pilihan": [
+        "To explain why early elevators often broke their cables",
+        "To suggest that elevators were less important than materials",
+        "To describe how Otis strengthened his platform",
+        "To identify another development that supported tall buildings"
+      ],
+      "jawab": [
+        "To identify another development that supported tall buildings"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "together with the later use of steel frames, helped make very tall buildings possible"
+      },
+      "bahas": {
+        "id": "Rangka baja disebut sebagai faktor lain yang, bersama elevator, memungkinkan gedung sangat tinggi. Penulis tidak menilai elevator kurang penting.",
+        "en": "Steel frames are named as a second factor that, with elevators, made very tall buildings possible. The author does not rank elevators lower."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "f20adce85652b209"
+  }
+}

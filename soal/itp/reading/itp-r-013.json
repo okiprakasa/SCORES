@@ -1,0 +1,262 @@
+{
+  "skema": 1,
+  "id": "itp-r-013",
+  "tes": [
+    "itp"
+  ],
+  "bagian": "reading",
+  "judul": "Frozen Ground of the North",
+  "tingkat": 3,
+  "menit": 11,
+  "status": "tayang",
+  "sumber": [
+    "https://en.wikipedia.org/wiki/Permafrost",
+    "https://nsidc.org/learn/parts-cryosphere/frozen-ground-permafrost/science-frozen-ground"
+  ],
+  "teks": [
+    {
+      "p": "1",
+      "isi": "Across much of the far north lies ground that does not thaw, even in summer. Scientists call it permafrost: soil, rock, or sediment that remains at or below the freezing point of water for at least two consecutive years. It underlies about 15 percent of the exposed land in the Northern Hemisphere, chiefly in Siberia, northern Canada, Alaska, and Greenland, and it also occurs in high mountain regions such as the Tibetan Plateau. Its thickness varies enormously, from less than a meter to well over a thousand meters."
+    },
+    {
+      "p": "2",
+      "isi": "Above the permafrost sits a shallower band of soil known as the active layer, which thaws in warm weather and freezes again in winter. Plant roots can take hold only there. Because the frozen ground beneath acts as a waterproof barrier, summer meltwater cannot drain downward. As a result, shallow ponds and marshes are common even in places that receive little precipitation."
+    },
+    {
+      "p": "3",
+      "isi": "Permafrost that contains large amounts of ice behaves as solid rock does, but only while it stays cold. When it thaws, the ground can lose its support and sink unevenly, leaving pits and small lakes in a landscape called thermokarst. Trees may tilt at odd angles, forming what are sometimes described as drunken forests. Buildings and other structures that rest on such ground are vulnerable to serious damage."
+    },
+    {
+      "p": "4",
+      "isi": "Thawing also has consequences far beyond the Arctic. Northern permafrost holds an immense store of carbon from ancient plants and animals, roughly twice the amount now in the atmosphere. While frozen, this material decays very little. Once it thaws, however, microbes begin to break it down and release carbon dioxide or methane. Both gases trap heat, so their release can promote further warming, which in turn thaws still more ground."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "pilihan",
+      "tanya": "What does the passage mainly discuss?",
+      "pilihan": [
+        "The plants and animals that survive in the Arctic",
+        "The methods used to build houses in cold climates",
+        "The nature of permanently frozen ground and the effects of its thawing",
+        "The changes in Arctic rainfall during the past century"
+      ],
+      "jawab": [
+        "The nature of permanently frozen ground and the effects of its thawing"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "Across much of the far north lies ground that does not thaw, even in summer."
+      },
+      "bahas": {
+        "id": "Bacaan menjelaskan apa itu permafrost lalu akibat pencairannya. Cara membangun rumah tidak dibahas.",
+        "en": "The passage defines permafrost and then describes what thawing does. Building methods are not discussed."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "pilihan",
+      "tanya": "According to paragraph 1, what determines whether ground counts as permafrost?",
+      "pilihan": [
+        "How long it stays at or below freezing",
+        "How deep beneath the surface it lies",
+        "How much ice it contains by volume",
+        "How far north of the equator it is found"
+      ],
+      "jawab": [
+        "How long it stays at or below freezing"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "remains at or below the freezing point of water for at least two consecutive years"
+      },
+      "bahas": {
+        "id": "Ukurannya adalah suhu selama sedikitnya dua tahun berturut-turut. Kandungan es, kedalaman, dan lintang tidak masuk definisi.",
+        "en": "The test is temperature over at least two consecutive years. Ice content, depth, and latitude are not part of it."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "pilihan",
+      "tanya": "The word \"chiefly\" in paragraph 1 is closest in meaning to",
+      "pilihan": [
+        "exclusively",
+        "mainly",
+        "originally",
+        "apparently"
+      ],
+      "jawab": [
+        "mainly"
+      ],
+      "bukti": {
+        "p": "1",
+        "kutip": "chiefly in Siberia, northern Canada, Alaska, and Greenland"
+      },
+      "bahas": {
+        "id": "\"Chiefly\" berarti terutama. \"Exclusively\" (hanya) salah karena permafrost juga ada di Dataran Tinggi Tibet.",
+        "en": "\"Chiefly\" means mainly. \"Exclusively\" is wrong since permafrost also occurs on the Tibetan Plateau."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "pilihan",
+      "tanya": "According to paragraph 2, why are ponds and marshes common in areas of permafrost?",
+      "pilihan": [
+        "Rain and snow fall there in unusually large amounts",
+        "The active layer stays frozen throughout the year",
+        "Plant roots prevent water from flowing into rivers",
+        "Water is unable to soak down through the frozen ground"
+      ],
+      "jawab": [
+        "Water is unable to soak down through the frozen ground"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "summer meltwater cannot drain downward"
+      },
+      "bahas": {
+        "id": "Tanah beku menjadi penghalang kedap air. Curah hujan di sana justru bisa sedikit.",
+        "en": "The frozen ground blocks drainage. Precipitation there may in fact be low."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "pilihan",
+      "tanya": "The word \"there\" in paragraph 2 refers to",
+      "pilihan": [
+        "the permafrost",
+        "the far north",
+        "the active layer",
+        "the waterproof barrier"
+      ],
+      "jawab": [
+        "the active layer"
+      ],
+      "bukti": {
+        "p": "2",
+        "kutip": "Plant roots can take hold only there."
+      },
+      "bahas": {
+        "id": "\"There\" menunjuk lapisan aktif yang disebut pada kalimat sebelumnya. Akar tidak bisa menembus permafrost.",
+        "en": "\"There\" is the active layer named just before. Roots cannot take hold in permafrost."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "pilihan",
+      "tanya": "All of the following are mentioned in paragraph 3 as results of thawing EXCEPT",
+      "pilihan": [
+        "ground that settles unevenly",
+        "rivers that change their course",
+        "trees that lean at unusual angles",
+        "damage to buildings"
+      ],
+      "jawab": [
+        "rivers that change their course"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "the ground can lose its support and sink unevenly"
+      },
+      "bahas": {
+        "id": "Sungai yang berpindah aliran tidak disebut. Tanah ambles, pohon miring, dan kerusakan bangunan disebut.",
+        "en": "Shifting rivers are not mentioned. Uneven sinking, tilted trees, and damaged buildings are."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "pilihan",
+      "tanya": "What can be inferred from paragraph 3 about permafrost with a high ice content?",
+      "pilihan": [
+        "It can be a firm base only as long as it remains frozen",
+        "It is found mostly beneath lakes rather than forests",
+        "It thaws more slowly than permafrost with little ice",
+        "It is too unstable to support trees even in winter"
+      ],
+      "jawab": [
+        "It can be a firm base only as long as it remains frozen"
+      ],
+      "bukti": {
+        "p": "3",
+        "kutip": "behaves as solid rock does, but only while it stays cold"
+      },
+      "bahas": {
+        "id": "Tanah itu kokoh seperti batu hanya selama dingin, jadi menjadi dasar yang stabil hanya saat beku. Kecepatan cairnya tidak dibandingkan.",
+        "en": "It is rock-like only while cold, so it supports things only when frozen. No thaw rates are compared."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "pilihan",
+      "tanya": "The word \"immense\" in paragraph 4 is closest in meaning to",
+      "pilihan": [
+        "unstable",
+        "hidden",
+        "ancient",
+        "huge"
+      ],
+      "jawab": [
+        "huge"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "holds an immense store of carbon"
+      },
+      "bahas": {
+        "id": "\"Immense\" berarti sangat besar. \"Ancient\" menggambarkan umur tumbuhan dan hewannya, bukan besarnya cadangan.",
+        "en": "\"Immense\" means very large. \"Ancient\" describes the plants and animals, not the size of the store."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "pilihan",
+      "tanya": "According to paragraph 4, what happens to the carbon-rich material after it thaws?",
+      "pilihan": [
+        "It is carried by meltwater into the Arctic Ocean",
+        "It hardens into a layer that resists further decay",
+        "It is decomposed by microbes that give off gases",
+        "It is absorbed by the roots of newly arrived plants"
+      ],
+      "jawab": [
+        "It is decomposed by microbes that give off gases"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "microbes begin to break it down and release carbon dioxide or methane"
+      },
+      "bahas": {
+        "id": "Setelah cair, mikroba menguraikannya dan melepaskan karbon dioksida atau metana. Penyerapan oleh tumbuhan tidak disebut.",
+        "en": "Microbes break it down and release carbon dioxide or methane. Uptake by plants is not mentioned."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "pilihan",
+      "tanya": "Why does the author mention that warming \"in turn thaws still more ground\"?",
+      "pilihan": [
+        "To show that summers in the Arctic are growing longer",
+        "To describe a cycle in which an effect strengthens its cause",
+        "To question whether carbon dioxide is as harmful as methane",
+        "To introduce a way of keeping the ground permanently cold"
+      ],
+      "jawab": [
+        "To describe a cycle in which an effect strengthens its cause"
+      ],
+      "bukti": {
+        "p": "4",
+        "kutip": "their release can promote further warming, which in turn thaws still more ground"
+      },
+      "bahas": {
+        "id": "Pencairan melepaskan gas yang menambah pemanasan, lalu pemanasan mencairkan lebih banyak tanah. Kedua gas tidak dibandingkan.",
+        "en": "Thaw releases gases, the gases add warming, and warming thaws more. The two gases are not ranked."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "71e142d680bfeecf"
+  }
+}

@@ -257,8 +257,11 @@ salah: <kalimat salah> => <perbaikan> [jenis]
 - **Mode tes:** berwaktu, audio diputar sekali, pembahasan di akhir. Tampilannya polos tanpa animasi dan warna ramai.
 - Setiap pembahasan menunjukkan **kalimat bukti** di bacaan atau transkrip dan alasan pilihan lain salah.
 - **Audio:** tombol Unduh untuk offline menyebut ukurannya, dan Setelan menyediakan tombol untuk menghapusnya lagi. Pemutar mode belajar punya jeda, mundur 5 detik, penggeser, dan tiga kecepatan. Pembahasan punya tombol **Dengar buktinya**, yang memutar kalimat buktinya saja.
-- **Mode tes Listening:** IELTS menampilkan soal selama audio dan menyambung sendiri ke bagian berikutnya. TOEFL iBT menampilkan soal setelah audionya selesai dan tidak bisa kembali. Audio yang terputus (telepon masuk, aplikasi ditutup) dilanjutkan dari tempat terakhir.
-- Nomor soal Listening IELTS mengikuti bagiannya: bagian 2 mulai dari 11, sama dengan yang disebut narator.
+- **Mode tes Listening:** IELTS menampilkan soal selama audio dan menyambung sendiri ke bagian berikutnya. TOEFL iBT menampilkan soal setelah audionya selesai dan tidak bisa kembali. TOEFL ITP hanya menampilkan pilihannya, karena pertanyaannya diucapkan. Audio yang terputus (telepon masuk, aplikasi ditutup) dilanjutkan dari tempat terakhir.
+- Nomor soal mengikuti bagiannya di tes: Listening IELTS bagian 2 mulai dari 11, Reading General Training bagian 2 mulai dari 15.
+- Paket yang hanya satu bagian dari set (Listening IELTS, Reading General Training, Listening dan Structure TOEFL ITP) menampilkan jumlah benar saja, karena bagian awalnya memang lebih mudah. Perkiraan skor dihitung setelah semua bagian set itu dikerjakan di mode tes, atau dari simulasi.
+- Sebelum selesai, soal yang belum dijawab disebutkan nomornya dan bisa langsung dibuka.
+- Simulasi Listening memakai lama audionya, jadi sedikit lebih singkat daripada waktu resmi. Bagian lain memakai waktu resmi.
 - Soal Listening di Buku Kesalahan memutar potongan audio yang memuat jawabannya, tanpa transkrip sebelum dijawab.
 - Penilaian isian singkat IELTS: huruf besar dan kecil diabaikan, ejaan harus benar, batas jumlah kata diperiksa, semua jawaban yang diterima tertulis di berkas soal.
 
@@ -343,7 +346,7 @@ Satu paket soal satu berkas JSON: `soal/<tes>/<bagian>/<id>.json`. Daftarnya di 
 ```
 
 - `jawab` berisi semua jawaban yang diterima. Bila `pilih` lebih dari 1, semuanya harus dipilih.
-- Kolom lain per soal: `pilihan`, `batasKata` (isian), `petunjuk`, `kelompok`, `potongan` (Build a Sentence), `data` (grafik Task 1).
+- Kolom lain per soal: `bab` (subjudul catatan di atas soal itu), `pilihan`, `batasKata` (isian), `petunjuk`, `kelompok`, `potongan` (Build a Sentence), `data` (grafik Task 1).
 - Tugas Writing dan Speaking tidak punya `jawab`, tetapi punya `contoh` (contoh jawaban buatan sendiri) dan `bahas` (kiat dan alasan contohnya baik). Panjangnya diperiksa `tests/bentuk-tugas.mjs`.
 
 | `jenis` | Letak dan id | Kolom khusus |
@@ -366,10 +369,13 @@ Satu paket soal satu berkas JSON: `soal/<tes>/<bagian>/<id>.json`. Daftarnya di 
 | `heading` | judul paragraf | `tanya`: "Paragraph A". Daftar judul di `kelompok.pilihan`, lebih banyak daripada soalnya |
 | `cocok` | mencocokkan informasi, tokoh, atau akhir kalimat | pilihan bersama di `kelompok.pilihan`, mis. huruf paragraf |
 | `isian` | kalimat, ringkasan, catatan, tabel, jawaban singkat | `tanya` memuat `___` tepat sekali, `batasKata`, `angka: true` bila satu angka boleh ditambahkan |
+| `galat` | TOEFL ITP Written Expression | `tanya` memuat empat bagian `[bergaris bawah]`, berurutan A sampai D. `jawab` huruf yang salah, `betul` bentuk yang seharusnya, tanpa `bukti` |
 | `lengkapi` | TOEFL iBT Complete the Words | `teks.isi` memuat `{id}` di tempat katanya, `tanya` "set____" (garis bawah = huruf yang hilang), `awal` "set", `jawab` ["settled"], tanpa `bukti` |
 
 - `kelompok[]` di tingkat paket: `{id, petunjuk, pilihan?, judul?}`. Setiap soal menunjuk `kelompok`. Petunjuk berbahasa Inggris dan ditulis sendiri.
 - `teks[]`: `{p, isi}` per paragraf untuk IELTS. TOEFL iBT dan Listening: satu entri per teks, `{p, jenis, judul, isi}` dengan jenis `lengkapi`, `harian`, `akademik`, `percakapan`, `pengumuman`, `kuliah`, `tanggapan`, dan setiap soal menunjuk teksnya lewat `p`.
+- Reading General Training: satu paket per bagian (`ielts-gt/reading/ielts-gt-r-001`), dengan `ke` 1 sampai 3 dan 14, 13, 13 nomor soal. Satu set berisi tiga paket berurutan. Bagian 1 dan 2 berisi dua atau tiga teks berjenis `praktis` (pengumuman, brosur, petunjuk, aturan kerja), bagian 3 satu bacaan panjang berparagraf huruf seperti Academic.
+- TOEFL ITP Structure: satu set dua paket berurutan (`itp/structure/itp-s-001`), `ke` 1 = 15 soal `pilihan` yang `tanya`-nya memuat `___`, `ke` 2 = 25 soal `galat`. Tanpa `teks`. TOEFL ITP Reading: satu bacaan per paket (`itp/reading/itp-r-001`), paragraf bernomor "1", "2", …, 10 soal `pilihan`. Satu set simulasi memakai lima bacaan.
 - TOEFL iBT adaptif: `tahap: {satu: [p…], mudah: [p…], sulit: [p…]}`. Jumlah soal tiap tahap sama dengan `js/format-tes.js`.
 
 **Paket beraudio** (Listening dan Listen and Repeat). Berkasnya di `audio/<id paket>/<p>.mp3`, satu per entri `teks[]`:
@@ -379,6 +385,7 @@ Satu paket soal satu berkas JSON: `soal/<tes>/<bagian>/<id>.json`. Daftarnya di 
 - `detik`, `waktu[]` (detik mulai tiap baris), serta `audio: {kb, sidik}` di tingkat paket diisi `alat/buat-audio.py`, tidak ditulis tangan. Naskah yang berubah setelah audionya dibuat tertangkap `cek-soal.mjs`.
 - IELTS Listening: satu paket per bagian (`ielts/listening/ielts-l-001`), dengan `ke` 1 sampai 4 dan 10 nomor soal. Satu set berisi empat paket berurutan. Naskahnya memuat narator dan jeda membaca soal seperti di tes. Urutan soal mengikuti urutan jawabannya di audio.
 - TOEFL iBT Listening: satu set adaptif per paket (`ibt/listening/ibt-l-001`), satu entri `teks` per audio. Soal `tanggapan` ber-`tanya` "Choose the best response."
+- TOEFL ITP Listening: satu set empat paket berurutan (`itp/listening/itp-l-001`). `ke` 1 dan 2 = Part A, masing-masing 15 percakapan `singkat` dengan satu soal; `ke` 3 = Part B, dua `percakapan`; `ke` 4 = Part C, tiga `kuliah`, masing-masing empat soal. `tanya` sama persis dengan yang diucapkan narator, lalu `(jeda 12)`. Di Part B dan C narator menyebut nomornya: `Narrator: Number thirty-one. What …?`. Di mode tes pertanyaannya tidak ditulis di layar, seperti di tes.
 - `ulang`: `ibt/speaking/ibt-u-001`, 7 soal. `tanya` adalah kalimat yang ditirukan, `p` menunjuk audionya, dan `teks[].isi` memuat kalimat yang sama.
 
 **Paket kata** di `soal/kata/<id>.json`: `{skema, id, judul: {id, en}, tes[], tingkat, status, kata: [{k, jenis, ipa, arti, contoh, pasangan[]}]}`. `k` huruf kecil dan unik di semua paket, `contoh` memuat kata itu, `pasangan` dua sampai empat. Daftarnya di `soal/kata.json`.

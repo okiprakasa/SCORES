@@ -1,0 +1,643 @@
+{
+  "skema": 1,
+  "id": "itp-l-005",
+  "tes": [
+    "itp"
+  ],
+  "bagian": "listening",
+  "judul": "Money, Classes, and Campus Life",
+  "tingkat": 2,
+  "menit": 7,
+  "ke": 1,
+  "status": "tayang",
+  "teks": [
+    {
+      "p": "a",
+      "jenis": "singkat",
+      "judul": "Conversation 1",
+      "suara": {
+        "Man": "am_michael",
+        "Woman": "af_heart",
+        "Narrator": "am_fenrir"
+      },
+      "isi": "Man: A few of us are going out for pizza after class. Do you want to come along?\nWoman: I'd better not. I've been eating out all week, and my wallet is feeling it.\nNarrator: What does the woman mean?\n(jeda 12)",
+      "detik": 23.2,
+      "waktu": [
+        0,
+        5.1,
+        9.6,
+        10.8
+      ]
+    },
+    {
+      "p": "b",
+      "jenis": "singkat",
+      "judul": "Conversation 2",
+      "suara": {
+        "Man": "am_puck",
+        "Woman": "af_bella",
+        "Narrator": "am_fenrir"
+      },
+      "isi": "Woman: The heater in my room hasn't worked since Sunday, and I'm freezing at night.\nMan: Have you let the housing office know? They're usually pretty quick about these things.\nNarrator: What does the man suggest the woman do?\n(jeda 12)",
+      "detik": 23.4,
+      "waktu": [
+        0,
+        4.4,
+        9,
+        11
+      ]
+    },
+    {
+      "p": "c",
+      "jenis": "singkat",
+      "judul": "Conversation 3",
+      "suara": {
+        "Man": "am_michael",
+        "Woman": "af_sarah",
+        "Narrator": "am_fenrir"
+      },
+      "isi": "Man: I only got a B on my philosophy paper. I'm a little disappointed.\nWoman: A B from Professor Hayes? You should be jumping for joy.\nNarrator: What does the woman mean?\n(jeda 12)",
+      "detik": 22.2,
+      "waktu": [
+        0,
+        4.9,
+        8.6,
+        9.8
+      ]
+    },
+    {
+      "p": "d",
+      "jenis": "singkat",
+      "judul": "Conversation 4",
+      "suara": {
+        "Man": "am_puck",
+        "Woman": "af_kore",
+        "Narrator": "am_fenrir"
+      },
+      "isi": "Woman: Excuse me, is anyone sitting here? The rest of the room looks full.\nMan: My friend was going to, but class has already started, so it looks like she's not going to make it. Go ahead.\nNarrator: What does the man mean?\n(jeda 12)",
+      "detik": 24.1,
+      "waktu": [
+        0,
+        4.2,
+        10.5,
+        11.7
+      ]
+    },
+    {
+      "p": "e",
+      "jenis": "singkat",
+      "judul": "Conversation 5",
+      "suara": {
+        "Man": "am_michael",
+        "Woman": "af_heart",
+        "Narrator": "am_fenrir"
+      },
+      "isi": "Man: I've been trying to reach Kevin all morning, but he doesn't answer his phone.\nWoman: He's probably in the pool. Swim practice goes until noon on Fridays.\nNarrator: What does the woman mean?\n(jeda 12)",
+      "detik": 23.4,
+      "waktu": [
+        0,
+        4.8,
+        9.8,
+        11
+      ]
+    },
+    {
+      "p": "f",
+      "jenis": "singkat",
+      "judul": "Conversation 6",
+      "suara": {
+        "Man": "am_puck",
+        "Woman": "af_bella",
+        "Narrator": "am_fenrir"
+      },
+      "isi": "Woman: I can't believe you've already finished the whole reading assignment.\nMan: Well, I had nothing else to do while I was waiting for my car to be repaired.\nNarrator: What does the man mean?\n(jeda 12)",
+      "detik": 21.8,
+      "waktu": [
+        0,
+        3.6,
+        8.3,
+        9.4
+      ]
+    },
+    {
+      "p": "g",
+      "jenis": "singkat",
+      "judul": "Conversation 7",
+      "suara": {
+        "Man": "am_michael",
+        "Woman": "af_sarah",
+        "Narrator": "am_fenrir"
+      },
+      "isi": "Man: The coffee machine in the student lounge is out of order again.\nWoman: Again? They might as well get a new one.\nNarrator: What does the woman mean?\n(jeda 12)",
+      "detik": 20.4,
+      "waktu": [
+        0,
+        4.2,
+        6.8,
+        8
+      ]
+    },
+    {
+      "p": "h",
+      "jenis": "singkat",
+      "judul": "Conversation 8",
+      "suara": {
+        "Man": "am_puck",
+        "Woman": "af_kore",
+        "Narrator": "am_fenrir"
+      },
+      "isi": "Woman: Are you going to try out for the school play again this year?\nMan: After what happened last time? Once was enough for me.\nNarrator: What can be inferred about the man?\n(jeda 12)",
+      "detik": 20.5,
+      "waktu": [
+        0,
+        3.3,
+        6.5,
+        8.1
+      ]
+    },
+    {
+      "p": "i",
+      "jenis": "singkat",
+      "judul": "Conversation 9",
+      "suara": {
+        "Man": "am_michael",
+        "Woman": "af_heart",
+        "Narrator": "am_fenrir"
+      },
+      "isi": "Man: I'm really having trouble following Professor Kim's lectures this semester.\nWoman: So was I, until I started reading the chapters beforehand.\nNarrator: What does the woman suggest the man do?\n(jeda 12)",
+      "detik": 23.3,
+      "waktu": [
+        0,
+        5.1,
+        9,
+        10.9
+      ]
+    },
+    {
+      "p": "j",
+      "jenis": "singkat",
+      "judul": "Conversation 10",
+      "suara": {
+        "Man": "am_puck",
+        "Woman": "af_bella",
+        "Narrator": "am_fenrir"
+      },
+      "isi": "Woman: Jenny said she'd be here at three to practice our duet.\nMan: I wouldn't hold your breath. She's never been on time in her life.\nNarrator: What does the man mean?\n(jeda 12)",
+      "detik": 20.7,
+      "waktu": [
+        0,
+        3.5,
+        7.1,
+        8.3
+      ]
+    },
+    {
+      "p": "k",
+      "jenis": "singkat",
+      "judul": "Conversation 11",
+      "suara": {
+        "Man": "am_michael",
+        "Woman": "af_sarah",
+        "Narrator": "am_fenrir"
+      },
+      "isi": "Man: Did you manage to get into that statistics course you wanted?\nWoman: Yes, but only by the skin of my teeth. There was just one spot left.\nNarrator: What does the woman mean?\n(jeda 12)",
+      "detik": 22.3,
+      "waktu": [
+        0,
+        4.1,
+        8.7,
+        9.9
+      ]
+    },
+    {
+      "p": "l",
+      "jenis": "singkat",
+      "judul": "Conversation 12",
+      "suara": {
+        "Man": "am_puck",
+        "Woman": "af_kore",
+        "Narrator": "am_fenrir"
+      },
+      "isi": "Woman: I'm so nervous about my job interview tomorrow that I can't think straight.\nMan: Why don't we run through some possible questions together?\nNarrator: What will the speakers probably do next?\n(jeda 12)",
+      "detik": 22.2,
+      "waktu": [
+        0,
+        4.6,
+        7.8,
+        9.8
+      ]
+    },
+    {
+      "p": "m",
+      "jenis": "singkat",
+      "judul": "Conversation 13",
+      "suara": {
+        "Man": "am_michael",
+        "Woman": "af_heart",
+        "Narrator": "am_fenrir"
+      },
+      "isi": "Man: The supplies for my drawing class cost me almost a hundred dollars.\nWoman: You could have borrowed mine. I'm not taking any art classes this term.\nNarrator: What does the woman mean?\n(jeda 12)",
+      "detik": 22.5,
+      "waktu": [
+        0,
+        4.7,
+        8.9,
+        10.1
+      ]
+    },
+    {
+      "p": "n",
+      "jenis": "singkat",
+      "judul": "Conversation 14",
+      "suara": {
+        "Man": "am_puck",
+        "Woman": "af_bella",
+        "Narrator": "am_fenrir"
+      },
+      "isi": "Woman: We've been working on this lab report for three hours, and I keep making mistakes.\nMan: Let's call it a day. We can check the numbers tomorrow with fresh eyes.\nNarrator: What does the man suggest they do?\n(jeda 12)",
+      "detik": 23.4,
+      "waktu": [
+        0,
+        5.1,
+        9.3,
+        11
+      ]
+    },
+    {
+      "p": "o",
+      "jenis": "singkat",
+      "judul": "Conversation 15",
+      "suara": {
+        "Man": "am_michael",
+        "Woman": "af_sarah",
+        "Narrator": "am_fenrir"
+      },
+      "isi": "Man: I still want to see the student art exhibit. I'll go at the end of the month.\nWoman: You're too late, I'm afraid. They took it down on Sunday.\nNarrator: What had the man assumed?\n(jeda 12)",
+      "detik": 22.2,
+      "waktu": [
+        0,
+        5.1,
+        8.6,
+        9.8
+      ]
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "pilihan",
+      "p": "a",
+      "tanya": "What does the woman mean?",
+      "pilihan": [
+        "She has lost her wallet somewhere.",
+        "She is tired of the taste of pizza.",
+        "She feels sick from eating out.",
+        "She needs to spend less money."
+      ],
+      "jawab": [
+        "She needs to spend less money."
+      ],
+      "bukti": {
+        "p": "a",
+        "kutip": "my wallet is feeling it"
+      },
+      "bahas": {
+        "id": "\"My wallet is feeling it\" berarti keuangannya menipis akibat sering makan di luar. Dompetnya tidak hilang.",
+        "en": "Her wallet \"feeling it\" means she has been spending too much. She has not lost it."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "pilihan",
+      "p": "b",
+      "tanya": "What does the man suggest the woman do?",
+      "pilihan": [
+        "Move to a room in a different building.",
+        "Report the problem to the housing office.",
+        "Try to repair the heater as quickly as she can.",
+        "Wait until Sunday for someone to come."
+      ],
+      "jawab": [
+        "Report the problem to the housing office."
+      ],
+      "bukti": {
+        "p": "b",
+        "kutip": "Have you let the housing office know?"
+      },
+      "bahas": {
+        "id": "Ia menyarankan memberi tahu kantor asrama. Kata \"quick\" menggambarkan kecepatan kantor itu, bukan menyuruhnya memperbaiki sendiri.",
+        "en": "He suggests telling the housing office. \"Quick\" describes how fast the office acts, not something she should do herself."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "pilihan",
+      "p": "c",
+      "tanya": "What does the woman mean?",
+      "pilihan": [
+        "The man should get more exercise to feel better.",
+        "Professor Hayes grades papers very generously.",
+        "That is a very good grade from this professor.",
+        "She received a higher grade than the man did."
+      ],
+      "jawab": [
+        "That is a very good grade from this professor."
+      ],
+      "bukti": {
+        "p": "c",
+        "kutip": "You should be jumping for joy."
+      },
+      "bahas": {
+        "id": "Menurutnya B dari Profesor Hayes sudah luar biasa, berarti dosen itu pelit nilai. \"Jumping for joy\" bukan anjuran berolahraga.",
+        "en": "A B from this professor is something to celebrate, so Hayes must grade strictly. It is not advice to exercise."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "pilihan",
+      "p": "d",
+      "tanya": "What does the man mean?",
+      "pilihan": [
+        "The woman may take the seat.",
+        "His friend will be there soon.",
+        "The seat next to him is broken.",
+        "The woman should try another room."
+      ],
+      "jawab": [
+        "The woman may take the seat."
+      ],
+      "bukti": {
+        "p": "d",
+        "kutip": "so it looks like she's not going to make it. Go ahead."
+      },
+      "bahas": {
+        "id": "Temannya kemungkinan tidak datang, dan \"go ahead\" berarti silakan duduk. Ia tidak menyuruh perempuan itu pindah.",
+        "en": "His friend probably is not coming, and \"go ahead\" invites her to sit. He is not sending her elsewhere."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "pilihan",
+      "p": "e",
+      "tanya": "What does the woman mean?",
+      "pilihan": [
+        "Kevin has dropped his phone in the pool.",
+        "Kevin does not want to speak to the man.",
+        "Kevin will start practicing after lunch.",
+        "Kevin is likely at swim practice now."
+      ],
+      "jawab": [
+        "Kevin is likely at swim practice now."
+      ],
+      "bukti": {
+        "p": "e",
+        "kutip": "Swim practice goes until noon on Fridays."
+      },
+      "bahas": {
+        "id": "Kevin kemungkinan sedang latihan renang sampai tengah hari sehingga tidak bisa mengangkat telepon. Ponselnya tidak disebut jatuh ke kolam.",
+        "en": "He is probably at practice until noon, so he cannot answer. Nothing suggests his phone fell in the water."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "pilihan",
+      "p": "f",
+      "tanya": "What does the man mean?",
+      "pilihan": [
+        "He read while his car was being fixed.",
+        "He skipped some parts of the reading.",
+        "His car did not need any repairs.",
+        "He studied a manual on fixing cars."
+      ],
+      "jawab": [
+        "He read while his car was being fixed."
+      ],
+      "bukti": {
+        "p": "f",
+        "kutip": "while I was waiting for my car to be repaired"
+      },
+      "bahas": {
+        "id": "Ia membaca tugas itu sambil menunggu mobilnya diperbaiki. Yang dibacanya tugas kuliah, bukan buku petunjuk mobil.",
+        "en": "He did the reading while waiting for the repair. He read the assignment, not a car manual."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "pilihan",
+      "p": "g",
+      "tanya": "What does the woman mean?",
+      "pilihan": [
+        "The lounge has run out of coffee.",
+        "The machine ought to be replaced.",
+        "Someone should order a new drink.",
+        "The machine is as good as new."
+      ],
+      "jawab": [
+        "The machine ought to be replaced."
+      ],
+      "bukti": {
+        "p": "g",
+        "kutip": "They might as well get a new one."
+      },
+      "bahas": {
+        "id": "\"Might as well get a new one\" berarti lebih baik mesinnya diganti karena sering rusak. Persediaan kopi tidak dibicarakan.",
+        "en": "She thinks a new machine should be bought since it keeps breaking. The coffee supply is not the issue."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "pilihan",
+      "p": "h",
+      "tanya": "What can be inferred about the man?",
+      "pilihan": [
+        "He played the leading role last year.",
+        "He has never tried out for a play.",
+        "His earlier tryout did not go well.",
+        "He plans to try out only one time."
+      ],
+      "jawab": [
+        "His earlier tryout did not go well."
+      ],
+      "bukti": {
+        "p": "h",
+        "kutip": "After what happened last time? Once was enough for me."
+      },
+      "bahas": {
+        "id": "Ucapannya menunjukkan pengalaman audisi sebelumnya tidak menyenangkan, sehingga ia tidak mau mengulang. Ia jelas pernah mencoba.",
+        "en": "He suggests the last tryout was unpleasant and he will not repeat it. He clearly has tried before."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "pilihan",
+      "p": "i",
+      "tanya": "What does the woman suggest the man do?",
+      "pilihan": [
+        "Read the material before each class.",
+        "Follow her to the professor's office.",
+        "Ask the professor to speak more slowly.",
+        "Review the chapters after each lecture."
+      ],
+      "jawab": [
+        "Read the material before each class."
+      ],
+      "bukti": {
+        "p": "i",
+        "kutip": "until I started reading the chapters beforehand"
+      },
+      "bahas": {
+        "id": "Ia mengatasi kesulitan yang sama dengan membaca bab sebelum kuliah. \"Beforehand\" berarti sebelumnya, bukan sesudah kuliah.",
+        "en": "She solved the same problem by reading ahead. \"Beforehand\" means before the lecture, not after."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "pilihan",
+      "p": "j",
+      "tanya": "What does the man mean?",
+      "pilihan": [
+        "Jenny has trouble breathing when singing.",
+        "Jenny will probably show up late.",
+        "Jenny has decided not to sing the duet.",
+        "The woman should practice her breathing."
+      ],
+      "jawab": [
+        "Jenny will probably show up late."
+      ],
+      "bukti": {
+        "p": "j",
+        "kutip": "I wouldn't hold your breath. She's never been on time in her life."
+      },
+      "bahas": {
+        "id": "\"Don't hold your breath\" berarti jangan berharap itu segera terjadi, karena Jenny selalu terlambat. Ini bukan soal teknik bernapas.",
+        "en": "\"I wouldn't hold your breath\" means do not expect it soon. It is not about breathing while singing."
+      }
+    },
+    {
+      "id": 11,
+      "jenis": "pilihan",
+      "p": "k",
+      "tanya": "What does the woman mean?",
+      "pilihan": [
+        "She had to see the dentist before that.",
+        "The course was very easy to get into.",
+        "She gave her spot to another student.",
+        "She barely got a place in the course."
+      ],
+      "jawab": [
+        "She barely got a place in the course."
+      ],
+      "bukti": {
+        "p": "k",
+        "kutip": "only by the skin of my teeth"
+      },
+      "bahas": {
+        "id": "\"By the skin of my teeth\" berarti nyaris tidak berhasil. Ungkapan itu tidak ada hubungannya dengan gigi atau dokter gigi.",
+        "en": "\"By the skin of my teeth\" means barely. It has nothing to do with a dentist."
+      }
+    },
+    {
+      "id": 12,
+      "jenis": "pilihan",
+      "p": "l",
+      "tanya": "What will the speakers probably do next?",
+      "pilihan": [
+        "Go out for a run to help her relax.",
+        "Call the employer to change the date.",
+        "Practice for the woman's interview.",
+        "Drive over to the interview together."
+      ],
+      "jawab": [
+        "Practice for the woman's interview."
+      ],
+      "bukti": {
+        "p": "l",
+        "kutip": "run through some possible questions together"
+      },
+      "bahas": {
+        "id": "\"Run through\" berarti berlatih atau mengulas bersama. Kata \"run\" di sini bukan lari.",
+        "en": "\"Run through\" means rehearse. It does not mean going running."
+      }
+    },
+    {
+      "id": 13,
+      "jenis": "pilihan",
+      "p": "m",
+      "tanya": "What does the woman mean?",
+      "pilihan": [
+        "The man did not need to buy new supplies.",
+        "She would like to borrow his supplies soon.",
+        "She paid much less money for her own things.",
+        "The man should drop his drawing class."
+      ],
+      "jawab": [
+        "The man did not need to buy new supplies."
+      ],
+      "bukti": {
+        "p": "m",
+        "kutip": "You could have borrowed mine."
+      },
+      "bahas": {
+        "id": "Ia bisa meminjamkan perlengkapannya, jadi pembelian itu sebenarnya tidak perlu. Ia menawarkan meminjamkan, bukan meminjam.",
+        "en": "He could have used hers for free. She is the lender, not the borrower."
+      }
+    },
+    {
+      "id": 14,
+      "jenis": "pilihan",
+      "p": "n",
+      "tanya": "What does the man suggest they do?",
+      "pilihan": [
+        "Phone someone to ask about the report.",
+        "Stop working on the report for now.",
+        "Check all the numbers once more tonight.",
+        "Finish everything before the day is over."
+      ],
+      "jawab": [
+        "Stop working on the report for now."
+      ],
+      "bukti": {
+        "p": "n",
+        "kutip": "Let's call it a day."
+      },
+      "bahas": {
+        "id": "\"Call it a day\" berarti berhenti bekerja untuk hari ini. Angka-angkanya baru diperiksa besok.",
+        "en": "\"Call it a day\" means stop for now. The numbers will be checked tomorrow."
+      }
+    },
+    {
+      "id": 15,
+      "jenis": "pilihan",
+      "p": "o",
+      "tanya": "What had the man assumed?",
+      "pilihan": [
+        "The exhibit had not yet been set up.",
+        "The woman had already seen the exhibit.",
+        "The exhibit was open only on Sundays.",
+        "The exhibit would still be open later."
+      ],
+      "jawab": [
+        "The exhibit would still be open later."
+      ],
+      "bukti": {
+        "p": "o",
+        "kutip": "They took it down on Sunday."
+      },
+      "bahas": {
+        "id": "Ia berencana datang akhir bulan, berarti ia mengira pameran masih buka. Ternyata sudah dibongkar pada hari Minggu.",
+        "en": "Planning to go later shows he thought it would still be running. It was already taken down."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-24",
+    "cocok": true,
+    "sidik": "7eb1e5a28b54f536",
+    "didengar": "mesin 2026-12-24"
+  },
+  "audio": {
+    "kb": 1972,
+    "sidik": "48745ed69585ef1f"
+  }
+}
