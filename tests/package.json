@@ -1,0 +1,9 @@
+{
+  "name": "scores-uji",
+  "private": true,
+  "description": "Alat uji SCORES, tidak ikut tayang. Pasang: npm --prefix tests install. Jalankan: node tests/uji.mjs",
+  "type": "module",
+  "devDependencies": {
+    "acorn": "8.19.2"
+  }
+}

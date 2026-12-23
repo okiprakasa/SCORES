@@ -1,0 +1,13 @@
+#!/bin/sh
+# Setiap push ke main harus sudah lolos uji lengkap. Dipasang oleh alat/status.mjs --sesi (core.hooksPath).
+kosong=0000000000000000000000000000000000000000
+while read -r _ sha ref _; do
+  [ "$ref" = refs/heads/main ] || continue
+  if [ "$sha" = $kosong ]; then echo 'Menghapus main ditolak.' >&2; exit 1; fi
+  stempel=$(cat "$(git rev-parse --git-path scores-uji-lolos)" 2>/dev/null)
+  [ "$(git rev-parse "$sha^{tree}")" = "$stempel" ] && continue
+  if [ "$sha" != "$(git rev-parse HEAD)" ] || [ -n "$(git status --porcelain --untracked-files=no)" ]; then
+    echo 'Belum diuji, dan folder kerja berbeda dari commit yang dikirim. Commit dulu, lalu jalankan: node tests/uji.mjs' >&2; exit 1
+  fi
+  node tests/uji.mjs >&2 || exit 1
+done

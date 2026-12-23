@@ -1,0 +1,182 @@
+// Uji untuk alat kerja: larangan, soal, uji buta, hook, pre-push, dan rilis. Rilis dicoba di repo tiruan di folder sementara.
+import { execFileSync, spawnSync } from 'node:child_process';
+import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { dirname, join } from 'node:path';
+import { AKAR, berkasRepo } from '../alat/umum.mjs';
+import { periksa } from './cek-larangan.mjs';
+import { periksaPaket, sidikSoal } from './cek-soal.mjs';
+
+let gagal = 0, jumlah = 0;
+const uji = (nama, benar, info = '') => { jumlah++; if (!benar) { gagal++; console.log(`  ✗ ${nama}${info ? `\n      ${String(info).trim().split('\n').slice(0, 8).join('\n      ')}` : ''}`); } };
+
+// ---- larangan
+for (const [nama, f, isi] of [
+  ['clear()', 'js/a.js', 'localStorage.clear()'],
+  ['kunci tanpa awalan', 'js/a.js', "localStorage.setItem('bahasa', 'id')"],
+  ['kunci lewat properti', 'js/a.js', 'localStorage.bahasa = 1'],
+  ['basis data lain', 'js/a.js', "indexedDB.open('smarts', 1)"],
+  ['cache lain', 'sw.js', "caches.open('smarts-v1')"],
+  ['hapus cache tanpa periksa', 'sw.js', 'for (const k of await caches.keys()) caches.delete(k)'],
+  ['pustaka luar', 'js/a.js', "import x from 'https://cdn.jsdelivr.net/npm/x'"],
+  ['skrip luar', 'index.html', '<script src="https://unpkg.com/x"></script>'],
+  ['innerHTML dari variabel', 'js/a.js', 'el.innerHTML = nama;'],
+  ['innerHTML dengan data mentah', 'js/a.js', 'el.innerHTML = `<b>${nama}</b>`;'],
+  ['innerHTML sebagian mentah', 'js/a.js', 'el.innerHTML = `<b>${esc(a)}</b>${daftar.map((x) => `<i>${x}</i>`)}`;'],
+  ['if tes tersebar', 'js/a.js', "if (tes === 'ibt') x()"],
+  ['jam di logika murni', 'js/rencana.js', 'const kini = new Date();'],
+  ['rekaman di sinkron', 'js/sync.js', "const STORE = ['tulisan', 'rekaman'];"],
+  ['kunci rahasia', 'PLAN.md', `ghp_${'a'.repeat(36)}`],
+  ['email pribadi', 'SPEC.md', 'hubungi seseorang@gmail.com'],
+  ['format rekaman', 'js/rekam.js', 'new MediaRecorder(aliran)'],
+]) uji(`larangan menangkap: ${nama}`, periksa(f, isi).length > 0);
+for (const [nama, f, isi] of [
+  ['kunci berawalan', 'js/a.js', "localStorage.setItem('scores.bahasa', 'id')"],
+  ['komentar', 'js/a.js', '// jangan pakai localStorage.clear()'],
+  ['templat lolos esc', 'js/a.js', "el.innerHTML = `<b>${esc(nama)}</b>${t('a.b')}`;"],
+  ['html``', 'js/a.js', 'el.innerHTML = html`<b>${nama}</b>`;'],
+  ['pengecualian beralasan', 'js/a.js', 'el.innerHTML = svg; // larangan-ok: dari berkas sendiri'],
+  ['Firebase', 'js/a.js', "import('https://www.gstatic.com/firebasejs/12.0.0/firebase-app.js')"],
+  ['tes di format-tes.js', 'js/format-tes.js', "if (tes === 'ibt') x()"],
+]) uji(`larangan membiarkan: ${nama}`, periksa(f, isi).length === 0, periksa(f, isi).join('\n'));
+
+// ---- soal
+const paket = () => ({
+  skema: 1, id: 'ibt-r-900', tes: ['ibt'], bagian: 'reading', judul: 'Contoh', tingkat: 2, menit: 5, status: 'draf',
+  teks: [{ p: 'A', isi: 'The library opens at nine.\nMembers may borrow four books.' }],
+  soal: [
+    { id: 1, jenis: 'pilihan', tanya: 'When does it open?', pilihan: ['Eight', 'Nine', 'Ten'], jawab: ['Nine'], bukti: { p: 'A', kutip: 'opens at nine' }, bahas: { id: 'x', en: 'x' } },
+    { id: 2, jenis: 'isian', tanya: 'Borrow ___ books', batasKata: 1, jawab: ['four', '4'], bukti: { p: 'A', kutip: 'borrow four books' }, bahas: { id: 'x', en: 'x' } },
+  ],
+});
+const J = 'ibt/reading/ibt-r-900.json';
+const rusak = (nama, ubah) => { const p = paket(); ubah(p); uji(`cek-soal menangkap: ${nama}`, periksaPaket(J, p).length > 0); };
+uji('cek-soal menerima paket yang benar', !periksaPaket(J, paket()).length, periksaPaket(J, paket()).join('\n'));
+rusak('kunci tidak ada di pilihan', (p) => { p.soal[0].jawab = ['Seven']; });
+rusak('kutipan bukti tidak ada di teks', (p) => { p.soal[0].bukti.kutip = 'opens at ten'; });
+rusak('id ganda', (p) => { p.soal[1].id = 1; });
+rusak('pembahasan satu bahasa', (p) => { p.soal[0].bahas.en = ''; });
+rusak('isian melebihi batas kata', (p) => { p.soal[1].jawab = ['four books']; });
+rusak('isian tidak ada di teks', (p) => { p.soal[1].jawab = ['five']; });
+rusak('tayang tanpa uji buta', (p) => { p.status = 'tayang'; });
+rusak('soal berubah setelah uji buta', (p) => { p.status = 'tayang'; p.tinjau = { oleh: 'x', tanggal: 'x', cocok: true, sidik: sidikSoal(p) }; p.soal[0].jawab = ['Ten']; });
+rusak('listening tayang tanpa didengar', (p) => { p.bagian = 'listening'; p.status = 'tayang'; p.tinjau = { oleh: 'x', tanggal: 'x', cocok: true, sidik: sidikSoal(p) }; });
+
+// ---- hook penjaga
+const penjaga = (masuk) => spawnSync(process.execPath, ['.claude/hooks/penjaga.mjs'], { cwd: AKAR, input: JSON.stringify({ cwd: AKAR, ...masuk }), env: { ...process.env, CLAUDE_PROJECT_DIR: AKAR } }).status;
+const bash = (command) => penjaga({ tool_name: 'Bash', tool_input: { command } });
+for (const c of ['git push --force', 'git push -f origin main', 'cd x && git push origin +main', 'git commit --no-verify -m a', 'git commit -am "x"', 'git add -A', 'git add .', 'git reset --hard HEAD~1', 'git -C x clean -fd', 'git checkout -- .', 'git config core.hooksPath /dev/null', 'git config --unset core.hooksPath']) uji(`penjaga menolak: ${c}`, bash(c) === 2);
+for (const c of ['git push origin HEAD:main', 'git add js/a.js .claude/x', 'git commit -m "jangan git push --force"', "node alat/rilis.mjs <<'JSON'\ngit add -A\nJSON", 'git checkout main', 'git reset -q', 'ls -la', 'git config core.hooksPath .githooks', 'git config core.hooksPath']) uji(`penjaga membiarkan: ${c}`, bash(c) === 0);
+uji('penjaga menolak mengubah SMARTS', penjaga({ tool_name: 'Edit', tool_input: { file_path: join(dirname(AKAR), 'SMARTS/js/app.js') } }) === 2);
+uji('penguji buta tidak bisa membuka soal', penjaga({ tool_name: 'Read', agent_type: 'penguji-buta', tool_input: { file_path: join(AKAR, 'soal/ibt/reading/x.json') } }) === 2);
+uji('penguji buta tidak bisa keluar lewat ..', penjaga({ tool_name: 'Read', agent_type: 'penguji-buta', tool_input: { file_path: `${AKAR}/.buta/../soal/daftar.json` } }) === 2);
+uji('penguji buta bisa membaca .buta', penjaga({ tool_name: 'Read', agent_type: 'penguji-buta', tool_input: { file_path: join(AKAR, '.buta/x.json') } }) === 0);
+
+// ---- repo tiruan
+const T = mkdtempSync(join(tmpdir(), 'scores-alat-'));
+const R = join(T, 'kerja');
+const env = { ...process.env, SCORES_UJI_ALAT: '1', SCORES_HARI_INI: '2027-01-05', CI: '', GIT_CONFIG_GLOBAL: join(T, 'gitconfig'), GIT_CONFIG_NOSYSTEM: '1' };
+const jalan = (cmd, a, o = {}) => { const r = spawnSync(cmd, a, { cwd: R, env: { ...env, ...o.env }, input: o.input, encoding: 'utf8' }); return { kode: r.status, teks: `${r.stdout}${r.stderr}` }; };
+const g = (...a) => jalan('git', a).teks.trim();
+const tulis = (f, s) => { mkdirSync(dirname(join(R, f)), { recursive: true }); writeFileSync(join(R, f), s); };
+const isi = (f) => readFileSync(join(R, f), 'utf8');
+const rilis = (data, a = [], e = {}) => jalan(process.execPath, ['alat/rilis.mjs', '--tanpa-tunggu', ...a], { input: JSON.stringify(data), env: e });
+try {
+  writeFileSync(env.GIT_CONFIG_GLOBAL, '[user]\n\tname = uji\n\temail = uji@example.com\n[init]\n\tdefaultBranch = main\n');
+  mkdirSync(R);
+  for (const f of berkasRepo().filter((x) => /^(alat|tests|agen|\.claude|\.githooks)\/|\.md$|^\.gitignore$/.test(x) && x !== 'tests/e2e.mjs')) cpSync(join(AKAR, f), join(R, f));
+  // aplikasi terkecil yang memenuhi cek-modul
+  tulis('js/app.js', "import { t } from './teks.js';\nexport const APP_VERSION = '0.1.0';\nexport const judul = () => t('judul');\n");
+  tulis('js/teks.js', "import id from './teks-id.js';\nimport en from './teks-en.js';\nexport const t = (k, b = 'id') => (b === 'id' ? id : en)[k];\n");
+  tulis('js/teks-id.js', "export default { judul: 'Hari Ini' };\n");
+  tulis('js/teks-en.js', "export default { judul: 'Today' };\n");
+  tulis('js/riwayat.js', 'export const RIWAYAT = [\n];\n');
+  tulis('sw.js', "const VERSION = 'v0.1.0';\nconst ASSETS = ['./js/app.js', './js/teks.js', './js/teks-id.js', './js/teks-en.js', './js/riwayat.js'];\nexport { VERSION, ASSETS };\n");
+  tulis('tests/e2e.mjs', "console.log('OK');\n");
+  if (existsSync(join(AKAR, 'tests/node_modules'))) symlinkSync(join(AKAR, 'tests/node_modules'), join(R, 'tests/node_modules'));
+  execFileSync('git', ['init', '-q', '--bare', '-b', 'main', join(T, 'pusat.git')], { env });
+  g('init', '-q'); g('remote', 'add', 'origin', join(T, 'pusat.git')); g('config', 'core.hooksPath', '.githooks');
+  g('add', '-A'); g('commit', '-q', '-m', 'awal');
+  const dorong = jalan('git', ['push', '-q', 'origin', 'main']);
+  uji('pre-push menguji dulu lalu mengizinkan', dorong.kode === 0 && /Semua lolos/.test(dorong.teks), dorong.teks);
+  g('fetch', '-q'); g('branch', '-q', '-u', 'origin/main');
+
+  // pre-push menolak yang tidak lolos uji
+  tulis('js/app.js', isi('js/app.js').replace('./teks.js', './tidak-ada.js'));
+  g('commit', '-q', '-am', 'rusak');
+  uji('pre-push menolak commit yang rusak', jalan('git', ['push', '-q', 'origin', 'main']).kode !== 0);
+  g('reset', '-q', '--hard', 'origin/main');
+
+  // rilis biasa
+  const dasar = { naik: 'patch', ringkas: 'Judul lebih jelas', id: ['Judul lebih jelas.'], en: ['Clearer title.'], berkas: ['js/teks-id.js'] };
+  tulis('js/teks-id.js', "export default { judul: 'Hari ini' };\n");
+  let r = rilis({ ...dasar, naik: 'tidak' });
+  uji('rilis menolak aplikasi tanpa naik versi', r.kode === 1 && /versi harus naik/.test(r.teks), r.teks);
+  tulis('js/lain.js', '// milik sesi lain\n');
+  r = rilis(dasar);
+  uji('rilis menolak perubahan milik sesi lain', r.kode === 1 && /js\/lain\.js/.test(r.teks), r.teks);
+  rmSync(join(R, 'js/lain.js'));
+  r = rilis(dasar, ['--otomatis']);
+  uji('rilis otomatis berhasil', r.kode === 0 && g('log', '-1', '--format=%s', 'origin/main') === 'v0.1.1: Judul lebih jelas', r.teks);
+  uji('versi dan riwayat naik bersama', /'0\.1\.1'/.test(isi('js/app.js')) && /'v0\.1\.1'/.test(isi('sw.js')) && /v: '0\.1\.1'.+Clearer title/.test(isi('js/riwayat.js')) && !g('status', '--porcelain'));
+
+  // uji gagal: tidak ada yang tertinggal
+  tulis('js/teks-id.js', "export default { judul: 'Hari ini', baru: 'x' };\n");
+  r = rilis(dasar);
+  uji('rilis berhenti bila uji gagal, versi kembali', r.kode === 1 && /baru/.test(r.teks) && /'0\.1\.1'/.test(isi('js/app.js')) && g('rev-list', '--count', 'origin/main..HEAD') === '0', r.teks);
+  g('checkout', '--', 'js/teks-id.js');
+
+  // batas putaran otomatis
+  for (const [nama, f, ubah] of [
+    ['berkas yang perlu izin', 'agen/batas.json', (s) => s.replace('400', '9999')],
+    ['uji yang dilonggarkan', 'tests/cek-modul.mjs', (s) => s.replace('process.exit(1)', 'process.exit(0)')],
+    ['perubahan terlalu besar', 'js/teks-id.js', (s) => `${s}${'// x\n'.repeat(500)}`],
+    ['pengecualian larangan', 'js/teks-id.js', (s) => `${s}// larangan-ok: x\n`],
+  ]) {
+    const asli = isi(f);
+    tulis(f, ubah(asli));
+    r = rilis({ ...dasar, naik: f.startsWith('js/') ? 'patch' : 'tidak', berkas: [f] }, ['--otomatis']);
+    uji(`rilis otomatis menolak: ${nama}`, r.kode === 3, r.teks);
+    tulis(f, asli);
+  }
+  tulis('js/teks-id.js', "export default { judul: 'Hari Ini' };\n");
+  r = rilis({ ...dasar, naik: 'minor' }, [], { SCORES_HARI_INI: '2027-03-01' });
+  uji('masa beku menolak fitur baru', r.kode === 3 && /masa beku/.test(r.teks), r.teks);
+  r = rilis(dasar, [], { SCORES_HARI_INI: '2027-03-01' });
+  uji('masa beku mengizinkan perbaikan', r.kode === 0, r.teks);
+
+  // pembatalan
+  r = jalan(process.execPath, ['alat/rilis.mjs', '--tanpa-tunggu', '--batalkan', g('rev-parse', 'HEAD')]);
+  uji('batalkan mengembalikan isi dengan versi baru', r.kode === 0 && /'Hari ini'/.test(isi('js/teks-id.js')) && /'0\.1\.3'/.test(isi('js/app.js')) && /0\.1\.2/.test(isi('js/riwayat.js')) && /0\.1\.3/.test(isi('js/riwayat.js')), r.teks);
+
+  // folder tertinggal
+  g('reset', '-q', '--hard', 'HEAD~1');
+  r = rilis(dasar);
+  uji('rilis menolak folder yang tertinggal', r.kode === 1 && /tertinggal/.test(r.teks), r.teks);
+  g('reset', '-q', '--hard', 'origin/main');
+
+  // PR: main tidak berubah (gh tidak ada di repo tiruan, jadi hanya branch yang diperiksa)
+  tulis('js/teks-id.js', "export default { judul: 'Beranda' };\n");
+  const main = g('rev-parse', 'origin/main');
+  r = rilis({ ...dasar, naik: 'minor' }, ['--otomatis', '--pr'], { PATH: `${dirname(process.execPath)}:/usr/bin:/bin`, GH_TOKEN: 'tidak-ada' });
+  g('fetch', '-q');
+  uji('PR tidak menyentuh main', r.kode === 0 && g('rev-parse', 'origin/main') === main && /perbaikan\/2027-01-05/.test(g('branch', '-r')) && g('rev-parse', '--abbrev-ref', 'HEAD') === 'main', r.teks);
+
+  // uji buta
+  mkdirSync(join(R, 'soal/ibt/reading'), { recursive: true });
+  tulis(`soal/${J}`, JSON.stringify(paket()));
+  const buta = (...a) => jalan(process.execPath, ['alat/uji-buta.mjs', ...a, 'ibt-r-900']);
+  buta('siapkan');
+  uji('salinan buta tidak memuat kunci', !/jawab|bukti|bahas|kutip/.test(isi('.buta/ibt-r-900.json')) && /Nine/.test(isi('.buta/ibt-r-900.json')));
+  tulis('.buta/ibt-r-900.jawaban.json', '{"jawab":{"1":"Ten","2":"4"},"catatan":{}}');
+  r = buta('banding');
+  uji('banding menangkap kunci yang berbeda', r.kode === 1 && /1\/2/.test(r.teks) && /soal 1/.test(r.teks), r.teks);
+  uji('tayang ditolak sebelum cocok', buta('tayang').kode === 1);
+  tulis('.buta/ibt-r-900.jawaban.json', '{"jawab":{"1":"nine","2":"four"},"catatan":{"2":"bisa dua jawaban"}}');
+  uji('catatan penguji menahan paket', buta('banding').kode === 1);
+  tulis('.buta/ibt-r-900.jawaban.json', '{"jawab":{"1":"nine","2":"four"},"catatan":{}}');
+  uji('banding lalu tayang', buta('banding').kode === 0 && buta('tayang').kode === 0 && jalan(process.execPath, ['tests/cek-soal.mjs']).kode === 0);
+} finally { rmSync(T, { recursive: true, force: true }); }
+
+if (gagal) { console.log(`  ${gagal} dari ${jumlah} uji gagal`); process.exit(1); }
+console.log(`OK: ${jumlah} uji alat`);

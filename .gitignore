@@ -1,0 +1,8 @@
+.DS_Store
+node_modules
+*-debug.log
+firebase.uji-*.json
+.buta/
+.claude/settings.local.json
+.claude/worktrees/
+.claude/temuan-keamanan.md

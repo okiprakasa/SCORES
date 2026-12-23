@@ -1,0 +1,12 @@
+{
+  "beku": { "mulai": "2027-02-15", "selesai": null },
+  "maksBerkas": 12,
+  "maksBaris": 400,
+  "perluIzin": [
+    "CLAUDE.md", "SPEC.md", "PLAN.md", "agen/MUTU.md", "agen/batas.json",
+    ".claude/**", ".githooks/**", ".github/**", "alat/**", "tests/package.json", "tests/package-lock.json",
+    "firestore.rules", "firebase.json", "js/firebase-config.js", "privasi.html",
+    "js/format-tes.js", "js/konversi.js", "js/db.js", "js/sync.js", "audio/**"
+  ],
+  "polaIzin": ["Content-Security-Policy", "DB_VER", "larangan-ok:"]
+}

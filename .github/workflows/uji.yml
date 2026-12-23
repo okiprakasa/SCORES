@@ -1,0 +1,71 @@
+# Uji setiap push dan pull request ke main. Di main, situs ditayangkan setelah semua uji lolos.
+# Butuh Settings › Pages › Source: GitHub Actions.
+name: Uji
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: uji-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  uji:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      situs: ${{ steps.situs.outputs.ada }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-java@v4
+        if: hashFiles('firestore.rules') != ''
+        with:
+          distribution: temurin
+          java-version: 21
+      - name: Simpan emulator Firebase
+        if: hashFiles('firestore.rules') != ''
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/firebase/emulators
+          key: emulator-${{ hashFiles('tests/package.json') }}
+      - name: Pasang alat uji
+        run: npm --prefix tests ci --no-audit --no-fund
+      - name: Semua uji
+        run: |
+          git config --global user.name uji
+          git config --global user.email uji@example.com
+          node tests/uji.mjs
+      - id: situs
+        run: if [ -f index.html ] || [ -f uji-hp.html ]; then echo ada=ya >> "$GITHUB_OUTPUT"; fi
+
+  tayang:
+    needs: uji
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && needs.uji.outputs.situs == 'ya'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sisihkan berkas yang tidak dipakai situs
+        run: rm -rf tests alat agen .claude .githooks ./*.md firestore.rules firebase.json
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: .
+      - id: pages
+        uses: actions/deploy-pages@v5

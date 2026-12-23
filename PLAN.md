@@ -1,0 +1,140 @@
+# Rencana kerja SCORES
+
+Baca `SPEC.md` dulu. Berkas ini mengatur urutan, bukan isi fitur.
+
+**Prinsip urutan:** yang paling membantu tes Maret dan April 2027 dikerjakan lebih dulu. Keempat tes tetap didukung oleh mesin yang sama sejak awal, hanya isi soalnya yang menyusul.
+
+Tanggal di bawah adalah **batas sasaran** yang dihitung mundur dari hari tes, bukan perkiraan lama pengerjaan. Bila sebuah tahap terlambat, kurangi jumlah soalnya, jangan lewati ujinya.
+
+| Tahap | Versi | Isi | Batas sasaran |
+|---|---|---|---|
+| 0 | - | Fondasi dan uji iPhone | 31 Des 2026 |
+| 1 | v0.1 | Writing dan Speaking untuk IELTS Academic dan TOEFL iBT, rencana harian | 10 Jan 2027 |
+| 2 | v0.5 | Kata berulang, Buku Kesalahan, Reading | 24 Jan 2027 |
+| 3 | v1.0 | Listening, simulasi, kelompok | 7 Feb 2027 |
+| - | - | **Tes IELTS Oki, Maret 2027.** Mulai 15 Feb hanya perbaikan dan tambahan soal | |
+| 4 | v1.1 | IELTS General Training | setelah tes IELTS |
+| - | - | **Tes TOEFL iBT istri, April 2027** | |
+| 5 | v1.2 | TOEFL ITP | setelah tes TOEFL iBT |
+
+**Belajar tidak menunggu aplikasi.** Sampai v0.1 tayang, mulai dari bahan resmi gratis dan satu tulisan per minggu yang dinilai lewat chatbot.
+
+---
+
+## Persiapan: alat kerja
+
+- [x] Skill, agen, hook, dan skrip untuk membangun, menguji, merilis, dan memperbaiki.
+- [x] Larangan di CLAUDE.md dan kunci soal dijaga mesin.
+- [x] GitHub Actions: uji setiap push, periksa tautan tiap bulan.
+
+## Menunggu pemilik
+
+Pekerjaan yang tidak bisa diselesaikan tanpa pemilik. Tahap berikutnya tetap berjalan.
+
+---
+
+## Tahap 0: Fondasi
+
+**Yang dikerjakan pemilik**
+
+- [x] Buat repo publik `SCORES` di GitHub, taruh `SPEC.md`, `PLAN.md`, dan `CLAUDE.md` di folder utama.
+- [ ] Settings › Pages › Source: **GitHub Actions**.
+- [ ] Buat proyek Firebase baru, paket **Spark**. Aktifkan login Google saja. Tambahkan `okiprakasa.github.io` ke Authorized domains.
+- [ ] Buat Firestore di `asia-southeast2`, mode produksi.
+- [ ] Siapkan satu iPhone dan satu Android untuk mencoba.
+- [ ] Isi dua tanggal tes yang pasti.
+
+**Yang dikerjakan Claude Code**
+
+- [ ] Kerangka aplikasi: lima menu, dua bahasa, tema terang dan gelap, manifest, ikon, service worker.
+- [ ] `format-tes.js` dan `konversi.js`, setelah memeriksa ulang daftar di SPEC bagian 2.4.
+- [ ] Login Google, IndexedDB, sinkronisasi, aturan Firestore beserta ujinya.
+- [ ] Uji otomatis dan penayangan lewat GitHub Actions.
+- [ ] Halaman uji `uji-hp.html`: rekam, putar ulang, bagikan berkas, pengenalan suara, salin dan tempel, putar audio dari `Blob`.
+
+**Lulus bila**
+
+- [ ] Terpasang di iPhone dan Android, terbuka tanpa internet.
+- [ ] Hasil halaman uji di kedua HP dicatat di `CATATAN-HP.md`. Jalan Speaking disesuaikan dengan hasilnya.
+- [ ] Data SMARTS di HP yang sama tidak berubah setelah SCORES dipasang dan datanya dihapus.
+
+## Tahap 1: v0.1, Writing dan Speaking
+
+- [ ] Isian awal akun dan `rencana.js` beserta ujinya.
+- [ ] Layar Hari Ini dengan satu tombol Mulai.
+- [ ] Editor Writing: simpan otomatis, jumlah kata, waktu, versi tulisan.
+- [ ] Latihan Speaking: pewaktu, perekaman, cadangan pilih berkas.
+- [ ] `prompt.js` dan `baca-hasil.js` untuk IELTS Writing, IELTS Speaking, email, Academic Discussion, dan Interview.
+- [ ] Build a Sentence.
+- [ ] Penghitung target, catat skor buku, daftar tautan resmi, dan grafik skor sederhana.
+- [ ] Soal sesuai kolom v0.1 di SPEC bagian 5.4.
+
+**Lulus bila**
+
+- [ ] Oki menyelesaikan satu Task 2 dan satu Speaking Part 2, dari rencana sampai skornya tercatat, di HP.
+- [ ] Istri menyelesaikan satu email dan satu set Interview dengan cara yang sama.
+- [ ] Hasil dari dua chatbot berbeda terbaca. Contoh hasil yang rusak ikut menjadi berkas uji.
+
+Setelah lulus, pakai sungguhan selama tiga hari sebelum tahap 2. Catat yang mengganggu, perbaiki itu dulu.
+
+## Tahap 2: v0.5, Reading dan pengulangan
+
+- [ ] `ulang.js` (lima kotak) dan layar Kata.
+- [ ] Buku Kesalahan, termasuk baris `salah` dari penilaian chatbot.
+- [ ] Mesin Reading: semua jenis soal IELTS Academic dan tiga jenis soal TOEFL iBT, mode belajar dan mode tes.
+- [ ] `nilai.js` untuk pilihan ganda dan isian singkat.
+- [ ] `tests/cek-soal.mjs` lengkap dan jalur uji buta.
+- [ ] 8 bacaan IELTS Academic, 1 set Reading TOEFL iBT, 200 kata.
+
+**Lulus bila**
+
+- [ ] Satu paket yang sengaja diberi kunci salah tertangkap uji mesin atau uji buta.
+- [ ] Soal yang dijawab salah muncul lagi pada hari yang benar.
+- [ ] Hari biasa dengan rencana penuh selesai dalam sekitar 30 menit, diukur dengan pemakaian sungguhan.
+
+## Tahap 3: v1.0, Listening dan simulasi
+
+- [ ] `alat/buat-audio.py`. Buat satu contoh, dengarkan, setujui mutunya, baru buat sisanya.
+- [ ] Mesin Listening IELTS dan TOEFL iBT, unduh audio per paket.
+- [ ] Listen and Repeat.
+- [ ] Alur adaptif dua tahap untuk TOEFL iBT.
+- [ ] Simulasi per bagian dan simulasi penuh.
+- [ ] Kelompok dan hari beruntun, lencana, pengingat kalender.
+- [ ] Sisa soal sesuai kolom v1.0 di SPEC bagian 5.4.
+
+**Lulus bila** semua butir SPEC bagian 8 terpenuhi. Rekan kantor baru diundang setelah ini.
+
+## 15 Februari sampai hari tes
+
+Tidak ada fitur baru. Yang boleh: perbaikan kesalahan, tambahan soal untuk bagian terlemah, dan perubahan bobot rencana. Setiap rilis harus kecil dan bisa dibatalkan.
+
+## Tahap 4 dan 5
+
+- **v1.1 General Training:** Reading tiga bagian dan surat Task 1. Bagian lain memakai soal IELTS yang sudah ada.
+- **v1.2 TOEFL ITP:** Listening, Structure and Written Expression, Reading, dan skala 310-677.
+- Sesudahnya: putaran perbaikan berkala seperti folder `agen/` di SMARTS.
+
+---
+
+## Risiko
+
+| Risiko | Tanda | Tindakan |
+|---|---|---|
+| Waktu habis untuk membuat aplikasi, bukan belajar | Seminggu tanpa tulisan yang dinilai | Bekukan pembangunan, pakai versi yang ada |
+| Perekaman gagal di iPhone | Halaman uji tahap 0 | Pakai perekam bawaan dan pilih berkas. Jangan habiskan waktu mengakalinya |
+| Kunci soal salah | Laporan atau uji buta berbeda | Tarik paketnya ke `draf` hari itu juga |
+| Skor chatbot terlalu murah hati | Skor SCORES jauh di atas skor resmi | Tulis selisihnya di Kemajuan, perketat prompt, minta penilaian manusia |
+| Suara AI kurang alami | Contoh pertama tahap 3 | Pakai tautan resmi untuk Listening, audio sendiri hanya untuk kalimat pendek |
+
+---
+
+## Perintah di Claude Code
+
+Jalankan dari folder repo `SCORES`.
+
+| Perintah | Kapan |
+|---|---|
+| `/tahap-scores` | Mengerjakan atau melanjutkan tahap. Diakhiri satu putaran perbaikan |
+| `/soal-scores 4 reading ielts-ac` | Membuat soal, di sesi terpisah dari pembuatan fitur |
+| `/perbaiki-scores` | Putaran perbaikan kapan saja, misalnya `/perbaiki-scores tampilan` |
+| `/rilis-scores batalkan <commit>` | Mengembalikan rilis yang bermasalah |

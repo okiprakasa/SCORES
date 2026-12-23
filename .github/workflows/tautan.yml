@@ -1,0 +1,30 @@
+# Memeriksa tautan resmi tiap tanggal 1. Tautan mati menjadi satu issue, yang dibaca putaran perbaikan.
+name: Tautan
+
+on:
+  schedule:
+    - cron: '0 1 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  periksa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - id: cek
+        run: node alat/periksa-tautan.mjs > hasil.txt; echo "kode=$?" >> "$GITHUB_OUTPUT"; cat hasil.txt
+        shell: bash --noprofile --norc {0}
+      - if: steps.cek.outputs.kode == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          nomor=$(gh issue list --state open --search 'in:title "Tautan mati"' --json number --jq '.[0].number // empty')
+          if [ -n "$nomor" ]; then gh issue comment "$nomor" --body-file hasil.txt; else gh issue create --title 'Tautan mati' --body-file hasil.txt; fi

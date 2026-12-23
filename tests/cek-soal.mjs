@@ -1,0 +1,115 @@
+// Uji mesin paket soal (SPEC 5.3 langkah 2). Bentuk berkasnya di SPEC 5.2.
+//   node tests/cek-soal.mjs                 semua paket dan soal/daftar.json
+//   node tests/cek-soal.mjs ielts-ac-r-001  satu paket saja
+//   node tests/cek-soal.mjs --daftar        tulis ulang soal/daftar.json dari isi folder, lalu periksa
+import { createHash } from 'node:crypto';
+import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { pathToFileURL } from 'node:url';
+import { AKAR } from '../alat/umum.mjs';
+
+const TES = ['ielts-ac', 'ielts-gt', 'ibt', 'itp'];
+const BAGIAN = ['listening', 'reading', 'writing', 'speaking', 'structure'];
+const TETAP = { tfng: ['TRUE', 'FALSE', 'NOT GIVEN'], ynng: ['YES', 'NO', 'NOT GIVEN'] };
+const SOAL = join(AKAR, 'soal');
+const rapi = (s) => String(s).replace(/\s+/g, ' ').trim();
+const terisi = (s) => typeof s === 'string' && s.trim() !== '';
+
+/** Sidik bagian yang menentukan jawaban. Berubah setelah uji buta berarti harus diuji lagi. */
+export const sidikSoal = (p) => createHash('sha256').update(JSON.stringify([p.teks, p.soal?.map(({ bahas, ...s }) => s)])).digest('hex').slice(0, 16);
+
+export function semuaPaket() {
+  if (!existsSync(SOAL)) return [];
+  return readdirSync(SOAL, { recursive: true }).map((f) => f.replaceAll('\\', '/')).filter((f) => f.endsWith('.json') && f !== 'daftar.json' && !f.startsWith('kata/')).sort();
+}
+export const cariPaket = (id) => { const f = semuaPaket().find((x) => x.endsWith(`/${id}.json`)); if (!f) throw new Error(`paket ${id} tidak ada`); return join(SOAL, f); };
+
+/** Kesalahan satu paket. jalur dihitung dari folder soal/, mis. ielts-ac/reading/ielts-ac-r-001.json. */
+export function periksaPaket(jalur, p) {
+  const g = [];
+  const [folder, bagian, nama] = jalur.split('/');
+  if (p.skema !== 1) g.push('skema harus 1');
+  if (`${p.id}.json` !== nama) g.push(`id "${p.id}" harus sama dengan nama berkas`);
+  if (p.bagian !== bagian || !BAGIAN.includes(p.bagian)) g.push(`bagian "${p.bagian}" tidak cocok dengan foldernya`);
+  if (!Array.isArray(p.tes) || !p.tes.length || p.tes.some((t) => !TES.includes(t))) g.push(`tes harus berisi ${TES.join(', ')}`);
+  else if (folder === 'ielts' ? p.tes.some((t) => !t.startsWith('ielts-')) : p.tes.length !== 1 || p.tes[0] !== folder) g.push(`tes ${p.tes} tidak cocok dengan folder ${folder}`);
+  if (!terisi(p.judul)) g.push('judul kosong');
+  if (!(p.tingkat >= 1 && p.tingkat <= 5)) g.push('tingkat harus 1 sampai 5');
+  if (!(p.menit > 0)) g.push('menit harus lebih dari 0');
+  if (!['draf', 'tayang'].includes(p.status)) g.push('status harus draf atau tayang');
+  if (p.bagian === 'reading' && p.tes?.some((t) => t.startsWith('ielts-ac')) && !p.sumber?.length) g.push('sumber fakta kosong');
+  if (p.sumber?.some((s) => !/^https:\/\//.test(s))) g.push('sumber harus tautan https');
+  if (!Array.isArray(p.soal) || !p.soal.length) return [...g, 'soal kosong'];
+
+  const teks = new Map((p.teks || []).map((x) => [x.p, rapi(x.isi)]));
+  if (teks.size !== (p.teks || []).length) g.push('nama paragraf ganda di teks');
+  if (['reading', 'listening'].includes(p.bagian) && !teks.size) g.push('teks atau transkrip kosong');
+  const semua = [...teks.values()].join('\n').toLowerCase();
+  const nomor = new Set();
+  for (const s of p.soal) {
+    const salah = (pesan) => g.push(`soal ${s.id}: ${pesan}`);
+    if (nomor.has(s.id)) salah('id ganda');
+    nomor.add(s.id);
+    if (!terisi(s.jenis)) salah('jenis kosong');
+    if (!terisi(s.tanya)) salah('tanya kosong');
+    if (s.jawab === undefined) {
+      if (!['writing', 'speaking'].includes(p.bagian)) salah('jawab tidak ada');
+      continue;
+    }
+    if (!Array.isArray(s.jawab) || !s.jawab.length || !s.jawab.every(terisi)) { salah('jawab harus daftar teks yang terisi'); continue; }
+    const pilihan = s.pilihan ?? TETAP[s.jenis];
+    if (pilihan) {
+      if (pilihan.length < 2 || new Set(pilihan.map(rapi)).size !== pilihan.length) salah('pilihan kurang dari dua atau ada yang sama');
+      for (const j of s.jawab) if (!pilihan.includes(j)) salah(`kunci "${j}" tidak ada di pilihan`);
+      if (s.jawab.length !== (s.pilih ?? 1)) salah(`jumlah kunci ${s.jawab.length}, seharusnya ${s.pilih ?? 1} (kolom pilih)`);
+    }
+    if (s.batasKata) {
+      for (const j of s.jawab) if (rapi(j).split(' ').length > s.batasKata) salah(`kunci "${j}" melebihi ${s.batasKata} kata`);
+      if (teks.size && !s.jawab.some((j) => semua.includes(rapi(j).toLowerCase()))) salah('tidak satu pun kunci isian ada di teks');
+    }
+    if (teks.size) {
+      if (!terisi(s.bukti?.kutip)) salah('kutipan bukti kosong');
+      else if (!teks.get(s.bukti.p)?.includes(rapi(s.bukti.kutip))) salah(`kutipan bukti tidak ada di paragraf ${s.bukti.p}`);
+    }
+    for (const b of ['id', 'en']) if (!terisi(s.bahas?.[b])) salah(`pembahasan ${b} kosong`);
+  }
+  if (p.status === 'tayang') {
+    const t = p.tinjau || {};
+    if (t.cocok !== true || !terisi(t.oleh) || !terisi(t.tanggal)) g.push('tayang tanpa uji buta yang cocok');
+    else if (t.sidik !== sidikSoal(p)) g.push('soal berubah setelah uji buta, ulangi ujinya');
+    if ((p.bagian === 'listening' || p.audio) && !terisi(t.didengar)) g.push('tayang tanpa audionya didengarkan pemilik (tinjau.didengar)');
+  }
+  return g;
+}
+
+export function susunDaftar() {
+  const paket = semuaPaket().map((jalur) => {
+    const { id, tes, bagian, judul, tingkat, menit, status } = JSON.parse(readFileSync(join(SOAL, jalur), 'utf8'));
+    return { id, tes, bagian, judul, tingkat, menit, status, jalur };
+  });
+  return `{ "skema": 1, "paket": [\n${paket.map((x) => `  ${JSON.stringify(x)}`).join(',\n')}\n] }\n`;
+}
+export const tulisDaftar = () => writeFileSync(join(SOAL, 'daftar.json'), susunDaftar());
+
+if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {
+  const arg = process.argv.slice(2);
+  const galat = [];
+  const id = new Map();
+  const hitung = { draf: 0, tayang: 0 };
+  for (const jalur of semuaPaket()) {
+    let p;
+    try { p = JSON.parse(readFileSync(join(SOAL, jalur), 'utf8')); } catch (e) { galat.push(`${jalur}: bukan JSON (${e.message})`); continue; }
+    if (id.has(p.id)) galat.push(`${jalur}: id sama dengan ${id.get(p.id)}`);
+    id.set(p.id, jalur);
+    hitung[p.status]++;
+    const pilih = arg.filter((a) => !a.startsWith('--'));
+    if (!pilih.length || pilih.includes(p.id)) galat.push(...periksaPaket(jalur, p).map((x) => `${p.id}: ${x}`));
+  }
+  if (!galat.length && existsSync(SOAL)) {
+    if (arg.includes('--daftar')) tulisDaftar();
+    const daftar = join(SOAL, 'daftar.json');
+    if (!existsSync(daftar) || readFileSync(daftar, 'utf8') !== susunDaftar()) galat.push('soal/daftar.json tidak sesuai isi folder. Jalankan: node tests/cek-soal.mjs --daftar');
+  }
+  if (galat.length) { console.error(galat.map((x) => `✗ ${x}`).join('\n')); process.exit(1); }
+  console.log(`OK: ${id.size} paket (${hitung.tayang} tayang, ${hitung.draf} draf). Jumlah soal dan panjang bacaan belum diperiksa, menunggu js/format-tes.js`);
+}
