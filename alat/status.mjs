@@ -29,6 +29,7 @@ const temuan = baca('agen/TEMUAN.md').split('\n').map((b) => /^\| (P\d+) \| ([^|
 const siap = temuan.filter((t) => t.status === 'siap' && t.nilai > 0).sort((a, b) => b.nilai - a.nilai);
 if (temuan.length) baris.push(`Temuan: ${siap.length} siap, ${temuan.length - siap.length} lainnya${siap[0] ? `. Teratas: ${siap[0].no} ${siap[0].isi.slice(0, 90)}` : ''}`);
 
+const SELANG = 6; // hari antarputaran, sedikit di bawah jadwal mingguannya
 if (arg.includes('--putaran')) {
   const alasan = [];
   if (git('fetch', '-q', 'origin') === null) baris.push('GitHub tidak terjangkau');
@@ -45,6 +46,9 @@ if (arg.includes('--putaran')) {
   const terakhir = git('log', '-1', '--format=%H', 'origin/main', '--', 'agen/TEMUAN.md');
   const baru = terakhir ? (git('diff', '--name-only', terakhir, 'origin/main', '--', 'js', 'css', 'soal', 'index.html', 'sw.js') || '').split('\n').filter(Boolean).length : 0;
   if (baru && ada('js/app.js')) alasan.push(`${baru} berkas aplikasi berubah sejak putaran terakhir, perlu diamati`);
+  const tgl = /^\| (\d{4}-\d{2}-\d{2}) \|/m.exec(baca('agen/TEMUAN.md').split('## Catatan putaran')[1] || '')?.[1];
+  const umur = tgl ? Math.floor((Date.now() - new Date(`${tgl}T00:00:00+07:00`)) / 864e5) : 0;
+  if (umur >= SELANG && ada('js/app.js')) alasan.push(`${umur} hari sejak putaran terakhir, giliran fokus yang paling lama tidak dikerjakan`);
   if (!ada('js/app.js') && !alasan.length) baris.push('PUTARAN: TIDAK PERLU. Aplikasinya belum ada, lanjutkan PLAN.md dengan /tahap-scores');
   else baris.push(alasan.length ? `PUTARAN: PERLU, urut dari yang terpenting:\n${alasan.map((a) => `  - ${a}`).join('\n')}` : 'PUTARAN: TIDAK PERLU. Tidak ada kesalahan, temuan, atau perubahan baru');
 }
