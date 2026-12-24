@@ -212,7 +212,8 @@ export default ({ uji, pastikan, siapkan }) => {
     await samakan(pg);
     pastikan(awan.data.has('users/oki/tulisan/a'), 'tidak terkirim setelah tersambung');
     await pg.getByRole('button', { name: 'Keluar' }).click();
-    await pg.getByRole('button', { name: 'Masuk dengan Google' }).waitFor();
+    await pg.getByRole('link', { name: 'Lanjut tanpa masuk' }).waitFor(); // layar masuk, bukan Setelan
+    pastikan(new URL(pg.url()).hash === '#/mulai', `setelah keluar berada di ${pg.url()}`);
     pastikan(await baca(pg) === '', 'data masih ada setelah keluar');
   }, { server });
 

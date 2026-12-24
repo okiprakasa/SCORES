@@ -50,11 +50,14 @@ async function kartuAkun() {
     if (u) {
       const ket = h('span', { class: 'kecil redup' });
       sync.pantauKeadaan((k) => { ket.textContent = t(`sinkron.${k}`); });
-      ganti(isi, h('div', {}, h('strong', {}, u.email), h('br'), ket), h('button', { class: 'tombol', onclick: async () => {
+      ganti(isi, h('div', {}, h('strong', {}, u.email), h('br'), ket), h('button', { class: 'tombol', onclick: async (e) => {
+        const tombol = e.currentTarget;
         const rekaman = (await db.semua('rekaman')).length;
         if (rekaman && !(await dialog(t('setelan.keluar'), t('setelan.keluarRekaman', { n: rekaman }), [{ teks: t('umum.batal'), nilai: false }, { teks: t('setelan.keluarHapus'), nilai: true, bahaya: true }]))) return;
-        const sisa = await sync.keluar();
+        tombol.disabled = true; // mengirim perubahan terakhir bisa beberapa detik
+        const sisa = await sync.keluar().finally(() => { tombol.disabled = false; });
         if (sisa) { kabar(t(sync.ditolak() ? 'setelan.tertahan' : 'setelan.belumTerkirim', { n: sisa }), { lama: 6000 }); return; }
+        history.replaceState(null, '', '#/mulai'); // langsung ke layar masuk, tidak kembali ke Setelan
         location.reload();
       } }, t('setelan.keluar')));
       return;
