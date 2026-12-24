@@ -1,6 +1,6 @@
 // Service worker: semua berkas aplikasi disimpan supaya bisa dibuka tanpa internet. Audio disimpan terpisah per paket.
 // VERSION dinaikkan alat/rilis.mjs bersama APP_VERSION. Browser ini juga menyimpan data SMARTS, jadi hanya cache berawalan scores- yang disentuh.
-const VERSION = 'v1.5.0';
+const VERSION = 'v1.6.0';
 const CACHE = `scores-app-${VERSION}`;
 const CACHE_AUDIO = 'scores-audio';
 const CACHE_SDK = 'scores-sdk';

@@ -288,6 +288,8 @@ salah: <kalimat salah> => <perbaikan> [jenis]
 - Lima kotak dengan jarak ulang 1, 3, 7, 16, dan 35 hari. Benar naik satu kotak, salah kembali ke kotak 1.
 - Kotak 1 dan 2 menanyakan arti dari kata. Kotak 3 sampai 5 menanyakan kata dari artinya, karena itu yang dipakai saat menulis dan berbicara.
 - **Sudah hafal** pada kata baru: kata langsung ke kotak 4, tidak memakai jatah harian, dan diganti kata lain.
+- **Kata sebelumnya** membatalkan jawaban terakhir dan membuka lagi kartunya, termasuk dari layar hasil. Jadwal katanya kembali seperti sebelum dijawab. Bisa ditekan berkali-kali sampai kartu pertama.
+- Kartu yang masih tertutup bisa dibuka dengan mengetuk kartunya. Di bawah tombol tertulis kapan kata itu muncul lagi untuk tiap pilihan.
 - Jarak ulang dipotong agar setiap kata muncul lagi paling lambat 3 hari sebelum tes.
 - Paling banyak 8 kata baru per hari. Bila ulangan menumpuk lebih dari 40, kata baru berhenti sementara.
 
@@ -296,6 +298,7 @@ salah: <kalimat salah> => <perbaikan> [jenis]
 - Soal Reading, Listening, dan Structure yang salah masuk otomatis. Kesalahan Writing dan Speaking masuk dari hasil penilaian.
 - Setiap kesalahan diberi sebab dengan satu ketukan: kosakata, tata bahasa, salah baca soal, kehabisan waktu, atau tidak tahu.
 - Soal muncul lagi setelah 2 dan 7 hari. Dua kali benar berturut-turut berarti selesai.
+- Kesalahan bahasa yang dinilai sendiri bisa dibatalkan dengan **Kesalahan sebelumnya**. Soal berkunci tidak, karena jawabannya sudah terlihat.
 - Ringkasan mingguan menampilkan tiga sebab terbanyak.
 
 ### 4.9 Hari beruntun dan kelompok

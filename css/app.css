@@ -180,6 +180,7 @@ body:not(.fokus) .datang > * { animation: datang .28s ease-out; }
 .tombol.utama:active:not(:disabled) { transform: translateY(3px); box-shadow: 0 1px 0 #C78F00; }
 .kartu-kata { animation: kartu-datang .3s ease-out; }
 .kartu-kata.balik { animation: balik .5s cubic-bezier(.2, .9, .3, 1.2); }
+.kartu-kata.tertutup { cursor: pointer; }
 .kartu-kata.geser { touch-action: pan-y; }
 .petunjuk-geser { display: none; }
 @media (pointer: coarse) { .petunjuk-geser { display: block; } }

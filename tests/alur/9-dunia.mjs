@@ -1,4 +1,5 @@
 import { geser, tanggal } from '../../js/util.js';
+import { bukaLayar } from '../layar.mjs';
 
 const H = tanggal();
 const kerja = (n) => [...Array(n)].map((_, i) => ({ id: `k${i}`, tgl: geser(H, -i), tes: 'ielts-ac', bagian: 'writing', jenis: 'task1', detik: 1500 }));
@@ -97,7 +98,7 @@ export default ({ uji, pastikan, siapkan }) => {
     await pg.evaluate(async () => { (await import('./js/raya.js')).rayakan(); });
     await pg.locator('.raya').waitFor({ state: 'attached' });
     await pg.locator('.raya').waitFor({ state: 'detached', timeout: 4000 }); // hilang sendiri
-    await pg.goto(`${alamat}#/soal/ielts-ac-r-001/tes`);
+    await bukaLayar(pg, alamat, 'soal/ielts-ac-r-001/tes', 0); // layar baru, bukan tombol di Hari Ini yang belum diganti
     await pg.locator('main:not(.datang) .tombol.utama').first().waitFor(); // gerakan masuk layar pembuka (0,3 detik) selesai dulu
     await pg.locator('.tombol.utama').first().click();
     await pg.locator('.panel-soal').waitFor({ state: 'attached' });
