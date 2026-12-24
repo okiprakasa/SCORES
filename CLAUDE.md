@@ -14,7 +14,7 @@ Keadaan proyek sudah tampil di awal sesi. Jangan membaca SPEC, PLAN, atau berkas
 node alat/peta.mjs                        # daftar modul dan yang diekspor
 node alat/peta.mjs cari "pewaktu"         # letak fungsi, kunci teks, dan judul dokumen
 node alat/peta.mjs bagian SPEC 4.4 7.5    # bagian dokumen itu saja
-node alat/intip.mjs hariIni --lebar=360,1366 --tema=terang,gelap   # lihat layar, --teks bila cukup tulisannya
+node alat/intip.mjs hari-ini --lebar=360,1366 --tema=terang,gelap   # lihat layar, --teks bila cukup tulisannya
 ```
 
 Skill: `/lanjut-scores` (sampai di mana, apa lanjutannya, dan mencatat hasil dari pemilik), `/tahap-scores` (membangun), `/soal-scores` (soal), `/perbaiki-scores` (putaran perbaikan), `/rilis-scores` (tayang). Perubahan selesai langsung dirilis tanpa menunggu diminta.
@@ -45,6 +45,14 @@ Skill: `/lanjut-scores` (sampai di mana, apa lanjutannya, dan mencatat hasil dar
 - Teks layar lewat `t('kunci')`. Setiap kunci ada di `js/teks-id.js` dan `js/teks-en.js`. Soal diberi `lang="en"`.
 - Skor yang bukan dari tabel resmi selalu berlabel perkiraan.
 - Berkas JS baru didaftarkan di `ASSETS` sw.js. Berkas di `audio/` tidak didaftarkan.
+
+## Tampilan
+
+- Perbaikan berkala lewat `/perbaiki-scores tampilan`. Agen `penata-tampilan` hanya untuk rombak satu layar atas permintaan (sebutkan mode `rombak`), bukan pemeriksaan sebelum rilis.
+- Ukur dulu, baru memotret: `node alat/ukur.mjs` menemukan isi meluber, sasaran ketuk kecil, dan kontras rendah tanpa gambar.
+- Memotret layar yang berubah saja: `node alat/intip.mjs <layar> --lebar=360,1366 --tema=terang,gelap`. Hasilnya satu gambar gabungan. Ukurannya di `agen/MUTU.md`.
+- Ceria di luar, tenang saat tes. Warna, huruf, dan gerakan: `node alat/peta.mjs bagian SPEC 6`.
+- Mulai 15 Februari 2027 sampai kedua tes selesai: perbaikan saja, tanpa rombak.
 
 ## Jebakan iPhone
 

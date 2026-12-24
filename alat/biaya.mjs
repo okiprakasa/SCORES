@@ -16,6 +16,10 @@ const ribu = (n) => `${Math.round(n / 1000).toLocaleString('id-ID')} rb`;
 
 const sesi = readdirSync(join(INDUK, siput)).filter((f) => f.endsWith('.jsonl')).map((f) => join(INDUK, siput, f)).sort((a, b) => statSync(b).mtimeMs - statSync(a).mtimeMs).slice(0, banyak);
 const besar = new Map();
+const dihitung = new Set(); // satu hasil alat bisa tercatat beberapa kali
+/** Gambar dihitung dari luasnya (lebar × tinggi / 750), bukan dari panjang berkasnya. Selain PNG: angka tengah. */
+const tokenGambar = (data = '') => { const b = Buffer.from(data.slice(0, 64), 'base64'); return b.length > 24 && b.readUInt32BE(0) === 0x89504e47 ? b.readUInt32BE(16) * b.readUInt32BE(20) / 750 : 1500; };
+const tokenHasil = (isi) => (Array.isArray(isi) ? isi : [isi ?? '']).reduce((n, x) => n + (x?.type === 'image' ? tokenGambar(x.source?.data) : JSON.stringify(x).length / 4), 0);
 for (const utama of sesi) {
   const anak = join(utama.replace(/\.jsonl$/, ''), 'subagents');
   const berkas = [utama, ...(existsSync(anak) ? readdirSync(anak).filter((f) => f.endsWith('.jsonl')).map((f) => join(anak, f)) : [])];
@@ -31,7 +35,7 @@ for (const utama of sesi) {
       if (!Array.isArray(m?.content)) continue;
       for (const c of m.content) {
         if (c.type === 'tool_use') alat.set(c.id, `${c.name} ${String(c.input?.command || c.input?.file_path || c.input?.skill || c.input?.subagent_type || '').replace(AKAR, '.').replace(/\s+/g, ' ').slice(0, 70)}`);
-        if (c.type === 'tool_result') { const n = JSON.stringify(c.content ?? '').length / 4; const k = alat.get(c.tool_use_id) || '?'; const x = besar.get(k) || { n: 0, kali: 0 }; besar.set(k, { n: x.n + n, kali: x.kali + 1 }); }
+        if (c.type === 'tool_result' && !dihitung.has(c.tool_use_id)) { dihitung.add(c.tool_use_id); const n = tokenHasil(c.content); const k = alat.get(c.tool_use_id) || '?'; const x = besar.get(k) || { n: 0, kali: 0 }; besar.set(k, { n: x.n + n, kali: x.kali + 1 }); }
       }
     }
     if (f === utama) giliran = lihat.size;

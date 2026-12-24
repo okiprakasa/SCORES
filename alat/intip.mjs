@@ -3,11 +3,12 @@
 //   node alat/intip.mjs latihan --lebar=360,1366 --tema=terang,gelap --bahasa=id,en --tes=ibt
 //   node alat/intip.mjs "latihan>Writing>Mulai menulis"        setelah ">" ketuk tulisan itu, atau pemilih CSS (#x, .y)
 // --teks hanya tulisannya (paling hemat), --penuh seluruh panjang halaman, --contoh isi riwayat belajar contoh, --draf buka juga paket soal draf, --ke=folder
-import { mkdirSync, mkdtempSync, readFileSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, readFileSync, readdirSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { bukaBrowser, bukaDraf, bukaLayar, mulaiServer, siapkan } from '../tests/layar.mjs';
 import { contoh } from '../tests/contoh.mjs';
+import { AKAR } from './umum.mjs';
 
 const pilihan = { lebar: ['360'], tema: ['terang'], bahasa: ['id'], tes: ['ielts-ac'] };
 const layar = [];
@@ -23,6 +24,10 @@ for (const a of process.argv.slice(2)) {
   else if (a.startsWith('--')) { console.error(`Pilihan tidak dikenal: ${a}`); process.exit(2); } else layar.push(a);
 }
 if (!layar.length) { console.error('Sebutkan layarnya, mis. node alat/intip.mjs hari-ini "latihan>Writing"'); process.exit(2); }
+// aplikasi membuka Hari Ini untuk alamat yang tidak dikenal, jadi salah tulis menghasilkan gambar layar yang keliru
+const ADA = readdirSync(join(AKAR, 'js')).map((f) => /^fitur-(.+)\.js$/.exec(f)?.[1]).filter(Boolean);
+const asing = layar.filter((x) => !ADA.includes(x.split(/[>/]/)[0].trim()));
+if (asing.length) { console.error(`Layar tidak dikenal: ${asing.join(', ')}. Yang ada: ${ADA.join(', ')}`); process.exit(2); }
 if (ke) mkdirSync(ke, { recursive: true }); else ke = mkdtempSync(join(tmpdir(), 'scores-layar-'));
 
 const [server, browser] = await Promise.all([mulaiServer(), bukaBrowser()]);

@@ -212,5 +212,22 @@ try {
   uji('banding lalu tayang', buta('banding').kode === 0 && buta('tayang').kode === 0 && jalan(process.execPath, ['tests/cek-soal.mjs']).kode === 0);
 } finally { rmSync(T, { recursive: true, force: true }); }
 
+// ---- intip dan biaya
+if (existsSync(join(AKAR, 'tests/node_modules/playwright-core'))) {
+  const r = spawnSync(process.execPath, ['alat/intip.mjs', 'hariIni'], { cwd: AKAR, encoding: 'utf8' });
+  uji('intip menolak layar yang tidak dikenal', r.status === 2 && /hari-ini/.test(r.stderr), r.stdout + r.stderr);
+}
+const RUMAH = mkdtempSync(join(tmpdir(), 'scores-biaya-'));
+try {
+  const folder = join(RUMAH, '.claude/projects', AKAR.replace(/[^a-zA-Z0-9]/g, '-'));
+  mkdirSync(folder, { recursive: true });
+  const png = Buffer.alloc(90000);
+  png.writeUInt32BE(0x89504e47, 0); png.writeUInt32BE(1500, 16); png.writeUInt32BE(1000, 20);
+  const hasil = { type: 'user', message: { content: [{ type: 'tool_result', tool_use_id: 'a', content: [{ type: 'image', source: { data: png.toString('base64') } }] }] } };
+  writeFileSync(join(folder, 's.jsonl'), [{ type: 'assistant', message: { id: 'm', usage: { input_tokens: 1 }, content: [{ type: 'tool_use', id: 'a', name: 'Read', input: { file_path: 'x.png' } }] } }, hasil, hasil].map((x) => JSON.stringify(x)).join('\n'));
+  const r = spawnSync(process.execPath, ['alat/biaya.mjs'], { cwd: AKAR, encoding: 'utf8', env: { ...process.env, HOME: RUMAH } });
+  uji('biaya menghitung gambar dari luasnya, sekali saja', /2 rb · 1× · Read x\.png/.test(r.stdout), r.stdout + r.stderr);
+} finally { rmSync(RUMAH, { recursive: true, force: true }); }
+
 if (gagal) { console.log(`  ${gagal} dari ${jumlah} uji gagal`); process.exit(1); }
 console.log(`OK: ${jumlah} uji alat`);
