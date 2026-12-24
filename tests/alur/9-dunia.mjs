@@ -78,6 +78,16 @@ export default ({ uji, pastikan, siapkan }) => {
     pastikan(k[0].kotak === 2 && k[1].kotak === 1 && k[1].salah === 1, `hasil geseran salah: ${JSON.stringify(k)}`);
     await ctx.close();
   });
+  uji('Pembahasan jawaban yang belum tepat tidak bergerak, supaya tombol sebabnya tidak meleset', async ({ pg, alamat }) => {
+    await siapkan(pg, alamat);
+    const nama = await pg.evaluate(async () => {
+      const { h, tambah } = await import('./js/util.js');
+      const [buruk, baik] = ['buruk', 'baik'].map((x) => h('div', { class: `umpan ${x}` }, x));
+      tambah(document.querySelector('main'), h('div', { class: 'hidup' }, buruk, baik));
+      return [buruk, baik].map((e) => getComputedStyle(e).animationName);
+    });
+    pastikan(nama[0] === 'none' && nama[1] === 'umpan-baik', `animasi: ${nama}`);
+  });
   uji('Mode tes tanpa animasi pembahasan, perayaan hanya setelah selesai, dan semuanya mati bila gerak dikurangi', async ({ pg, alamat }) => {
     await siapkan(pg, alamat);
     await pg.emulateMedia({ reducedMotion: 'reduce' });
