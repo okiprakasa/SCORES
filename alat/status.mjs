@@ -50,6 +50,6 @@ if (arg.includes('--putaran')) {
   const umur = tgl ? Math.floor((Date.now() - new Date(`${tgl}T00:00:00+07:00`)) / 864e5) : 0;
   if (umur >= SELANG && ada('js/app.js')) alasan.push(`${umur} hari sejak putaran terakhir, giliran fokus yang paling lama tidak dikerjakan`);
   if (!ada('js/app.js') && !alasan.length) baris.push('PUTARAN: TIDAK PERLU. Aplikasinya belum ada, lanjutkan PLAN.md dengan /tahap-scores');
-  else baris.push(alasan.length ? `PUTARAN: PERLU, urut dari yang terpenting:\n${alasan.map((a) => `  - ${a}`).join('\n')}` : 'PUTARAN: TIDAK PERLU. Tidak ada kesalahan, temuan, atau perubahan baru');
+  else baris.push(alasan.length ? `PUTARAN: PERLU (paling banyak ${BATAS.maksPerbaikan} perbaikan), urut dari yang terpenting:\n${alasan.map((a) => `  - ${a}`).join('\n')}` : 'PUTARAN: TIDAK PERLU. Tidak ada kesalahan, temuan, atau perubahan baru');
 }
 console.log(baris.join('\n'));

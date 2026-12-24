@@ -133,7 +133,7 @@ if (pilih('otomatis')) {
   const kode = stat.filter(([, , f]) => !/^(soal|agen)\//.test(f));
   const baris = kode.reduce((a, [t, h]) => a + (+t || 0) + (+h || 0), 0);
   if (kode.length > BATAS.maksBerkas || baris > BATAS.maksBaris) alasan.push(`terlalu besar untuk rilis otomatis: ${kode.length} berkas, ${baris} baris (batas ${BATAS.maksBerkas} dan ${BATAS.maksBaris})`);
-  if (!['patch', 'tidak'].includes(naik)) alasan.push('fitur baru');
+  if (!['patch', 'tidak'].includes(naik) && !BATAS.fiturBaru) alasan.push('fitur baru');
   if (alasan.length && !pilih('pr')) { git('reset', '-q'); berhenti(`perlu izin pemilik. Kirim dengan --otomatis --pr.\n  - ${alasan.join('\n  - ')}`, 3); }
   if (alasan.length) isi.alasan = alasan;
 }

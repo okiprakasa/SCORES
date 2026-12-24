@@ -598,7 +598,7 @@ Ubah di sini bila tidak sesuai.
 | Rekaman | Dihapus setelah 30 hari | Menghemat penyimpanan HP |
 | Push ke `main` | Langsung setelah semua uji lolos, seperti SMARTS | Kebiasaan yang sudah berjalan |
 | Persetujuan tahap | Tahap 0 sampai 5 disetujui dikerjakan berurutan tanpa menunggu, dengan pilihan yang paling disarankan | Permintaan pemilik, 23 Desember 2026 |
-| Putaran perbaikan | Dijalankan di akhir setiap tahap dan terjadwal. Perbaikan aman langsung tayang, sisanya lewat PR sesuai `agen/batas.json` | Permintaan pemilik, 23 Desember 2026 |
+| Putaran perbaikan | Dijalankan di akhir setiap tahap dan terjadwal. Paling banyak 10 perbaikan per putaran, termasuk yang besar, langsung tayang setelah uji lolos. Berkas yang dijaga `agen/batas.json` tetap lewat PR | Permintaan pemilik, 23 dan 24 Desember 2026 |
 | Masuk tidak diwajibkan | Aplikasi bisa dipakai penuh tanpa akun, bukan hanya satu contoh | Pemasangan Firebase dilewati dulu, dan belajar tidak boleh menunggu akun |
 | Alat kerja | Skrip, skill, agen, dan hook di repo. Tanpa server MCP dan plugin | MCP menambah token di setiap sesi, sedangkan skrip hanya saat dipakai |
 

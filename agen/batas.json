@@ -1,9 +1,11 @@
 {
   "beku": { "mulai": "2027-02-15", "selesai": null },
-  "maksBerkas": 12,
-  "maksBaris": 400,
+  "maksPerbaikan": 10,
+  "maksBerkas": 40,
+  "maksBaris": 2500,
+  "fiturBaru": true,
   "perluIzin": [
-    "CLAUDE.md", "SPEC.md", "PLAN.md", "agen/MUTU.md", "agen/batas.json",
+    "CLAUDE.md", "agen/MUTU.md", "agen/batas.json",
     ".claude/**", ".githooks/**", ".github/**", "alat/**", "tests/package.json", "tests/package-lock.json",
     "firestore.rules", "firebase.json", "js/firebase-config.js", "privasi.html",
     "js/format-tes.js", "js/konversi.js", "js/db.js", "js/sync.js", "audio/**"

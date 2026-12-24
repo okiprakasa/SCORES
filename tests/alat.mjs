@@ -137,9 +137,9 @@ try {
 
   // batas putaran otomatis
   for (const [nama, f, ubah] of [
-    ['berkas yang perlu izin', 'agen/batas.json', (s) => s.replace('400', '9999')],
+    ['berkas yang perlu izin', 'agen/batas.json', (s) => s.replace(/"maksBaris": \d+/, '"maksBaris": 99999')],
     ['uji yang dilonggarkan', 'tests/cek-modul.mjs', (s) => s.replace('process.exit(1)', 'process.exit(0)')],
-    ['perubahan terlalu besar', 'js/teks-id.js', (s) => `${s}${'// x\n'.repeat(500)}`],
+    ['perubahan terlalu besar', 'js/teks-id.js', (s) => `${s}${'// x\n'.repeat(3000)}`],
     ['pengecualian larangan', 'js/teks-id.js', (s) => `${s}// larangan-ok: x\n`],
   ]) {
     const asli = isi(f);

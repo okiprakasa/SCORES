@@ -35,9 +35,10 @@ Pekerjaan yang tidak bisa diselesaikan tanpa pemilik. Tahap berikutnya tetap ber
 2. **Coba di HP.** Buka `https://okiprakasa.github.io/SCORES/uji-hp.html` di iPhone dan Android, tekan setiap tombol, lalu kirim hasilnya ke Claude Code. Ulangi dari aplikasi yang sudah dipasang di layar utama.
 3. **Tanggal tes yang pasti** untuk dua peserta, diisi di aplikasi (Setelan), bukan di repo.
 4. **Firebase, bila ingin data sama di beberapa perangkat.** Aplikasi tetap berjalan tanpa ini.
-   - Buat proyek baru paket Spark, aktifkan login Google saja, tambahkan `okiprakasa.github.io` ke Authorized domains.
-   - Buat Firestore di `asia-southeast2` mode produksi, tempel isi `firestore.rules` di tab Rules, lalu Publish.
-   - Project settings › Your apps › Web: salin `firebaseConfig` ke `js/firebase-config.js`, atau tempel ke Claude Code.
+   - [Firebase Console](https://console.firebase.google.com/): buat proyek baru (paket Spark, tanpa Google Analytics).
+   - Security › Authentication › Sign-in method: aktifkan **Google** saja. Di Settings › Authorized domains tambahkan `okiprakasa.github.io`.
+   - Databases & Storage › Firestore: buat database edisi Standard, lokasi `asia-southeast2` (Jakarta, tidak bisa diubah lagi), mode produksi. Tempel isi `firestore.rules` di tab Rules, lalu Publish.
+   - Project settings › Your apps › ikon Web `</>`: daftarkan aplikasi (tanpa Firebase Hosting), lalu tempel `firebaseConfig` ke Claude Code. Claude memasangnya di `js/firebase-config.js`, memeriksa proyeknya, dan merilis.
 
 ---
 

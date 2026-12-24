@@ -32,9 +32,9 @@ Nilai = manfaat (1-5) − risiko (1-5) − besar pekerjaan (1-3). Kerjakan bila 
 
 ## Yang boleh dan tidak
 
-**Langsung ke `main` setelah uji dan tinjauan lolos:** perbaikan kesalahan, kontras, sasaran ketuk, tata letak yang rusak, kecepatan, kalimat yang lebih jelas, tambahan uji, dan paket soal yang lolos uji buta.
+**Langsung ke `main` setelah uji dan tinjauan lolos:** perbaikan kesalahan, kontras, sasaran ketuk, tata letak yang rusak, kecepatan, kalimat yang lebih jelas, tambahan uji, dan paket soal yang lolos uji buta. Sejak 24 Desember 2026 pemilik juga menyetujui perbaikan besar, fitur baru, dan rancangan ulang layar langsung tayang, paling banyak 10 perbaikan per putaran.
 
-**Lewat PR dan menunggu pemilik**, bila tidak ada pemilik di percakapan: semua yang tercantum di `agen/batas.json`, fitur baru, rancangan ulang layar, memindahkan atau menghapus fitur, mengubah bobot rencana belajar, dan susunan data tersimpan. Termasuk mengubah pagar ini sendiri: skill, hook, uji yang sudah ada, dan skrip rilis.
+**Lewat PR dan menunggu pemilik**, bila tidak ada pemilik di percakapan: semua yang tercantum di `agen/batas.json`, menghapus fitur, mengubah bobot rencana belajar, dan susunan data tersimpan. Termasuk mengubah pagar ini sendiri: skill, hook, uji yang sudah ada, dan skrip rilis.
 
 **Tidak pernah:** melonggarkan uji supaya lolos, menandai audio sudah didengarkan bila belum, menambah layanan atau pustaka luar, dan menyentuh data SMARTS.
 

@@ -18,7 +18,7 @@ Fokus: $ARGUMENTS. Kosong: pilih yang paling lama tidak dikerjakan menurut "Cata
    - `performa` dan sasaran ketuk: `node alat/ukur.mjs`, bandingkan dengan tabel di MUTU.md.
    - `keamanan`: data yang masuk ke HTML, aturan Firestore, CSP, isi permintaan jaringan, data pribadi di repo.
    - `soal`: contoh acak paket tayang dan laporan soal. `alat`: `node alat/biaya.mjs`, lalu pangkas yang paling boros.
-4. **Pilih 1 sampai 3 per fokus.** GitHub Actions yang gagal selalu pertama, lalu permintaan pemilik, lalu nilai tertinggi. Tidak ada yang bernilai di atas 0: catat dan berhenti. Putaran tanpa perubahan adalah hasil yang sah.
+4. **Pilih paling banyak 10 per putaran**, kecil maupun besar (persetujuan pemilik 24 Desember 2026). Yang besar dirilis sendiri-sendiri, supaya bisa dibatalkan satu per satu. Fitur baru yang mengubah isi SPEC.md: perbarui SPEC.md dalam rilis yang sama. Jangan mencari-cari pekerjaan demi memenuhi angka 10. GitHub Actions yang gagal selalu pertama, lalu permintaan pemilik, lalu nilai tertinggi. Tidak ada yang bernilai di atas 0: catat dan berhenti. Putaran tanpa perubahan adalah hasil yang sah.
 5. **Kerjakan.** Kesalahan: tulis uji yang gagal dulu. Tampilan: bandingkan gambar sebelum dan sesudah.
 6. **Tinjau.** Minta `peninjau` memeriksa diff, dengan ringkasan maksudnya. Pastikan sendiri temuannya sebelum memperbaiki. Tidak beres setelah dua kali: batalkan perubahan itu dan catat sebabnya.
 7. **Catat, lalu rilis.** Hapus temuan yang selesai dari TEMUAN.md, tambah satu baris "Catatan putaran" (paling banyak 15 baris). Rilis seperti `/rilis-scores`, dengan `--otomatis` bila tidak ada pemilik. Keluar 3 berarti perlu izin: ulangi dengan `--otomatis --pr`, dan jangan menggabungkannya sendiri.
