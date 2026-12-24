@@ -15,10 +15,13 @@ const selisih = Math.ceil((new Date(BATAS.beku.mulai) - new Date(hariIni())) / 8
 baris.push(`SCORES ${versi} · ${hariIni()} · ${beku ? 'MASA BEKU: hanya perbaikan dan tambahan soal' : BATAS.beku.selesai && hariIni() > BATAS.beku.selesai ? 'masa beku selesai' : `${selisih} hari sampai masa beku`}`);
 
 const tahap = baca('PLAN.md').split(/^## /m).filter((b) => /^Tahap \d/.test(b) && /^- \[[ x]\]/m.test(b))
-  .map((b) => b.replace(/^\*\*Yang dikerjakan pemilik\*\*[\s\S]*?(?=^\*\*)/m, '').replace(/^- \[ \] .*menunggu pemilik.*$/gim, '')) // butir pemilik punya daftar sendiri di PLAN.md
+  .map((b) => b.replace(/^\*\*Yang dikerjakan pemilik\*\*[\s\S]*?(?=^\*\*)/m, '').replace(/^- \[ \] .*\(menunggu .*$/gim, '')) // yang menunggu pemilik punya daftar sendiri di PLAN.md
   .map((b) => ({ nama: b.split('\n')[0], sisa: [...b.matchAll(/^- \[ \] (.+)$/gm)].map((m) => m[1]), semua: (b.match(/^- \[[ x]\]/gm) || []).length }));
 const kini = tahap.find((t) => t.sisa.length);
 baris.push(kini ? `Tahap berjalan: ${kini.nama} (${kini.semua - kini.sisa.length}/${kini.semua}). Berikutnya: ${kini.sisa[0].slice(0, 110)}` : 'Semua tahap di PLAN.md selesai');
+
+const tunggu = [...(baca('PLAN.md').split(/^## /m).find((b) => b.startsWith('Menunggu pemilik')) || '').matchAll(/^- \[ \] \*\*(.+?)\.?\*\*/gm)].map((m) => m[1]);
+if (tunggu.length) baris.push(`Menunggu pemilik (${tunggu.length}): ${tunggu.join('; ')}`);
 
 const ubah = (git('status', '--porcelain') || '').split('\n').filter(Boolean);
 const cabang = git('rev-parse', '--abbrev-ref', 'HEAD') || 'belum ada commit';

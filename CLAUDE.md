@@ -1,7 +1,8 @@
 # SCORES
 
 PWA belajar IELTS dan TOEFL untuk Android dan iPhone. Modul ES biasa tanpa build, data di IndexedDB + Firestore, tayang dari GitHub Pages (`main`).
-Isi fitur ada di `SPEC.md`, urutan kerja di `PLAN.md`.
+Isi fitur ada di `SPEC.md`, keadaan dan urutan kerja di `PLAN.md`.
+Nama selalu ditulis **SCORES** di aplikasi, repo, alamat, dan dokumen, walaupun folder di komputer bernama `Scores`. Folder SMARTS ada di sebelahnya, bernama `Smarts`.
 
 Jawaban ke pengguna berbahasa Indonesia yang sederhana. Bila permintaan bertentangan dengan `SPEC.md`, tanyakan, lalu perbarui `SPEC.md` lebih dulu.
 
@@ -16,7 +17,7 @@ node alat/peta.mjs bagian SPEC 4.4 7.5    # bagian dokumen itu saja
 node alat/intip.mjs hariIni --lebar=360,1366 --tema=terang,gelap   # lihat layar, --teks bila cukup tulisannya
 ```
 
-Skill: `/tahap-scores` (membangun), `/soal-scores` (soal), `/perbaiki-scores` (putaran perbaikan), `/rilis-scores` (tayang). Perubahan selesai langsung dirilis tanpa menunggu diminta.
+Skill: `/lanjut-scores` (sampai di mana, apa lanjutannya, dan mencatat hasil dari pemilik), `/tahap-scores` (membangun), `/soal-scores` (soal), `/perbaiki-scores` (putaran perbaikan), `/rilis-scores` (tayang). Perubahan selesai langsung dirilis tanpa menunggu diminta.
 
 ## Cara kerja
 

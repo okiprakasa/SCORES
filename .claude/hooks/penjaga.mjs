@@ -10,7 +10,8 @@ const tolak = (pesan) => { console.error(pesan); process.exit(2); };
 const jalur = isi.file_path && resolve(masuk.cwd || AKAR, isi.file_path);
 
 if (agen === 'penguji-buta' && !/\/\.buta\/[^/]+\.json$/.test(jalur || '')) tolak('Penguji buta hanya boleh membaca dan menulis berkas di .buta/. Membuka soal/ berarti melihat kuncinya.');
-if (['Edit', 'Write'].includes(alat) && jalur?.startsWith(resolve(dirname(AKAR), 'SMARTS') + '/')) tolak('SMARTS hanya dibaca dan disalin dari proyek ini, tidak diubah.');
+// tanpa membedakan huruf besar: foldernya bisa bernama Smarts, dan macOS menganggap keduanya sama
+if (['Edit', 'Write'].includes(alat) && jalur?.toLowerCase().startsWith(`${resolve(dirname(AKAR), 'smarts')}/`.toLowerCase())) tolak('SMARTS hanya dibaca dan disalin dari proyek ini, tidak diubah.');
 
 if (alat === 'Bash') {
   // isi heredoc dan teks dalam tanda kutip bukan perintah

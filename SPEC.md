@@ -6,10 +6,11 @@ Aplikasi belajar IELTS dan TOEFL yang bisa dipasang di Android dan iPhone.
 | | |
 |---|---|
 | Pemilik | Oki Matra Prakasa |
-| Versi dokumen | 1.0, 23 Desember 2026, hasil wawancara lima putaran |
-| Alamat rencana | `https://okiprakasa.github.io/SCORES/` |
+| Versi dokumen | 1.2, 24 Desember 2026. Awalnya hasil wawancara lima putaran, 23 Desember 2026 |
+| Alamat | https://okiprakasa.github.io/SCORES/ |
+| Penulisan nama | Selalu **SCORES**, huruf besar semua: aplikasi, repo, alamat, dan dokumen. Huruf kecil `scores` hanya untuk kunci, cache, dan nama berkas. Folder di komputer boleh bernama lain |
 | Acuan teknis | [SMARTS](https://github.com/okiprakasa/SMARTS) v4.5.1 |
-| Dokumen lain | `PLAN.md` (urutan kerja), `CLAUDE.md` (aturan kerja Claude Code) |
+| Dokumen lain | `PLAN.md` (keadaan sekarang dan urutan kerja), `CLAUDE.md` (aturan kerja Claude Code) |
 
 Berkas ini adalah sumber kebenaran. Bila ada permintaan baru yang bertentangan, ubah berkas ini dulu.
 

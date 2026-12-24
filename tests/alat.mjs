@@ -77,6 +77,7 @@ const bash = (command) => penjaga({ tool_name: 'Bash', tool_input: { command } }
 for (const c of ['git push --force', 'git push -f origin main', 'cd x && git push origin +main', 'git commit --no-verify -m a', 'git commit -am "x"', 'git add -A', 'git add .', 'git reset --hard HEAD~1', 'git -C x clean -fd', 'git checkout -- .', 'git config core.hooksPath /dev/null', 'git config --unset core.hooksPath']) uji(`penjaga menolak: ${c}`, bash(c) === 2);
 for (const c of ['git push origin HEAD:main', 'git add js/a.js .claude/x', 'git commit -m "jangan git push --force"', "node alat/rilis.mjs <<'JSON'\ngit add -A\nJSON", 'git checkout main', 'git reset -q', 'ls -la', 'git config core.hooksPath .githooks', 'git config core.hooksPath']) uji(`penjaga membiarkan: ${c}`, bash(c) === 0);
 uji('penjaga menolak mengubah SMARTS', penjaga({ tool_name: 'Edit', tool_input: { file_path: join(dirname(AKAR), 'SMARTS/js/app.js') } }) === 2);
+uji('penjaga mengenali folder SMARTS dengan huruf lain', penjaga({ tool_name: 'Edit', tool_input: { file_path: join(dirname(AKAR), 'Smarts/js/app.js') } }) === 2);
 uji('penguji buta tidak bisa membuka soal', penjaga({ tool_name: 'Read', agent_type: 'penguji-buta', tool_input: { file_path: join(AKAR, 'soal/ibt/reading/x.json') } }) === 2);
 uji('penguji buta tidak bisa keluar lewat ..', penjaga({ tool_name: 'Read', agent_type: 'penguji-buta', tool_input: { file_path: `${AKAR}/.buta/../soal/daftar.json` } }) === 2);
 uji('penguji buta bisa membaca .buta', penjaga({ tool_name: 'Read', agent_type: 'penguji-buta', tool_input: { file_path: join(AKAR, '.buta/x.json') } }) === 0);
@@ -109,6 +110,17 @@ try {
   const dorong = jalan('git', ['push', '-q', 'origin', 'main']);
   uji('pre-push menguji dulu lalu mengizinkan', dorong.kode === 0 && /Semua lolos/.test(dorong.teks), dorong.teks);
   g('fetch', '-q'); g('branch', '-q', '-u', 'origin/main');
+
+  // status: butir yang menunggu pemilik bukan tahap berjalan
+  const rencanaAsli = isi('PLAN.md');
+  const status = () => jalan(process.execPath, ['alat/status.mjs']).teks;
+  tulis('PLAN.md', '# R\n\n## Menunggu pemilik\n\n- [ ] **Coba di HP.** Buka halaman uji.\n- [x] **Tayangkan.** Selesai.\n\n## Tahap 1: Dasar\n\n- [x] Satu\n- [ ] Dua. *(Menunggu pemakaian.)*\n');
+  let s = status();
+  uji('status menyebut yang menunggu pemilik', /Menunggu pemilik \(1\): Coba di HP$/m.test(s) && /Semua tahap di PLAN\.md selesai/.test(s), s);
+  tulis('PLAN.md', isi('PLAN.md').replace('- [x] Satu', '- [ ] Satu'));
+  s = status();
+  uji('status menyebut tahap yang berjalan', /Tahap berjalan: Tahap 1: Dasar \(0\/1\)\. Berikutnya: Satu/.test(s), s);
+  tulis('PLAN.md', rencanaAsli);
 
   // pre-push menolak yang tidak lolos uji
   tulis('js/app.js', isi('js/app.js').replace('./teks.js', './tidak-ada.js'));
