@@ -6,3 +6,4 @@ firebase.uji-*.json
 .claude/settings.local.json
 .claude/worktrees/
 .claude/temuan-keamanan.md
+.claude/izin-email.json

@@ -28,7 +28,7 @@ Nama dan skor pada gambar adalah data contoh.
 
 ## Privasi
 
-- Progres tersimpan di perangkat, dan aplikasi bisa dipakai penuh tanpa akun.
+- Progres tersimpan di perangkat, dan aplikasi bisa dipakai penuh tanpa akun. Masuk dengan Google bersifat pilihan, untuk menyamakan data antarperangkat, dan hanya terbuka bagi email yang didaftarkan pemilik.
 - Rekaman suara tetap di perangkat dan tidak ikut sinkronisasi maupun cadangan. Rekaman hanya keluar bila pengguna sendiri membagikannya.
 - Fitur teks otomatis bersifat pilihan. Bila dipakai, browser dapat mengirim suara ke Google atau Apple, dan aplikasi memberi tahu lebih dulu.
 - Tidak ada analitik atau iklan. Selengkapnya: [Kebijakan Privasi](https://okiprakasa.github.io/SCORES/privasi.html).
@@ -62,6 +62,7 @@ python3 -m http.server 8080        # coba di komputer
 npm --prefix tests install         # sekali saja, untuk uji
 node tests/uji.mjs                 # semua uji
 node alat/status.mjs               # keadaan proyek
+node alat/izin.mjs                 # email yang boleh masuk (butuh Firebase CLI)
 ```
 
 Aplikasinya modul ES biasa tanpa proses build. Setiap push ke `main` diuji GitHub Actions, dan baru tayang di GitHub Pages bila semuanya lolos. Menemukan soal yang keliru? [Buat issue](https://github.com/okiprakasa/SCORES/issues/new) dan sebutkan judul latihannya.

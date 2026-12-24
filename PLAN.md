@@ -27,12 +27,9 @@ Yang hanya bisa diselesaikan pemilik, dari yang terpenting. Kirim hasilnya ke Cl
 - [ ] **Isi tanggal tes yang pasti.** Untuk dua peserta, di Setelan aplikasi, bukan di repo. Rencana harian dihitung mundur dari tanggal itu.
 - [ ] **Pakai tiga hari berturut-turut.** Satu hari biasa seharusnya selesai dalam sekitar 30 menit. Catat lama sebenarnya dan bagian yang membingungkan. Menurut hitungan mesin paling lama 34 menit (`tests/logika/rencana.mjs`).
 - [ ] **Dengarkan audio.** 38 paket, sekitar 2,5 jam. Baru diperiksa mesin (SPEC 5.5). Mulai dari 12 paket IELTS Listening (sekitar 65 menit), lalu TOEFL iBT (18 menit), terakhir ITP. Sebutkan id paket yang sudah didengar dan yang janggal.
-- [ ] **Pasang Firebase.** Hanya bila ingin data yang sama di beberapa perangkat, atau memakai kelompok. Aplikasi tetap berjalan tanpa ini.
-  1. [Firebase Console](https://console.firebase.google.com/): buat proyek baru, paket Spark, tanpa Google Analytics.
-  2. Security › Authentication › Sign-in method: aktifkan **Google** saja. Di Settings › Authorized domains tambahkan `okiprakasa.github.io`.
-  3. Databases & Storage › Firestore: edisi Standard, lokasi `asia-southeast2` (tidak bisa diubah lagi), mode produksi. Tempel isi `firestore.rules` di tab Rules, lalu Publish.
-  4. Project settings › Your apps › ikon Web `</>`: daftarkan aplikasi tanpa Firebase Hosting, lalu tempel `firebaseConfig` ke Claude Code.
-  5. Setelah dirilis, coba masuk, sinkron, dan kelompok dengan dua akun Google. Sejauh ini baru lolos dengan Firebase tiruan dan emulator.
+- [ ] **Daftarkan alamat situs di Firebase.** Proyek `scores-belajar`, database Jakarta, login Google, dan aturannya sudah terpasang 24 Desember 2026. Tinggal: [Authentication › Settings › Authorized domains](https://console.firebase.google.com/project/scores-belajar/authentication/settings) › Add domain › `okiprakasa.github.io`. Tanpa ini tombol masuk menjawab "Alamat aplikasi ini belum didaftarkan di Firebase".
+- [ ] **Sebutkan email yang boleh masuk.** Claude menjalankan `node alat/izin.mjs tambah <email>`. Emailnya tidak masuk ke repo.
+- [ ] **Coba masuk dengan dua akun Google.** Sinkron antarperangkat dan kelompok sejauh ini baru lolos dengan Firebase tiruan dan emulator. Coba juga satu email yang tidak didaftarkan: harus ditolak.
 
 ## Berikutnya untuk Claude Code
 
@@ -97,7 +94,7 @@ Yang hanya bisa diselesaikan pemilik, dari yang terpenting. Kirim hasilnya ke Cl
 - [x] Kelompok dan hari beruntun, lencana, pengingat kalender.
 - [x] Soal sesuai kolom v1.0 di SPEC 5.4.
 - [ ] Semua MP3 didengarkan. *(Menunggu pemilik.)*
-- [ ] Kelompok dan sinkron dicoba dengan dua akun Google sungguhan. *(Menunggu pemilik, setelah Firebase ada.)*
+- [ ] Kelompok dan sinkron dicoba dengan dua akun Google sungguhan. *(Menunggu pemilik. Firebase sudah ada.)*
 
 ## Tahap 4 dan 5: v1.1, General Training dan TOEFL ITP
 

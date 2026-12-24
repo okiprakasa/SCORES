@@ -96,6 +96,41 @@ export default ({ uji, pastikan, siapkan }) => {
     pastikan(await pg.evaluate(async () => { const { db } = await import('./js/db.js'); return (await db.semua('rekaman')).length; }) === 1, 'rekaman terhapus walaupun keluar ditahan');
   }, { server });
 
+  uji('email yang tidak diizinkan ditolak dan data perangkat tidak disentuh', async ({ pg, ctx, alamat }) => {
+    const awan = buatFirestore();
+    awan.ditolak = true;
+    await pasangFirebase(ctx, awan);
+    await siapkan(pg, alamat); await tulis(pg, 'a', 'milik saya');
+    await masuk(pg, alamat, 'asing');
+    await pg.getByText(/belum diizinkan/i).waitFor();
+    await pg.getByRole('button', { name: 'Masuk dengan Google' }).waitFor();
+    pastikan(await pg.evaluate(() => localStorage.getItem('palsu.uid')) === null, 'akun yang ditolak masih masuk');
+    pastikan(await baca(pg) === 'a:milik saya', `data di perangkat: "${await baca(pg)}"`);
+    pastikan(awan.data.size === 0, 'ada data yang terkirim');
+    pastikan(await pg.evaluate(async () => { const { db } = await import('./js/db.js'); return !(await db.kv('pemilik')); }), 'perangkat dianggap milik akun yang ditolak');
+  }, { server });
+
+  uji('izin dicabut: dijelaskan, data tetap ada, dan tetap bisa dihapus', async ({ pg, ctx, alamat }) => {
+    const awan = buatFirestore();
+    await pasangFirebase(ctx, awan);
+    await siapkan(pg, alamat); await tulis(pg, 'a', 'x');
+    await masuk(pg, alamat, 'oki'); await sudahMasuk(pg, 'oki'); await samakan(pg);
+    awan.tolakTulis = true; // aturan lain yang menolak, mis. dokumen terlalu besar: bukan soal izin
+    await tulis(pg, 'b', 'baru');
+    await samakan(pg).catch(() => {});
+    await pg.getByText(/Akan dicoba lagi/).waitFor();
+    awan.ditolak = true;
+    await samakan(pg).catch(() => {});
+    await pg.getByText(/tidak lagi diizinkan/i).waitFor();
+    await pg.getByRole('button', { name: 'Keluar' }).click();
+    await pg.getByText(/tidak bisa dikirim/i).waitFor();
+    pastikan(await baca(pg) === 'a:x,b:baru', `data di perangkat: "${await baca(pg)}"`);
+    await pg.getByRole('button', { name: 'Hapus semua data' }).click();
+    await pg.getByRole('button', { name: 'Hapus semuanya' }).click();
+    await pg.getByRole('button', { name: 'Buat rencana saya' }).waitFor();
+    pastikan(awan.data.size === 0, `tersisa di server: ${[...awan.data.keys()]}`);
+  }, { server });
+
   uji('orang kedua membatalkan: data orang pertama tetap dan tidak bocor', async ({ pg, ctx, alamat }) => {
     const awan = buatFirestore();
     await pasangFirebase(ctx, awan);

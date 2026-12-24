@@ -34,7 +34,7 @@ Skill: `/lanjut-scores` (sampai di mana, apa lanjutannya, dan mencatat hasil dar
 - **Jangan mengirim rekaman suara** ke mana pun. Rekaman tidak ikut sinkronisasi, cadangan, atau log.
 - Jangan menambah Cloud Functions, layanan berbayar, API AI, analitik, atau pustaka luar selain SDK Firebase.
 - Jangan memakai `innerHTML` untuk teks pengguna atau tempelan chatbot. Pakai `textContent` atau `esc()`.
-- Jangan memasukkan data pribadi, skor asli, atau kunci rahasia ke repo. Repo ini publik. (`firebase-config.js` bukan rahasia.)
+- Jangan memasukkan data pribadi, skor asli, atau kunci rahasia ke repo. Repo ini publik. (`firebase-config.js` bukan rahasia.) Email yang boleh masuk hanya diubah lewat `node alat/izin.mjs tambah|hapus <email>`.
 
 ## Kaidah kode
 
@@ -76,7 +76,7 @@ python3 -m http.server 8080        # coba di komputer
 ```
 
 - Setiap kesalahan yang diperbaiki mendapat satu uji yang gagal sebelum perbaikan.
-- Rilis hanya lewat `node alat/rilis.mjs` (`/rilis-scores`): menaikkan `APP_VERSION` dan `VERSION`, menulis `js/riwayat.js` dua bahasa, menguji, commit `vX.Y.Z: ringkasan`, push ke `main`, dan memastikan tayang. Hook dan `pre-push` menolak push tanpa uji. Perubahan pada `firestore.rules` tidak ikut tayang lewat push, jadi beri tahu pemilik untuk memasangnya.
+- Rilis hanya lewat `node alat/rilis.mjs` (`/rilis-scores`): menaikkan `APP_VERSION` dan `VERSION`, menulis `js/riwayat.js` dua bahasa, menguji, commit `vX.Y.Z: ringkasan`, push ke `main`, dan memastikan tayang. Hook dan `pre-push` menolak push tanpa uji. Perubahan pada `firestore.rules` tidak ikut tayang lewat push: pasang dengan `node alat/izin.mjs pasang`, jangan disalin ke Console, karena daftar email di repo kosong.
 - Mulai 15 Februari 2027 sampai kedua tes selesai: hanya perbaikan dan tambahan soal. Fitur baru ditunda walaupun kecil.
 
 ## Bahasa di layar

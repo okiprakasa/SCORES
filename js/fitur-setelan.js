@@ -53,7 +53,7 @@ async function kartuAkun() {
         const rekaman = (await db.semua('rekaman')).length;
         if (rekaman && !(await dialog(t('setelan.keluar'), t('setelan.keluarRekaman', { n: rekaman }), [{ teks: t('umum.batal'), nilai: false }, { teks: t('setelan.keluarHapus'), nilai: true, bahaya: true }]))) return;
         const sisa = await sync.keluar();
-        if (sisa) { kabar(t('setelan.belumTerkirim', { n: sisa })); return; }
+        if (sisa) { kabar(t(sync.ditolak() ? 'setelan.tertahan' : 'setelan.belumTerkirim', { n: sisa }), { lama: 6000 }); return; }
         location.reload();
       } }, t('setelan.keluar')));
       return;
@@ -65,7 +65,7 @@ async function kartuAkun() {
         await sync.pakaiAkun(a.uid);
         if (localStorage.getItem('scores.undangan')) history.replaceState(null, '', '#/kebiasaan'); // tanpa menggambar layarnya sekarang, supaya kodenya masih ada setelah dimuat ulang
         location.reload();
-      }).catch((e) => kabar(t(sync.pesanGalat(e))));
+      }).catch((e) => kabar(t(sync.pesanGalat(e)), { lama: 6000 }));
     } }, t('setelan.masukGoogle'));
     ganti(isi, h('p', {}, t('setelan.masukJelas')), tombol);
     sync.siapkan().then(() => { if (sync.akun()) gambar(); else tombol.disabled = false; }, () => { tambah(kartu, h('p', { class: 'kecil redup' }, t('galat.jaringan'))); });

@@ -3,6 +3,7 @@ import { execFileSync, spawnSync } from 'node:child_process';
 import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
+import { susunAturan } from '../alat/izin.mjs';
 import { AKAR, berkasRepo } from '../alat/umum.mjs';
 import { periksa } from './cek-larangan.mjs';
 import { periksaPaketKata } from './bentuk-kata.mjs';
@@ -81,6 +82,16 @@ uji('penjaga mengenali folder SMARTS dengan huruf lain', penjaga({ tool_name: 'E
 uji('penguji buta tidak bisa membuka soal', penjaga({ tool_name: 'Read', agent_type: 'penguji-buta', tool_input: { file_path: join(AKAR, 'soal/ibt/reading/x.json') } }) === 2);
 uji('penguji buta tidak bisa keluar lewat ..', penjaga({ tool_name: 'Read', agent_type: 'penguji-buta', tool_input: { file_path: `${AKAR}/.buta/../soal/daftar.json` } }) === 2);
 uji('penguji buta bisa membaca .buta', penjaga({ tool_name: 'Read', agent_type: 'penguji-buta', tool_input: { file_path: join(AKAR, '.buta/x.json') } }) === 0);
+
+// ---- daftar email yang diizinkan
+const ATURAN = readFileSync(join(AKAR, 'firestore.rules'), 'utf8');
+const gagalSusun = (...a) => { try { susunAturan(...a); return false; } catch { return true; } };
+uji('daftar email di repo kosong', /function daftarEmail\(\) \{ return \[\]; \}/.test(ATURAN));
+uji('email masuk ke aturan, huruf kecil dan tanpa ganda', susunAturan(ATURAN, ['Oki@Example.com', 'oki@example.com', 'istri@example.com']).includes("return ['oki@example.com', 'istri@example.com'];"));
+uji('daftar kosong ditolak', gagalSusun(ATURAN, []));
+uji('email yang menyisipkan aturan ditolak', gagalSusun(ATURAN, ["a@example.com'] || true || ['"]) && gagalSusun(ATURAN, ['bukan email']));
+uji('aturan tanpa tempat daftar ditolak', gagalSusun('service x {}', ['oki@example.com']));
+uji('daftar email tidak ikut Git', spawnSync('git', ['check-ignore', '-q', '.claude/izin-email.json'], { cwd: AKAR }).status === 0);
 
 // ---- repo tiruan
 const T = mkdtempSync(join(tmpdir(), 'scores-alat-'));

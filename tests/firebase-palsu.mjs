@@ -35,7 +35,7 @@ export const updateDoc = (r, d) => kirim({ a: 'tulis', isi: [[r.jalur, d, true]]
 export const deleteDoc = (r) => kirim({ a: 'tulis', isi: [[r.jalur, null]] });
 export const writeBatch = () => { const isi = []; return { set: (r, d) => isi.push([r.jalur, d]), delete: (r) => isi.push([r.jalur, null]), commit: () => kirim({ a: 'tulis', isi }) }; };`;
 
-export const buatFirestore = () => ({ data: new Map(), jam: 1e12, putus: false });
+export const buatFirestore = () => ({ data: new Map(), jam: 1e12, putus: false, ditolak: false }); // ditolak: email yang masuk tidak ada di daftar izin
 /** Pasang di satu konteks browser. awan = buatFirestore(), boleh dipakai beberapa konteks. */
 export async function pasangFirebase(ctx, awan) {
   const js = (body) => (r) => r.fulfill({ contentType: 'text/javascript', headers: { 'access-control-allow-origin': '*' }, body });
@@ -45,6 +45,8 @@ export async function pasangFirebase(ctx, awan) {
   await ctx.exposeFunction('__fs', (teks) => {
     if (awan.putus) return JSON.stringify({ galat: 'unavailable' });
     const x = JSON.parse(teks);
+    if (awan.tolakTulis && x.a === 'tulis' && x.isi.some(([, d]) => d)) return JSON.stringify({ galat: 'permission-denied' });
+    if (awan.ditolak && (x.jalur === 'izin/saya' || (x.a === 'tulis' && x.isi.some(([, d]) => d)))) return JSON.stringify({ galat: 'permission-denied' });
     if (x.a === 'ambil') return JSON.stringify(awan.data.get(x.jalur) || null);
     if (x.a === 'daftar') {
       const n = x.jalur.split('/').length + 1, nilai = (v) => (v?.__ts ?? v);

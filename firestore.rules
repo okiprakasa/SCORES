@@ -1,16 +1,22 @@
 rules_version = '2';
 
-// Aturan keamanan Firestore SCORES. Salin ke Firebase Console › Firestore › Rules, lalu Publish. Tidak ikut tayang lewat push.
+// Aturan keamanan Firestore SCORES. Dipasang dengan: node alat/izin.mjs pasang. Tidak ikut tayang lewat push.
+// Jangan menyalinnya langsung ke Firebase Console: daftar emailnya kosong di sini, jadi semua orang akan ditolak.
 // Diuji dengan: npm --prefix tests run aturan
 service cloud.firestore {
   match /databases/{database}/documents {
     function masuk() { return request.auth != null && request.auth.token.email_verified == true; }
+    function daftarEmail() { return []; } // diisi alat/izin.mjs saat dipasang; repo ini publik
+    function diizinkan() { return masuk() && request.auth.token.email.lower() in daftarEmail(); }
     function pemilik(uid) { return masuk() && request.auth.uid == uid; }
 
-    // Data belajar: hanya pemiliknya. j = JSON atau null, u = waktu ubah perangkat, s = waktu server, h = dihapus.
+    // Dibaca aplikasi setelah masuk, untuk mengetahui emailnya diizinkan atau tidak. Dokumennya tidak pernah ada.
+    match /izin/saya { allow get: if diizinkan(); }
+
+    // Data belajar: hanya pemiliknya. Yang izinnya dicabut masih bisa membaca dan menghapus datanya sendiri. j = JSON atau null, u = waktu ubah perangkat, s = waktu server, h = dihapus.
     match /users/{uid}/{store}/{id} {
       allow read, delete: if pemilik(uid);
-      allow create, update: if pemilik(uid)
+      allow create, update: if pemilik(uid) && diizinkan()
         && (store in ['kerja', 'tulisan', 'bicara', 'kata', 'salah', 'skor'] || (store == 'meta' && id == 'setelan'))
         && id.size() <= 64
         && request.resource.data.keys().hasOnly(['j', 'u', 's', 'h'])
@@ -23,9 +29,9 @@ service cloud.firestore {
     // Kelompok hari beruntun. Kodenya acak, jadi mengetahui kode berarti diundang. Daftar kelompok tidak bisa dibaca.
     function anggota(kode) { return exists(/databases/$(database)/documents/kelompok/$(kode)/anggota/$(request.auth.uid)); }
     match /kelompok/{kode} {
-      allow get: if masuk();
+      allow get: if diizinkan();
       allow list: if false;
-      allow create: if masuk() && kode.matches('^[A-HJ-NP-Z2-9]{10,16}$')
+      allow create: if diizinkan() && kode.matches('^[A-HJ-NP-Z2-9]{10,16}$')
         && request.resource.data.keys().hasOnly(['nama', 'pemilik', 'dibuat'])
         && request.resource.data.nama is string && request.resource.data.nama.size() > 0 && request.resource.data.nama.size() <= 40
         && request.resource.data.pemilik == request.auth.uid
@@ -34,8 +40,8 @@ service cloud.firestore {
       allow delete: if masuk() && resource.data.pemilik == request.auth.uid;
 
       match /anggota/{uid} {
-        allow read: if masuk() && anggota(kode);
-        allow create, update: if pemilik(uid)
+        allow read: if diizinkan() && anggota(kode);
+        allow create, update: if pemilik(uid) && diizinkan()
           && exists(/databases/$(database)/documents/kelompok/$(kode))
           && request.resource.data.keys().hasOnly(['panggilan', 'beruntun', 'terakhir'])
           && request.resource.data.keys().hasAll(['panggilan', 'beruntun', 'terakhir'])

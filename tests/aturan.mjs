@@ -2,11 +2,13 @@
 import { assertFails, assertSucceeds, initializeTestEnvironment } from '@firebase/rules-unit-testing';
 import { deleteDoc, doc, getDoc, getDocs, collection, serverTimestamp, setDoc, updateDoc } from 'firebase/firestore';
 import { readFileSync } from 'node:fs';
+import { susunAturan } from '../alat/izin.mjs';
 
 const [host, port] = process.env.FIRESTORE_EMULATOR_HOST.split(':');
-const env = await initializeTestEnvironment({ projectId: 'demo-scores', firestore: { rules: readFileSync(new URL('../firestore.rules', import.meta.url), 'utf8'), host, port: +port } });
-const sebagai = (uid, verifikasi = true) => env.authenticatedContext(uid, { email: `${uid}@example.com`, email_verified: verifikasi }).firestore();
+const env = await initializeTestEnvironment({ projectId: 'demo-scores', firestore: { rules: susunAturan(readFileSync(new URL('../firestore.rules', import.meta.url), 'utf8'), ['oki@example.com', 'istri@example.com', 'belum@example.com']), host, port: +port } });
+const sebagai = (uid, verifikasi = true, email = `${uid}@example.com`) => env.authenticatedContext(uid, { email, email_verified: verifikasi }).firestore();
 const [oki, istri, belum, tamu] = [sebagai('oki'), sebagai('istri'), sebagai('belum', false), env.unauthenticatedContext().firestore()];
+const [asing, okiBesar] = [sebagai('asing'), sebagai('oki', true, 'Oki@Example.com')]; // asing tidak ada di daftar
 const baris = (u = 1) => ({ j: '{"id":"a"}', u, s: serverTimestamp() });
 const KODE = 'ABCDEFGH23';
 let n = 0, gagal = 0;
@@ -23,6 +25,17 @@ await tolak('mendaftar milik orang lain', getDocs(collection(istri, 'users/oki/s
 await tolak('menulis ke orang lain', setDoc(doc(istri, 'users/oki/tulisan/a'), baris()));
 await tolak('tamu membaca', getDoc(doc(tamu, 'users/oki/tulisan/a')));
 await tolak('email belum terverifikasi', setDoc(doc(belum, 'users/belum/tulisan/a'), baris()));
+await boleh('email terdaftar lolos pemeriksaan izin', getDoc(doc(oki, 'izin/saya')));
+await boleh('huruf besar pada email tidak berpengaruh', getDoc(doc(okiBesar, 'izin/saya')));
+await tolak('email lain gagal pemeriksaan izin', getDoc(doc(asing, 'izin/saya')));
+await tolak('email terdaftar yang belum terverifikasi', getDoc(doc(belum, 'izin/saya')));
+await tolak('tamu memeriksa izin', getDoc(doc(tamu, 'izin/saya')));
+await tolak('menulis izin sendiri', setDoc(doc(asing, 'izin/saya'), { ya: true }));
+await tolak('email lain menulis datanya', setDoc(doc(asing, 'users/asing/tulisan/a'), baris()));
+await tolak('email lain membaca milik orang', getDocs(collection(asing, 'users/oki/tulisan')));
+await env.withSecurityRulesDisabled((c) => setDoc(doc(c.firestore(), 'users/asing/tulisan/lama'), baris()));
+await boleh('yang izinnya dicabut membaca datanya', getDocs(collection(asing, 'users/asing/tulisan')));
+await boleh('yang izinnya dicabut menghapus datanya', deleteDoc(doc(asing, 'users/asing/tulisan/lama')));
 await tolak('rekaman suara tidak punya tempat', setDoc(doc(oki, 'users/oki/rekaman/a'), baris()));
 await tolak('meta selain setelan', setDoc(doc(oki, 'users/oki/meta/lain'), baris()));
 await tolak('kolom tambahan', setDoc(doc(oki, 'users/oki/tulisan/c'), { ...baris(), x: 1 }));
@@ -36,6 +49,9 @@ await tolak('kelompok atas nama orang lain', setDoc(doc(oki, `kelompok/${KODE}`)
 await boleh('membuat kelompok', setDoc(doc(oki, `kelompok/${KODE}`), kelompok('oki')));
 await tolak('mendaftar semua kelompok', getDocs(collection(istri, 'kelompok')));
 await boleh('melihat kelompok dari kodenya', getDoc(doc(istri, `kelompok/${KODE}`)));
+await tolak('email lain melihat kelompok', getDoc(doc(asing, `kelompok/${KODE}`)));
+await tolak('email lain bergabung', setDoc(doc(asing, `kelompok/${KODE}/anggota/asing`), anggota()));
+await tolak('email lain membuat kelompok', setDoc(doc(asing, 'kelompok/ABCDEFGH24'), kelompok('asing')));
 await tolak('melihat anggota sebelum bergabung', getDocs(collection(istri, `kelompok/${KODE}/anggota`)));
 await boleh('bergabung', setDoc(doc(istri, `kelompok/${KODE}/anggota/istri`), anggota({ panggilan: 'Istri' })));
 await boleh('melihat anggota setelah bergabung', getDocs(collection(istri, `kelompok/${KODE}/anggota`)));

@@ -11,7 +11,7 @@ let fb = null;
 let sedangMuat = null;
 let berubah = () => {};
 let jam = null;
-let keadaan = 'diam'; // diam, kirim, galat, luring
+let keadaan = 'diam'; // diam, kirim, galat, luring, ditolak
 const pendengar = new Set();
 const setKeadaan = (k) => { keadaan = k; pendengar.forEach((f) => f(k)); };
 export const pantauKeadaan = (f) => { pendengar.add(f); f(keadaan); return () => pendengar.delete(f); };
@@ -32,12 +32,18 @@ export const layanan = () => fb;
 export const siapkan = () => (tersedia() ? muat() : Promise.reject(new Error('belum dipasang')));
 export const siap = () => !!fb;
 
-/** Dipanggil langsung dari ketukan, setelah siapkan() selesai. Resolve akun, atau null bila dibatalkan. */
+/** Email akun ini ada di daftar pemilik? izin/saya tidak pernah ada; yang dilihat hanya boleh atau tidaknya dibaca (firestore.rules). */
+const diizinkan = () => fb.F.getDoc(fb.F.doc(fb.fs, 'izin', 'saya')).then(() => true, (e) => { if (e.code === 'permission-denied') return false; throw e; });
+export const ditolak = () => keadaan === 'ditolak';
+/** Dipanggil langsung dari ketukan, setelah siapkan() selesai. Resolve akun, atau null bila dibatalkan. Email yang tidak diizinkan langsung dikeluarkan. */
 export async function masuk() {
   const p = new fb.A.GoogleAuthProvider();
   p.setCustomParameters({ prompt: 'select_account' });
   try {
     const { user } = await fb.A.signInWithPopup(fb.auth, p);
+    let boleh = false;
+    try { boleh = await diizinkan(); } finally { if (!boleh) await batalMasuk(); }
+    if (!boleh) throw Object.assign(new Error('email tidak diizinkan'), { code: 'scores/tidak-diizinkan' });
     return user;
   } catch (e) {
     if (['auth/popup-closed-by-user', 'auth/cancelled-popup-request', 'auth/user-cancelled'].includes(e.code)) return null;
@@ -135,7 +141,7 @@ export function sinkron({ tunggu = false } = {}) {
       setKeadaan('diam');
       if (ada) berubah();
       if (await belumTerkirim()) nanti(); // ada yang berubah selama pengiriman
-    } catch (e) { console.warn('sinkron', e); setKeadaan('galat'); if (tunggu) throw e; } finally { berjalan = null; }
+    } catch (e) { console.warn('sinkron', e); setKeadaan(e.code === 'permission-denied' && !(await diizinkan().catch(() => true)) ? 'ditolak' : 'galat'); if (tunggu) throw e; } finally { berjalan = null; }
   })();
   return berjalan;
 }
@@ -165,5 +171,5 @@ export async function mulai(kait) {
 }
 export const pesanGalat = (e) => ({
   'auth/network-request-failed': 'galat.jaringan', 'auth/popup-blocked': 'galat.jendela', 'auth/unauthorized-domain': 'galat.domain',
-  'permission-denied': 'galat.izin', unavailable: 'galat.jaringan',
+  'permission-denied': 'galat.izin', 'scores/tidak-diizinkan': 'galat.tidakDiizinkan', unavailable: 'galat.jaringan',
 }[e?.code] || (navigator.onLine ? 'galat.umum' : 'galat.jaringan'));

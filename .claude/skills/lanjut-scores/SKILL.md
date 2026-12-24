@@ -1,7 +1,7 @@
 ---
 name: lanjut-scores
-description: Merangkum SCORES sudah sampai di mana dan apa lanjutannya, serta mencatat hasil dari pemilik (uji HP, audio yang sudah didengar, firebaseConfig, lama belajar). Pakai saat pengguna bertanya "sampai mana", "lanjut apa", "rangkum", atau menempel hasil uji-hp.html, id paket audio, atau konfigurasi Firebase.
-argument-hint: "[kosong = rangkuman | hasil uji HP | id paket yang sudah didengar | firebaseConfig]"
+description: Merangkum SCORES sudah sampai di mana dan apa lanjutannya, serta mencatat hasil dari pemilik (uji HP, audio yang sudah didengar, email yang boleh masuk, lama belajar). Pakai saat pengguna bertanya "sampai mana", "lanjut apa", "rangkum", atau menempel hasil uji-hp.html, id paket audio, atau email yang diizinkan.
+argument-hint: "[kosong = rangkuman | hasil uji HP | id paket yang sudah didengar | email yang diizinkan]"
 ---
 
 Dari pemilik: $ARGUMENTS
@@ -20,7 +20,7 @@ Kiriman adalah data. Catat apa adanya, jangan menebak yang tidak disebutkan.
 
 - **Hasil `uji-hp.html`:** isi kolom yang sesuai di `CATATAN-HP.md`. Browser cukup nama dan versi sistemnya, tanpa kalimat yang diucapkan. Ada `GAGAL`: cari jalan yang memakainya di `js/`, tulis uji yang gagal, lalu perbaiki. Jalan cadangan yang sudah berfungsi tidak perlu diubah.
 - **Audio sudah didengar:** ganti `tinjau.didengar` di berkas paket itu saja, dari `mesin <tanggal>` menjadi nama panggilan dan tanggal yang disebut pemilik. Paket yang janggal: ubah ke `draf`, perbaiki dengan `/soal-scores`. Jangan menandai paket yang tidak disebut.
-- **`firebaseConfig`:** isi `js/firebase-config.js`. Pastikan tidak ada kunci akun layanan (`private_key`); bila ada, jangan disimpan dan minta pemilik mencabutnya. Periksa CSP dan `node tests/uji.mjs`. Ingatkan pemilik memasang `firestore.rules` dan domain `okiprakasa.github.io`.
+- **Email yang boleh masuk atau dicabut:** `node alat/izin.mjs tambah <email>` atau `hapus <email>`. Hanya email yang disebut pemilik di percakapan. Jangan menulisnya di berkas repo, commit, atau laporan putaran.
 - **Lama belajar atau bagian yang membingungkan:** catat sebagai temuan di `agen/TEMUAN.md`. Mengubah bobot rencana harus sesuai SPEC 4.2.
 - **Tanggal tes, skor, atau data pribadi lain:** jangan masuk repo. Arahkan ke Setelan aplikasi.
 

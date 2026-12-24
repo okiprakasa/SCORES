@@ -15,7 +15,7 @@ const asing = arg.find((a) => !['--cepat', '--server'].includes(a));
 if (asing) { console.error(`Pilihan tidak dikenal: ${asing}`); process.exit(2); }
 const cepat = arg.includes('--cepat');
 const berubah = `${git('diff', '--name-only', 'origin/main') ?? ''}\n${git('ls-files', '-o', '--exclude-standard') ?? ''}`;
-const server = arg.includes('--server') || !!process.env.CI || (!cepat && /^(firestore\.rules|js\/sync\.js|tests\/aturan\.mjs)$/m.test(berubah));
+const server = arg.includes('--server') || !!process.env.CI || (!cepat && /^(firestore\.rules|js\/sync\.js|alat\/izin\.mjs|tests\/aturan\.mjs)$/m.test(berubah));
 const LOGIKA = ['rencana', 'ulang', 'nilai', 'konversi', 'prompt', 'baca-hasil'].map((n) => `js/${n}.js`);
 
 const UJI = [

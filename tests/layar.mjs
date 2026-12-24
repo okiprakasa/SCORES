@@ -9,7 +9,8 @@ import { AKAR } from '../alat/umum.mjs';
 process.env.TZ = 'Asia/Jakarta'; // sama dengan timezoneId browser ujinya. Server GitHub memakai UTC, jadi tanggalnya bisa berbeda satu hari
 const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.webmanifest': 'application/manifest+json', '.png': 'image/png', '.svg': 'image/svg+xml', '.mp3': 'audio/mpeg' };
 /** Aplikasi disajikan di /SCORES/ seperti di GitHub Pages. ubah: { 'sw.js': (isi) => isi } untuk meniru versi baru. */
-export async function mulaiServer({ ubah = {} } = {}) {
+export async function mulaiServer({ ubah: ubahan = {} } = {}) {
+  const ubah = { 'js/firebase-config.js': () => 'export const FIREBASE_CONFIG = null;\n', ...ubahan }; // uji tidak pernah menyentuh Firebase asli
   const minta = [];
   const server = http.createServer(async (q, r) => {
     let p = decodeURIComponent(new URL(q.url, 'http://x').pathname);

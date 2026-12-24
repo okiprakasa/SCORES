@@ -137,8 +137,10 @@ Diperiksa 23 Desember 2026 dari dokumen resmi. Tautan sumbernya ada di `js/forma
 
 ## 3. Akun dan data pengguna
 
-- Masuk dengan **Google saja**. Tidak ada password, kode email, atau PIN. Akun Google mana pun boleh masuk.
-- Selama Firebase belum dipasang (`js/firebase-config.js` kosong), aplikasi berjalan penuh tanpa masuk dan data tersimpan di perangkat itu saja. Begitu Firebase dipasang dan pengguna masuk, data di perangkat ikut dibawa ke akunnya.
+- Masuk dengan **Google saja**. Tidak ada password, kode email, atau PIN. Hanya **email yang didaftarkan pemilik** yang bisa masuk (permintaan pemilik, 24 Desember 2026). Yang lain mendapat penjelasan, langsung dikeluarkan, dan data di perangkatnya tidak disentuh.
+- Daftar email tidak pernah masuk ke repo. Isinya di `.claude/izin-email.json` di komputer pemilik (diabaikan Git) dan di aturan Firestore yang terpasang. Mengubahnya: `node alat/izin.mjs tambah|hapus <email>`.
+- Email yang izinnya dicabut tidak bisa menulis atau membuka kelompok lagi, tetapi masih bisa membaca dan menghapus datanya sendiri.
+- Firebase dipasang 24 Desember 2026. Bila `js/firebase-config.js` kosong, aplikasi berjalan penuh tanpa masuk dan data tersimpan di perangkat itu saja. Begitu pengguna masuk, data di perangkat ikut dibawa ke akunnya.
 - Setelah Firebase dipasang pun aplikasi tetap bisa dipakai tanpa masuk. Masuk hanya untuk menyamakan data antarperangkat dan ikut kelompok.
 - Pertama kali masuk, empat isian: nama panggilan, tes, tanggal tes (boleh "belum ada"), target skor. Menit per hari (bawaan 30) dan hari panjang (bawaan Sabtu, 60 menit) sudah terisi dan bisa diubah.
 - Setiap akun hanya bisa membaca datanya sendiri. Satu-satunya pengecualian adalah hari beruntun di dalam kelompok (bagian 4.9).
@@ -486,7 +488,7 @@ js/         app.js, teks-id.js, teks-en.js, format-tes.js, konversi.js,
 soal/       daftar.json, ielts/, ielts-ac/, ielts-gt/, ibt/, itp/, kata/
 audio/      <id paket>/*.mp3
 alat/       rilis.mjs, status.mjs, peta.mjs, intip.mjs, ukur.mjs, uji-buta.mjs,
-            biaya.mjs, buat-audio.py, periksa-tautan.mjs
+            biaya.mjs, izin.mjs, buat-audio.py, periksa-tautan.mjs
 tests/      uji.mjs (semuanya), cek-larangan.mjs, cek-modul.mjs, cek-soal.mjs,
             logika.mjs, aturan.mjs, e2e.mjs, alat.mjs
 agen/       MUTU.md, TEMUAN.md, PELAJARAN.md, batas.json
@@ -551,6 +553,7 @@ kelompok/{kode}/anggota/{uid}     { panggilan, beruntun, terakhir }
 Aturan Firestore:
 
 - Memakai Firestore versi ringan (`firestore/lite`). Kolom `s` menjadi penanda pengambilan berikutnya, `u` menentukan versi yang menang.
+- Menulis data dan memakai kelompok hanya untuk email di `daftarEmail()`. Di repo daftarnya kosong, jadi aturan yang dipasang tanpa `alat/izin.mjs` menolak semua orang. Aplikasi memeriksanya dengan membaca `izin/saya`, dokumen yang tidak pernah ada.
 - `users/{uid}` hanya bisa dibaca dan ditulis pemiliknya, dengan batas ukuran dokumen dan daftar store yang diizinkan.
 - Kode kelompok acak paling sedikit 10 karakter. Daftar kelompok tidak bisa dibaca.
 - Daftar anggota hanya bisa dibaca anggota. Tiap orang hanya bisa menulis dokumennya sendiri, dan hanya tiga kolom di atas yang diterima.
@@ -593,14 +596,14 @@ Ubah di sini bila tidak sesuai.
 | Kepanjangan SCORES | Study Companion for Oral, Reading, Essay & Sound Skills | Usulan saat wawancara tidak punya huruf O |
 | Target IELTS 8 | Skor akhir, bukan setiap bagian | Wawancara tidak merinci. Bila tiap bagian harus 8, pembobotan rencana berubah |
 | Hari panjang | Sabtu, 60 menit | Simulasi dan Task 2 tidak muat dalam 30 menit |
-| Siapa yang bisa masuk | Semua akun Google | Wawancara memilih Google saja, bukan kode undangan |
+| Siapa yang bisa masuk | Hanya email yang didaftarkan pemilik | Permintaan pemilik, 24 Desember 2026. Sebelumnya semua akun Google |
 | Hari beruntun | Hanya terlihat di kelompok berkode | Agar orang tak dikenal tidak saling melihat |
 | Pengingat | Berkas kalender | Push membutuhkan server |
 | Rekaman | Dihapus setelah 30 hari | Menghemat penyimpanan HP |
 | Push ke `main` | Langsung setelah semua uji lolos, seperti SMARTS | Kebiasaan yang sudah berjalan |
 | Persetujuan tahap | Tahap 0 sampai 5 disetujui dikerjakan berurutan tanpa menunggu, dengan pilihan yang paling disarankan | Permintaan pemilik, 23 Desember 2026 |
 | Putaran perbaikan | Dijalankan di akhir setiap tahap dan terjadwal. Paling banyak 10 perbaikan per putaran, termasuk yang besar, langsung tayang setelah uji lolos. Berkas yang dijaga `agen/batas.json` tetap lewat PR | Permintaan pemilik, 23 dan 24 Desember 2026 |
-| Masuk tidak diwajibkan | Aplikasi bisa dipakai penuh tanpa akun, bukan hanya satu contoh | Pemasangan Firebase dilewati dulu, dan belajar tidak boleh menunggu akun |
+| Masuk tidak diwajibkan | Aplikasi bisa dipakai penuh tanpa akun, bukan hanya satu contoh | Belajar tidak boleh menunggu akun, juga bagi yang emailnya belum didaftarkan |
 | Alat kerja | Skrip, skill, agen, dan hook di repo. Tanpa server MCP dan plugin | MCP menambah token di setiap sesi, sedangkan skrip hanya saat dipakai |
 
 ## 10. Sumber format tes

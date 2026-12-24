@@ -21,4 +21,4 @@ Permintaan: $ARGUMENTS
    - `id` dan `en`: kalimat untuk pengguna, menyebut menu dan manfaatnya, tanpa istilah teknis.
 3. **BATAL** atau uji gagal: perbaiki sebabnya. Jangan mengubah versi dengan tangan, melonggarkan uji, atau memakai `--no-verify`. Push terputus setelah commit: `node alat/rilis.mjs --lanjut`.
 4. **Rilis bermasalah setelah tayang:** `node alat/rilis.mjs --batalkan <commit>` dulu, cari sebabnya kemudian.
-5. Laporkan versi, isi, dan sudah tayang atau belum. Bila `firestore.rules` berubah, ingatkan pemilik memasangnya di Firebase.
+5. Laporkan versi, isi, dan sudah tayang atau belum. Bila `firestore.rules` berubah: `node alat/izin.mjs pasang`. Gagal karena CLI belum masuk: minta pemilik menjalankan `firebase login`.
