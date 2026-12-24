@@ -158,6 +158,14 @@ Lima menu bawah di HP, menu samping di laptop: **Hari Ini · Latihan · Kata · 
 
 Layar pembuka. Isinya sisa hari menuju tes, hari beruntun, dan **satu tombol besar: Mulai**. Tombol itu membuka tugas pertama yang belum selesai. Di bawahnya ada daftar tugas hari ini dengan perkiraan menitnya.
 
+**Dunia belajar 3D** ada di atas tombol Mulai. Pengguna memilih satu dari tiga, dan pilihannya diingat di perangkat itu:
+
+- **Menara:** tujuh balok untuk tujuh hari terakhir, makin tinggi makin lama belajarnya. Ketuk satu balok untuk melihat menitnya.
+- **Pulau:** bertambah satu benda setiap hari belajar, sampai 40 hari. Rumah muncul pada hari ke-5, mercusuar ke-14, perahu ke-21, dan kincir ke-30. Tidak pernah berkurang karena hari yang terlewat.
+- **Kristal:** satu sisi per bagian tes, menyala bila bagian itu dilatih dalam 7 hari terakhir. Nama bagiannya selalu tertulis.
+
+Geser untuk memutar, ketuk untuk melihat rinciannya, atau pakai tombol panah. Isinya juga tersedia sebagai teks untuk pembaca layar.
+
 ### 4.2 Rencana belajar harian
 
 Rencana dihitung di perangkat tanpa AI. Masukan yang sama selalu menghasilkan rencana yang sama.
@@ -274,6 +282,7 @@ salah: <kalimat salah> => <perbaikan> [jenis]
 
 **Kata berulang:**
 
+- Kartu membalik saat artinya dibuka. Di layar sentuh, kartu bisa digeser ke kanan (ingat) atau ke kiri (belum ingat). Tombolnya tetap ada.
 - Kartu berisi kata, pengucapan, arti Indonesia, contoh kalimat, pasangan kata, dan audio.
 - Kata datang dari paket kata, dari bacaan (ketuk kata lalu **Simpan**), dan dari tulisan sendiri.
 - Lima kotak dengan jarak ulang 1, 3, 7, 16, dan 35 hari. Benar naik satu kotak, salah kembali ke kotak 1.
@@ -307,6 +316,7 @@ salah: <kalimat salah> => <perbaikan> [jenis]
 ### 4.11 Offline
 
 - Setelah dibuka sekali, semua bisa berjalan tanpa internet kecuali masuk pertama kali, sinkronisasi, tautan resmi, dan audio yang belum diunduh.
+- Tombol **Pasang aplikasi** ada di layar pertama, Hari Ini (bisa ditutup), dan Setelan. Di Android dan Chrome laptop tombol itu membuka pemasangan bawaan browser; di iPhone muncul langkah lewat menu Bagikan, karena Safari tidak menyediakan pemasangan dari tombol. Tombolnya hilang bila SCORES dibuka sebagai aplikasi terpasang.
 - Audio diunduh per paket lewat tombol **Unduh untuk offline**, dengan ukurannya tertulis. Audio tidak ikut terunduh saat pemasangan.
 - Setelan menampilkan pemakaian penyimpanan dan tombol menghapus audio atau rekaman.
 
@@ -457,7 +467,10 @@ Setiap soal punya tombol **Laporkan soal ini** yang menyiapkan laporan untuk dis
 - Warna bagian selalu ditemani ikon dan nama, tidak pernah sendirian.
 - Ikon aplikasi kuning, supaya mudah dibedakan dari SMARTS yang biru tua. Ikon dan nama SCORES tampil di atas kelima menu utama (HP) atau di atas menu samping (laptop), dan tidak tampil saat mengerjakan soal.
 - Bacaan memakai huruf serif sistem 18 px dengan jarak baris 1,6 dan bisa diperbesar. Menu memakai huruf sistem. Tidak ada huruf yang diunduh.
-- Gerakan pendek (paling lama 250 ms) dan mati bila perangkat meminta pengurangan gerak.
+- Gerakan menu dan tombol paling lama 300 ms. Animasi 3D (dunia belajar, kartu kata, lencana, perayaan) paling lama 1,5 detik, tidak pernah menahan tombol, dan berhenti sendiri supaya hemat baterai. *(Disetujui pemilik 24 Desember 2026, sebelumnya 250 ms untuk semuanya.)*
+- **Mode tes tetap polos:** tanpa animasi dan tanpa perayaan selama soal dikerjakan atau di antara bagian simulasi.
+- Semua animasi mati bila perangkat meminta pengurangan gerak. Dunia 3D tetap bisa diputar dengan jari.
+- 3D digambar sendiri di kanvas (`js/dunia.js` dan `js/panggung.js`), tanpa pustaka luar.
 - Lencana untuk kebiasaan (tulisan pertama, 7 hari beruntun, 50 kata), bukan untuk skor.
 - Tanpa suara otomatis, tanpa iklan, dan tanpa meniru maskot atau gaya aplikasi bahasa lain.
 - Sasaran ketuk paling sedikit 44 px. Lebar 360 px tidak boleh bergeser ke samping. Semua bisa dipakai dengan keyboard dan pembaca layar.
@@ -485,7 +498,7 @@ css/        app.css, tes.css, laptop.css
 js/         app.js, teks-id.js, teks-en.js, format-tes.js, konversi.js,
             rencana.js, ulang.js, nilai.js, prompt.js, baca-hasil.js,
             rekam.js, audio.js, gabung.js, simulasi.js, kebiasaan.js, kelompok.js,
-            db.js, sync.js, tombol-masuk.js, fitur-*.js
+            db.js, sync.js, tombol-masuk.js, pasang.js, dunia.js, panggung.js, raya.js, fitur-*.js
 soal/       daftar.json, ielts/, ielts-ac/, ielts-gt/, ibt/, itp/, kata/
 audio/      <id paket>/*.mp3
 alat/       rilis.mjs, status.mjs, peta.mjs, intip.mjs, ukur.mjs, uji-buta.mjs,

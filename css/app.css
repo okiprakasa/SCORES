@@ -116,11 +116,20 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; display: grid; gap: 8
 @media (prefers-color-scheme: dark) { :root:not([data-tema="terang"]) .sorot { background: var(--kartu); color: var(--teks); border: 1px solid var(--garis); } }
 .sorot .hitung { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
 .sorot .hitung b { font: 800 52px/1 var(--huruf-judul); font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
-.tangga { display: grid; grid-template-columns: repeat(7, 1fr); align-items: end; gap: 6px; height: 74px; }
-.tangga div { display: grid; align-content: end; justify-items: center; gap: 5px; height: 100%; font-size: 12px; font-weight: 600; }
-.tangga i { display: block; width: 100%; border-radius: 8px; background: color-mix(in srgb, currentColor 20%, transparent); height: calc(12px + var(--n) * 5px); }
-.tangga .isi-hari i { background: var(--aksen); }
-.tangga .kini i { outline: 2px solid var(--aksen); outline-offset: 2px; }
+.sorot .b-listening { --w: #7FB6FF; } .sorot .b-reading { --w: #7DD787; } .sorot .b-writing { --w: #FFA270; } .sorot .b-speaking { --w: #FF8DBB; } .sorot .b-structure { --w: #C3AEFF; } /* latarnya gelap di kedua tema */
+
+/* dunia belajar 3D (js/panggung.js) */
+.dunia { display: grid; gap: 6px; min-width: 0; }
+.dunia-pilih { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; }
+.dunia-pilih button { min-height: 44px; padding: 4px; border: 0; border-bottom: 3px solid transparent; background: none; color: inherit; font-size: 15px; font-weight: 650; cursor: pointer; }
+.dunia-pilih button[aria-pressed="true"] { border-color: var(--aksen); }
+.panggung { display: block; width: 100%; height: 184px; border-radius: var(--bulat-kecil); touch-action: pan-y; cursor: grab; -webkit-user-select: none; user-select: none; }
+.panggung:active { cursor: grabbing; }
+.sorot :focus-visible { outline-color: var(--aksen); }
+.dunia-ket { font-size: 14px; text-align: center; min-height: 21px; }
+.dunia-legenda { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 14px; margin: 0; padding: 0; list-style: none; font-size: 14px; font-weight: 650; }
+.dunia-legenda li { display: flex; align-items: center; gap: 5px; color: var(--w); }
+.dunia-legenda .belum { color: inherit; font-weight: 400; }
 
 /* grafik: --g1 sampai --g5 diperiksa untuk buta warna di latar kartu terang dan gelap */
 .grafik { width: 100%; height: auto; display: block; }
@@ -162,6 +171,26 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; display: grid; gap: 8
 #kabar.tampak { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
 .muncul { animation: muncul .22s ease-out; }
 @keyframes muncul { from { opacity: 0; transform: translateY(6px); } }
+/* kartu yang miring atau digeser tidak membuat halaman bisa bergeser ke samping */
+.isi { overflow-x: clip; }
+/* gerakan 3D: menu paling lama 300 ms, kartu dan lencana paling lama 1,5 detik (SPEC bagian 6) */
+body:not(.fokus) .datang > * { animation: datang .28s ease-out; }
+@keyframes datang { from { opacity: .3; transform: perspective(900px) translateY(14px) rotateX(-9deg); } }
+.tombol.utama { box-shadow: 0 4px 0 #C78F00; transition: transform .1s, box-shadow .1s; }
+.tombol.utama:active:not(:disabled) { transform: translateY(3px); box-shadow: 0 1px 0 #C78F00; }
+.kartu-kata { animation: kartu-datang .3s ease-out; }
+.kartu-kata.balik { animation: balik .5s cubic-bezier(.2, .9, .3, 1.2); }
+.kartu-kata.geser { touch-action: pan-y; }
+.petunjuk-geser { display: none; }
+@media (pointer: coarse) { .petunjuk-geser { display: block; } }
+@keyframes kartu-datang { from { opacity: .3; transform: perspective(900px) translateX(36px) rotateY(-16deg); } }
+@keyframes balik { from { transform: perspective(900px) rotateY(-88deg); } }
+.hidup .umpan.baik { animation: umpan-baik .45s cubic-bezier(.2, .9, .3, 1.3); }
+.hidup .umpan.buruk { animation: muncul .22s ease-out; }
+@keyframes umpan-baik { from { transform: perspective(700px) rotateX(-60deg) scale(.94); } }
+.dapat .medali { animation: medali 1s ease-out; }
+@keyframes medali { from { transform: perspective(200px) rotateY(-360deg); } }
+.raya { position: fixed; inset: 0; z-index: 40; width: 100%; height: 100%; pointer-events: none; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 .pembaruan { position: fixed; z-index: 20; left: 12px; right: 12px; bottom: calc(84px + var(--bawah)); display: flex; max-width: 480px; margin: 0 auto; box-shadow: 0 8px 28px rgb(20 16 50 / .22); }
 

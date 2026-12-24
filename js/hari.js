@@ -24,8 +24,10 @@ export async function hariIni() {
   const selesai = new Set(beres.map(kunciTugas));
   const menit = {};
   for (const k of kerja) menit[k.tgl] = (menit[k.tgl] || 0) + (k.detik || 0) / 60;
+  const latihan = {}; // jumlah latihan per bagian dalam tujuh hari terakhir, untuk kristal
+  for (const k of kerja) if (k.tes === t.tes && k.bagian && k.tgl > geser(hari, -7) && k.tgl <= hari) latihan[k.bagian] = (latihan[k.bagian] || 0) + 1;
   return {
-    rencana, tugas: rencana.tugas.map((x) => ({ ...x, selesai: selesai.has(kunciTugas(x)) })), menit,
+    latihan, rencana, tugas: rencana.tugas.map((x) => ({ ...x, selesai: selesai.has(kunciTugas(x)) })), menit,
     beruntun: beruntun(kerja.map((k) => k.tgl), hari), hariBelajar: new Set(kerja.map((k) => k.tgl)),
     depan: rencanaDepan({ ...masukan, hari: geser(hari, 1), kerja: [...kerja, ...rencana.tugas.filter((x) => x.bagian).map((x) => ({ ...x, tes: t.tes, tgl: hari }))] }, 6),
     saran: s.saranDitolak === hari.slice(0, 7) ? null : saranLemah({ ...t, skor }),

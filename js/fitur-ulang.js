@@ -1,5 +1,6 @@
 // TOEFL iBT Listen and Repeat: dengar satu kalimat, tirukan, lalu bandingkan sendiri. Alamat: #/ulang/<paket>.
 // Rekamannya hanya ada di memori selama layar ini terbuka, dan tidak pernah disimpan atau dikirim.
+import { rayakan } from './raya.js';
 import { buka } from './app.js';
 import { siapkanSumber } from './audio.js';
 import { catatKerja } from './catat.js';
@@ -90,6 +91,7 @@ export async function tampil(isi, [idPaket]) {
       const benar = [...hasil.values()].filter((x) => x.nilai === 'persis').length;
       await catatKerja({ tes, bagian: 'speaking', jenis: 'ulang', paket: idPaket, detik, benar, dari: paket.soal.length });
       const lanjut = await tombolSimulasi();
+      if (!lanjut) rayakan();
       ganti(badan, h('section', { class: 'sorot' }, h('div', { class: 'hitung' }, h('b', {}, `${benar}/${paket.soal.length}`), h('span', {}, t('ulang.samaPersis'))), h('p', {}, t('ulang.saran'))), lanjut, h('button', { class: `tombol ${lanjut ? '' : 'utama'}`, onclick: () => buka('hari-ini') }, t('umum.kembaliHariIni')));
       scrollTo(0, 0);
     } }, t('ulang.simpan'));

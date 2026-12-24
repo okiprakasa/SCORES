@@ -9,6 +9,20 @@ export default {
     nama: 'What should we call you?', tes: 'The test you are taking', tanggal: 'Test date', tanggalKosong: 'Leave it empty if you have not booked yet.', target: 'Target score',
     lemah: 'Sections to practise more often', lemahJelas: 'The ones you pick come up twice as often.', masukJelas: 'Sign in to keep your plan and progress the same on your phone and laptop.', masukSiapa: 'Only for emails added by the SCORES owner.', tanpaMasuk: 'Continue without signing in', tanpaMasukJelas: 'You can still use every practice. Your progress is saved on this device, and you can move it to an account at any time.', judulMasuk: 'One more step', sekaliSaja: 'You are signed in. Choose your test just once and SCORES will build your daily plan. On your other devices the plan appears right away.', punyaAkun: 'Have a SCORES account? Sign in with Google', punyaData: 'Already using SCORES on another device? Restore your data', simpan: 'Build my plan', isiNama: 'Please enter a name.', isiTes: 'Please choose your test first.',
   },
+  pasang: {
+    tombol: 'Install app', judul: 'Install SCORES on this device', jelas: 'SCORES opens from its own icon, in full screen, and keeps working without internet. No Play Store or App Store needed.', nanti: 'Not now', mengerti: 'Got it', sudahAda: 'If SCORES is already installed, just open it from its icon.',
+    iphoneData: 'On iPhone, the Home Screen app keeps its own data, separate from Safari. Sign in with Google in the app to bring your progress along. Without signing in, move it with Download my data in Settings.',
+    iphone1: 'Open this page in Safari, then tap Share (the square with an arrow pointing up). If you cannot see it, tap the three-dot button first.', iphone2: 'Scroll down and choose Add to Home Screen.', iphone3: 'Tap Add. The SCORES icon appears on your Home Screen.',
+    android1: 'Open this page in Chrome, then tap the three-dot menu at the top right.', android2: 'Choose Install app or Add to Home screen.', android3: 'Tap Install. The SCORES icon appears on your home screen.',
+    safari1: 'In Safari, open the File menu.', safari2: 'Choose Add to Dock.', safari3: 'Click Add. SCORES appears in the Dock.',
+    laptop1: 'Open this page in Chrome or Edge.', laptop2: 'Click the install icon at the right end of the address bar.', laptop3: 'Click Install. SCORES opens in its own window.',
+  },
+  dunia: {
+    pilih: 'Choose your study world', nama: { menara: 'Tower', pulau: 'Island', kristal: 'Crystal' }, label: 'Your study {nama} in 3D. Turn it by dragging or with the arrow keys.',
+    menitHari: '{hari}: {n} min of study.', hariKosong: '{hari}: no practice.', hari: 'Study days: {n}.', lanjut: 'Study days until the next building ({benda}): {n}.', lengkap: 'Every building is here.', penuh: 'Your island is full.', muncul: '{benda}, arrived on study day {n}.',
+    dilatih: '{n} of {dari} sections practised in the last 7 days.', bagianDilatih: '{bagian}: practised {n}× in the last 7 days.', bagianBelum: '{bagian}: not practised in the last 7 days.',
+    pohon: 'Tree', bunga: 'Flower', semak: 'Bush', batu: 'Rock', rumah: 'House', mercusuar: 'Lighthouse', perahu: 'Boat', kincir: 'Windmill',
+  },
   hariIni: {
     salam: 'Hello, {nama}', mulai: 'Start', lanjut: 'Continue', sisa: 'days until {tes}', isiTanggal: 'Add your test date', beruntun: '{n}-day streak', tangga: 'Studied on {n} of the last 7 days',
     tugas: 'Today’s tasks', beres: 'All of today’s tasks are done.', beresJelas: 'See you tomorrow.', tambah: 'More practice', pertama: 'Just start with the first task. Your progress is saved on this device by itself, the plan adjusts from day to day, and missed days do not pile up.',
@@ -119,7 +133,7 @@ export default {
     alatBaca: 'Reading tools', tandai: 'Highlight sentence', hapusTanda: 'Remove highlight', simpanKata: 'Save "{kata}"', tutupAlat: 'Close reading tools',
   },
   kata: {
-    judulUlang: 'Word review', menunggu: '{ulang} words to review and {baru} new words.', menungguBaru: '{baru} new words for today.', menungguUlang: '{ulang} words to review.', habis: "Today's words are done. More tomorrow.", belumAda: 'No words yet. Save a word from a passage and it appears here tomorrow.', mulai: 'Start', lihatSemua: 'See your {n} words',
+    geser: 'Swipe right if you remembered, left if not yet.', judulUlang: 'Word review', menunggu: '{ulang} words to review and {baru} new words.', menungguBaru: '{baru} new words for today.', menungguUlang: '{ulang} words to review.', habis: "Today's words are done. More tomorrow.", belumAda: 'No words yet. Save a word from a passage and it appears here tomorrow.', mulai: 'Start', lihatSemua: 'See your {n} words',
     baru: 'New word', sudahHafal: 'I know it', pelajari: 'Learn this word', tanyaArti: 'What does it mean?', tanyaKata: 'Which word fits?', lihatArti: 'Show meaning', lihatKata: 'Show word', lupa: 'Not yet', ingat: 'I remember', pasangan: 'Common pairings', tanpaArti: 'No meaning yet', dengar: 'Listen to {k}', tanpaSuara: 'This device cannot read English aloud.',
     selesai: 'words done', selesaiJelas: 'You remembered {benar} of {dari}. The ones you missed return tomorrow, the others less and less often.', jenis: { n: 'noun', v: 'verb', adj: 'adjective', adv: 'adverb', prep: 'preposition', conj: 'conjunction', frasa: 'phrase' },
     semua: 'Your words', cari: 'Search word or meaning', tambah: 'Add your own word', kotak: 'Box {n} of 5', muncul: 'Returns {tgl}', dihentikan: 'No longer reviewed', hentikan: 'Stop', hentikanKata: 'Stop reviewing {k}', lanjutkanKata: 'Review {k} again', hapusKata: 'Delete {k}', lanjutkan: 'Review again', hapus: 'Delete', hapusJudul: 'Delete {k}?', hapusJelas: 'This word and its schedule will be deleted.', persempit: '{n} more words not shown. Type to search.', tidakKetemu: 'No matching words.',

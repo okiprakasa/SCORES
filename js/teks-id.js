@@ -9,6 +9,20 @@ export default {
     nama: 'Nama panggilan', tes: 'Tes yang akan Anda ikuti', tanggal: 'Tanggal tes', tanggalKosong: 'Kosongkan bila belum ada.', target: 'Target skor',
     lemah: 'Bagian yang ingin lebih sering dilatih', lemahJelas: 'Bagian yang dipilih muncul dua kali lebih sering.', masukJelas: 'Masuk supaya rencana dan kemajuan Anda sama di HP dan laptop.', masukSiapa: 'Hanya untuk email yang didaftarkan pemilik SCORES.', tanpaMasuk: 'Lanjut tanpa masuk', tanpaMasukJelas: 'Semua latihan tetap bisa dipakai. Kemajuannya tersimpan di perangkat ini, dan bisa dibawa ke akun kapan saja.', judulMasuk: 'Satu langkah lagi', sekaliSaja: 'Anda sudah masuk. Pilih tesnya sekali saja, lalu SCORES menyusun rencana harian Anda. Di perangkat lain rencananya langsung muncul.', punyaAkun: 'Punya akun SCORES? Masuk dengan Google', punyaData: 'Sudah memakai SCORES di perangkat lain? Pulihkan datanya', simpan: 'Buat rencana saya', isiNama: 'Nama panggilan belum diisi.', isiTes: 'Pilih dulu tes yang akan Anda ikuti.',
   },
+  pasang: {
+    tombol: 'Pasang aplikasi', judul: 'Pasang SCORES di perangkat ini', jelas: 'SCORES terbuka dari ikonnya sendiri, layar penuh, dan tetap bisa dipakai tanpa internet. Tidak perlu Play Store atau App Store.', nanti: 'Nanti saja', mengerti: 'Mengerti', sudahAda: 'Bila SCORES sudah pernah dipasang, buka saja dari ikonnya.',
+    iphoneData: 'Aplikasi di Layar Utama iPhone menyimpan datanya sendiri, terpisah dari Safari. Masuk dengan Google di aplikasinya supaya kemajuan Anda ikut. Bila tidak masuk, pindahkan lewat Unduh data saya di Setelan.',
+    iphone1: 'Buka halaman ini di Safari, lalu ketuk Bagikan (kotak dengan panah ke atas). Bila tidak terlihat, ketuk tombol titik tiga dulu.', iphone2: 'Gulir ke bawah, lalu pilih Tambah ke Layar Utama.', iphone3: 'Ketuk Tambah. Ikon SCORES muncul di Layar Utama.',
+    android1: 'Buka halaman ini di Chrome, lalu ketuk menu titik tiga di kanan atas.', android2: 'Pilih Instal aplikasi atau Tambahkan ke layar utama.', android3: 'Ketuk Instal. Ikon SCORES muncul di layar utama.',
+    safari1: 'Di Safari, buka menu File.', safari2: 'Pilih Tambahkan ke Dock.', safari3: 'Klik Tambah. SCORES muncul di Dock.',
+    laptop1: 'Buka halaman ini di Chrome atau Edge.', laptop2: 'Klik ikon pasang di ujung kanan kolom alamat.', laptop3: 'Klik Instal. SCORES terbuka di jendelanya sendiri.',
+  },
+  dunia: {
+    pilih: 'Pilih dunia belajar', nama: { menara: 'Menara', pulau: 'Pulau', kristal: 'Kristal' }, label: '{nama} belajar Anda dalam 3D. Putar dengan geseran atau tombol panah.',
+    menitHari: '{hari}: {n} menit belajar.', hariKosong: '{hari}: tidak ada latihan.', hari: '{n} hari belajar.', lanjut: '{n} hari belajar lagi, muncul {benda}.', lengkap: 'Semua bangunan sudah muncul.', penuh: 'Pulau Anda sudah penuh.', muncul: '{benda}, muncul pada hari belajar ke-{n}.',
+    dilatih: '{n} dari {dari} bagian dilatih dalam 7 hari terakhir.', bagianDilatih: '{bagian}: {n} latihan dalam 7 hari terakhir.', bagianBelum: '{bagian}: belum dilatih dalam 7 hari terakhir.',
+    pohon: 'Pohon', bunga: 'Bunga', semak: 'Semak', batu: 'Batu', rumah: 'Rumah', mercusuar: 'Mercusuar', perahu: 'Perahu', kincir: 'Kincir',
+  },
   hariIni: {
     salam: 'Halo, {nama}', mulai: 'Mulai', lanjut: 'Lanjutkan', sisa: 'hari lagi menuju {tes}', isiTanggal: 'Isi tanggal tes', beruntun: '{n} hari beruntun', tangga: 'Belajar {n} dari 7 hari terakhir',
     tugas: 'Tugas hari ini', beres: 'Semua tugas hari ini selesai.', beresJelas: 'Sampai jumpa besok.', tambah: 'Tambah latihan', pertama: 'Mulai saja dari tugas pertama. Progres tersimpan sendiri di perangkat ini, rencana menyesuaikan dari hari ke hari, dan hari yang terlewat tidak menumpuk.',
@@ -119,7 +133,7 @@ export default {
     alatBaca: 'Alat bacaan', tandai: 'Tandai kalimat', hapusTanda: 'Hapus tanda', simpanKata: 'Simpan "{kata}"', tutupAlat: 'Tutup alat bacaan',
   },
   kata: {
-    judulUlang: 'Ulang kata', menunggu: '{ulang} kata untuk diulang dan {baru} kata baru.', menungguBaru: '{baru} kata baru untuk hari ini.', menungguUlang: '{ulang} kata untuk diulang.', habis: 'Kata hari ini sudah selesai. Berikutnya besok.', belumAda: 'Belum ada kata. Simpan kata dari bacaan, dan kata itu muncul di sini besok.', mulai: 'Mulai', lihatSemua: 'Lihat {n} kata Anda',
+    geser: 'Geser kartu ke kanan bila ingat, ke kiri bila belum.', judulUlang: 'Ulang kata', menunggu: '{ulang} kata untuk diulang dan {baru} kata baru.', menungguBaru: '{baru} kata baru untuk hari ini.', menungguUlang: '{ulang} kata untuk diulang.', habis: 'Kata hari ini sudah selesai. Berikutnya besok.', belumAda: 'Belum ada kata. Simpan kata dari bacaan, dan kata itu muncul di sini besok.', mulai: 'Mulai', lihatSemua: 'Lihat {n} kata Anda',
     baru: 'Kata baru', sudahHafal: 'Sudah hafal', pelajari: 'Pelajari kata ini', tanyaArti: 'Apa artinya?', tanyaKata: 'Kata apa yang cocok?', lihatArti: 'Lihat artinya', lihatKata: 'Lihat katanya', lupa: 'Belum ingat', ingat: 'Ingat', pasangan: 'Pasangan kata', tanpaArti: 'Belum ada artinya', dengar: 'Dengarkan {k}', tanpaSuara: 'Perangkat ini tidak bisa membacakan bahasa Inggris.',
     selesai: 'kata selesai', selesaiJelas: '{benar} dari {dari} masih ingat. Yang belum ingat muncul lagi besok, yang ingat makin jarang muncul.', jenis: { n: 'kata benda', v: 'kata kerja', adj: 'kata sifat', adv: 'kata keterangan', prep: 'kata depan', conj: 'kata sambung', frasa: 'frasa' },
     semua: 'Kata Anda', cari: 'Cari kata atau arti', tambah: 'Tambah kata sendiri', kotak: 'Kotak {n} dari 5', muncul: 'Muncul lagi {tgl}', dihentikan: 'Tidak diulang lagi', hentikan: 'Berhenti', hentikanKata: 'Berhenti mengulang {k}', lanjutkanKata: 'Ulang {k} lagi', hapusKata: 'Hapus {k}', lanjutkan: 'Ulang lagi', hapus: 'Hapus', hapusJudul: 'Hapus {k}?', hapusJelas: 'Kata ini dan jadwal ulangnya dihapus.', persempit: '{n} kata lain tidak ditampilkan. Ketik untuk mencari.', tidakKetemu: 'Tidak ada kata yang cocok.',

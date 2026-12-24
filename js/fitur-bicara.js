@@ -1,4 +1,5 @@
 // Latihan Speaking: pewaktu seperti tes dan rekaman di perangkat. IELTS Part 1 sampai 3, dan TOEFL iBT Take an Interview.
+import { rayakanLatihan } from './raya.js';
 import { buka } from './app.js';
 import { catatKerja } from './catat.js';
 import { db } from './db.js';
@@ -123,6 +124,7 @@ export async function tampil(isi, [idPaket]) {
     await db.simpan('bicara', x);
     await catatKerja({ tes, bagian: 'speaking', jenis, paket: idPaket, ref: x.id, detik: x.detik });
     if (!adaRekaman) kabar(t('bicara.tanpaHasil'), { lama: 6000 });
+    rayakanLatihan();
     buka(`nilai/bicara/${x.id}`, { ganti: true });
   };
 

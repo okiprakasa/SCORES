@@ -6,6 +6,7 @@ import { ikon } from './ikon.js';
 import { beruntunTerbaik, buatKalender, lencana } from './kebiasaan.js';
 import { kepala } from './komponen.js';
 import { PALING_BANYAK, buatKelompok, gabungKelompok, isiKelompok, keluarKelompok, kelompokSaya, rapikanKode } from './kelompok.js';
+import { tenang } from './panggung.js';
 import { beruntun } from './rencana.js';
 import { setelan, tesKini } from './setelan.js';
 import * as sync from './sync.js';
@@ -34,8 +35,10 @@ function kartuPengingat() {
 }
 
 const GAMBAR = { tulisan: 'writing', bicara: 'speaking', kata: 'kata', beruntun: 'api', tes: 'jam' };
+/** Lencana yang sudah didapat berputar bila diketuk. Hanya hiasan: keterangannya sudah tertulis. */
+const putarMedali = (li) => { const m = li.querySelector('.medali'); if (!tenang()) m.animate?.([{ transform: 'perspective(200px) rotateY(0)' }, { transform: 'perspective(200px) rotateY(720deg) scale(1.15)', offset: 0.7 }, { transform: 'perspective(200px) rotateY(720deg)' }], { duration: 1100, easing: 'ease-out' }); };
 function kartuLencana(daftar) {
-  return h('section', { class: 'kartu' }, h('h2', {}, t('kebiasaan.lencana')), h('ul', { class: 'lencana-daftar' }, daftar.map((l) => h('li', { class: l.dapat ? 'dapat' : '' },
+  return h('section', { class: 'kartu' }, h('h2', {}, t('kebiasaan.lencana')), h('ul', { class: 'lencana-daftar' }, daftar.map((l) => h('li', { class: l.dapat ? 'dapat' : '', onclick: l.dapat && ((e) => putarMedali(e.currentTarget)) },
     h('span', { class: 'medali' }, ikon(GAMBAR[l.id.replace(/\d/g, '')], 22)), h('span', { class: 'tumbuh' }, h('strong', {}, t(`kebiasaan.l.${l.id}`)), h('br'), h('span', { class: 'kecil redup' }, l.dapat ? t('kebiasaan.didapat') : `${l.n}/${l.target}`))))));
 }
 

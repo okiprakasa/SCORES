@@ -23,7 +23,7 @@ Per 24 Desember 2026, v1.3.1 tayang di https://okiprakasa.github.io/SCORES/. Sem
 
 Yang hanya bisa diselesaikan pemilik, dari yang terpenting. Kirim hasilnya ke Claude Code lewat `/lanjut-scores`, lalu Claude mencatat dan mencentangnya di sini.
 
-- [ ] **Coba di HP.** Pasang SCORES di satu iPhone dan satu Android. Buka https://okiprakasa.github.io/SCORES/uji-hp.html di browser, tekan setiap tombol, salin hasilnya, lalu ulangi dari aplikasi yang sudah dipasang. Coba juga membuka aplikasi dalam mode pesawat. Hasilnya masuk `CATATAN-HP.md`, dan jalan Speaking disesuaikan dengannya.
+- [ ] **Coba di HP.** Pasang SCORES di satu iPhone dan satu Android lewat tombol **Pasang aplikasi**, lalu putar dunia 3D di Hari Ini. Buka https://okiprakasa.github.io/SCORES/uji-hp.html di browser, tekan setiap tombol, salin hasilnya, lalu ulangi dari aplikasi yang sudah dipasang. Coba juga membuka aplikasi dalam mode pesawat. Hasilnya masuk `CATATAN-HP.md`, dan jalan Speaking disesuaikan dengannya.
 - [ ] **Isi tanggal tes yang pasti.** Untuk dua peserta, di Setelan aplikasi, bukan di repo. Rencana harian dihitung mundur dari tanggal itu.
 - [ ] **Pakai tiga hari berturut-turut.** Satu hari biasa seharusnya selesai dalam sekitar 30 menit. Catat lama sebenarnya dan bagian yang membingungkan. Menurut hitungan mesin paling lama 34 menit (`tests/logika/rencana.mjs`).
 - [ ] **Dengarkan audio.** 38 paket, sekitar 2,5 jam. Baru diperiksa mesin (SPEC 5.5). Mulai dari 12 paket IELTS Listening (sekitar 65 menit), lalu TOEFL iBT (18 menit), terakhir ITP. Sebutkan id paket yang sudah didengar dan yang janggal.

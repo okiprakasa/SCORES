@@ -4,6 +4,7 @@ import { keluarSemua } from './kelompok.js';
 import { APP_VERSION, buka, segarkan } from './app.js';
 import { db } from './db.js';
 import { KODE_TES, TES, bagianTes } from './format-tes.js';
+import { kartuPasang } from './pasang.js';
 import { pilihanTarget } from './fitur-mulai.js';
 import { RIWAYAT } from './riwayat.js';
 import { setelan, tesKini, ubahSetelan, ubahTes } from './setelan.js';
@@ -104,7 +105,7 @@ export async function tampil(isi) {
   isi.classList.add('dua');
   const v = RIWAYAT[0];
   tambah(isi, h('div', { class: 'kepala' }, h('h1', {}, t('menu.setelan'))));
-  tambah(isi, h('div', { class: 'daftar' }, await kartuAkun(), setelan().tes && kartuTes()), h('div', { class: 'daftar' }, kartuTampilan(), await kartuData(),
+  tambah(isi, h('div', { class: 'daftar' }, kartuPasang(), await kartuAkun(), setelan().tes && kartuTes()), h('div', { class: 'daftar' }, kartuTampilan(), await kartuData(),
     h('section', { class: 'kartu' }, h('h2', {}, t('setelan.info')), h('p', {}, `SCORES v${APP_VERSION}`),
       RIWAYAT.length > 0 && h('details', {}, h('summary', {}, t('setelan.riwayat', { tgl: tglPanjang(v.tgl, bahasa()) })), RIWAYAT.slice(0, 12).map((r) => h('div', {}, h('h3', {}, `v${r.v}`), h('ul', {}, r[bahasa()].map((p) => h('li', {}, p)))))),
       h('p', { class: 'kecil redup' }, t('setelan.merek')), h('a', { class: 'tautan', href: 'privasi.html' }, t('setelan.privasi')))));

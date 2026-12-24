@@ -11,6 +11,7 @@ import { pemutar, potonganBukti, siapkanSumber } from './audio.js';
 import { bukaSoal, paketKata, semuaKata } from './konten.js';
 import { nilaiSoal } from './nilai.js';
 import { pewaktu } from './pewaktu.js';
+import { rayakan } from './raya.js';
 import { tesKini } from './setelan.js';
 import { kartuSoal, kelompokSoal, kepalaKelompok, lengkapi, nomorAwal, nomorSoal, pembahasan, pilihSebab, teksTanya } from './soal-tampil.js';
 import { berhentiBicara, bicara, bisaBicara } from './suara.js';
@@ -71,6 +72,16 @@ async function sesiKata(isi) {
     h('p', {}, h('strong', {}, x.arti || t('kata.tanpaArti'))),
     x.contoh && h('p', { class: 'soal-teks', lang: 'en' }, x.contoh),
     x.pasangan.length > 0 && h('ul', { class: 'bungkus pasangan', lang: 'en', 'aria-label': t('kata.pasangan') }, x.pasangan.map((p) => h('li', { class: 'label' }, p)))];
+  /** Setelah artinya terbuka, kartu bisa digeser di layar sentuh: kanan berarti ingat, kiri belum. Geseran tegak tetap menggulung. */
+  function bisaDigeser(el, saatPilih) {
+    let awal = null;
+    const lepas = () => { awal = null; el.style.removeProperty('transform'); };
+    el.addEventListener('pointerdown', (e) => { if (e.pointerType !== 'mouse' && e.isPrimary && !e.target.closest('button')) awal = e; });
+    el.addEventListener('pointermove', (e) => { if (awal?.pointerId !== e.pointerId) return; const x = e.clientX - awal.clientX; el.style.setProperty('transform', `perspective(900px) translateX(${x}px) rotateY(${Math.max(-28, Math.min(28, x / 6))}deg) rotate(${x / 40}deg)`); });
+    el.addEventListener('pointerup', (e) => { if (awal?.pointerId !== e.pointerId) return; const x = e.clientX - awal.clientX; lepas(); if (Math.abs(x) > 90) saatPilih(x > 0); });
+    el.addEventListener('pointercancel', lepas);
+    el.classList.add('geser');
+  }
   function kartu() {
     const { id, baru, lagi } = antre[ke], x = isiKartu(id), kotak = punya.get(id)?.kotak || 0;
     berhentiBicara();
@@ -90,7 +101,9 @@ async function sesiKata(isi) {
       lanjut();
     };
     const buka = h('button', { class: 'tombol utama besar', onclick: () => {
-      ganti(muka, lengkap(x));
+      ganti(muka, lengkap(x), h('p', { class: 'kecil redup petunjuk-geser' }, t('kata.geser')));
+      muka.classList.add('balik');
+      bisaDigeser(muka, nilai);
       ganti(aksi, h('button', { class: 'tombol', onclick: () => nilai(false) }, t('kata.lupa')), h('button', { class: 'tombol utama', onclick: () => nilai(true) }, t('kata.ingat')));
       aksi.lastChild.focus({ preventScroll: true });
     } }, t(balik ? 'kata.lihatKata' : 'kata.lihatArti'));
@@ -104,6 +117,7 @@ async function sesiKata(isi) {
     await catat;
     await catatKerja({ tes, jenis: 'kata', detik: w.henti(), benar, dari });
     maju.hidden = true;
+    rayakan();
     ganti(badan, h('section', { class: 'sorot' }, h('div', { class: 'hitung' }, h('b', {}, String(dari)), h('span', {}, t('kata.selesai'))), h('p', {}, t('kata.selesaiJelas', { benar, dari }))), h('a', { class: 'tombol utama', href: '#/hari-ini' }, t('umum.kembaliHariIni')));
   }
   tambah(isi, bilah(t('kata.judulUlang'), 'kata', maju), badan);
@@ -184,6 +198,7 @@ async function sesiSalah(isi) {
     await catat;
     if (dari) await catatKerja({ tes, jenis: 'salah', detik: w.henti(), benar, dari });
     maju.hidden = true;
+    if (dari) rayakan();
     ganti(badan, dari > 0 && h('section', { class: 'sorot' }, h('div', { class: 'hitung' }, h('b', {}, `${benar}/${dari}`), h('span', {}, t('salah.hasil'))), h('p', {}, t('salah.hasilJelas'))), tertunda > 0 && h('p', { class: 'catatan' }, t('salah.tertunda', { n: tertunda })), h('a', { class: 'tombol utama', href: '#/hari-ini' }, t('umum.kembaliHariIni')));
   }
   tambah(isi, bilah(t('salah.judul'), 'kata', maju), badan);

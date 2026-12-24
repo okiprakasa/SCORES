@@ -1,5 +1,6 @@
 // Editor Writing: soal, waktu, jumlah kata, simpan otomatis, dan langkah berpemandu untuk Task 2.
 // Alamat: #/tulis/<paket>/<langkah>/<ref>. langkah: penuh, kerangka, isi, ulang.
+import { rayakanLatihan } from './raya.js';
 import { buka } from './app.js';
 import { catatKerja } from './catat.js';
 import { db } from './db.js';
@@ -89,6 +90,7 @@ export async function tampil(isi, [idPaket, langkah = 'penuh', ref]) {
     x.status = 'selesai'; delete x.kataTepat; kotor = true;
     await simpan();
     await catatKerja({ tes: x.tes, bagian: 'writing', jenis: x.jenis, ...(langkah !== 'penuh' && { langkah }), paket: idPaket, ref: x.id, detik: w.detik() });
+    rayakanLatihan();
     buka(`nilai/tulisan/${x.id}`, { ganti: true });
   };
   hitung();

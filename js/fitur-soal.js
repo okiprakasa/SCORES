@@ -13,6 +13,7 @@ import { bukaPaket, paketTes } from './konten.js';
 import { skorBagian } from './konversi.js';
 import { nilaiPaket, nilaiSoal, tahapBerikut } from './nilai.js';
 import { pewaktu } from './pewaktu.js';
+import { rayakan } from './raya.js';
 import { setelan, tesKini } from './setelan.js';
 import { tombolSimulasi } from './simulasi.js';
 import { kartuSoal, kelompokSoal, kepalaKelompok, lengkapi, nomorAwal, nomorSoal, pembahasan, pilihSebab, teksTanya } from './soal-tampil.js';
@@ -183,6 +184,7 @@ export async function tampil(isi, [idPaket, modeMinta]) {
       const periksa = h('button', { class: 'tombol', hidden: true, onclick: async () => {
         periksa.remove();
         d.periksa = [...d.periksa, s.id];
+        umpan.classList.add('hidup'); // hanya mode belajar: tombol Periksa tidak ada di mode tes
         ganti(umpan, bahas(s));
         tandai(); lanjutan(); berubah();
         if (!nilaiSoal(s, d.jawab[s.id]).benar) await catat(s);
@@ -293,11 +295,11 @@ export async function tampil(isi, [idPaket, modeMinta]) {
     }
     if (d.mode === 'tes' && skor) await catatSkor({ tes, bagian: paket.bagian, skor: skor.skor, pasti: false, benar: m.benar, dari: m.dari, sumber: 'scores', ref: set?.ref || idPaket });
     await db.setKv(kunciDraf(idPaket), undefined);
-    hasil();
+    hasil(true);
   }
 
   // ---- hasil: jumlah benar, perkiraan skor, lalu soal yang salah
-  async function hasil() {
+  async function hasil(baru = false) {
     const lanjut = await tombolSimulasi();
     tutupLayar?.(); tutupLayar = null; P?.jeda();
     isi.classList.remove('kerja', 'bertab');
@@ -318,6 +320,7 @@ export async function tampil(isi, [idPaket, modeMinta]) {
         s.jenis !== 'lengkapi' && (s.pilihan || kelompokSoal(paket, s)?.pilihan || ['tfng', 'ynng'].includes(s.jenis)) && h('p', { class: 'kecil' }, `${t('soal.jawaban')} `, h('strong', { lang: 'en' }, s.jawab.join(' / '))),
         pembahasan({ paket, s, jawab: d.jawab[s.id], lihatBukti: () => buatTinjau(s, true), tambahan: s.jenis !== 'lengkapi' && (d.mode === 'tes' || terjawab(d.jawab[s.id])) && sebab(s) }))),
       lanjut, h('button', { class: `tombol ${lanjut ? '' : 'utama'}`, onclick: () => buka('hari-ini') }, t('umum.kembaliHariIni')));
+    if (baru && !lanjut) rayakan(); // di antara bagian simulasi tetap tenang
     scrollTo(0, 0);
   }
 

@@ -3,6 +3,7 @@ import { KODE_TES, TES, bagianTes } from './format-tes.js';
 import { setelan, ubahSetelan, ubahTes } from './setelan.js';
 import { db, mintaTetap } from './db.js';
 import { buka } from './app.js';
+import { tombolPasang } from './pasang.js';
 import * as sync from './sync.js';
 import { tombolMasuk } from './tombol-masuk.js';
 import { bahasa, setBahasa, t } from './teks.js';
@@ -20,7 +21,7 @@ const kepala = () => h('div', { class: 'baris' }, h('img', { src: 'icons/ikon.sv
 function layarMasuk(isi) {
   tambah(isi, kepala(), h('h1', {}, t('mulai.judul')), h('p', { class: 'redup' }, t('mulai.masukJelas')),
     h('div', { class: 'daftar' }, ...tombolMasuk({ kelas: 'besar penuh', ke: '#/hari-ini' }), h('p', { class: 'kecil redup' }, t('mulai.masukSiapa'))),
-    h('a', { class: 'tombol penuh', href: '#/mulai/isian' }, t('mulai.tanpaMasuk')), h('p', { class: 'kecil redup' }, t('mulai.tanpaMasukJelas')));
+    h('a', { class: 'tombol penuh', href: '#/mulai/isian' }, t('mulai.tanpaMasuk')), h('p', { class: 'kecil redup' }, t('mulai.tanpaMasukJelas')), tombolPasang('penuh'));
 }
 export async function tampil(isi, [bagian] = []) {
   const masuk = sync.tersedia() && !!(await db.kv('pemilik'));
@@ -59,5 +60,5 @@ export async function tampil(isi, [bagian] = []) {
       h('div', { class: 'isian' }, h('label', { for: 'nama' }, t('mulai.nama')), h('input', { id: 'nama', autocomplete: 'given-name', maxlength: 30, value: s.nama, oninput: (e) => { data.nama = e.target.value; } })),
       h('fieldset', {}, h('legend', {}, t('mulai.tes')), KODE_TES.map((k) => h('label', { class: 'pilihan' }, h('input', { type: 'radio', name: 'tes', value: k, onchange: () => { data.tes = k; galat.textContent = ''; gambarRinci(); } }), h('span', {}, h('strong', {}, TES[k].nama), h('br'), h('span', { class: 'kecil redup' }, t(`tes.${k}`))))))),
     rinci, galat,
-    h('button', { class: 'tombol utama besar penuh' }, t('mulai.simpan'))));
+    h('button', { class: 'tombol utama besar penuh' }, t('mulai.simpan'))), !masuk && tombolPasang('penuh'));
 }

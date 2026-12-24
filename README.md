@@ -23,6 +23,8 @@ Nama dan skor pada gambar adalah data contoh.
 
 ## Memasang di HP
 
+Ketuk **Pasang aplikasi** di SCORES, atau pasang sendiri:
+
 - **iPhone:** buka alamat di atas dengan Safari, ketuk Bagikan, lalu Tambah ke Layar Utama.
 - **Android:** buka dengan Chrome, ketuk menu titik tiga, lalu Instal aplikasi atau Tambahkan ke layar utama.
 

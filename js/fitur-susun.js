@@ -1,4 +1,5 @@
 // TOEFL iBT Build a Sentence: menyusun potongan kata dengan ketukan, dinilai otomatis.
+import { rayakan } from './raya.js';
 import { buka } from './app.js';
 import { catatKerja, catatSalah } from './catat.js';
 import { ikon } from './ikon.js';
@@ -64,6 +65,7 @@ export async function tampil(isi, [idPaket]) {
     const detik = w.henti();
     await catatKerja({ tes: 'ibt', bagian: 'writing', jenis: 'susun', paket: idPaket, detik, benar, dari: hasil.length });
     const lanjut = await tombolSimulasi();
+    if (!lanjut) rayakan();
     kemajuan.textContent = '';
     w.el.hidden = true;
     ganti(badan, h('section', { class: 'sorot' }, h('div', { class: 'hitung' }, h('b', {}, `${benar}/${hasil.length}`), h('span', {}, t('susun.hasil'))), h('p', {}, t(benar === hasil.length ? 'susun.semuaBenar' : 'susun.adaSalah'))),
