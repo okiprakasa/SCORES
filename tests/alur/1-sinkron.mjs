@@ -7,7 +7,7 @@ export default ({ uji, pastikan, siapkan }) => {
     await pg.evaluate((u) => { window.__akun = u; window.__lama = true; }, uid);
     await pg.getByRole('button', { name: 'Masuk dengan Google' }).click();
   };
-  const sudahMasuk = async (pg, uid) => { await pg.waitForFunction((u) => !window.__lama && document.body?.innerText.includes(u), `${uid}@contoh.test`); }; // setelah halaman dimuat ulang
+  const sudahMasuk = async (pg, uid) => { await pg.waitForFunction(() => !window.__lama && location.hash === '#/hari-ini'); await pg.goto(`${pg.url().split('#')[0]}#/setelan`); await pg.getByText(`${uid}@contoh.test`).waitFor(); }; // setelah halaman dimuat ulang
   const tulis = (pg, id, isi) => pg.evaluate(async ([id, isi]) => { const { db } = await import('./js/db.js'); await db.simpan('tulisan', { id, isi }); }, [id, isi]);
   const baca = (pg) => pg.evaluate(async () => { const { db } = await import('./js/db.js'); return (await db.semua('tulisan')).map((x) => `${x.id}:${x.isi}`).sort().join(); });
   const sesiTerbaca = (pg) => pg.evaluate(async () => { const { akun } = await import('./js/sync.js'); while (!akun()) await new Promise((ok) => { setTimeout(ok, 50); }); }); // akun baru diketahui sesaat setelah halaman dimuat ulang
@@ -113,7 +113,7 @@ export default ({ uji, pastikan, siapkan }) => {
     pastikan(await pg.evaluate(async () => { const { db } = await import('./js/db.js'); return !(await db.kv('pemilik')); }), 'perangkat dianggap milik akun yang ditolak');
   }, { server });
 
-  uji('izin dicabut: dijelaskan, data tetap ada, dan tetap bisa dihapus', async ({ pg, ctx, alamat }) => {
+  uji('izin dicabut: terkunci, data tetap ada, terbuka lagi bila didaftarkan, dan bisa dihapus', async ({ pg, ctx, alamat }) => {
     const awan = buatFirestore();
     await pasangFirebase(ctx, awan);
     await siapkan(pg, alamat); await tulis(pg, 'a', 'x');
@@ -124,13 +124,22 @@ export default ({ uji, pastikan, siapkan }) => {
     await pg.getByText(/Akan dicoba lagi/).waitFor();
     awan.ditolak = true;
     await samakan(pg).catch(() => {});
+    await pg.getByRole('heading', { name: 'Akses dihentikan' }).waitFor();
+    await pg.goto(`${alamat}#/latihan`); await pg.reload();
+    await pg.getByRole('heading', { name: 'Akses dihentikan' }).waitFor();
+    pastikan(await pg.locator('.menu').isHidden(), 'menu masih tampil saat terkunci');
+    await pg.getByRole('button', { name: 'Unduh data saya' }).waitFor();
+    awan.ditolak = false; awan.tolakTulis = false; await pg.reload();
+    await pg.getByRole('heading', { name: 'Latihan', exact: true }).waitFor();
+    await sesiTerbaca(pg); await samakan(pg);
+    awan.ditolak = true; await tulis(pg, 'c', 'baru'); await samakan(pg).catch(() => {});
     await pg.getByText(/tidak lagi diizinkan/i).waitFor();
     await pg.getByRole('button', { name: 'Keluar' }).click();
     await pg.getByText(/tidak bisa dikirim/i).waitFor();
-    pastikan(await baca(pg) === 'a:x,b:baru', `data di perangkat: "${await baca(pg)}"`);
+    pastikan(await baca(pg) === 'a:x,b:baru,c:baru', `data di perangkat: "${await baca(pg)}"`);
     await pg.getByRole('button', { name: 'Hapus semua data' }).click();
     await pg.getByRole('button', { name: 'Hapus semuanya' }).click();
-    await pg.getByRole('link', { name: 'Lanjut tanpa masuk' }).waitFor();
+    await pg.getByText('Hanya untuk email yang didaftarkan').waitFor();
     pastikan(awan.data.size === 0, `tersisa di server: ${[...awan.data.keys()]}`);
   }, { server });
 
@@ -155,18 +164,48 @@ export default ({ uji, pastikan, siapkan }) => {
     pastikan(/"ibt"/.test(awan.data.get('users/dewi/meta/setelan')?.j), 'rencana tidak tersimpan di akun');
   }, { server });
 
-  uji('layar login yang ditolak tetap memberi jalan', async ({ pg, ctx, alamat }) => {
+  uji('semua layar terkunci sebelum masuk, data lama tetap aman', async ({ pg, ctx, alamat }) => {
     const awan = buatFirestore();
     awan.ditolak = true;
     await pasangFirebase(ctx, awan);
-    await pg.goto(alamat);
+    await siapkan(pg, alamat); await tulis(pg, 'a', 'lama');
+    for (const l of ['hari-ini', 'latihan', 'mulai/isian', 'setelan', 'soal/ielts-ac-r-001', 'kebiasaan']) {
+      await pg.goto('about:blank'); await pg.goto(`${alamat}#/${l}`);
+      await pg.getByText('Hanya untuk email yang didaftarkan').waitFor();
+      pastikan(await pg.locator('.menu').isHidden() && await pg.getByLabel('Nama panggilan').count() === 0, `${l} terbuka tanpa masuk`);
+    }
+    pastikan(await pg.getByText('Lanjut tanpa masuk').count() === 0, 'masih ada jalan tanpa masuk');
+    await pg.getByRole('button', { name: 'Unduh data saya' }).waitFor();
     await pg.getByRole('button', { name: 'Masuk dengan Google' }).click();
     await pg.getByText(/belum diizinkan/i).waitFor();
-    await pg.getByRole('link', { name: 'Lanjut tanpa masuk' }).click();
-    await pg.getByLabel('Nama panggilan').fill('Tamu');
-    await pg.getByText('IELTS Academic', { exact: true }).click();
-    await pg.getByRole('button', { name: 'Buat rencana saya' }).click();
-    await pg.getByRole('heading', { name: 'Halo, Tamu' }).waitFor();
+    await pg.goto(`${alamat}#/latihan`);
+    await pg.getByText('Hanya untuk email yang didaftarkan').waitFor();
+    pastikan(await baca(pg) === 'a:lama', 'data lama berubah');
+  }, { server });
+
+  uji('sesi Google yang tersisa tetap diperiksa izinnya', async ({ pg, ctx, alamat }) => {
+    const awan = buatFirestore();
+    awan.ditolak = true;
+    await pasangFirebase(ctx, awan);
+    await pg.goto(`${alamat}privasi.html`);
+    await pg.evaluate(() => localStorage.setItem('palsu.uid', 'asing')); // halaman tertutup sebelum izinnya sempat diperiksa
+    await pg.goto(alamat);
+    await pg.getByText(/belum diizinkan/i).waitFor();
+    pastikan(await pg.evaluate(() => localStorage.getItem('palsu.uid')) === null, 'akun asing masih masuk');
+  }, { server });
+
+  uji('sesi berakhir mengunci, internet putus tidak', async ({ pg, ctx, alamat }) => {
+    const awan = buatFirestore();
+    await pasangFirebase(ctx, awan);
+    await siapkan(pg, alamat);
+    await masuk(pg, alamat, 'oki'); await sudahMasuk(pg, 'oki'); await samakan(pg);
+    awan.putus = true;
+    await pg.goto(`${alamat}#/hari-ini`); await pg.reload(); await sesiTerbaca(pg); await pg.waitForTimeout(300);
+    await pg.goto(`${alamat}#/latihan`);
+    await pg.getByRole('heading', { name: 'Latihan', exact: true }).waitFor();
+    await pg.evaluate(() => localStorage.removeItem('palsu.uid')); await pg.reload();
+    await pg.getByText('Hanya untuk email yang didaftarkan').waitFor();
+    pastikan(await pg.getByRole('button', { name: 'Unduh data saya' }).count() === 0, 'data akun lain ditawarkan di layar masuk');
   }, { server });
 
   uji('orang kedua membatalkan: data orang pertama tetap dan tidak bocor', async ({ pg, ctx, alamat }) => {
@@ -212,7 +251,7 @@ export default ({ uji, pastikan, siapkan }) => {
     await samakan(pg);
     pastikan(awan.data.has('users/oki/tulisan/a'), 'tidak terkirim setelah tersambung');
     await pg.getByRole('button', { name: 'Keluar' }).click();
-    await pg.getByRole('link', { name: 'Lanjut tanpa masuk' }).waitFor(); // layar masuk, bukan Setelan
+    await pg.getByText('Hanya untuk email yang didaftarkan').waitFor(); // layar masuk, bukan Setelan
     pastikan(new URL(pg.url()).hash === '#/mulai', `setelah keluar berada di ${pg.url()}`);
     pastikan(await baca(pg) === '', 'data masih ada setelah keluar');
   }, { server });
@@ -225,7 +264,7 @@ export default ({ uji, pastikan, siapkan }) => {
     pastikan(awan.data.size > 1, 'data awal tidak terkirim');
     await pg.getByRole('button', { name: 'Hapus semua data' }).click();
     await pg.getByRole('button', { name: 'Hapus semuanya' }).click();
-    await pg.getByRole('link', { name: 'Lanjut tanpa masuk' }).waitFor();
+    await pg.getByText('Hanya untuk email yang didaftarkan').waitFor();
     pastikan(awan.data.size === 0, `tersisa di server: ${[...awan.data.keys()]}`);
   }, { server });
 };

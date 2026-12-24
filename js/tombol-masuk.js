@@ -14,13 +14,15 @@ async function lanjut(a, ke) {
   location.reload();
 }
 /** [tombol, pesan]. sudah: dipanggil bila ternyata sesi lama masih ada. */
-export function tombolMasuk({ kelas = '', ke = '', sudah = (a) => lanjut(a, ke) } = {}) {
+export function tombolMasuk({ kelas = '', ke = '', sudah = null } = {}) {
   const pesan = h('p', { class: 'galat', role: 'alert' });
+  const gagal = (e) => { console.warn('masuk', e); tombol.disabled = false; pesan.textContent = t(sync.pesanGalat(e)); };
+  const teruskan = (a) => sync.sahkan(a).then(() => lanjut(a, ke)).catch(gagal); // sesi lama tetap diperiksa izinnya
   const tombol = h('button', { type: 'button', class: `tombol utama ${kelas}`, disabled: !sync.siap(), onclick: () => {
     pesan.textContent = '';
-    sync.masuk().then((a) => a && lanjut(a, ke)).catch((e) => { console.warn('masuk', e); pesan.textContent = t(sync.pesanGalat(e)); }); // langsung dari ketukan, tanpa menunggu apa pun sebelumnya
+    sync.masuk().then((a) => a && lanjut(a, ke)).catch(gagal); // langsung dari ketukan, tanpa menunggu apa pun sebelumnya
   } }, t('setelan.masukGoogle'));
-  const siapkan = () => sync.siapkan().then(() => { pesan.textContent = ''; if (sync.akun()) sudah(sync.akun()); else tombol.disabled = false; }, () => {
+  const siapkan = () => sync.siapkan().then(() => { pesan.textContent = ''; if (sync.akun()) (sudah || teruskan)(sync.akun()); else tombol.disabled = false; }, () => {
     pesan.textContent = t(navigator.onLine ? 'galat.google' : 'galat.jaringan');
     addEventListener('online', siapkan, { once: true });
   });

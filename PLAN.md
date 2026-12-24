@@ -28,7 +28,7 @@ Yang hanya bisa diselesaikan pemilik, dari yang terpenting. Kirim hasilnya ke Cl
 - [ ] **Pakai tiga hari berturut-turut.** Satu hari biasa seharusnya selesai dalam sekitar 30 menit. Catat lama sebenarnya dan bagian yang membingungkan. Menurut hitungan mesin paling lama 34 menit (`tests/logika/rencana.mjs`).
 - [ ] **Dengarkan audio.** 38 paket, sekitar 2,5 jam. Baru diperiksa mesin (SPEC 5.5). Mulai dari 12 paket IELTS Listening (sekitar 65 menit), lalu TOEFL iBT (18 menit), terakhir ITP. Sebutkan id paket yang sudah didengar dan yang janggal.
 - [x] **Pasang Firebase.** Selesai 24 Desember 2026: proyek `scores-belajar`, database Jakarta, login Google, alamat situs, dan daftar email. Menambah email: `node alat/izin.mjs tambah <email>`.
-- [ ] **Coba masuk dengan dua akun Google.** Sinkron antarperangkat dan kelompok sejauh ini baru lolos dengan Firebase tiruan dan emulator. Coba juga satu email yang tidak didaftarkan: harus ditolak.
+- [ ] **Coba masuk dengan dua akun Google.** Sinkron antarperangkat dan kelompok sejauh ini baru lolos dengan Firebase tiruan dan emulator. Coba juga satu email yang tidak didaftarkan: harus ditolak. Sejak masuk diwajibkan, tanpa login tidak ada layar lain yang boleh terbuka.
 
 ## Berikutnya untuk Claude Code
 

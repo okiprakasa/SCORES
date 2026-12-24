@@ -1,4 +1,4 @@
-// Layar pertama: masuk dengan Google (#/mulai), lalu isian awal (#/mulai/isian): nama panggilan, tes, tanggal tes, target, dan bagian lemah.
+// Layar pertama: masuk dengan Google (wajib), lalu isian awal: nama panggilan, tes, tanggal tes, target, dan bagian lemah.
 import { KODE_TES, TES, bagianTes } from './format-tes.js';
 import { setelan, ubahSetelan, ubahTes } from './setelan.js';
 import { db, mintaTetap } from './db.js';
@@ -7,7 +7,7 @@ import { tombolPasang } from './pasang.js';
 import * as sync from './sync.js';
 import { tombolMasuk } from './tombol-masuk.js';
 import { bahasa, setBahasa, t } from './teks.js';
-import { ganti, h, tambah, tanggal } from './util.js';
+import { ganti, h, tambah, tanggal, unduh } from './util.js';
 
 const TARGET = { band: [5, 9, 0.5, 7], skala6: [3, 6, 0.5, 5], jumlah: [400, 670, 10, 550] };
 export function pilihanTarget(tes, kini) {
@@ -18,14 +18,16 @@ export function pilihanTarget(tes, kini) {
 }
 const kepala = () => h('div', { class: 'baris' }, h('img', { src: 'icons/ikon.svg', width: 44, height: 44, alt: '' }), h('strong', { class: 'tumbuh' }, 'SCORES'),
   h('button', { class: 'pil', lang: bahasa() === 'id' ? 'en' : 'id', onclick: () => { setBahasa(bahasa() === 'id' ? 'en' : 'id'); location.reload(); } }, bahasa() === 'id' ? 'English' : 'Indonesia'));
-function layarMasuk(isi) {
+export const tombolUnduh = () => h('button', { class: 'tombol', onclick: async () => unduh(`scores-${tanggal()}.json`, new Blob([JSON.stringify(await db.ekspor(), null, 1)], { type: 'application/json' })) }, t('setelan.unduhData'));
+async function layarMasuk(isi) {
+  const dataLama = !!setelan().tes && !(await db.kv('pemilik')); // dipakai sebelum masuk diwajibkan. Data milik akun lain tidak ditawarkan di sini
   tambah(isi, kepala(), h('h1', {}, t('mulai.judul')), h('p', { class: 'redup' }, t('mulai.masukJelas')),
     h('div', { class: 'daftar' }, ...tombolMasuk({ kelas: 'besar penuh', ke: '#/hari-ini' }), h('p', { class: 'kecil redup' }, t('mulai.masukSiapa'))),
-    h('a', { class: 'tombol penuh', href: '#/mulai/isian' }, t('mulai.tanpaMasuk')), h('p', { class: 'kecil redup' }, t('mulai.tanpaMasukJelas')), tombolPasang('penuh'));
+    dataLama && h('div', { class: 'kartu' }, h('p', {}, t('mulai.dataLama')), tombolUnduh()), tombolPasang('penuh'));
 }
-export async function tampil(isi, [bagian] = []) {
-  const masuk = sync.tersedia() && !!(await db.kv('pemilik'));
-  if (sync.tersedia() && !masuk && bagian !== 'isian') { layarMasuk(isi); return; }
+export async function tampil(isi) {
+  if (await sync.terkunci()) { await layarMasuk(isi); return; }
+  const masuk = sync.tersedia();
   const s = setelan();
   const data = { nama: s.nama, tes: null, tanggal: '', target: null, lemah: [] };
   const rinci = h('div', { class: 'kartu', hidden: true });
@@ -47,7 +49,7 @@ export async function tampil(isi, [bagian] = []) {
     kepala(),
     h('h1', {}, t(masuk ? 'mulai.judulMasuk' : 'mulai.judul')),
     h('p', { class: 'redup' }, t(masuk ? 'mulai.sekaliSaja' : 'mulai.pengantar')),
-    !masuk && h('a', { class: 'tautan', href: sync.tersedia() ? '#/mulai' : '#/setelan' }, t(sync.tersedia() ? 'mulai.punyaAkun' : 'mulai.punyaData')),
+    !masuk && h('a', { class: 'tautan', href: '#/setelan' }, t('mulai.punyaData')),
     h('form', { class: 'daftar', novalidate: true, onsubmit: async (e) => {
       e.preventDefault();
       if (!data.nama.trim() || !data.tes) { galat.textContent = t(data.tes ? 'mulai.isiNama' : 'mulai.isiTes'); return; }

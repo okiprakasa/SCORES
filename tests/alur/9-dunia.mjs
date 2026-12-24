@@ -98,6 +98,7 @@ export default ({ uji, pastikan, siapkan }) => {
     await pg.locator('.raya').waitFor({ state: 'attached' });
     await pg.locator('.raya').waitFor({ state: 'detached', timeout: 4000 }); // hilang sendiri
     await pg.goto(`${alamat}#/soal/ielts-ac-r-001/tes`);
+    await pg.locator('main:not(.datang) .tombol.utama').first().waitFor(); // gerakan masuk layar pembuka (0,3 detik) selesai dulu
     await pg.locator('.tombol.utama').first().click();
     await pg.locator('.panel-soal').waitFor({ state: 'attached' });
     pastikan(await pg.locator('.raya, .hidup, .datang').count() === 0, 'ada animasi di mode tes');

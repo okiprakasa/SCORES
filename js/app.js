@@ -6,7 +6,7 @@ import { $, ganti, h, tambah } from './util.js';
 import './pasang.js'; // tawaran pemasangan browser datang sekali, segera setelah halaman dibuka
 import * as sync from './sync.js';
 
-export const APP_VERSION = '1.4.1';
+export const APP_VERSION = '1.5.0';
 const MENU = [['hariIni', 'hari-ini'], ['latihan', 'latihan'], ['kata', 'kata'], ['kemajuan', 'kemajuan'], ['setelan', 'setelan']];
 /** Layar di luar menu bawah dan menu yang disorot saat layar itu terbuka. */
 const LAIN = { mulai: 'hari-ini', tulis: 'latihan', susun: 'latihan', bicara: 'latihan', soal: 'latihan', ulang: 'latihan', simulasi: 'latihan', nilai: 'latihan', kebiasaan: 'kemajuan' };
@@ -27,7 +27,11 @@ async function tampil() {
   let nama = '', arg = [];
   try { [nama, ...arg] = decodeURIComponent(location.hash.replace(/^#\/?/, '')).split('/'); } catch { /* alamat rusak: buka Hari Ini */ }
   if (nama === 'kebiasaan' && arg[0]) localStorage.setItem('scores.undangan', arg[0]); // tetap ada setelah isian awal dan login
-  if (!setelan().tes && !['mulai', 'setelan'].includes(nama)) nama = 'mulai';
+  let kunci;
+  try { kunci = await sync.terkunci(); } catch (e) { gagal(e, 'galat.simpanan'); return; }
+  if (ini !== urut) return;
+  if (kunci) { nama = kunci === 'dicabut' ? 'setelan' : 'mulai'; arg = []; } // Setelan versi terkunci: hanya data sendiri
+  else if (!setelan().tes && !['mulai', 'setelan'].includes(nama)) nama = 'mulai';
   if (!MENU.some(([, j]) => j === nama) && !LAIN[nama]) nama = 'hari-ini';
   const tutup = bersih;
   bersih = null;
@@ -75,6 +79,6 @@ async function pasangSw() {
   try { await muatSetelan(); } catch (e) { gagal(e, 'galat.simpanan'); return; }
   addEventListener('hashchange', tampil);
   await tampil();
-  sync.mulai({ berubah: () => { if (!document.body.classList.contains('fokus')) tampil(); } });
+  sync.mulai({ berubah: (paksa) => { if (paksa || !document.body.classList.contains('fokus')) tampil(); } });
   pasangSw();
 })();

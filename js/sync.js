@@ -35,16 +35,27 @@ export const siap = () => !!fb;
 /** Email akun ini ada di daftar pemilik? izin/saya tidak pernah ada; yang dilihat hanya boleh atau tidaknya dibaca (firestore.rules). */
 const diizinkan = () => fb.F.getDoc(fb.F.doc(fb.fs, 'izin', 'saya')).then(() => true, (e) => { if (e.code === 'permission-denied') return false; throw e; });
 export const ditolak = () => keadaan === 'ditolak';
+/** Aplikasi hanya terbuka bagi akun yang terdaftar. 'masuk': belum masuk atau sesinya berakhir. 'dicabut': emailnya tidak lagi terdaftar. null: terbuka, juga tanpa internet setelah pernah masuk. */
+export async function terkunci() {
+  if (!tersedia()) return null;
+  if (await db.kv('dicabut')) return 'dicabut';
+  const p = await db.kv('pemilik');
+  return !p || (fb && akun()?.uid !== p) ? 'masuk' : null;
+}
+/** Resolve akunnya bila emailnya terdaftar. Bila tidak, atau tidak bisa diperiksa, akunnya langsung dikeluarkan. */
+export async function sahkan(user) {
+  let boleh = false;
+  try { boleh = await diizinkan(); } finally { if (!boleh) await batalMasuk(); }
+  if (!boleh) throw Object.assign(new Error('email tidak diizinkan'), { code: 'scores/tidak-diizinkan' });
+  return user;
+}
 /** Dipanggil langsung dari ketukan, setelah siapkan() selesai. Resolve akun, atau null bila dibatalkan. Email yang tidak diizinkan langsung dikeluarkan. */
 export async function masuk() {
   const p = new fb.A.GoogleAuthProvider();
   p.setCustomParameters({ prompt: 'select_account' });
   try {
     const { user } = await fb.A.signInWithPopup(fb.auth, p);
-    let boleh = false;
-    try { boleh = await diizinkan(); } finally { if (!boleh) await batalMasuk(); }
-    if (!boleh) throw Object.assign(new Error('email tidak diizinkan'), { code: 'scores/tidak-diizinkan' });
-    return user;
+    return await sahkan(user);
   } catch (e) {
     if (['auth/popup-closed-by-user', 'auth/cancelled-popup-request', 'auth/user-cancelled'].includes(e.code)) return null;
     throw e;
@@ -55,6 +66,7 @@ export const milikAkunLain = async (uid) => { const p = await db.kv('pemilik'); 
 export async function pakaiAkun(uid) {
   if (await milikAkunLain(uid)) { await db.kosongkan(); await muatSetelan(); }
   await db.setKv('pemilik', uid);
+  await db.setKv('dicabut', undefined);
   await sinkron();
 }
 /** Batal berganti akun: akun baru dikeluarkan, data di perangkat tidak disentuh. */
@@ -135,13 +147,22 @@ export function sinkron({ tunggu = false } = {}) {
     try {
       if ((await db.kv('pemilik')) !== u.uid) return; // data di perangkat ini milik akun lain: jangan pernah dicampur
       setKeadaan('kirim');
+      const dicabut = !!(await db.kv('dicabut'));
+      if (!(await diizinkan())) {
+        await db.setKv('dicabut', true);
+        setKeadaan('ditolak');
+        if (!dicabut) berubah();
+        if (tunggu) throw Object.assign(new Error('izin dicabut'), { code: 'scores/tidak-diizinkan' });
+        return;
+      }
+      if (dicabut) { await db.setKv('dicabut', undefined); berubah(true); } // didaftarkan lagi
       const ada = await ambil(u.uid);
       await kirim(u.uid);
       if (setelan().kelompok?.length) await (await import('./kelompok.js')).perbarui();
       setKeadaan('diam');
       if (ada) berubah();
       if (await belumTerkirim()) nanti(); // ada yang berubah selama pengiriman
-    } catch (e) { console.warn('sinkron', e); setKeadaan(e.code === 'permission-denied' && !(await diizinkan().catch(() => true)) ? 'ditolak' : 'galat'); if (tunggu) throw e; } finally { berjalan = null; }
+    } catch (e) { console.warn('sinkron', e); if (e.code !== 'scores/tidak-diizinkan') setKeadaan('galat'); if (tunggu) throw e; } finally { berjalan = null; }
   })();
   return berjalan;
 }
@@ -167,7 +188,7 @@ export async function mulai(kait) {
   setKaitSetelan(nanti);
   addEventListener('online', () => sinkron());
   document.addEventListener('visibilitychange', () => sinkron());
-  try { await muat(); fb.A.onAuthStateChanged(fb.auth, (u) => { if (u) sinkron(); }); } catch (e) { console.warn('SDK', e); setKeadaan('luring'); }
+  try { await muat(); fb.A.onAuthStateChanged(fb.auth, (u) => { if (u) sinkron(); else berubah(); }); } catch (e) { console.warn('SDK', e); setKeadaan('luring'); }
 }
 export const pesanGalat = (e) => ({
   'auth/network-request-failed': navigator.onLine ? 'galat.google' : 'galat.jaringan', 'auth/popup-blocked': 'galat.jendela', 'auth/unauthorized-domain': 'galat.domain',

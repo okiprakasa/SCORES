@@ -5,13 +5,13 @@ import { APP_VERSION, buka, segarkan } from './app.js';
 import { db } from './db.js';
 import { KODE_TES, TES, bagianTes } from './format-tes.js';
 import { kartuPasang } from './pasang.js';
-import { pilihanTarget } from './fitur-mulai.js';
+import { pilihanTarget, tombolUnduh } from './fitur-mulai.js';
 import { RIWAYAT } from './riwayat.js';
 import { setelan, tesKini, ubahSetelan, ubahTes } from './setelan.js';
 import * as sync from './sync.js';
 import { tombolMasuk } from './tombol-masuk.js';
 import { bahasa, setBahasa, t } from './teks.js';
-import { dialog, ganti, h, kabar, megabyte, tambah, tanggal, tglPanjang, unduh } from './util.js';
+import { dialog, ganti, h, kabar, megabyte, tambah, tglPanjang } from './util.js';
 
 const pilih = (id, label, nilai, isi, onchange) => h('div', { class: 'isian' }, h('label', { for: id }, label), h('select', { id, onchange: (e) => onchange(e.target.value) }, isi.map(([v, teks]) => h('option', { value: String(v), selected: String(v) === String(nilai) }, teks))));
 
@@ -80,7 +80,7 @@ async function pulihkan(berkas) {
   kabar(t(n ? 'setelan.dipulihkan' : 'setelan.sudahAda', { n }), { lama: 6000 });
   if (setelan().tes) buka('hari-ini'); else buka('mulai');
 }
-async function kartuData() {
+async function kartuData(dicabut) {
   const pakai = await navigator.storage?.estimate?.().catch(() => null);
   const kartuAudio = h('div', { class: 'daftar' });
   const gambarAudio = async () => {
@@ -91,8 +91,8 @@ async function kartuData() {
   return h('section', { class: 'kartu' }, h('h2', {}, t('setelan.data')),
     pakai && h('p', { class: 'redup kecil' }, t('setelan.pemakaian', { mb: (pakai.usage / 1048576).toFixed(1).replace('.', bahasa() === 'id' ? ',' : '.') })),
     kartuAudio,
-    h('button', { class: 'tombol', onclick: async () => unduh(`scores-${tanggal()}.json`, new Blob([JSON.stringify(await db.ekspor(), null, 1)], { type: 'application/json' })) }, t('setelan.unduhData')),
-    h('div', { class: 'isian' }, h('label', { for: 'pulihkan' }, t('setelan.pulihkan')), h('input', { id: 'pulihkan', type: 'file', accept: '.json,application/json', onchange: (e) => { const f = e.target.files[0]; if (f) pulihkan(f).catch(() => kabar(t('tulis.gagalSimpan'))); } }), h('span', { class: 'kecil redup' }, t('setelan.pulihkanJelas'))),
+    tombolUnduh(),
+    !dicabut && h('div', { class: 'isian' }, h('label', { for: 'pulihkan' }, t('setelan.pulihkan')), h('input', { id: 'pulihkan', type: 'file', accept: '.json,application/json', onchange: (e) => { const f = e.target.files[0]; if (f) pulihkan(f).catch(() => kabar(t('tulis.gagalSimpan'))); } }), h('span', { class: 'kecil redup' }, t('setelan.pulihkanJelas'))),
     h('button', { class: 'tombol bahaya', onclick: async () => {
       const masuk = !!sync.akun();
       const akunTertinggal = !masuk && !!(await db.kv('pemilik'));
@@ -102,6 +102,10 @@ async function kartuData() {
     } }, t('setelan.hapusSemua')));
 }
 export async function tampil(isi) {
+  if (await sync.terkunci() === 'dicabut') {
+    tambah(isi, h('h1', {}, t('setelan.dicabut')), h('p', {}, t('setelan.dicabutJelas')), await kartuAkun(), await kartuData(true));
+    return { fokus: true };
+  }
   isi.classList.add('dua');
   const v = RIWAYAT[0];
   tambah(isi, h('div', { class: 'kepala' }, h('h1', {}, t('menu.setelan'))));

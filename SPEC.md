@@ -139,14 +139,14 @@ Diperiksa 23 Desember 2026 dari dokumen resmi. Tautan sumbernya ada di `js/forma
 
 - Masuk dengan **Google saja**. Tidak ada password, kode email, atau PIN. Hanya **email yang didaftarkan pemilik** yang bisa masuk (permintaan pemilik, 24 Desember 2026). Yang lain mendapat penjelasan, langsung dikeluarkan, dan data di perangkatnya tidak disentuh.
 - Daftar email tidak pernah masuk ke repo. Isinya di `.claude/izin-email.json` di komputer pemilik (diabaikan Git) dan di aturan Firestore yang terpasang. Mengubahnya: `node alat/izin.mjs tambah|hapus <email>`.
-- Email yang izinnya dicabut tidak bisa menulis atau membuka kelompok lagi, tetapi masih bisa membaca dan menghapus datanya sendiri.
-- Firebase dipasang 24 Desember 2026. Bila `js/firebase-config.js` kosong, aplikasi berjalan penuh tanpa masuk dan data tersimpan di perangkat itu saja. Begitu pengguna masuk, data di perangkat ikut dibawa ke akunnya.
-- Setelah Firebase dipasang pun aplikasi tetap bisa dipakai tanpa masuk. Masuk hanya untuk menyamakan data antarperangkat dan ikut kelompok.
-- **Layar pertama adalah masuk dengan Google** (permintaan pemilik, 24 Desember 2026), dengan pilihan **Lanjut tanpa masuk** di bawahnya. Akun yang sudah punya rencana langsung sampai di Hari Ini.
-- Akun baru, atau yang lanjut tanpa masuk, mengisi sekali saja empat isian (nama panggilan sudah terisi dari akun Google): nama panggilan, tes, tanggal tes (boleh "belum ada"), target skor. Menit per hari (bawaan 30) dan hari panjang (bawaan Sabtu, 60 menit) sudah terisi dan bisa diubah.
+- Email yang izinnya dicabut **terkunci** begitu perangkatnya tersambung internet. Yang tersisa hanya layar penjelasan untuk mengunduh atau menghapus datanya sendiri. Bila didaftarkan lagi, kuncinya terbuka sendiri. Latihan yang sedang berjalan tidak diputus; kuncinya berlaku saat berpindah layar.
+- Bila `js/firebase-config.js` kosong (salinan tanpa Firebase, juga sebagian besar uji), aplikasi berjalan penuh tanpa masuk dan data tersimpan di perangkat itu saja.
+- **Masuk wajib** (permintaan pemilik, 24 Desember 2026). Semua layar terkunci sampai masuk dengan email terdaftar. Setelah masuk, aplikasi tetap bisa dipakai tanpa internet, dan terkunci lagi bila sesinya berakhir. Kuncinya ada di aplikasi: berkas situs dan soal di GitHub Pages dan repo tetap terbuka bagi yang tahu alamatnya, sedangkan data pengguna dijaga aturan Firestore.
+- Layar pertama adalah masuk dengan Google. Akun yang sudah punya rencana langsung sampai di Hari Ini. Data lama di perangkat yang belum pernah masuk tidak dihapus, ikut ke akun saat masuk, dan bisa diunduh dari layar itu.
+- Akun baru mengisi sekali saja empat isian (nama panggilan sudah terisi dari akun Google): nama panggilan, tes, tanggal tes (boleh "belum ada"), target skor. Menit per hari (bawaan 30) dan hari panjang (bawaan Sabtu, 60 menit) sudah terisi dan bisa diubah.
 - Setiap akun hanya bisa membaca datanya sendiri. Satu-satunya pengecualian adalah hari beruntun di dalam kelompok (bagian 4.9).
 - Setelan memuat **Unduh data saya** (JSON), **Pulihkan dari berkas**, dan **Hapus akun dan semua data**. Pemulihan tidak menimpa data yang lebih baru di perangkat itu, dan rekaman suara tidak ikut.
-- Tanpa login pun progres tersimpan otomatis di perangkat. Kartu **Progres dan akun** menjelaskannya di bagian paling atas Setelan.
+- Kartu **Progres dan akun** di bagian paling atas Setelan menunjukkan akun dan keadaan sinkronisasinya.
 
 ---
 
@@ -617,7 +617,7 @@ Ubah di sini bila tidak sesuai.
 | Push ke `main` | Langsung setelah semua uji lolos, seperti SMARTS | Kebiasaan yang sudah berjalan |
 | Persetujuan tahap | Tahap 0 sampai 5 disetujui dikerjakan berurutan tanpa menunggu, dengan pilihan yang paling disarankan | Permintaan pemilik, 23 Desember 2026 |
 | Putaran perbaikan | Dijalankan di akhir setiap tahap dan terjadwal. Paling banyak 10 perbaikan per putaran, termasuk yang besar, langsung tayang setelah uji lolos. Berkas yang dijaga `agen/batas.json` tetap lewat PR | Permintaan pemilik, 23 dan 24 Desember 2026 |
-| Masuk tidak diwajibkan | Aplikasi bisa dipakai penuh tanpa akun, bukan hanya satu contoh | Belajar tidak boleh menunggu akun, juga bagi yang emailnya belum didaftarkan |
+| Masuk diwajibkan | Semua layar terkunci sampai masuk dengan email terdaftar. Email yang dicabut ikut terkunci | Permintaan pemilik, 24 Desember 2026. Sebelumnya aplikasi bisa dipakai penuh tanpa akun |
 | Alat kerja | Skrip, skill, agen, dan hook di repo. Tanpa server MCP dan plugin | MCP menambah token di setiap sesi, sedangkan skrip hanya saat dipakai |
 
 ## 10. Sumber format tes

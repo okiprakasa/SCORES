@@ -8,7 +8,8 @@ export default ({ uji, pastikan, siapkan }) => {
     await pg.goto(`${alamat}#/setelan`);
     await pg.evaluate((u) => { window.__akun = u; window.__lama = true; }, uid);
     await pg.getByRole('button', { name: 'Masuk dengan Google' }).click();
-    await pg.waitForFunction((u) => !window.__lama && document.body?.innerText.includes(u), `${uid}@contoh.test`);
+    await pg.waitForFunction(() => !window.__lama && location.hash === '#/hari-ini');
+    await pg.getByRole('heading', { name: /^Halo/ }).waitFor();
   };
 
   uji('Kebiasaan: hari beruntun, lencana, dan berkas pengingat kalender', async ({ pg, alamat }) => {
@@ -62,19 +63,17 @@ export default ({ uji, pastikan, siapkan }) => {
     await lain.close();
   }, { server: { ubah: KONFIG_PALSU } });
 
-  uji('Undangan kelompok tetap ada setelah isian awal dan login', async ({ pg, ctx, alamat }) => {
+  uji('Undangan kelompok tetap ada setelah login dan isian awal', async ({ pg, ctx, alamat }) => {
     const awan = buatFirestore();
     awan.data.set('kelompok/ABCDEFGHJK', { nama: 'Belajar Bareng', pemilik: 'oki', dibuat: 1 });
     await pasangFirebase(ctx, awan);
     await pg.goto(`${alamat}#/kebiasaan/ABCDEFGHJK`); // belum pernah memakai SCORES
-    await pg.getByRole('link', { name: 'Lanjut tanpa masuk' }).click();
+    await pg.evaluate(() => { window.__akun = 'teman'; });
+    await pg.getByRole('button', { name: 'Masuk dengan Google' }).click();
     await pg.getByLabel('Nama panggilan').fill('Teman');
     await pg.getByText('TOEFL iBT', { exact: true }).click();
     await pg.getByRole('button', { name: /Buat rencana/ }).last().click();
     await pg.getByRole('heading', { name: 'Kebiasaan' }).waitFor();
-    await pg.goto(`${alamat}#/setelan`);
-    await pg.evaluate(() => { window.__akun = 'teman'; });
-    await pg.getByRole('button', { name: 'Masuk dengan Google' }).click(); // setelah login langsung ke layar kelompok, bukan Setelan
     await pg.waitForFunction(() => document.querySelector('#kode-kelompok')?.value === 'ABCDEFGHJK');
   }, { server: { ubah: KONFIG_PALSU } });
 };
