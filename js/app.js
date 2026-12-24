@@ -5,14 +5,14 @@ import { setBahasa, bahasa, t } from './teks.js';
 import { $, ganti, h, tambah } from './util.js';
 import * as sync from './sync.js';
 
-export const APP_VERSION = '1.3.0';
+export const APP_VERSION = '1.3.1';
 const MENU = [['hariIni', 'hari-ini'], ['latihan', 'latihan'], ['kata', 'kata'], ['kemajuan', 'kemajuan'], ['setelan', 'setelan']];
 /** Layar di luar menu bawah dan menu yang disorot saat layar itu terbuka. */
 const LAIN = { mulai: 'hari-ini', tulis: 'latihan', susun: 'latihan', bicara: 'latihan', soal: 'latihan', ulang: 'latihan', simulasi: 'latihan', nilai: 'latihan', kebiasaan: 'kemajuan' };
 
 let bersih = null; // penutup layar yang sedang tampil: menyimpan dan menghentikan pewaktu
 let urut = 0;
-export const buka = (jalur, { ganti: gantikan = false } = {}) => { if (gantikan) location.replace(`#/${jalur}`); else location.hash = `#/${jalur}`; };
+export const buka = (jalur, { ganti: gantikan = false } = {}) => { if (location.hash === `#/${jalur}`) tampil(); /* alamatnya sudah itu, mis. isian awal di #/hari-ini: tidak ada hashchange */ else if (gantikan) location.replace(`#/${jalur}`); else location.hash = `#/${jalur}`; };
 export const mundur = (cadangan) => (history.length > 1 && document.referrer === '' && urut > 1 ? history.back() : buka(cadangan));
 
 /** Logo dan nama aplikasi: di atas layar menu utama (HP) dan di atas menu samping (laptop). CSS memilih salah satu. */

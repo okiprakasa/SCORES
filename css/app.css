@@ -101,6 +101,7 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; display: grid; gap: 8
 .pil { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 8px 16px; border: 1.5px solid var(--garis); border-radius: 99px; background: var(--kartu); font-weight: 600; cursor: pointer; }
 .pil[aria-pressed="true"], .pil:has(input:checked) { background: var(--teks); border-color: var(--teks); color: var(--latar); }
 .galat { color: var(--salah); font-weight: 600; }
+.galat:empty { display: none; }
 
 /* daftar yang bisa diketuk */
 .daftar { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }

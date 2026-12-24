@@ -8,6 +8,7 @@ import { pilihanTarget } from './fitur-mulai.js';
 import { RIWAYAT } from './riwayat.js';
 import { setelan, tesKini, ubahSetelan, ubahTes } from './setelan.js';
 import * as sync from './sync.js';
+import { tombolMasuk } from './tombol-masuk.js';
 import { bahasa, setBahasa, t } from './teks.js';
 import { dialog, ganti, h, kabar, megabyte, tambah, tanggal, tglPanjang, unduh } from './util.js';
 
@@ -58,17 +59,7 @@ async function kartuAkun() {
       } }, t('setelan.keluar')));
       return;
     }
-    const tombol = h('button', { class: 'tombol utama', disabled: !sync.siap(), onclick: () => {
-      sync.masuk().then(async (a) => { // langsung dari ketukan, tanpa menunggu apa pun sebelumnya
-        if (!a) return;
-        if (await sync.milikAkunLain(a.uid) && !(await dialog(t('setelan.akunLain'), t('setelan.akunLainJelas'), [{ teks: t('umum.batal'), nilai: false }, { teks: t('setelan.gantiAkun'), nilai: true, bahaya: true }]))) { await sync.batalMasuk(); return; }
-        await sync.pakaiAkun(a.uid);
-        if (localStorage.getItem('scores.undangan')) history.replaceState(null, '', '#/kebiasaan'); // tanpa menggambar layarnya sekarang, supaya kodenya masih ada setelah dimuat ulang
-        location.reload();
-      }).catch((e) => kabar(t(sync.pesanGalat(e)), { lama: 6000 }));
-    } }, t('setelan.masukGoogle'));
-    ganti(isi, h('p', {}, t('setelan.masukJelas')), tombol);
-    sync.siapkan().then(() => { if (sync.akun()) gambar(); else tombol.disabled = false; }, () => { tambah(kartu, h('p', { class: 'kecil redup' }, t('galat.jaringan'))); });
+    ganti(isi, h('p', {}, t('setelan.masukJelas')), ...tombolMasuk({ sudah: gambar }));
   };
   gambar();
   return kartu;

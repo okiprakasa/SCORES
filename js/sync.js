@@ -170,6 +170,6 @@ export async function mulai(kait) {
   try { await muat(); fb.A.onAuthStateChanged(fb.auth, (u) => { if (u) sinkron(); }); } catch (e) { console.warn('SDK', e); setKeadaan('luring'); }
 }
 export const pesanGalat = (e) => ({
-  'auth/network-request-failed': 'galat.jaringan', 'auth/popup-blocked': 'galat.jendela', 'auth/unauthorized-domain': 'galat.domain',
+  'auth/network-request-failed': navigator.onLine ? 'galat.google' : 'galat.jaringan', 'auth/popup-blocked': 'galat.jendela', 'auth/unauthorized-domain': 'galat.domain',
   'permission-denied': 'galat.izin', 'scores/tidak-diizinkan': 'galat.tidakDiizinkan', unavailable: 'galat.jaringan',
 }[e?.code] || (navigator.onLine ? 'galat.umum' : 'galat.jaringan'));

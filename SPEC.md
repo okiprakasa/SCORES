@@ -142,7 +142,8 @@ Diperiksa 23 Desember 2026 dari dokumen resmi. Tautan sumbernya ada di `js/forma
 - Email yang izinnya dicabut tidak bisa menulis atau membuka kelompok lagi, tetapi masih bisa membaca dan menghapus datanya sendiri.
 - Firebase dipasang 24 Desember 2026. Bila `js/firebase-config.js` kosong, aplikasi berjalan penuh tanpa masuk dan data tersimpan di perangkat itu saja. Begitu pengguna masuk, data di perangkat ikut dibawa ke akunnya.
 - Setelah Firebase dipasang pun aplikasi tetap bisa dipakai tanpa masuk. Masuk hanya untuk menyamakan data antarperangkat dan ikut kelompok.
-- Pertama kali masuk, empat isian: nama panggilan, tes, tanggal tes (boleh "belum ada"), target skor. Menit per hari (bawaan 30) dan hari panjang (bawaan Sabtu, 60 menit) sudah terisi dan bisa diubah.
+- **Layar pertama adalah masuk dengan Google** (permintaan pemilik, 24 Desember 2026), dengan pilihan **Lanjut tanpa masuk** di bawahnya. Akun yang sudah punya rencana langsung sampai di Hari Ini.
+- Akun baru, atau yang lanjut tanpa masuk, mengisi sekali saja empat isian (nama panggilan sudah terisi dari akun Google): nama panggilan, tes, tanggal tes (boleh "belum ada"), target skor. Menit per hari (bawaan 30) dan hari panjang (bawaan Sabtu, 60 menit) sudah terisi dan bisa diubah.
 - Setiap akun hanya bisa membaca datanya sendiri. Satu-satunya pengecualian adalah hari beruntun di dalam kelompok (bagian 4.9).
 - Setelan memuat **Unduh data saya** (JSON), **Pulihkan dari berkas**, dan **Hapus akun dan semua data**. Pemulihan tidak menimpa data yang lebih baru di perangkat itu, dan rekaman suara tidak ikut.
 - Tanpa login pun progres tersimpan otomatis di perangkat. Kartu **Progres dan akun** menjelaskannya di bagian paling atas Setelan.
@@ -484,7 +485,7 @@ css/        app.css, tes.css, laptop.css
 js/         app.js, teks-id.js, teks-en.js, format-tes.js, konversi.js,
             rencana.js, ulang.js, nilai.js, prompt.js, baca-hasil.js,
             rekam.js, audio.js, gabung.js, simulasi.js, kebiasaan.js, kelompok.js,
-            db.js, sync.js, fitur-*.js
+            db.js, sync.js, tombol-masuk.js, fitur-*.js
 soal/       daftar.json, ielts/, ielts-ac/, ielts-gt/, ibt/, itp/, kata/
 audio/      <id paket>/*.mp3
 alat/       rilis.mjs, status.mjs, peta.mjs, intip.mjs, ukur.mjs, uji-buta.mjs,

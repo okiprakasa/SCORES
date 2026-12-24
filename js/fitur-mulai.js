@@ -1,9 +1,10 @@
-// Isian awal: nama panggilan, tes, tanggal tes, target, dan bagian lemah. Selesai dalam satu layar.
+// Layar pertama: masuk dengan Google (#/mulai), lalu isian awal (#/mulai/isian): nama panggilan, tes, tanggal tes, target, dan bagian lemah.
 import { KODE_TES, TES, bagianTes } from './format-tes.js';
 import { setelan, ubahSetelan, ubahTes } from './setelan.js';
-import { mintaTetap } from './db.js';
+import { db, mintaTetap } from './db.js';
 import { buka } from './app.js';
 import * as sync from './sync.js';
+import { tombolMasuk } from './tombol-masuk.js';
 import { bahasa, setBahasa, t } from './teks.js';
 import { ganti, h, tambah, tanggal } from './util.js';
 
@@ -14,7 +15,16 @@ export function pilihanTarget(tes, kini) {
   for (let x = a; x <= b; x += langkah) isi.push(h('option', { value: String(x), selected: x === (kini ?? bawaan) }, langkah < 1 ? x.toFixed(1) : String(x)));
   return isi;
 }
-export function tampil(isi) {
+const kepala = () => h('div', { class: 'baris' }, h('img', { src: 'icons/ikon.svg', width: 44, height: 44, alt: '' }), h('strong', { class: 'tumbuh' }, 'SCORES'),
+  h('button', { class: 'pil', lang: bahasa() === 'id' ? 'en' : 'id', onclick: () => { setBahasa(bahasa() === 'id' ? 'en' : 'id'); location.reload(); } }, bahasa() === 'id' ? 'English' : 'Indonesia'));
+function layarMasuk(isi) {
+  tambah(isi, kepala(), h('h1', {}, t('mulai.judul')), h('p', { class: 'redup' }, t('mulai.masukJelas')),
+    h('div', { class: 'daftar' }, ...tombolMasuk({ kelas: 'besar penuh', ke: '#/hari-ini' }), h('p', { class: 'kecil redup' }, t('mulai.masukSiapa'))),
+    h('a', { class: 'tombol penuh', href: '#/mulai/isian' }, t('mulai.tanpaMasuk')), h('p', { class: 'kecil redup' }, t('mulai.tanpaMasukJelas')));
+}
+export async function tampil(isi, [bagian] = []) {
+  const masuk = sync.tersedia() && !!(await db.kv('pemilik'));
+  if (sync.tersedia() && !masuk && bagian !== 'isian') { layarMasuk(isi); return; }
   const s = setelan();
   const data = { nama: s.nama, tes: null, tanggal: '', target: null, lemah: [] };
   const rinci = h('div', { class: 'kartu', hidden: true });
@@ -33,11 +43,10 @@ export function tampil(isi) {
     rinci.hidden = false;
   };
   tambah(isi,
-    h('div', { class: 'baris' }, h('img', { src: 'icons/ikon.svg', width: 44, height: 44, alt: '' }), h('strong', { class: 'tumbuh' }, 'SCORES'),
-      h('button', { class: 'pil', lang: bahasa() === 'id' ? 'en' : 'id', onclick: () => { setBahasa(bahasa() === 'id' ? 'en' : 'id'); location.reload(); } }, bahasa() === 'id' ? 'English' : 'Indonesia')),
-    h('h1', {}, t('mulai.judul')),
-    h('p', { class: 'redup' }, t('mulai.pengantar')),
-    h('a', { class: 'tautan', href: '#/setelan' }, t(sync.tersedia() ? 'mulai.punyaAkun' : 'mulai.punyaData')),
+    kepala(),
+    h('h1', {}, t(masuk ? 'mulai.judulMasuk' : 'mulai.judul')),
+    h('p', { class: 'redup' }, t(masuk ? 'mulai.sekaliSaja' : 'mulai.pengantar')),
+    !masuk && h('a', { class: 'tautan', href: sync.tersedia() ? '#/mulai' : '#/setelan' }, t(sync.tersedia() ? 'mulai.punyaAkun' : 'mulai.punyaData')),
     h('form', { class: 'daftar', novalidate: true, onsubmit: async (e) => {
       e.preventDefault();
       if (!data.nama.trim() || !data.tes) { galat.textContent = t(data.tes ? 'mulai.isiNama' : 'mulai.isiTes'); return; }

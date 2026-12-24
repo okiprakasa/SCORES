@@ -7,7 +7,7 @@ export default {
   mulai: {
     judul: 'Prepare for IELTS and TOEFL, a little every day', pengantar: 'Answer a few questions and SCORES will build your daily plan. You can change everything later in Settings.',
     nama: 'What should we call you?', tes: 'The test you are taking', tanggal: 'Test date', tanggalKosong: 'Leave it empty if you have not booked yet.', target: 'Target score',
-    lemah: 'Sections to practise more often', lemahJelas: 'The ones you pick come up twice as often.', punyaAkun: 'Already using SCORES on another device? Sign in first', punyaData: 'Already using SCORES on another device? Restore your data', simpan: 'Build my plan', isiNama: 'Please enter a name.', isiTes: 'Please choose your test first.',
+    lemah: 'Sections to practise more often', lemahJelas: 'The ones you pick come up twice as often.', masukJelas: 'Sign in to keep your plan and progress the same on your phone and laptop.', masukSiapa: 'Only for emails added by the SCORES owner.', tanpaMasuk: 'Continue without signing in', tanpaMasukJelas: 'You can still use every practice. Your progress is saved on this device, and you can move it to an account at any time.', judulMasuk: 'One more step', sekaliSaja: 'You are signed in. Choose your test just once and SCORES will build your daily plan. On your other devices the plan appears right away.', punyaAkun: 'Have a SCORES account? Sign in with Google', punyaData: 'Already using SCORES on another device? Restore your data', simpan: 'Build my plan', isiNama: 'Please enter a name.', isiTes: 'Please choose your test first.',
   },
   hariIni: {
     salam: 'Hello, {nama}', mulai: 'Start', lanjut: 'Continue', sisa: 'days until {tes}', isiTanggal: 'Add your test date', beruntun: '{n}-day streak', tangga: 'Studied on {n} of the last 7 days',
@@ -135,6 +135,6 @@ export default {
   },
   galat: {
     judul: 'This screen did not open', layar: 'Your data is safe. Reload the app, and check your internet connection if this is the first time you open this part.', simpanan: 'The browser storage could not be opened. Leave private browsing or free up some space on your phone, then reload.', muatUlang: 'Reload', umum: 'That did not work. Please try again.', jaringan: 'No internet. Connect first, then try again.',
-    jendela: 'Your browser blocked the Google window. Tap the button once more.', domain: 'This app address is not registered in Firebase yet.', izin: 'The server refused this request. Sign out and sign in again.', tidakDiizinkan: 'This email is not allowed to sign in yet. Ask the SCORES owner to add it. Your practice on this device is safe.',
+    jendela: 'Your browser blocked the Google window. Tap the button once more.', domain: 'This app address is not registered in Firebase yet.', izin: 'The server refused this request. Sign out and sign in again.', google: 'Google could not be reached. If you are using a VPN, turn it off and try again.', tidakDiizinkan: 'This email is not allowed to sign in yet. Ask the SCORES owner to add it. Your practice on this device is safe.',
   },
 };

@@ -4,7 +4,7 @@ Berkas ini mengatur urutan. Isi fitur ada di `SPEC.md`. Keadaan terbaru: `node a
 
 ## Keadaan sekarang
 
-Per 24 Desember 2026, v1.2.0 tayang di https://okiprakasa.github.io/SCORES/. Semua fitur Tahap 0 sampai 5 sudah dibangun dan lolos uji di Chrome. Yang belum terbukti: pemakaian di HP asli.
+Per 24 Desember 2026, v1.3.1 tayang di https://okiprakasa.github.io/SCORES/. Semua fitur Tahap 0 sampai 5 sudah dibangun dan lolos uji di Chrome. Yang belum terbukti: pemakaian di HP asli.
 
 | Tahap | Versi | Isi | Batas sasaran | Keadaan |
 |---|---|---|---|---|
@@ -27,8 +27,7 @@ Yang hanya bisa diselesaikan pemilik, dari yang terpenting. Kirim hasilnya ke Cl
 - [ ] **Isi tanggal tes yang pasti.** Untuk dua peserta, di Setelan aplikasi, bukan di repo. Rencana harian dihitung mundur dari tanggal itu.
 - [ ] **Pakai tiga hari berturut-turut.** Satu hari biasa seharusnya selesai dalam sekitar 30 menit. Catat lama sebenarnya dan bagian yang membingungkan. Menurut hitungan mesin paling lama 34 menit (`tests/logika/rencana.mjs`).
 - [ ] **Dengarkan audio.** 38 paket, sekitar 2,5 jam. Baru diperiksa mesin (SPEC 5.5). Mulai dari 12 paket IELTS Listening (sekitar 65 menit), lalu TOEFL iBT (18 menit), terakhir ITP. Sebutkan id paket yang sudah didengar dan yang janggal.
-- [ ] **Daftarkan alamat situs di Firebase.** Proyek `scores-belajar`, database Jakarta, login Google, dan aturannya sudah terpasang 24 Desember 2026. Tinggal: [Authentication › Settings › Authorized domains](https://console.firebase.google.com/project/scores-belajar/authentication/settings) › Add domain › `okiprakasa.github.io`. Tanpa ini tombol masuk menjawab "Alamat aplikasi ini belum didaftarkan di Firebase".
-- [ ] **Sebutkan email yang boleh masuk.** Claude menjalankan `node alat/izin.mjs tambah <email>`. Emailnya tidak masuk ke repo.
+- [x] **Pasang Firebase.** Selesai 24 Desember 2026: proyek `scores-belajar`, database Jakarta, login Google, alamat situs, dan daftar email. Menambah email: `node alat/izin.mjs tambah <email>`.
 - [ ] **Coba masuk dengan dua akun Google.** Sinkron antarperangkat dan kelompok sejauh ini baru lolos dengan Firebase tiruan dan emulator. Coba juga satu email yang tidak didaftarkan: harus ditolak.
 
 ## Berikutnya untuk Claude Code

@@ -10,6 +10,7 @@ export default ({ uji, pastikan, siapkan }) => {
   const sudahMasuk = async (pg, uid) => { await pg.waitForFunction((u) => !window.__lama && document.body?.innerText.includes(u), `${uid}@contoh.test`); }; // setelah halaman dimuat ulang
   const tulis = (pg, id, isi) => pg.evaluate(async ([id, isi]) => { const { db } = await import('./js/db.js'); await db.simpan('tulisan', { id, isi }); }, [id, isi]);
   const baca = (pg) => pg.evaluate(async () => { const { db } = await import('./js/db.js'); return (await db.semua('tulisan')).map((x) => `${x.id}:${x.isi}`).sort().join(); });
+  const sesiTerbaca = (pg) => pg.evaluate(async () => { const { akun } = await import('./js/sync.js'); while (!akun()) await new Promise((ok) => { setTimeout(ok, 50); }); }); // akun baru diketahui sesaat setelah halaman dimuat ulang
   const samakan = (pg) => pg.evaluate(async () => { await (await import('./js/sync.js')).sinkron({ tunggu: true }); });
   const perangkatLain = async (browser, awan) => {
     const ctx = await browser.newContext({ viewport: { width: 360, height: 740 }, locale: 'id-ID', serviceWorkers: 'block' });
@@ -26,10 +27,12 @@ export default ({ uji, pastikan, siapkan }) => {
     await masuk(pg, alamat, 'oki'); await sudahMasuk(pg, 'oki'); await samakan(pg);
     pastikan([...awan.data.keys()].every((k) => k.startsWith('users/oki/')), 'ada data di luar akun');
     const lain = await perangkatLain(browser, awan);
-    await lain.pg.goto(alamat); // perangkat baru: masuk dari layar pertama tanpa mengisi ulang
-    await lain.pg.getByRole('link', { name: /Masuk dulu/ }).click();
-    await lain.pg.getByRole('heading', { name: 'Setelan' }).waitFor();
-    await masuk(lain.pg, alamat, 'oki'); await sudahMasuk(lain.pg, 'oki');
+    await lain.pg.goto(alamat); // perangkat baru: masuk dari layar pertama, langsung ke Hari Ini tanpa mengisi ulang
+    await lain.pg.evaluate(() => { window.__akun = 'oki'; });
+    pastikan(await lain.pg.getByLabel('Nama panggilan').count() === 0, 'isian rencana muncul sebelum login');
+    await lain.pg.getByRole('button', { name: 'Masuk dengan Google' }).click();
+    await lain.pg.getByRole('heading', { name: 'Halo, Oki' }).waitFor();
+    await sesiTerbaca(lain.pg);
     pastikan(await baca(lain.pg) === 'a:satu,b:dua', `perangkat kedua berisi ${await baca(lain.pg)}`);
     await lain.pg.goto(`${alamat}#/hari-ini`);
     await lain.pg.getByRole('heading', { name: 'Halo, Oki' }).waitFor();
@@ -127,8 +130,43 @@ export default ({ uji, pastikan, siapkan }) => {
     pastikan(await baca(pg) === 'a:x,b:baru', `data di perangkat: "${await baca(pg)}"`);
     await pg.getByRole('button', { name: 'Hapus semua data' }).click();
     await pg.getByRole('button', { name: 'Hapus semuanya' }).click();
-    await pg.getByRole('button', { name: 'Buat rencana saya' }).waitFor();
+    await pg.getByRole('link', { name: 'Lanjut tanpa masuk' }).waitFor();
     pastikan(awan.data.size === 0, `tersisa di server: ${[...awan.data.keys()]}`);
+  }, { server });
+
+  uji('akun baru: login dulu, lalu cukup memilih tes', async ({ pg, ctx, alamat }) => {
+    const awan = buatFirestore();
+    await pasangFirebase(ctx, awan);
+    for (const bahasa of ['en', 'id']) {
+      await pg.goto(alamat);
+      await pg.evaluate((b) => localStorage.setItem('scores.bahasa', b), bahasa);
+      await pg.reload();
+      await pg.getByRole('button', { name: /dengan Google|with Google/ }).waitFor();
+      pastikan(await pg.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `layar login meluber (${bahasa})`);
+    }
+    await pg.evaluate(() => { window.__akun = 'dewi'; });
+    await pg.getByRole('button', { name: 'Masuk dengan Google' }).click();
+    await pg.getByRole('heading', { name: 'Satu langkah lagi' }).waitFor();
+    pastikan(await pg.getByLabel('Nama panggilan').inputValue() === 'dewi', 'nama dari akun tidak terisi');
+    await pg.getByText('TOEFL iBT', { exact: true }).click();
+    await pg.getByRole('button', { name: 'Buat rencana saya' }).click();
+    await pg.getByRole('heading', { name: 'Halo, dewi' }).waitFor();
+    await sesiTerbaca(pg); await samakan(pg);
+    pastikan(/"ibt"/.test(awan.data.get('users/dewi/meta/setelan')?.j), 'rencana tidak tersimpan di akun');
+  }, { server });
+
+  uji('layar login yang ditolak tetap memberi jalan', async ({ pg, ctx, alamat }) => {
+    const awan = buatFirestore();
+    awan.ditolak = true;
+    await pasangFirebase(ctx, awan);
+    await pg.goto(alamat);
+    await pg.getByRole('button', { name: 'Masuk dengan Google' }).click();
+    await pg.getByText(/belum diizinkan/i).waitFor();
+    await pg.getByRole('link', { name: 'Lanjut tanpa masuk' }).click();
+    await pg.getByLabel('Nama panggilan').fill('Tamu');
+    await pg.getByText('IELTS Academic', { exact: true }).click();
+    await pg.getByRole('button', { name: 'Buat rencana saya' }).click();
+    await pg.getByRole('heading', { name: 'Halo, Tamu' }).waitFor();
   }, { server });
 
   uji('orang kedua membatalkan: data orang pertama tetap dan tidak bocor', async ({ pg, ctx, alamat }) => {
@@ -186,7 +224,7 @@ export default ({ uji, pastikan, siapkan }) => {
     pastikan(awan.data.size > 1, 'data awal tidak terkirim');
     await pg.getByRole('button', { name: 'Hapus semua data' }).click();
     await pg.getByRole('button', { name: 'Hapus semuanya' }).click();
-    await pg.getByRole('button', { name: 'Buat rencana saya' }).waitFor();
+    await pg.getByRole('link', { name: 'Lanjut tanpa masuk' }).waitFor();
     pastikan(awan.data.size === 0, `tersisa di server: ${[...awan.data.keys()]}`);
   }, { server });
 };

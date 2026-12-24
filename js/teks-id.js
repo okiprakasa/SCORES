@@ -7,7 +7,7 @@ export default {
   mulai: {
     judul: 'Belajar IELTS dan TOEFL, sedikit setiap hari', pengantar: 'Isi beberapa hal ini, lalu SCORES menyusun rencana harian Anda. Semuanya bisa diubah nanti di Setelan.',
     nama: 'Nama panggilan', tes: 'Tes yang akan Anda ikuti', tanggal: 'Tanggal tes', tanggalKosong: 'Kosongkan bila belum ada.', target: 'Target skor',
-    lemah: 'Bagian yang ingin lebih sering dilatih', lemahJelas: 'Bagian yang dipilih muncul dua kali lebih sering.', punyaAkun: 'Sudah memakai SCORES di perangkat lain? Masuk dulu', punyaData: 'Sudah memakai SCORES di perangkat lain? Pulihkan datanya', simpan: 'Buat rencana saya', isiNama: 'Nama panggilan belum diisi.', isiTes: 'Pilih dulu tes yang akan Anda ikuti.',
+    lemah: 'Bagian yang ingin lebih sering dilatih', lemahJelas: 'Bagian yang dipilih muncul dua kali lebih sering.', masukJelas: 'Masuk supaya rencana dan kemajuan Anda sama di HP dan laptop.', masukSiapa: 'Hanya untuk email yang didaftarkan pemilik SCORES.', tanpaMasuk: 'Lanjut tanpa masuk', tanpaMasukJelas: 'Semua latihan tetap bisa dipakai. Kemajuannya tersimpan di perangkat ini, dan bisa dibawa ke akun kapan saja.', judulMasuk: 'Satu langkah lagi', sekaliSaja: 'Anda sudah masuk. Pilih tesnya sekali saja, lalu SCORES menyusun rencana harian Anda. Di perangkat lain rencananya langsung muncul.', punyaAkun: 'Punya akun SCORES? Masuk dengan Google', punyaData: 'Sudah memakai SCORES di perangkat lain? Pulihkan datanya', simpan: 'Buat rencana saya', isiNama: 'Nama panggilan belum diisi.', isiTes: 'Pilih dulu tes yang akan Anda ikuti.',
   },
   hariIni: {
     salam: 'Halo, {nama}', mulai: 'Mulai', lanjut: 'Lanjutkan', sisa: 'hari lagi menuju {tes}', isiTanggal: 'Isi tanggal tes', beruntun: '{n} hari beruntun', tangga: 'Belajar {n} dari 7 hari terakhir',
@@ -135,6 +135,6 @@ export default {
   },
   galat: {
     judul: 'Layar ini gagal dibuka', layar: 'Data Anda tetap aman. Muat ulang aplikasi, dan periksa internet bila bagian ini baru pertama kali dibuka.', simpanan: 'Penyimpanan browser tidak bisa dibuka. Tutup mode penyamaran atau kosongkan sedikit ruang di HP, lalu muat ulang.', muatUlang: 'Muat ulang', umum: 'Belum berhasil. Coba sekali lagi.', jaringan: 'Tidak ada internet. Sambungkan dulu, lalu coba lagi.',
-    jendela: 'Jendela Google diblokir browser. Ketuk tombolnya sekali lagi.', domain: 'Alamat aplikasi ini belum didaftarkan di Firebase.', izin: 'Server menolak permintaan ini. Keluar lalu masuk lagi.', tidakDiizinkan: 'Email ini belum diizinkan masuk. Minta pemilik SCORES mendaftarkannya. Latihan di perangkat ini tetap aman.',
+    jendela: 'Jendela Google diblokir browser. Ketuk tombolnya sekali lagi.', domain: 'Alamat aplikasi ini belum didaftarkan di Firebase.', izin: 'Server menolak permintaan ini. Keluar lalu masuk lagi.', google: 'Google tidak bisa dihubungi. Bila memakai VPN, matikan dulu, lalu coba lagi.', tidakDiizinkan: 'Email ini belum diizinkan masuk. Minta pemilik SCORES mendaftarkannya. Latihan di perangkat ini tetap aman.',
   },
 };

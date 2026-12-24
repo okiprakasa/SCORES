@@ -1,6 +1,6 @@
 // Service worker: semua berkas aplikasi disimpan supaya bisa dibuka tanpa internet. Audio disimpan terpisah per paket.
 // VERSION dinaikkan alat/rilis.mjs bersama APP_VERSION. Browser ini juga menyimpan data SMARTS, jadi hanya cache berawalan scores- yang disentuh.
-const VERSION = 'v1.3.0';
+const VERSION = 'v1.3.1';
 const CACHE = `scores-app-${VERSION}`;
 const CACHE_AUDIO = 'scores-audio';
 const CACHE_SDK = 'scores-sdk';
@@ -13,7 +13,7 @@ const ASSETS = [
   './js/fitur-kata.js', './js/fitur-kebiasaan.js', './js/fitur-kemajuan.js', './js/fitur-latihan.js', './js/fitur-mulai.js', './js/fitur-nilai.js', './js/fitur-setelan.js', './js/fitur-simulasi.js', './js/fitur-soal.js', './js/fitur-susun.js',
   './js/fitur-ulang.js', './js/fitur-tulis.js', './js/format-tes.js', './js/gabung.js', './js/grafik.js', './js/hari.js', './js/ikon.js', './js/kebiasaan.js', './js/kelompok.js', './js/komponen.js', './js/konten.js', './js/konversi.js', './js/nilai.js', './js/pewaktu.js',
   './js/prompt.js', './js/rekam.js', './js/rencana.js', './js/riwayat.js', './js/setelan.js', './js/simulasi.js', './js/soal-tampil.js', './js/suara.js', './js/sync.js', './js/tautan.js', './js/teks-en.js',
-  './js/teks-id.js', './js/teks.js', './js/uji-hp.js', './js/ulang.js', './js/util.js',
+  './js/teks-id.js', './js/teks.js', './js/tombol-masuk.js', './js/uji-hp.js', './js/ulang.js', './js/util.js',
 ];
 
 self.addEventListener('install', (e) => {

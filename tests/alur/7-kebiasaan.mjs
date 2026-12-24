@@ -67,6 +67,7 @@ export default ({ uji, pastikan, siapkan }) => {
     awan.data.set('kelompok/ABCDEFGHJK', { nama: 'Belajar Bareng', pemilik: 'oki', dibuat: 1 });
     await pasangFirebase(ctx, awan);
     await pg.goto(`${alamat}#/kebiasaan/ABCDEFGHJK`); // belum pernah memakai SCORES
+    await pg.getByRole('link', { name: 'Lanjut tanpa masuk' }).click();
     await pg.getByLabel('Nama panggilan').fill('Teman');
     await pg.getByText('TOEFL iBT', { exact: true }).click();
     await pg.getByRole('button', { name: /Buat rencana/ }).last().click();
