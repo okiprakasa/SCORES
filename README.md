@@ -33,7 +33,7 @@ Ketuk **Pasang aplikasi** di SCORES, atau pasang sendiri:
 - SCORES hanya bisa dipakai setelah masuk dengan Google memakai email yang didaftarkan pemilik. Progres tersimpan di perangkat dan disamakan ke akun, jadi tetap bisa dipakai tanpa internet setelah masuk.
 - Rekaman suara tetap di perangkat dan tidak ikut sinkronisasi maupun cadangan. Rekaman hanya keluar bila pengguna sendiri membagikannya.
 - Fitur teks otomatis bersifat pilihan. Bila dipakai, browser dapat mengirim suara ke Google atau Apple, dan aplikasi memberi tahu lebih dulu.
-- Tidak ada analitik atau iklan. Selengkapnya: [Kebijakan Privasi](https://okiprakasa.github.io/SCORES/privasi.html).
+- Tidak ada analitik atau iklan. Selengkapnya: [Kebijakan Privasi](https://okiprakasa.github.io/SCORES/privasi.html) dan [Ketentuan dan Penafian](https://okiprakasa.github.io/SCORES/ketentuan.html).
 
 ## Dokumen
 

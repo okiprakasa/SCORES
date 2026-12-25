@@ -2,12 +2,14 @@
 import { buka } from './app.js';
 import { TES } from './format-tes.js';
 import { ikon } from './ikon.js';
-import { t } from './teks.js';
+import { bahasa, t } from './teks.js';
 import { h } from './util.js';
 
 export const lencana = (bagian, gambar = bagian) => h('span', { class: `lencana-bagian b-${bagian}` }, ikon(gambar));
 /** Kepala layar dalam: tombol kembali dan judul. */
 export const kepala = (judul, kembali) => h('div', { class: 'kepala' }, h('a', { class: 'bulat', href: `#/${kembali}`, 'aria-label': t('umum.kembali') }, ikon('kembali')), h('h1', {}, judul));
+/** Tautan ke halaman dokumen ('privasi' atau 'ketentuan'), langsung ke bagian berbahasa menu. */
+export const tautanDokumen = (nama, kelas) => h('a', { class: kelas, href: `${nama}.html${bahasa() === 'en' ? '#en' : ''}` }, t(`setelan.${nama}`));
 /** Bilah atas saat mengerjakan soal. */
 export const bilah = (judul, kembali, ...kanan) => h('div', { class: 'bilah' }, h('button', { class: 'bulat', 'aria-label': t('umum.simpanKeluar'), onclick: () => buka(kembali) }, ikon('tutup')), h('h1', { class: 'judul' }, judul), kanan);
 export const butir = ({ href, bagian, gambar, judul, ket, kanan, selesai }) => h('a', { class: `butir ${selesai ? 'selesai' : ''}`, href }, h('span', { class: `lencana-bagian b-${bagian}` }, ikon(selesai ? 'centang' : gambar || bagian)), h('span', { class: 'tumbuh' }, h('strong', {}, judul), ket && h('span', { class: 'kecil redup' }, ket)), kanan && h('span', { class: 'kecil redup angka' }, kanan));

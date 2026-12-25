@@ -496,7 +496,7 @@ Setiap soal punya tombol **Laporkan soal ini** yang menyiapkan laporan untuk dis
 - Pustaka luar hanya SDK Firebase dari `gstatic.com`.
 
 ```text
-index.html  privasi.html  manifest.webmanifest  sw.js  firestore.rules
+index.html  privasi.html  ketentuan.html  manifest.webmanifest  sw.js  firestore.rules
 css/        app.css, tes.css, laptop.css
 js/         app.js, teks-id.js, teks-en.js, format-tes.js, konversi.js,
             rencana.js, ulang.js, nilai.js, prompt.js, baca-hasil.js,
@@ -581,6 +581,8 @@ Aturan Firestore:
 - CSP ketat seperti SMARTS: tanpa skrip sebaris, sumber hanya dari situs sendiri dan Firebase. Tambahkan `media-src 'self' blob:`.
 - Repo bersifat publik. Data pribadi, skor pengguna, dan kunci rahasia tidak boleh masuk ke kode, contoh, uji, atau riwayat Git.
 - Aplikasi tidak pernah mengirim apa pun ke layanan AI. Pengguna menyalin prompt sendiri dan memakai akun chatbotnya sendiri, jadi tidak ada biaya bagi pemilik aplikasi. Layar penilaian menyebutkannya.
+- Dua halaman dokumen, masing-masing berbahasa Indonesia lalu Inggris, terbuka tanpa masuk dan tanpa internet: `privasi.html` (data yang disimpan, gunanya, siapa yang bisa melihatnya, lama simpan, cara menghapus) dan `ketentuan.html` (penafian: bukan layanan resmi, skor perkiraan, soal bisa keliru; serta aturan pakai). Tautannya ada di bawah tombol masuk dan di Setelan, Tentang SCORES.
+- Isi `privasi.html` harus sama dengan yang dilakukan kode. Setiap perubahan pada data yang disimpan, dikirim, atau dihapus ikut mengubah halaman itu beserta tanggal berlakunya.
 - Sebelum prompt pertama disalin, aplikasi mengingatkan bahwa isinya akan dibaca layanan AI pilihan pengguna, jadi jangan menulis data kantor atau data pribadi di latihan.
 - Tanpa analitik dan pelacak.
 

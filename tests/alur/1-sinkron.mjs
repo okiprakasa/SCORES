@@ -183,6 +183,21 @@ export default ({ uji, pastikan, siapkan }) => {
     pastikan(await baca(pg) === 'a:lama', 'data lama berubah');
   }, { server });
 
+  for (const lebar of [360, 1366]) uji(`ketentuan dan privasi bisa dibaca sebelum masuk, ${lebar} px`, async ({ pg, ctx, alamat }) => {
+    await pasangFirebase(ctx, buatFirestore());
+    for (const [bahasa, ketentuan, privasi, en] of [['id', 'Ketentuan dan penafian', 'Kebijakan privasi', ''], ['en', 'Terms and disclaimer', 'Privacy policy', '#en']]) for (const [nama, berkas] of [[ketentuan, 'ketentuan'], [privasi, 'privasi']]) {
+      await pg.goto(`${alamat}privasi.html`);
+      await pg.evaluate((b) => localStorage.setItem('scores.bahasa', b), bahasa);
+      await pg.goto(alamat);
+      await pg.getByRole('link', { name: nama }).click();
+      await pg.waitForURL(`**/${berkas}.html${en}`);
+      pastikan(await pg.locator('#en h3').count() === await pg.locator('.kartu:not(#en) h2').count(), `${berkas}: bagian Indonesia dan Inggris tidak sama banyak`);
+      pastikan(await pg.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${berkas} meluber`);
+      await pg.getByRole('link', { name: 'Kembali ke SCORES' }).click();
+      await pg.locator('main h1').waitFor();
+    }
+  }, { server, lebar });
+
   uji('sesi Google yang tersisa tetap diperiksa izinnya', async ({ pg, ctx, alamat }) => {
     const awan = buatFirestore();
     awan.ditolak = true;

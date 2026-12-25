@@ -1,12 +1,12 @@
 // Service worker: semua berkas aplikasi disimpan supaya bisa dibuka tanpa internet. Audio disimpan terpisah per paket.
 // VERSION dinaikkan alat/rilis.mjs bersama APP_VERSION. Browser ini juga menyimpan data SMARTS, jadi hanya cache berawalan scores- yang disentuh.
-const VERSION = 'v1.6.0';
+const VERSION = 'v1.7.0';
 const CACHE = `scores-app-${VERSION}`;
 const CACHE_AUDIO = 'scores-audio';
 const CACHE_SDK = 'scores-sdk';
 const CACHE_SOAL = 'scores-soal';
 const ASSETS = [
-  './', './index.html', './privasi.html', './uji-hp.html', './manifest.webmanifest',
+  './', './index.html', './privasi.html', './ketentuan.html', './uji-hp.html', './manifest.webmanifest',
   './css/app.css', './css/tes.css', './css/laptop.css',
   './icons/ikon.svg', './icons/ikon-192.png',
   './js/app.js', './js/audio.js', './js/awal.js', './js/baca-hasil.js', './js/bacaan.js', './js/catat.js', './js/db.js', './js/dunia.js', './js/panggung.js', './js/pasang.js', './js/raya.js', './js/firebase-config.js', './js/fitur-bicara.js', './js/fitur-hari-ini.js',

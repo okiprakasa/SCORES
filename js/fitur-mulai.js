@@ -3,6 +3,7 @@ import { KODE_TES, TES, bagianTes } from './format-tes.js';
 import { setelan, ubahSetelan, ubahTes } from './setelan.js';
 import { db, mintaTetap } from './db.js';
 import { buka } from './app.js';
+import { tautanDokumen } from './komponen.js';
 import { tombolPasang } from './pasang.js';
 import * as sync from './sync.js';
 import { tombolMasuk } from './tombol-masuk.js';
@@ -22,7 +23,8 @@ export const tombolUnduh = () => h('button', { class: 'tombol', onclick: async (
 async function layarMasuk(isi) {
   const dataLama = !!setelan().tes && !(await db.kv('pemilik')); // dipakai sebelum masuk diwajibkan. Data milik akun lain tidak ditawarkan di sini
   tambah(isi, kepala(), h('h1', {}, t('mulai.judul')), h('p', { class: 'redup' }, t('mulai.masukJelas')),
-    h('div', { class: 'daftar' }, ...tombolMasuk({ kelas: 'besar penuh', ke: '#/hari-ini' }), h('p', { class: 'kecil redup' }, t('mulai.masukSiapa'))),
+    h('div', { class: 'daftar' }, ...tombolMasuk({ kelas: 'besar penuh', ke: '#/hari-ini' }), h('p', { class: 'kecil redup' }, t('mulai.masukSiapa')),
+      h('p', { class: 'kecil redup' }, t('mulai.setuju'), ' ', tautanDokumen('ketentuan'), ' ', t('mulai.dan'), ' ', tautanDokumen('privasi'), '.')),
     dataLama && h('div', { class: 'kartu' }, h('p', {}, t('mulai.dataLama')), tombolUnduh()), tombolPasang('penuh'));
 }
 export async function tampil(isi) {
