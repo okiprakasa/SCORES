@@ -1,0 +1,316 @@
+{
+  "skema": 1,
+  "id": "ielts-ac-r-016",
+  "tes": [
+    "ielts-ac"
+  ],
+  "bagian": "reading",
+  "judul": "Brass Brains and the Sea",
+  "tingkat": 3,
+  "menit": 20,
+  "status": "tayang",
+  "sumber": [
+    "https://tidesandcurrents.noaa.gov/predmach.html",
+    "https://tidesandcurrents.noaa.gov/predhist.html",
+    "https://tidesandcurrents.noaa.gov/predma2.html",
+    "https://en.wikipedia.org/wiki/Tide-predicting_machine",
+    "https://nora.nerc.ac.uk/id/eprint/527310/1/hgss-11-15-2020.pdf",
+    "https://physicstoday.aip.org/features/the-tide-predictions-for-d-day",
+    "https://tide-and-time.uk/tidal-predictions-d-day-landings",
+    "https://www.noc.ac.uk/who-we-are/our-history/tide-predicting-machines"
+  ],
+  "teks": [
+    {
+      "p": "A",
+      "isi": "Anyone who has watched the sea knows that it rises and falls, and sailors understood long ago that the Moon had something to do with it. Predicting exactly how high the water will stand in a particular harbour at a given hour is harder. The pull of the Moon and the Sun changes constantly, and the shape of each coast alters the result. In the 1860s the British physicist William Thomson, later Lord Kelvin, found a practical way through the problem. He treated the tide as the sum of many simple waves, each with its own steady rhythm, which became known as constituents. If the water level at a port had been recorded for long enough, the size and timing of each constituent there could be worked out. Nobody had to explain how the water actually moved through the oceans; a good set of measurements was sufficient."
+    },
+    {
+      "p": "B",
+      "isi": "The difficulty lay in putting the waves back together. To add up ten or more of them for every hour of the coming year, with only pencil and paper, was slow and invited mistakes. In the early 1870s Thomson therefore designed a machine to do the adding. Each constituent was represented by a wheel that made a pulley move up and down at the correct speed. A single line passed over and under all the pulleys, so that its free end moved by the total amount, and a pen drew the result as a curve on a moving strip of paper. Thomson's first machine combined 10 constituents, and his later versions could draw the curve for a whole year in about four hours. He did not claim to have done everything alone. The arrangement of the line had been suggested by the engineer Beauchamp Tower, the ratios for the wheels were calculated by Edward Roberts, and the construction was in the hands of Alexander Légé."
+    },
+    {
+      "p": "C",
+      "isi": "In the United States, the mathematician William Ferrel took a different path. His machine, completed in 1882, dealt with 19 constituents but drew nothing at all. The only things that it indicated, by means of pointers and scales, were the times at which high and low water would occur and the heights that they would reach. An operator copied the readings onto forms, which went to the printer of the official tide tables. Anyone who needed to know the level of the water halfway between high and low tide had to work it out indirectly. The machine nevertheless served the national survey from 1885 until 1911."
+    },
+    {
+      "p": "D",
+      "isi": "Its successor combined the strengths of both designs. Tide-Predicting Machine No. 2, the work of Rollin Harris and E. G. Fischer, was finished in 1910 and entered regular service two years later. It was about 11 feet long, weighed some 2,500 pounds and handled 37 constituents, and it became known by the affectionate name of \"Old Brass Brains\". An operator turned a handle at one side, and a pen traced the curve above the dials. Whenever the machine reached a high or low water it came to a halt by itself, which gave the operator time to write down the hour and the height. It continued to do this work for more than half a century."
+    },
+    {
+      "p": "E",
+      "isi": "In Britain, the centre of tidal prediction was the Tidal Institute in Liverpool, where the leading figure was the mathematician Arthur Doodson. By 1930 the institute owned two machines. One, with 26 constituents, was built for it in the 1920s. The other had been designed by Edward Roberts in 1906 and was used in his family's business until Doodson bought it in 1929; it was soon enlarged from 33 constituents to 40. Doodson found that there was nothing to choose between the two in accuracy. Yet the machines were only part of the process. The arithmetic was done by members of staff who were themselves called computers. They subtracted each day's figures from those of the following day, since an error would show up as an unexpected jump in the differences. A year of predictions for a single port took about four days and some 30 hours of labour."
+    },
+    {
+      "p": "F",
+      "isi": "The best-known task of the Liverpool machines came during the Second World War. They were installed in separate rooms, so that a single bomb would be unlikely to destroy both. In October 1943 Doodson received an urgent letter from William Farquharson, a naval officer responsible for tides. It contained figures for a place called only \"Position Z\", and Farquharson confessed that they were based on very little data. The place was the coast of Normandy, as Doodson later said he had guessed. The Allied armies would have preferred to land at high tide, when there was less open beach to cross, but the shore had been filled with obstacles that the rising water would hide. The first troops therefore had to arrive shortly after low water, and low water had to come at first light. Only three days in June 1944 met all the conditions. When the landings took place on 6 June, the predictions proved to be quite accurate."
+    },
+    {
+      "p": "G",
+      "isi": "Digital computers brought the age of brass to an end. The American survey changed over in 1966. What disappeared, however, was the machinery and not the thinking behind it. The tide is still broken down into constituents and added up again, much as Thomson proposed, although equations now do what was once done by pulleys and gears. Only about thirty of the large machines were ever built, and several of the survivors can be seen in museums. In Liverpool, Roberts's machine stands beside a later one designed under Doodson's supervision, a reminder that computing did not begin with electronics."
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "petunjuk": "The passage has seven paragraphs, A to G. Which paragraph contains the following information? You will not need all of the letters.",
+      "pilihan": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ]
+    },
+    {
+      "id": "b",
+      "petunjuk": "Look at the following statements and the list of machines. Match each statement with the correct machine. There is one machine that you do not need.",
+      "pilihan": [
+        "Thomson's first machine",
+        "Ferrel's machine",
+        "Tide-Predicting Machine No. 2",
+        "the Liverpool machine built in the 1920s",
+        "Roberts's machine of 1906"
+      ]
+    },
+    {
+      "id": "c",
+      "petunjuk": "Answer the questions. Use NO MORE THAN TWO WORDS from the passage for each answer."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "cocok",
+      "kelompok": "a",
+      "tanya": "an explanation of how staff looked for mistakes in the predicted figures",
+      "jawab": [
+        "E"
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "They subtracted each day's figures from those of the following day, since an error would show up as an unexpected jump in the differences."
+      },
+      "bahas": {
+        "id": "Paragraf E menjelaskan cara staf menemukan kesalahan: selisih antarhari yang melonjak menandakan angka yang salah. Paragraf B hanya menyebut bahwa hitungan tangan rawan keliru.",
+        "en": "Paragraph E explains that an error showed up as a jump in the differences between days. Paragraph B only says that calculation by hand invited mistakes."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "cocok",
+      "kelompok": "a",
+      "tanya": "a statement that the principles of tide prediction have outlived the equipment",
+      "jawab": [
+        "G"
+      ],
+      "bukti": {
+        "p": "G",
+        "kutip": "What disappeared, however, was the machinery and not the thinking behind it."
+      },
+      "bahas": {
+        "id": "Paragraf G menyatakan bahwa mesinnya hilang, tetapi cara berpikir Thomson tetap dipakai.",
+        "en": "Paragraph G says that the machinery disappeared but that the thinking behind it, which was proposed by Thomson, is still used."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "cocok",
+      "kelompok": "a",
+      "tanya": "an inventor's recognition that other people had helped him",
+      "jawab": [
+        "B"
+      ],
+      "bukti": {
+        "p": "B",
+        "kutip": "He did not claim to have done everything alone."
+      },
+      "bahas": {
+        "id": "Paragraf B menyebut sumbangan Tower, Roberts, dan Légé pada mesin Thomson. Paragraf D menyebut dua perancang, tetapi tidak membahas pembagian jasa atas sebuah penemuan.",
+        "en": "Paragraph B lists what Tower, Roberts and Légé contributed to Thomson's machine. Paragraph D names two designers but does not discuss who deserved credit for what."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "cocok",
+      "kelompok": "a",
+      "tanya": "a precaution taken to avoid losing two pieces of equipment at once",
+      "jawab": [
+        "F"
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "They were installed in separate rooms, so that a single bomb would be unlikely to destroy both."
+      },
+      "bahas": {
+        "id": "Kedua mesin ditempatkan di ruang terpisah agar satu bom tidak menghancurkan keduanya. Paragraf E juga menyebut dua mesin, tetapi tidak menyebut pengamanannya.",
+        "en": "The two machines were kept in separate rooms because of the danger of bombs. Paragraph E also mentions two machines but says nothing about protecting them."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "cocok",
+      "kelompok": "a",
+      "tanya": "a reason why a method could be used without a full understanding of the behaviour of the sea",
+      "jawab": [
+        "A"
+      ],
+      "bukti": {
+        "p": "A",
+        "kutip": "Nobody had to explain how the water actually moved through the oceans; a good set of measurements was sufficient."
+      },
+      "bahas": {
+        "id": "Menurut paragraf A, cara Thomson cukup memakai catatan pengukuran yang baik, tanpa harus menjelaskan gerak air di samudra.",
+        "en": "Paragraph A says that a good set of measurements was sufficient for Thomson's method, so nobody had to explain how the water moved."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "It was improved after it had passed to a new owner.",
+      "jawab": [
+        "Roberts's machine of 1906"
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "was used in his family's business until Doodson bought it in 1929; it was soon enlarged from 33 constituents to 40"
+      },
+      "bahas": {
+        "id": "Mesin Roberts dibeli Doodson pada 1929, lalu ditambah dari 33 menjadi 40 komponen. Mesin tahun 1920-an dibuat khusus untuk lembaga itu, jadi tidak berpindah pemilik.",
+        "en": "Roberts's machine was bought by Doodson in 1929 and then enlarged from 33 to 40 constituents. The machine of the 1920s was built for the institute itself."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "It stopped automatically so that results could be noted.",
+      "jawab": [
+        "Tide-Predicting Machine No. 2"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "Whenever the machine reached a high or low water it came to a halt by itself, which gave the operator time to write down the hour and the height."
+      },
+      "bahas": {
+        "id": "Mesin No. 2 berhenti sendiri pada setiap air tinggi dan air rendah. Hasil mesin Ferrel juga dicatat operator, tetapi teks tidak menyebutnya berhenti sendiri.",
+        "en": "Machine No. 2 came to a halt by itself at each high or low water. An operator also copied readings from Ferrel's machine, but the passage does not say that it stopped by itself."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "It took account of fewer constituents than any of the other machines listed.",
+      "jawab": [
+        "Thomson's first machine"
+      ],
+      "bukti": {
+        "p": "B",
+        "kutip": "Thomson's first machine combined 10 constituents"
+      },
+      "bahas": {
+        "id": "Mesin pertama Thomson memakai 10 komponen. Yang lain memakai 19, 37, 26, dan 33 yang kemudian menjadi 40.",
+        "en": "Thomson's first machine used 10 constituents. The others used 19, 37, 26, and 33 (later 40)."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "It did not directly show what the water level would be at every stage of the tide.",
+      "jawab": [
+        "Ferrel's machine"
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "Anyone who needed to know the level of the water halfway between high and low tide had to work it out indirectly."
+      },
+      "bahas": {
+        "id": "Mesin Ferrel hanya menunjukkan waktu dan tinggi air tertinggi dan terendah. Mesin Thomson dan No. 2 menggambar kurva lengkap.",
+        "en": "Ferrel's machine indicated only the times and heights of high and low water. Thomson's machine and No. 2 drew a complete curve."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "isian",
+      "kelompok": "c",
+      "tanya": "What were the results from Ferrel's machine written on before they were printed? ___",
+      "batasKata": 2,
+      "jawab": [
+        "forms"
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "An operator copied the readings onto forms, which went to the printer of the official tide tables."
+      },
+      "bahas": {
+        "id": "Operator menyalin angkanya ke formulir (\"forms\"). \"Tide tables\" adalah hasil cetaknya, bukan tempat mencatat sebelumnya.",
+        "en": "The operator copied the readings onto forms. The tide tables were the printed product that came later."
+      }
+    },
+    {
+      "id": 11,
+      "jenis": "isian",
+      "kelompok": "c",
+      "tanya": "What name was given to the employees in Liverpool who did the calculations? ___",
+      "batasKata": 2,
+      "jawab": [
+        "computers"
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "The arithmetic was done by members of staff who were themselves called computers."
+      },
+      "bahas": {
+        "id": "Pada masa itu \"computers\" adalah sebutan untuk orang yang mengerjakan hitungan.",
+        "en": "At that time, \"computers\" was the name for the people who did the arithmetic."
+      }
+    },
+    {
+      "id": 12,
+      "jenis": "isian",
+      "kelompok": "c",
+      "tanya": "What made it impractical for the Allied armies to land when the sea was high? ___",
+      "batasKata": 2,
+      "jawab": [
+        "obstacles",
+        "the obstacles"
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "the shore had been filled with obstacles that the rising water would hide"
+      },
+      "bahas": {
+        "id": "Pantai penuh rintangan (\"obstacles\") yang akan tertutup air pasang, jadi pasukan harus mendarat sesudah air surut.",
+        "en": "The shore was full of obstacles that would be hidden by the water at high tide, so the troops had to land soon after low water."
+      }
+    },
+    {
+      "id": 13,
+      "jenis": "isian",
+      "kelompok": "c",
+      "tanya": "What do digital computers use, instead of moving parts, to add up the constituents? ___",
+      "batasKata": 2,
+      "jawab": [
+        "equations"
+      ],
+      "bukti": {
+        "p": "G",
+        "kutip": "equations now do what was once done by pulleys and gears"
+      },
+      "bahas": {
+        "id": "Pekerjaan katrol dan roda gigi kini dilakukan oleh persamaan (\"equations\").",
+        "en": "The work of the pulleys and gears is now done by equations."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-26",
+    "cocok": true,
+    "sidik": "1744a04423de1ed9"
+  }
+}

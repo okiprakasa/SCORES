@@ -1,0 +1,310 @@
+{
+  "skema": 1,
+  "id": "ielts-ac-r-013",
+  "tes": [
+    "ielts-ac"
+  ],
+  "bagian": "reading",
+  "judul": "Rivers Under the Desert",
+  "tingkat": 2,
+  "menit": 20,
+  "status": "tayang",
+  "sumber": [
+    "https://en.wikipedia.org/wiki/Qanat",
+    "https://www.waterhistory.org/histories/qanats/",
+    "https://en.wikipedia.org/wiki/Water_clock",
+    "https://e360.yale.edu/features/iran-water-drought-dams-qanats",
+    "https://escholarship.org/content/qt754816mx/qt754816mx.pdf"
+  ],
+  "teks": [
+    {
+      "p": "A",
+      "isi": "Large parts of Iran receive little rain and have no permanent river. Yet towns and orchards have flourished there for well over two thousand years, thanks to a device that visitors rarely notice: the qanat. A qanat is a long tunnel that carries water from beneath the foothills to the place where it is needed, often several kilometres away. The land above falls more sharply than the tunnel does, so the two eventually meet, and the water flows out into the daylight by gravity alone. Because most of the journey takes place below ground, little is lost to the heat of the sun. From the air, the only sign of all this is a line of holes ringed with earth, rather like a row of bomb craters."
+    },
+    {
+      "p": "B",
+      "isi": "The people who build qanats are known as muqannis. Their work used to be well paid, and a son would usually learn it from his father. Before any tunnelling can start, they have to find water. They follow the stream beds that come down from the mountains, looking for clues such as plants with deep roots. When a place seems promising, they sink a trial well there. This tells them how far down the water lies and whether there is enough of it to make the project worthwhile. Only then do they mark out a route on the ground above."
+    },
+    {
+      "p": "C",
+      "isi": "The tunnel is normally started at the lower end, where the water will come out, and dug back towards the hills. Every 20 to 35 metres a vertical shaft connects it with the surface, which lets in fresh air. A crew may have only three or four members. One cuts the earth by hand, another lifts it up the nearest shaft in leather bags, and a third piles it around the opening, where it keeps out sand and rainwater. In firm ground the tunnel can be left as it is, but where the soil is loose, hoops of baked clay are put in to stop the roof from collapsing. The slope also has to be judged with care. If it is too steep, the rushing water eats away the tunnel; if it is too slight, mud settles on the bottom. A fall of one metre in every 1,000 to 1,500 is typical of shorter qanats, and muqannis routinely achieve this with nothing more elaborate than a spirit level and a piece of string. A long, deep qanat may take decades to finish."
+    },
+    {
+      "p": "D",
+      "isi": "Even then, it cannot simply be left alone. Mud, sand and minerals build up in the channel and have to be cleared away, and parts of the roof may fall in. The importance of such work was recognised long ago. Under the Achaemenid kings, who ruled Persia from the sixth to the fourth century BC, anyone who built a qanat, or brought an abandoned one back into use, was excused from paying tax on it, and this privilege could be passed down for five generations. In about 1010 the scholar al-Karaji wrote a book explaining how to find groundwater and how to construct and repair qanats. Some of the methods it describes can still be used today."
+    },
+    {
+      "p": "E",
+      "isi": "Once the water arrived, it had to be divided fairly among the farmers who owned shares in it. For centuries this was done with a water clock. A bowl with a tiny hole in its base was placed on the surface of a large pot of water. It slowly filled and sank, and the manager then emptied it, put it back and dropped a small stone into a jar to keep count. A farmer could take water until the bowl had gone down an agreed number of times. The manager was elected, and since the clock ran day and night, at least two people were needed for the job."
+    },
+    {
+      "p": "F",
+      "isi": "Most sources say that qanats were first developed in Iran early in the first millennium BC, although some point to south-eastern Arabia instead. From there the idea travelled widely. The Persians took it to Egypt, and the Romans and later the Arabs helped to carry it further west. Similar systems are called khettara in Morocco and falaj in Oman, where about 3,000 channels of various types are still running. In Spain, Madrid depended on underground channels of this kind until a modern canal was built to supply the city."
+    },
+    {
+      "p": "G",
+      "isi": "In the middle of the twentieth century, about 50,000 qanats were in use in Iran. Then came deep wells with motor pumps. A qanat can only carry away the water that flows into it naturally, but a pump can go on extracting water faster than rain replaces it. As a result, the water table drops, and qanats nearby may run dry. A study published in 2023 found that the amount of water returning to Iran's underground reserves had fallen by about 35 per cent between 2002 and 2017, and blamed this mainly on poor management rather than on changes in the climate. The story is not over, however. According to one estimate, some 37,000 qanats were still working in 2015, and a year later UNESCO added eleven of them to its World Heritage List. One, at Gonabad, is thought to be about 2,700 years old, and it still supplies almost 40,000 people."
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "petunjuk": "Do the following statements agree with the information in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts it, or NOT GIVEN if there is no information on this."
+    },
+    {
+      "id": "b",
+      "petunjuk": "Complete the flow-chart. Use NO MORE THAN TWO WORDS from the passage for each answer.",
+      "judul": "How a qanat is built"
+    },
+    {
+      "id": "c",
+      "petunjuk": "Answer the questions. Use NO MORE THAN THREE WORDS from the passage for each answer."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "A qanat slopes less steeply than the ground above it.",
+      "jawab": [
+        "TRUE"
+      ],
+      "bukti": {
+        "p": "A",
+        "kutip": "The land above falls more sharply than the tunnel does, so the two eventually meet"
+      },
+      "bahas": {
+        "id": "Tanah di atasnya menurun lebih tajam daripada terowongan, jadi terowongannya lebih landai. Karena itulah keduanya akhirnya bertemu.",
+        "en": "The land falls more sharply than the tunnel, so the tunnel has the gentler slope. That is why the two finally meet."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "Muqannis need complicated equipment in order to get the slope of a tunnel right.",
+      "jawab": [
+        "FALSE"
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "muqannis routinely achieve this with nothing more elaborate than a spirit level and a piece of string"
+      },
+      "bahas": {
+        "id": "Kemiringan yang tepat dicapai hanya dengan waterpas dan seutas tali. Yang sulit adalah ketelitiannya, bukan alatnya.",
+        "en": "The correct slope is achieved with only a spirit level and some string. The work needs care, but not complicated equipment."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "People who restored disused qanats could receive the same tax advantage as those who built new ones.",
+      "jawab": [
+        "TRUE"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "anyone who built a qanat, or brought an abandoned one back into use, was excused from paying tax on it"
+      },
+      "bahas": {
+        "id": "Pembebasan pajak berlaku bagi yang membangun qanat baru dan juga bagi yang menghidupkan kembali qanat yang terbengkalai.",
+        "en": "The freedom from tax applied both to people who built a qanat and to those who brought an abandoned one back into use."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "Al-Karaji had worked on the construction of qanats before writing about them.",
+      "jawab": [
+        "NOT GIVEN"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "In about 1010 the scholar al-Karaji wrote a book explaining how to find groundwater and how to construct and repair qanats."
+      },
+      "bahas": {
+        "id": "Bacaan menyebut isi buku al-Karaji, tetapi tidak menyebut apakah ia sendiri pernah ikut membangun qanat.",
+        "en": "The passage describes the contents of the book, but does not say whether al-Karaji had ever helped to build a qanat."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "tfng",
+      "kelompok": "a",
+      "tanya": "The 2023 study found that climate change was the main reason why less water was returning underground.",
+      "jawab": [
+        "FALSE"
+      ],
+      "bukti": {
+        "p": "G",
+        "kutip": "blamed this mainly on poor management rather than on changes in the climate"
+      },
+      "bahas": {
+        "id": "Penyebab utamanya menurut penelitian itu adalah pengelolaan yang buruk, bukan perubahan iklim.",
+        "en": "The study put most of the blame on poor management, not on changes in the climate."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "isian",
+      "kelompok": "b",
+      "batasKata": 2,
+      "tanya": "Muqannis look for signs of water, including certain types of ___ that grow in the area.",
+      "jawab": [
+        "plants"
+      ],
+      "bukti": {
+        "p": "B",
+        "kutip": "looking for clues such as plants with deep roots"
+      },
+      "bahas": {
+        "id": "Petunjuk adanya air antara lain tumbuhan (\"plants\") berakar dalam. \"Stream beds\" adalah jalur yang mereka ikuti, bukan tanda yang dicari.",
+        "en": "Plants with deep roots are one of the clues. The stream beds are the paths that muqannis follow, not the signs they are looking for."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "isian",
+      "kelompok": "b",
+      "batasKata": 2,
+      "tanya": "A ___ is dug to check the depth and quantity of the water.",
+      "jawab": [
+        "trial well",
+        "well"
+      ],
+      "bukti": {
+        "p": "B",
+        "kutip": "they sink a trial well there. This tells them how far down the water lies and whether there is enough of it"
+      },
+      "bahas": {
+        "id": "Sumur percobaan (\"trial well\") menunjukkan kedalaman air dan apakah jumlahnya cukup. \"Shaft\" baru dibuat setelah rutenya ditentukan.",
+        "en": "The trial well shows how deep the water is and whether there is enough. The shafts are made later, once the route is known."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "isian",
+      "kelompok": "b",
+      "batasKata": 2,
+      "tanya": "After the route has been planned, workers begin digging the tunnel at its ___.",
+      "jawab": [
+        "lower end"
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "The tunnel is normally started at the lower end, where the water will come out, and dug back towards the hills."
+      },
+      "bahas": {
+        "id": "Penggalian dimulai dari ujung bawah (\"lower end\"), tempat air akan keluar, lalu mundur ke arah bukit.",
+        "en": "Digging starts at the lower end, where the water will come out, and continues back towards the hills."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "isian",
+      "kelompok": "b",
+      "batasKata": 2,
+      "tanya": "The earth that has been cut is raised to the surface in ___.",
+      "jawab": [
+        "leather bags",
+        "bags"
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "another lifts it up the nearest shaft in leather bags"
+      },
+      "bahas": {
+        "id": "Tanah galian diangkat lewat lubang tegak dengan kantong kulit (\"leather bags\").",
+        "en": "The earth is lifted up the nearest shaft in leather bags."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "isian",
+      "kelompok": "b",
+      "batasKata": 2,
+      "tanya": "If the ground is not firm, supports made of ___ are added to the tunnel.",
+      "jawab": [
+        "baked clay",
+        "clay"
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "where the soil is loose, hoops of baked clay are put in to stop the roof from collapsing"
+      },
+      "bahas": {
+        "id": "Di tanah yang gembur dipasang lingkaran dari tanah liat bakar (\"baked clay\") agar atapnya tidak runtuh.",
+        "en": "In loose soil, hoops of baked clay are used so that the roof does not collapse."
+      }
+    },
+    {
+      "id": 11,
+      "jenis": "isian",
+      "kelompok": "c",
+      "batasKata": 3,
+      "tanya": "What did the manager put in a jar each time the bowl sank? ___",
+      "jawab": [
+        "small stone",
+        "a small stone",
+        "stone",
+        "a stone",
+        "small stones",
+        "stones"
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "the manager then emptied it, put it back and dropped a small stone into a jar to keep count"
+      },
+      "bahas": {
+        "id": "Setiap kali mangkuk tenggelam, pengelola memasukkan satu batu kecil (\"small stone\") ke dalam stoples sebagai hitungan.",
+        "en": "Each time the bowl sank, the manager dropped a small stone into a jar to keep count."
+      }
+    },
+    {
+      "id": 12,
+      "jenis": "isian",
+      "kelompok": "c",
+      "batasKata": 3,
+      "tanya": "Which European city used to rely on tunnels similar to qanats? ___",
+      "jawab": [
+        "Madrid"
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "Madrid depended on underground channels of this kind until a modern canal was built to supply the city"
+      },
+      "bahas": {
+        "id": "Madrid bergantung pada saluran bawah tanah sejenis qanat sampai kanal modern dibangun.",
+        "en": "Madrid depended on underground channels of this kind until a modern canal was built."
+      }
+    },
+    {
+      "id": 13,
+      "jenis": "isian",
+      "kelompok": "c",
+      "batasKata": 3,
+      "tanya": "What falls when pumps remove water more quickly than rain can replace it? ___",
+      "jawab": [
+        "water table",
+        "the water table"
+      ],
+      "bukti": {
+        "p": "G",
+        "kutip": "As a result, the water table drops, and qanats nearby may run dry."
+      },
+      "bahas": {
+        "id": "Pemompaan yang berlebihan menurunkan muka air tanah (\"water table\"), sehingga qanat di sekitarnya bisa kering.",
+        "en": "Too much pumping makes the water table drop, and nearby qanats may then run dry."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-26",
+    "cocok": true,
+    "sidik": "c5d952ff39f07ddc"
+  }
+}

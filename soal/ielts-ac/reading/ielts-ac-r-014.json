@@ -1,0 +1,307 @@
+{
+  "skema": 1,
+  "id": "ielts-ac-r-014",
+  "tes": [
+    "ielts-ac"
+  ],
+  "bagian": "reading",
+  "judul": "How Many Partners Make a Lichen?",
+  "tingkat": 3,
+  "menit": 20,
+  "status": "tayang",
+  "sumber": [
+    "https://www.huntbotanical.org/admin/uploads/04hibd-huntia-11-2-pp193-208.pdf",
+    "https://www.cambridge.org/core/product/36DC05ABE065BC47C364C306975C1BC0/core-reader",
+    "https://www.scientificamerican.com/article/naturalist-trevor-goward-helps-to-overturn-a-150-year-old-truth-of-science/",
+    "https://www.scientificamerican.com/blog/artful-amoeba/2-lichen-mysteries-solved-reveal-a-greater-hidden-truth/",
+    "https://www.purdue.edu/newsroom/releases/2016/Q3/yeast-emerges-as-hidden-third-partner-in-lichen-symbiosis.html",
+    "https://spot.colorado.edu/~mccainc/PDFs/Lendemer_etal2019.pdf",
+    "https://botany.natur.cuni.cz/skaloud/soubory/publikace/2019_Cernajova-Skaloud.pdf"
+  ],
+  "teks": [
+    {
+      "p": "A",
+      "isi": "Lichens form grey and orange crusts on old walls, leafy patches on bark and pale beards that hang from the branches of conifers. For most of the history of botany they were regarded as simple plants, comparable to mosses. In 1810 the Swedish physician Erik Acharius, whose system placed their study on a scientific footing, described them as a natural order in their own right. Microscopes revealed a layer of green cells inside them, but these were explained as organs of reproduction, and for decades few people questioned this."
+    },
+    {
+      "p": "B",
+      "isi": "The Swiss botanist Simon Schwendener had originally shared this view. During the 1860s, however, a lengthy investigation of lichen anatomy changed his mind. The green cells were strikingly similar to certain algae, and the colourless threads around them looked like those of a fungus. In 1866 the German botanist Anton de Bary had already wondered whether some jelly-like lichens might be algae that had been invaded by fungi. Schwendener went much further. At a meeting in 1867, and more forcefully in the two years that followed, he argued that lichens were not independent plants at all. Each was a fungus living as a parasite on algae."
+    },
+    {
+      "p": "C",
+      "isi": "The leading experts on lichens were appalled. William Nylander, a Finn based in Paris who was the foremost classifier of the group, attacked the theory in 1870, and he continued to oppose it for years. Professional pride was involved: if lichens were merely fungi, their study would cease to be a separate branch of science. But there was also a serious scientific objection. George Thwaites, who had studied lichens under the microscope in the 1840s, pointed out that parasites invariably weaken the tissues in which they settle, making them pale and sickly. The green cells in a lichen, by contrast, were always plump and in excellent health."
+    },
+    {
+      "p": "D",
+      "isi": "Bit by bit, the evidence mounted up. In 1873 the French botanist Edouard Bornet identified the algae present in 60 genera of lichens. A few years later, Ernst Stahl brought suitable fungi and algae together and succeeded in producing lichens from them. The argument about parasites was losing its force as well. In 1876 Albert Frank suggested that all cases of two species living together should be covered by one broad term, \"Symbiotismus\", which took no account of the role that each of them played. De Bary promoted the similar word \"symbiosis\" two years later. Textbooks adopted the dual theory, and by the early 1890s its remaining opponents were no longer taken seriously."
+    },
+    {
+      "p": "E",
+      "isi": "Even so, lichens proved remarkably reluctant to be assembled to order. The French biologist Gaston Bonnier claimed to have created many of them from separate partners, but others who tried to do the same were unsuccessful. In one later series of experiments, a complete lichen developed in just one of 800 flasks. It was the American Vernon Ahmadjian who first devised methods that worked consistently. He found that fungus and alga ignored each other when they were given a rich diet. They would unite only if nutrients were scarce, and it helped if they were slowly wetted and dried in turn. Even then, few of his specimens grew into fully mature lichens."
+    },
+    {
+      "p": "F",
+      "isi": "Meanwhile, a different problem had caught the attention of Trevor Goward, a self-taught naturalist in Canada. Two hair-like lichens that grow on trees in western North America are very much alike, but one is brown and was traditionally eaten by Indigenous peoples, while the other is yellowish and poisonous. In 2009 a genetic study showed that they contained the same fungus and the same alga. Goward proposed that the form of a lichen is not dictated by its fungus, but emerges from a series of \"decisions\" that the partners make as they develop. He also suspected that a third organism, probably a bacterium, was involved. Inspired by Goward's essays, Toby Spribille searched the genetic material of both lichens again, and in 2016 his team announced that there was indeed another partner. It was a yeast, a single-celled fungus from a quite different group. It was hidden in the lichen's outer skin, and was far more abundant in the poisonous type than in the edible one. The team suggested that it might play a part in making the poison, and found related yeasts in 52 genera of lichens."
+    },
+    {
+      "p": "G",
+      "isi": "Some reports claimed that 150 years of biology had been overturned, but other scientists were more cautious. In 2019 a team led by James Lendemer published a survey of 339 species from the mountains of the south-eastern United States. Yeasts of this type were detected in only nine of them. The authors accepted that small quantities might have been missed, but questioned whether the yeasts were essential even to the lichens in which they had been found, and noted that they could be parasites that attack when conditions allow. In the same year, two researchers in Prague did find yeasts in another group of lichens, but not the kinds that had been reported before. What is now widely accepted is that a lichen is home to far more than two kinds of organism. Which of them are partners, and which are merely guests, remains to be settled."
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "petunjuk": "The passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–G from the list of headings. There are more headings than paragraphs, so you will not use all of them.",
+      "pilihan": [
+        "A compromise that satisfied both sides",
+        "Reasons for rejecting the new theory",
+        "A discovery confirmed by every later study",
+        "An unexpected find in a pair of lookalikes",
+        "How the doubters gradually lost ground",
+        "The commercial value of a scientific error",
+        "A radical idea about what lichens really are",
+        "Uncertainty over how widespread a newcomer is",
+        "The difficulty of making lichens artificially"
+      ]
+    },
+    {
+      "id": "b",
+      "petunjuk": "Look at the following statements and the list of people. Match each statement with the correct person. There are more people than statements, so you will not need all of them.",
+      "pilihan": [
+        "Vernon Ahmadjian",
+        "Albert Frank",
+        "Trevor Goward",
+        "James Lendemer",
+        "William Nylander",
+        "Simon Schwendener",
+        "Toby Spribille",
+        "George Thwaites"
+      ]
+    },
+    {
+      "id": "c",
+      "petunjuk": "Choose TWO correct answers."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph B",
+      "jawab": [
+        "A radical idea about what lichens really are"
+      ],
+      "bukti": {
+        "p": "B",
+        "kutip": "he argued that lichens were not independent plants at all. Each was a fungus living as a parasite on algae."
+      },
+      "bahas": {
+        "id": "Paragraf B memuat gagasan Schwendener bahwa lumut kerak bukan tumbuhan mandiri, melainkan jamur yang hidup pada alga. Penolakan terhadap gagasan itu baru dibahas di paragraf C.",
+        "en": "Paragraph B presents Schwendener's idea that lichens are not independent plants but fungi living on algae. The reaction against it comes only in paragraph C."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph C",
+      "jawab": [
+        "Reasons for rejecting the new theory"
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "But there was also a serious scientific objection."
+      },
+      "bahas": {
+        "id": "Paragraf C memberi dua alasan penolakan: kebanggaan profesi dan keberatan ilmiah bahwa parasit seharusnya merusak inangnya. Perubahan pendapat baru terjadi di paragraf D.",
+        "en": "Paragraph C gives two reasons for the opposition: professional pride and the scientific point that parasites should harm their hosts. Opinion begins to change only in paragraph D."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph D",
+      "jawab": [
+        "How the doubters gradually lost ground"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "Textbooks adopted the dual theory, and by the early 1890s its remaining opponents were no longer taken seriously."
+      },
+      "bahas": {
+        "id": "Bukti bertambah sedikit demi sedikit sampai para penentang tidak lagi dianggap. Ini bukan kompromi, karena satu pihak menang.",
+        "en": "Evidence built up until the opponents were no longer taken seriously. This was not a compromise, because one side won."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph E",
+      "jawab": [
+        "The difficulty of making lichens artificially"
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "Even so, lichens proved remarkably reluctant to be assembled to order."
+      },
+      "bahas": {
+        "id": "Paragraf E membahas sulitnya menyatukan jamur dan alga di laboratorium, misalnya hanya satu dari 800 labu yang berhasil. Percobaan Stahl di paragraf D hanya satu dari beberapa bukti.",
+        "en": "Paragraph E is about how hard it is to unite fungus and alga in the laboratory, with success in only one of 800 flasks. Stahl's work in paragraph D is just one of several pieces of evidence."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph F",
+      "jawab": [
+        "An unexpected find in a pair of lookalikes"
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "in 2016 his team announced that there was indeed another partner"
+      },
+      "bahas": {
+        "id": "Dua lumut kerak yang sangat mirip ternyata menyimpan ragi yang tidak diduga. Goward pun mengira organisme ketiga itu bakteri.",
+        "en": "Two very similar lichens turned out to contain a yeast that nobody had expected. Even Goward had thought that the third organism was a bacterium."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "heading",
+      "kelompok": "a",
+      "tanya": "Paragraph G",
+      "jawab": [
+        "Uncertainty over how widespread a newcomer is"
+      ],
+      "bukti": {
+        "p": "G",
+        "kutip": "Yeasts of this type were detected in only nine of them."
+      },
+      "bahas": {
+        "id": "Paragraf G mempertanyakan seberapa umum ragi itu, karena hanya ditemukan pada sembilan dari 339 spesies. Jadi temuan 2016 tidak dibenarkan oleh semua penelitian berikutnya.",
+        "en": "Paragraph G asks how common the yeasts are, since they were detected in only nine of 339 species. The 2016 discovery was therefore not confirmed by every later study."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "The way living things share their lives should be named without reference to what each one does.",
+      "jawab": [
+        "Albert Frank"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "which took no account of the role that each of them played"
+      },
+      "bahas": {
+        "id": "Frank mengusulkan satu istilah luas yang tidak memperhitungkan peran masing-masing makhluk. Schwendener justru menetapkan peran: jamur sebagai parasit.",
+        "en": "Frank proposed a broad term that ignored the role of each species. Schwendener, on the other hand, gave the fungus a definite role as a parasite."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "The algae in lichens show none of the damage that would be expected if a fungus were living off them.",
+      "jawab": [
+        "George Thwaites"
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "The green cells in a lichen, by contrast, were always plump and in excellent health."
+      },
+      "bahas": {
+        "id": "Thwaites berkata parasit selalu melemahkan inangnya, padahal sel hijau lumut kerak selalu sehat. Nylander juga menentang teori itu, tetapi alasan ini tidak disebut berasal darinya.",
+        "en": "Thwaites said that parasites always weaken their hosts, yet the green cells were healthy. Nylander also opposed the theory, but the passage does not link this argument with him."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "Lichen partners will join together only when little food is available.",
+      "jawab": [
+        "Vernon Ahmadjian"
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "They would unite only if nutrients were scarce"
+      },
+      "bahas": {
+        "id": "Ahmadjian menemukan bahwa jamur dan alga hanya bersatu bila zat makanannya sedikit.",
+        "en": "Ahmadjian found that fungus and alga united only when nutrients were scarce."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "More than one partner helps to determine the shape that a lichen takes.",
+      "jawab": [
+        "Trevor Goward"
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "Goward proposed that the form of a lichen is not dictated by its fungus, but emerges from a series of \"decisions\" that the partners make as they develop."
+      },
+      "bahas": {
+        "id": "Menurut Goward, bentuk lumut kerak lahir dari \"keputusan\" para mitra selama tumbuh, bukan dari jamurnya saja. Spribille menemukan raginya, tetapi gagasan tentang bentuk ini milik Goward.",
+        "en": "Goward thought that form emerges from decisions made by the partners, not from the fungus alone. Spribille found the yeast, but this idea about form is Goward's."
+      }
+    },
+    {
+      "id": 11,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "A recently identified organism may not be necessary to the lichens that contain it.",
+      "jawab": [
+        "James Lendemer"
+      ],
+      "bukti": {
+        "p": "G",
+        "kutip": "questioned whether the yeasts were essential even to the lichens in which they had been found"
+      },
+      "bahas": {
+        "id": "Tim Lendemer meragukan bahwa ragi itu mutlak diperlukan, bahkan oleh lumut kerak yang memuatnya. Spribille justru mengumumkannya sebagai mitra lain.",
+        "en": "Lendemer's team doubted that the yeasts were essential, even to the lichens that contained them. Spribille had presented the yeast as another partner."
+      }
+    },
+    {
+      "id": 12,
+      "jenis": "pilihan",
+      "kelompok": "c",
+      "pilih": 2,
+      "tanya": "Which TWO facts about the yeast found by Spribille's team are given in paragraph F?",
+      "jawab": [
+        "It was present in larger amounts in the lichen that is not safe to eat.",
+        "It is located in the surface layer of the lichen."
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "It was hidden in the lichen's outer skin, and was far more abundant in the poisonous type than in the edible one."
+      },
+      "bahas": {
+        "id": "Ragi itu berada di kulit luar dan jauh lebih banyak pada jenis yang beracun. Perannya dalam membuat racun baru dugaan, kelompok jamurnya berbeda, dan Goward menduga bakteri.",
+        "en": "The yeast was in the outer skin and was far more abundant in the poisonous type. Its role in making the poison was only suggested, it comes from a different group of fungi, and Goward had expected a bacterium."
+      },
+      "pilihan": [
+        "It was present in larger amounts in the lichen that is not safe to eat.",
+        "It belongs to the same group of fungi as the lichen's main fungus.",
+        "It is located in the surface layer of the lichen.",
+        "It has been shown to produce the poison by itself.",
+        "It is the kind of organism that Goward had expected."
+      ]
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-26",
+    "cocok": true,
+    "sidik": "6cf3f9612161e026"
+  }
+}

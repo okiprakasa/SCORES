@@ -1,0 +1,282 @@
+{
+  "skema": 1,
+  "id": "ielts-ac-r-015",
+  "tes": [
+    "ielts-ac"
+  ],
+  "bagian": "reading",
+  "judul": "The Changing Fortunes of Nostalgia",
+  "tingkat": 4,
+  "menit": 20,
+  "status": "tayang",
+  "sumber": [
+    "https://bps.org.uk/psychologist/nostalgia-cowbells-meaning-life",
+    "https://www.soton.ac.uk/~crsi/Sedikides%20&%20Wildschut,%202019,%20ERSP.pdf",
+    "https://dicopolhis.univ-lemans.fr/en/dictionary/n/nostalgia.html",
+    "https://theconversation.com/the-psychological-benefits-and-trappings-of-nostalgia-77766",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7492671/",
+    "https://dornsife.usc.edu/news/stories/unhappiness-triggers-nostalgia/"
+  ],
+  "teks": [
+    {
+      "p": "A",
+      "isi": "Few emotions have had a stranger career than nostalgia. It entered the language in 1688 as the name of an illness, when Johannes Hofer, a medical student at Basel, joined the Greek words for \"return\" and \"pain\" to describe what was happening to Swiss people living far from home, among them soldiers in the service of foreign rulers. They wept, could not sleep, lost their appetite and complained of an irregular heartbeat. Hofer believed that the trouble lay in the brain, where traces of the homeland were kept in constant motion. Modern readers tend to smile at this. They would do better to admire it. The misery he recorded was genuine, and with the limited knowledge of his day he made an honest attempt to account for it."
+    },
+    {
+      "p": "B",
+      "isi": "His successors were less careful. In the early eighteenth century the naturalist Johann Jakob Scheuchzer suggested that men raised high in the Alps were suffering from the heavier air of the plains on which they had been sent to fight. Some army doctors put the blame on cowbells, whose endless clanging was supposed to have damaged Swiss ears and brains. What such theories had in common was the convenient belief that nostalgia was somebody else's problem. That belief became difficult to maintain in the 1790s, when large numbers of newly recruited French soldiers fell into silence, refused food and died without any cause that their doctors could see."
+    },
+    {
+      "p": "C",
+      "isi": "In the nineteenth century the diagnosis moved from the nerves to the mood, and nostalgia came to be treated as a variety of melancholy. Doctors never agreed on a definition, but they did agree that something should be done. French officers were advised to create a family atmosphere in their units, and in colonial Algeria churches were given towers that would remind settlers of the villages they had left. As the century went on, the illness gradually disappeared from medical reports. Physicians of the time gave much of the credit to railways and steamships, which had made people used to travelling. I am not convinced. Young recruits did not stop grieving because a train could take them home; it is far more likely that medicine had simply lost interest in the word."
+    },
+    {
+      "p": "D",
+      "isi": "Even without its status as a disease, nostalgia kept its bad name, and well into the twentieth century psychoanalysts were still describing it as a failure to let go. The sociologist Fred Davis helped to change this in 1979, when he showed that people connected words such as \"warm\" and \"childhood\" with nostalgia far more readily than with homesickness. In 1995 the psychologist Krystine Batcho published a questionnaire on which people rate how much they miss things from their past, from pets to someone they once loved. She also separates longing for one's own past from longing for an era that one may never have known, a feeling that often goes together with deep discontent with the present. This distinction deserves far more attention than it gets, for a politician who promises to restore a golden age is not offering the same thing as an old family photograph."
+    },
+    {
+      "p": "E",
+      "isi": "The strongest case for the defence has come from Constantine Sedikides, Tim Wildschut and their colleagues at the University of Southampton. In studies published from 2006 onwards, volunteers who wrote about a nostalgic event reported better spirits, higher self-esteem and more secure ties with other people than those who wrote about an ordinary one. Their stories often included loss and disappointment, but the good usually outweighed the bad. Volunteers who had been led to believe that they were lonely also missed the past more. From this the team draws a bold conclusion about history. Generations of physicians, seeing that unhappy people were nostalgic, assumed that nostalgia had made them unhappy, when it could equally have been their way of coping. As a criticism of the old doctors, this seems to me almost impossible to answer."
+    },
+    {
+      "p": "F",
+      "isi": "As a description of ordinary life, it is less secure. The Southampton researchers have themselves acknowledged that relying largely on British undergraduates limits what can be said about older people. A more serious difficulty is that volunteers are usually asked for the most nostalgic experience they can remember, which is hardly the kind that drifts into the mind on a wet Tuesday. When David Newman and his colleagues in the United States had students complete a questionnaire every evening for two weeks, the picture was darker. On days when they felt more nostalgic, students tended to feel worse, and nostalgia made the effects of loneliness appear stronger, not weaker. Diaries, admittedly, cannot establish what causes what. Nor do they overturn the laboratory results. A cherished memory that is called up on purpose and a pang that arrives uninvited are different events, and there is no reason why both sets of findings should not be sound."
+    },
+    {
+      "p": "G",
+      "isi": "Where does this leave us? Nostalgia is not a disease, but we should be equally slow to turn it into a medicine. Articles that urge the lonely to cure themselves with old songs have run well ahead of the evidence. The lesson I take from the past three centuries is a more modest one. An age that explained behaviour through the body found a disease of the nerves; ours, which is devoted to well-being, has found a source of strength. Each has seen, at least in part, what it was looking for."
+    }
+  ],
+  "kelompok": [
+    {
+      "id": "a",
+      "petunjuk": "Do the following statements agree with the views of the writer? Choose YES if the statement agrees with the views of the writer, NO if it contradicts them, or NOT GIVEN if it is impossible to say what the writer thinks about this."
+    },
+    {
+      "id": "b",
+      "petunjuk": "Look at the following statements and the list of periods. Match each statement with the correct period. NB You may use any period more than once.",
+      "pilihan": [
+        "the seventeenth and eighteenth centuries",
+        "the nineteenth century",
+        "the period since 1970"
+      ]
+    },
+    {
+      "id": "c",
+      "petunjuk": "Choose TWO correct answers."
+    }
+  ],
+  "soal": [
+    {
+      "id": 1,
+      "jenis": "ynng",
+      "kelompok": "a",
+      "tanya": "Hofer's account of nostalgia deserves more respect than it is usually given today.",
+      "jawab": [
+        "YES"
+      ],
+      "bukti": {
+        "p": "A",
+        "kutip": "They would do better to admire it."
+      },
+      "bahas": {
+        "id": "Pembaca masa kini cenderung menertawakan Hofer, tetapi menurut penulis ia lebih pantas dikagumi karena berusaha jujur menjelaskan penderitaan yang nyata.",
+        "en": "Modern readers tend to smile at Hofer, but the writer says they should admire him, because he made an honest attempt to explain real suffering."
+      }
+    },
+    {
+      "id": 2,
+      "jenis": "ynng",
+      "kelompok": "a",
+      "tanya": "Better transport was the main reason why doctors stopped reporting cases of nostalgia.",
+      "jawab": [
+        "NO"
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "it is far more likely that medicine had simply lost interest in the word"
+      },
+      "bahas": {
+        "id": "Itu pendapat para dokter masa itu, dan penulis tidak yakin. Menurutnya dunia kedokteran hanya kehilangan minat pada istilah itu.",
+        "en": "That was the opinion of physicians at the time, and the writer is not convinced. In the writer's view, medicine had simply lost interest in the term."
+      }
+    },
+    {
+      "id": 3,
+      "jenis": "ynng",
+      "kelompok": "a",
+      "tanya": "Batcho's questionnaire measures nostalgia more accurately than those designed by other psychologists.",
+      "jawab": [
+        "NOT GIVEN"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "In 1995 the psychologist Krystine Batcho published a questionnaire on which people rate how much they miss things from their past"
+      },
+      "bahas": {
+        "id": "Penulis menjelaskan isi kuesioner Batcho, tetapi tidak membandingkannya dengan kuesioner lain. Yang dipuji adalah pembedaan dua jenis nostalgia, bukan ketepatan alat ukurnya.",
+        "en": "The writer describes the questionnaire but never compares it with others. What is praised is the distinction between two kinds of nostalgia, not the accuracy of the measure."
+      }
+    },
+    {
+      "id": 4,
+      "jenis": "ynng",
+      "kelompok": "a",
+      "tanya": "The Southampton team makes a convincing case that earlier doctors may have confused a response to unhappiness with its cause.",
+      "jawab": [
+        "YES"
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "As a criticism of the old doctors, this seems to me almost impossible to answer."
+      },
+      "bahas": {
+        "id": "\"Almost impossible to answer\" berarti kritik itu sulit dibantah. Keraguan penulis di paragraf F menyangkut kehidupan sehari-hari, bukan kritik terhadap para dokter.",
+        "en": "\"Almost impossible to answer\" means that the criticism is very hard to dispute. The doubts in paragraph F concern ordinary life, not this criticism of the doctors."
+      }
+    },
+    {
+      "id": 5,
+      "jenis": "ynng",
+      "kelompok": "a",
+      "tanya": "If the results of the diary studies are correct, those of the laboratory studies must be wrong.",
+      "jawab": [
+        "NO"
+      ],
+      "bukti": {
+        "p": "F",
+        "kutip": "there is no reason why both sets of findings should not be sound"
+      },
+      "bahas": {
+        "id": "Menurut penulis kedua hasil bisa sama-sama benar, karena kenangan yang sengaja dipanggil berbeda dari rasa rindu yang datang sendiri.",
+        "en": "The writer thinks both can be right, because a memory recalled on purpose is different from a feeling that arrives uninvited."
+      }
+    },
+    {
+      "id": 6,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "Those in command were encouraged to make life in the army feel more like life at home.",
+      "jawab": [
+        "the nineteenth century"
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "French officers were advised to create a family atmosphere in their units"
+      },
+      "bahas": {
+        "id": "Nasihat kepada perwira Prancis untuk menciptakan suasana keluarga dibahas dalam paragraf tentang abad ke-19. Kematian prajurit pada 1790-an terjadi sebelum itu.",
+        "en": "The advice to French officers belongs to the paragraph on the nineteenth century. The deaths of recruits in the 1790s came earlier."
+      }
+    },
+    {
+      "id": 7,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "Evidence was produced that nostalgia is not the same thing as missing home.",
+      "jawab": [
+        "the period since 1970"
+      ],
+      "bukti": {
+        "p": "D",
+        "kutip": "he showed that people connected words such as \"warm\" and \"childhood\" with nostalgia far more readily than with homesickness"
+      },
+      "bahas": {
+        "id": "Fred Davis menunjukkan perbedaan nostalgia dan rindu rumah pada 1979. Hofer pada 1688 justru memakai istilah itu untuk orang yang rindu tanah air.",
+        "en": "Fred Davis showed the difference between nostalgia and homesickness in 1979. Hofer in 1688 used the word for people who were longing for home."
+      }
+    },
+    {
+      "id": 8,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "People were thought to fall ill because they had moved to lower ground.",
+      "jawab": [
+        "the seventeenth and eighteenth centuries"
+      ],
+      "bukti": {
+        "p": "B",
+        "kutip": "men raised high in the Alps were suffering from the heavier air of the plains on which they had been sent to fight"
+      },
+      "bahas": {
+        "id": "Scheuchzer, pada awal abad ke-18, menyalahkan udara dataran rendah yang lebih berat bagi orang dari pegunungan.",
+        "en": "In the early eighteenth century Scheuchzer blamed the heavier air of the plains, which affected men from the mountains."
+      }
+    },
+    {
+      "id": 9,
+      "jenis": "cocok",
+      "kelompok": "b",
+      "tanya": "Being accustomed to journeys was believed to protect people from nostalgia.",
+      "jawab": [
+        "the nineteenth century"
+      ],
+      "bukti": {
+        "p": "C",
+        "kutip": "Physicians of the time gave much of the credit to railways and steamships, which had made people used to travelling."
+      },
+      "bahas": {
+        "id": "Para dokter abad ke-19 menganggap kereta api dan kapal uap membuat orang terbiasa bepergian sehingga penyakit itu berkurang.",
+        "en": "Nineteenth-century physicians believed that railways and steamships had made people used to travelling and so reduced the illness."
+      }
+    },
+    {
+      "id": 10,
+      "jenis": "pilihan",
+      "kelompok": "c",
+      "pilih": 2,
+      "tanya": "Which TWO findings of the Southampton researchers are mentioned in paragraph E?",
+      "pilihan": [
+        "Nostalgic stories rarely contained any unpleasant experiences.",
+        "Being made to feel lonely increased the desire for the past.",
+        "Remembering an ordinary event was just as good for the mood.",
+        "Writing about nostalgic events improved the way people saw themselves.",
+        "Volunteers who were nostalgic became less interested in other people."
+      ],
+      "jawab": [
+        "Being made to feel lonely increased the desire for the past.",
+        "Writing about nostalgic events improved the way people saw themselves."
+      ],
+      "bukti": {
+        "p": "E",
+        "kutip": "Volunteers who had been led to believe that they were lonely also missed the past more."
+      },
+      "bahas": {
+        "id": "Relawan yang dibuat merasa kesepian lebih merindukan masa lalu, dan menulis tentang peristiwa nostalgia menaikkan harga diri. Kisah mereka sering memuat kehilangan, dan peristiwa biasa memberi hasil yang lebih rendah.",
+        "en": "Volunteers who were led to feel lonely missed the past more, and writing about a nostalgic event raised self-esteem. Their stories often did include loss, and ordinary events had a weaker effect."
+      }
+    },
+    {
+      "id": 11,
+      "jenis": "pilihan",
+      "kelompok": "c",
+      "pilih": 2,
+      "tanya": "With which TWO of the following statements would the writer of the passage agree?",
+      "pilihan": [
+        "Lonely people should be advised to spend time on nostalgic memories.",
+        "The Southampton researchers have failed to admit any weakness in their work.",
+        "Laboratory studies tend to examine memories that are not typical.",
+        "Diary studies have proved that nostalgia makes people unhappy.",
+        "Ideas about nostalgia reflect the concerns of the time in which they arise."
+      ],
+      "jawab": [
+        "Laboratory studies tend to examine memories that are not typical.",
+        "Ideas about nostalgia reflect the concerns of the time in which they arise."
+      ],
+      "bukti": {
+        "p": "G",
+        "kutip": "Each has seen, at least in part, what it was looking for."
+      },
+      "bahas": {
+        "id": "Di paragraf F penulis berkata kenangan paling nostalgik bukan jenis yang muncul sehari-hari, dan di paragraf G setiap zaman menemukan apa yang dicarinya. Penulis menolak nostalgia sebagai obat, dan menyebut para peneliti Southampton mengakui sendiri keterbatasannya.",
+        "en": "Paragraph F says that the most nostalgic memories are not the everyday kind, and paragraph G says that each age saw what it was looking for. The writer rejects nostalgia as a cure, and notes that the Southampton team acknowledged a limitation themselves."
+      }
+    }
+  ],
+  "tinjau": {
+    "oleh": "penguji-buta",
+    "tanggal": "2026-12-26",
+    "cocok": true,
+    "sidik": "f5364e7a0818630c"
+  }
+}

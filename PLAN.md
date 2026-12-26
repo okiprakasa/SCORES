@@ -40,7 +40,7 @@ Yang hanya bisa diselesaikan pemilik, dari yang terpenting. Kirim hasilnya ke Cl
    | IELTS | Writing Task 2 | 24 | 40 |
    | IELTS | Speaking (set) | 20 | 30 |
    | IELTS Academic | Writing Task 1 | 16 | 24 |
-   | IELTS Academic | Reading (bacaan) | 12 | 24 |
+   | IELTS Academic | Reading (bacaan) | 16 | 24 |
    | IELTS | Listening (set 4 bagian) | 3 | 6 |
    | TOEFL iBT | Email dan Academic Discussion | 20 + 20 | 30 + 30 |
    | TOEFL iBT | Interview (set) | 20 | 30 |
