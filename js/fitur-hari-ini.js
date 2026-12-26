@@ -7,6 +7,7 @@ import { butir } from './komponen.js';
 import { siapkanLuring } from './konten.js';
 import { duniaBelajar } from './panggung.js';
 import { kartuPasang } from './pasang.js';
+import { lebihPanjang } from './rencana.js';
 import { rayakan } from './raya.js';
 import { setelan, tesKini, ubahSetelan, ubahTes } from './setelan.js';
 import { bahasa, t } from './teks.js';
@@ -49,6 +50,7 @@ export async function tampil(isi) {
       kartuPasang({ tutup: true })),
     h('div', { class: 'daftar' },
       tugas.length > 0 && h('div', { class: 'baris' }, h('h2', { class: 'tumbuh' }, t('hariIni.tugas')), h('span', { class: 'kecil redup angka' }, t('umum.menit', { n: total }))),
+      lebihPanjang(rencana, setelan().menit) && h('p', { class: 'kecil redup' }, t('hariIni.panjang'), ' ', h('a', { href: '#/setelan' }, t('hariIni.aturPanjang'))),
       h('div', { class: 'daftar' }, tugas.map((x) => butir({ href: `#/${jalurTugas(x)}`, bagian: x.bagian || x.jenis, gambar: x.bagian || x.jenis, judul: namaTugas(t, x), ket: x.jenis === 'buku' ? t(`bagian.${x.bagian}`) : judul[x.paket] || '', kanan: t('umum.menit', { n: x.menit }), selesai: x.selesai }))),
       !berikut && tugas.length > 0 && h('a', { class: 'tombol', href: '#/latihan' }, t('hariIni.tambah')),
       saran && h('section', { class: 'kartu' }, h('h2', {}, t('hariIni.saran')), h('p', {}, t('hariIni.saranJelas', { bagian: saran.map((b) => t(`bagian.${b}`)).join(', ') })),

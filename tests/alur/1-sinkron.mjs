@@ -164,6 +164,33 @@ export default ({ uji, pastikan, siapkan }) => {
     pastikan(/"ibt"/.test(awan.data.get('users/dewi/meta/setelan')?.j), 'rencana tidak tersimpan di akun');
   }, { server });
 
+  uji('salah pilih akun: isian awal menyebut akunnya dan bisa ganti akun', async ({ pg, ctx, alamat }) => {
+    const awan = buatFirestore();
+    await pasangFirebase(ctx, awan);
+    const pilihAkun = async (uid) => { await pg.getByRole('button', { name: 'Masuk dengan Google' }).waitFor(); await pg.evaluate((u) => { window.__akun = u; }, uid); await pg.getByRole('button', { name: 'Masuk dengan Google' }).click(); };
+    const panjang = 'nama.yang.sangat.panjang.sekali.untuk.diuji';
+    await pg.goto(alamat); await pilihAkun(panjang);
+    await pg.getByRole('heading', { name: 'Satu langkah lagi' }).waitFor();
+    await pg.getByText(`${panjang}@contoh.test`).waitFor();
+    pastikan(await pg.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'email panjang membuat layar meluber');
+    pastikan(await pg.getByText(`${panjang}@contoh.test`).evaluate((e) => e.scrollWidth <= e.clientWidth), 'email panjang tertutup tombol Ganti akun');
+    // dibuka saat Google tidak terjangkau: muncul sendiri setelah internet kembali
+    const putus = (r) => r.abort();
+    await ctx.route('**/firebase-auth.js', putus);
+    await pg.reload();
+    await pg.getByRole('heading', { name: 'Satu langkah lagi' }).waitFor();
+    await pg.waitForTimeout(500);
+    pastikan(await pg.getByRole('button', { name: 'Ganti akun' }).count() === 0, 'Google masih termuat, uji luring tidak berarti');
+    await ctx.unroute('**/firebase-auth.js', putus);
+    await pg.evaluate(() => dispatchEvent(new Event('online')));
+    await pg.getByRole('button', { name: 'Ganti akun' }).click();
+    await pg.getByText('Hanya untuk email yang didaftarkan').waitFor();
+    const benar = 'oki';
+    await pilihAkun(benar);
+    await pg.getByText(`${benar}@contoh.test`).waitFor();
+    pastikan(await pg.getByLabel('Nama panggilan').inputValue() === benar, 'nama akun sebelumnya terbawa');
+  }, { server });
+
   uji('semua layar terkunci sebelum masuk, data lama tetap aman', async ({ pg, ctx, alamat }) => {
     const awan = buatFirestore();
     awan.ditolak = true;

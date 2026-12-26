@@ -1,4 +1,4 @@
-import { beruntun, jatahMinggu, paketBerikut, pilihBagian, rencanaDepan, rencanaHari, saranLemah, susunInti } from '../../js/rencana.js';
+import { beruntun, jatahMinggu, lebihPanjang, paketBerikut, pilihBagian, rencanaDepan, rencanaHari, saranLemah, susunInti } from '../../js/rencana.js';
 import { KODE_TES, bagianTes } from '../../js/format-tes.js';
 import { geser } from '../../js/util.js';
 
@@ -24,6 +24,10 @@ export default ({ sama, benar }) => {
   const ITP = ['listening', 'structure', 'reading'].flatMap((x) => [...Array(6)].map((_, i) => P(`${x}-${i}`, x, 'latihan', 'itp')));
   const lamaItp = rencanaDepan({ hari: SENIN, tes: 'itp', lemah: [], paket: ITP, kata: 5, salah: 3 }, 14).filter((r) => !r.panjang).map((r) => r.tugas.reduce((a, t) => a + t.menit, 0));
   benar('hari biasa TOEFL ITP tetap terisi walaupun ada kata dan Buku Kesalahan', lamaItp.every((n) => n >= 27 && n <= 34.5), lamaItp.join());
+  // penjelasan hari panjang di Hari Ini hanya muncul bila tugasnya memang lebih banyak
+  benar('hari panjang dengan Task 2 penuh dijelaskan', depan.filter((r) => r.panjang && r.tugas.some((t) => t.jenis === 'task2' && !t.langkah)).every((r) => lebihPanjang(r, 30)));
+  benar('hari biasa tidak disebut hari panjang', depan.filter((r) => !r.panjang).every((r) => !lebihPanjang(r, 30)));
+  benar('hari panjang yang tugasnya sama banyak tidak disebut lebih banyak', !lebihPanjang(rencanaHari({ hari: geser(SENIN, 5), tes: 'ielts-ac', lemah: [], menit: 45, menitPanjang: 60, paket: IELTS.filter((p) => p.bagian === 'speaking').slice(0, 2) }), 45));
   sama('masukan sama, hasil sama', JSON.stringify(rencanaDepan(masuk, 20)), JSON.stringify(rencanaDepan(structuredClone(masuk), 20)));
 
   // hari yang terlewat tidak menumpuk

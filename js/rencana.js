@@ -85,6 +85,8 @@ export function susunInti({ tes, bagian, jatah, kerja, paket, ulang = [] }) {
   return tugas.map(({ langkah, ref, paket: p, ...t }) => ({ ...t, ...(p && { paket: p }), ...(langkah && { langkah }), ...(ref && { ref }) }));
 }
 
+/** Rencana ini benar-benar lebih panjang dari hari biasa? Hari biasa paling banyak menit x 1,15 (susunInti). */
+export const lebihPanjang = (r, menit) => r.panjang && r.tugas.reduce((a, x) => a + x.menit, 0) > menit * 1.15;
 export const kunciTugas = (t) => [t.jenis, t.langkah || '', t.paket || t.bagian || ''].join(':');
 
 /** Rencana satu hari. kata dan salah: jumlah kartu dan kesalahan yang siap diulang (0 berarti bloknya tidak ada). */

@@ -3,6 +3,19 @@ import { LAYAR } from '../daftar-layar.mjs';
 import { bukaLayar } from '../layar.mjs';
 
 export default ({ uji, pastikan, siapkan }) => {
+  uji('Hari Ini menjelaskan hari panjang, dan hanya di hari itu', async ({ pg, alamat }) => {
+    await siapkan(pg, alamat);
+    const atur = async (panjang) => {
+      await pg.evaluate(async (ya) => { const { ubahSetelan } = await import('./js/setelan.js'); const kini = new Date().getDay(); await ubahSetelan({ hariPanjang: ya ? kini : (kini + 3) % 7 }); }, panjang);
+      await pg.goto('about:blank'); await pg.goto(`${alamat}#/hari-ini`);
+      await pg.getByRole('heading', { name: 'Tugas hari ini' }).waitFor();
+      return pg.getByText('Hari ini hari belajar panjang').count();
+    };
+    pastikan(await atur(true) === 1, 'hari panjang tidak dijelaskan');
+    pastikan(await atur(false) === 0, 'penjelasan hari panjang muncul di hari biasa');
+    pastikan(await pg.getByText('tersimpan sendiri di perangkat ini').count() === 0, 'progres disebut hanya tersimpan di perangkat');
+  });
+
   uji('isian awal sampai Hari Ini', async ({ pg, alamat }) => {
     await pg.goto(alamat);
     await pg.locator('main h1').waitFor();

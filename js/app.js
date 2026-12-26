@@ -6,7 +6,7 @@ import { $, ganti, h, tambah } from './util.js';
 import './pasang.js'; // tawaran pemasangan browser datang sekali, segera setelah halaman dibuka
 import * as sync from './sync.js';
 
-export const APP_VERSION = '1.7.0';
+export const APP_VERSION = '1.7.1';
 const MENU = [['hariIni', 'hari-ini'], ['latihan', 'latihan'], ['kata', 'kata'], ['kemajuan', 'kemajuan'], ['setelan', 'setelan']];
 /** Layar di luar menu bawah dan menu yang disorot saat layar itu terbuka. */
 const LAIN = { mulai: 'hari-ini', tulis: 'latihan', susun: 'latihan', bicara: 'latihan', soal: 'latihan', ulang: 'latihan', simulasi: 'latihan', nilai: 'latihan', kebiasaan: 'kemajuan' };

@@ -8,7 +8,7 @@ import { tombolPasang } from './pasang.js';
 import * as sync from './sync.js';
 import { tombolMasuk } from './tombol-masuk.js';
 import { bahasa, setBahasa, t } from './teks.js';
-import { ganti, h, tambah, tanggal, unduh } from './util.js';
+import { ganti, h, kabar, tambah, tanggal, unduh } from './util.js';
 
 const TARGET = { band: [5, 9, 0.5, 7], skala6: [3, 6, 0.5, 5], jumlah: [400, 670, 10, 550] };
 export function pilihanTarget(tes, kini) {
@@ -26,6 +26,24 @@ async function layarMasuk(isi) {
     h('div', { class: 'daftar' }, ...tombolMasuk({ kelas: 'besar penuh', ke: '#/hari-ini' }), h('p', { class: 'kecil redup' }, t('mulai.masukSiapa')),
       h('p', { class: 'kecil redup' }, t('mulai.setuju'), ' ', tautanDokumen('ketentuan'), ' ', t('mulai.dan'), ' ', tautanDokumen('privasi'), '.')),
     dataLama && h('div', { class: 'kartu' }, h('p', {}, t('mulai.dataLama')), tombolUnduh()), tombolPasang('penuh'));
+}
+/** Akun yang sedang masuk dan jalan keluarnya, supaya yang salah memilih akun tidak buntu di isian awal. */
+function akunIni() {
+  const wadah = h('div', { class: 'baris' });
+  const coba = () => sync.siapkan().then(() => {
+    const u = sync.akun();
+    if (!u) return;
+    ganti(wadah, h('p', { class: 'kecil redup tumbuh' }, t('mulai.sebagai', { email: u.email })), h('button', { type: 'button', class: 'tombol', onclick: async (e) => {
+      const tombol = e.currentTarget;
+      tombol.disabled = true;
+      const sisa = await sync.keluar().finally(() => { tombol.disabled = false; });
+      if (sisa) { kabar(t(sync.ditolak() ? 'setelan.tertahan' : 'setelan.belumTerkirim', { n: sisa }), { lama: 6000 }); return; }
+      history.replaceState(null, '', '#/mulai');
+      location.reload();
+    } }, t('setelan.gantiAkun')));
+  }, () => addEventListener('online', coba, { once: true })); // tanpa internet: isian awal tetap bisa dipakai
+  coba();
+  return wadah;
 }
 export async function tampil(isi) {
   if (await sync.terkunci()) { await layarMasuk(isi); return; }
@@ -51,7 +69,7 @@ export async function tampil(isi) {
     kepala(),
     h('h1', {}, t(masuk ? 'mulai.judulMasuk' : 'mulai.judul')),
     h('p', { class: 'redup' }, t(masuk ? 'mulai.sekaliSaja' : 'mulai.pengantar')),
-    !masuk && h('a', { class: 'tautan', href: '#/setelan' }, t('mulai.punyaData')),
+    masuk ? akunIni() : h('a', { class: 'tautan', href: '#/setelan' }, t('mulai.punyaData')),
     h('form', { class: 'daftar', novalidate: true, onsubmit: async (e) => {
       e.preventDefault();
       if (!data.nama.trim() || !data.tes) { galat.textContent = t(data.tes ? 'mulai.isiNama' : 'mulai.isiTes'); return; }

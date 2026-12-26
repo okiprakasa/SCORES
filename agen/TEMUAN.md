@@ -15,6 +15,7 @@ Jangan diajukan lagi tanpa bukti baru.
 
 | Tanggal | Fokus | Hasil |
 |---|---|---|
+| 2026-12-26 | mudah, tujuan | 3 perbaikan: isian awal menyebut akun yang masuk dan bisa ganti akun, hari panjang dijelaskan di Hari Ini, dan kalimat tempat penyimpanan progres dibetulkan. 2 dari peninjau: penjelasan hanya muncul bila tugasnya memang lebih banyak, dan tombol ganti akun muncul setelah internet kembali. Aturan Firestore yang terpasang sama dengan repo. 321 layar, 0 meluber, 0 galat, unduhan awal 85 KB, buka 1,9 detik. |
 | 2026-12-24 | mudah, latihan | 4 perbaikan: jawaban kata dan Buku Kesalahan yang salah pencet bisa dibatalkan, kartu bisa diketuk, dan jadwal muncul lagi terlihat. 1 dari peninjau: mundur dari hasil lalu keluar tidak lagi menghapus catatan belajar. |
 | 2026-12-24 | semua, Tahap 5 | 6 masalah diperbaiki: 5 dari peninjau (simulasi Structure gagal dibuka, layar Listening bisa mendahului audio, lama simulasi tidak sama, rencana ITP terlalu singkat, angka sumbu grafik), 1 alat (pemeriksa audio melewatkan kalimat). Paket satu set kini berkelompok di daftar Latihan. 321 layar, 0 meluber, 0 galat, unduhan awal 69 KB, buka 1,9 detik. |
 | 2026-12-24 | semua, Tahap 4 | 7 masalah diperbaiki: 5 dari peninjau (satu bagian yang mudah mendapat skor penuh, satu paket ditarik menggeser semua set simulasi, nada surat tidak ikut dinilai), 2 kemudahan (soal kosong bisa langsung dibuka dari dialog Selesai, tombol lanjut ke bagian berikutnya). Alat ukur dibagi rata, kini 37 detik. 0 meluber, unduhan awal 68 KB, buka 1,9 detik. |

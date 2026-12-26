@@ -143,7 +143,7 @@ Diperiksa 23 Desember 2026 dari dokumen resmi. Tautan sumbernya ada di `js/forma
 - Bila `js/firebase-config.js` kosong (salinan tanpa Firebase, juga sebagian besar uji), aplikasi berjalan penuh tanpa masuk dan data tersimpan di perangkat itu saja.
 - **Masuk wajib** (permintaan pemilik, 24 Desember 2026). Semua layar terkunci sampai masuk dengan email terdaftar. Setelah masuk, aplikasi tetap bisa dipakai tanpa internet, dan terkunci lagi bila sesinya berakhir. Kuncinya ada di aplikasi: berkas situs dan soal di GitHub Pages dan repo tetap terbuka bagi yang tahu alamatnya, sedangkan data pengguna dijaga aturan Firestore.
 - Layar pertama adalah masuk dengan Google. Akun yang sudah punya rencana langsung sampai di Hari Ini. Data lama di perangkat yang belum pernah masuk tidak dihapus, ikut ke akun saat masuk, dan bisa diunduh dari layar itu.
-- Akun baru mengisi sekali saja empat isian (nama panggilan sudah terisi dari akun Google): nama panggilan, tes, tanggal tes (boleh "belum ada"), target skor. Menit per hari (bawaan 30) dan hari panjang (bawaan Sabtu, 60 menit) sudah terisi dan bisa diubah.
+- Akun baru mengisi sekali saja empat isian (nama panggilan sudah terisi dari akun Google): nama panggilan, tes, tanggal tes (boleh "belum ada"), target skor. Menit per hari (bawaan 30) dan hari panjang (bawaan Sabtu, 60 menit) sudah terisi dan bisa diubah. Layar ini menyebut email yang sedang masuk dan menyediakan "Ganti akun".
 - Setiap akun hanya bisa membaca datanya sendiri. Satu-satunya pengecualian adalah hari beruntun di dalam kelompok (bagian 4.9).
 - Setelan memuat **Unduh data saya** (JSON), **Pulihkan dari berkas**, dan **Hapus akun dan semua data**. Pemulihan tidak menimpa data yang lebih baru di perangkat itu, dan rekaman suara tidak ikut.
 - Kartu **Progres dan akun** di bagian paling atas Setelan menunjukkan akun dan keadaan sinkronisasinya.
@@ -179,7 +179,7 @@ Rencana dihitung di perangkat tanpa AI. Masukan yang sama selalu menghasilkan re
 3. Bagian yang sama tidak muncul dua hari berturut-turut bila masih ada pilihan lain.
 4. Setelah ada paling sedikit tiga skor per bagian, bobot disarankan ulang dari jarak skor ke target. Pengguna yang menyetujui.
 
-**Tugas yang lebih panjang dari 20 menit** (Task 2 penuh, satu bacaan IELTS, simulasi) masuk ke hari panjang. Di hari biasa, Task 2 dipecah: kerangka dan pembuka di satu hari, isi dan penutup di hari Writing berikutnya.
+**Tugas yang lebih panjang dari 20 menit** (Task 2 penuh, satu bacaan IELTS, simulasi) masuk ke hari panjang. Di hari biasa, Task 2 dipecah: kerangka dan pembuka di satu hari, isi dan penutup di hari Writing berikutnya. Di hari panjang, Hari Ini menjelaskan mengapa tugasnya lebih banyak.
 
 **Menjelang tes:** 14 hari terakhir memuat simulasi per bagian. Dua hari terakhir hanya mengulang kata dan membaca catatan kesalahan.
 
