@@ -4,7 +4,7 @@ Berkas ini mengatur urutan. Isi fitur ada di `SPEC.md`. Keadaan terbaru: `node a
 
 ## Keadaan sekarang
 
-Per 24 Desember 2026, v1.3.1 tayang di https://okiprakasa.github.io/SCORES/. Semua fitur Tahap 0 sampai 5 sudah dibangun dan lolos uji di Chrome. Yang belum terbukti: pemakaian di HP asli.
+Per 26 Desember 2026, v1.7.0 tayang di https://okiprakasa.github.io/SCORES/. Semua fitur Tahap 0 sampai 5 sudah dibangun dan lolos uji di Chrome. Login Google di HP asli sudah berhasil. Yang belum terbukti: pemakaian lain di HP asli (audio, rekaman, terpasang, mode pesawat).
 
 | Tahap | Versi | Isi | Batas sasaran | Keadaan |
 |---|---|---|---|---|
@@ -27,8 +27,8 @@ Yang hanya bisa diselesaikan pemilik, dari yang terpenting. Kirim hasilnya ke Cl
 - [ ] **Isi tanggal tes yang pasti.** Untuk dua peserta, di Setelan aplikasi, bukan di repo. Rencana harian dihitung mundur dari tanggal itu.
 - [ ] **Pakai tiga hari berturut-turut.** Satu hari biasa seharusnya selesai dalam sekitar 30 menit. Catat lama sebenarnya dan bagian yang membingungkan. Menurut hitungan mesin paling lama 34 menit (`tests/logika/rencana.mjs`).
 - [ ] **Dengarkan audio.** 38 paket, sekitar 2,5 jam. Baru diperiksa mesin (SPEC 5.5). Mulai dari 12 paket IELTS Listening (sekitar 65 menit), lalu TOEFL iBT (18 menit), terakhir ITP. Sebutkan id paket yang sudah didengar dan yang janggal.
-- [x] **Pasang Firebase.** Selesai 24 Desember 2026: proyek `scores-belajar`, database Jakarta, login Google, alamat situs, dan daftar email. Menambah email: `node alat/izin.mjs tambah <email>`.
-- [ ] **Coba masuk dengan dua akun Google.** Sinkron antarperangkat dan kelompok sejauh ini baru lolos dengan Firebase tiruan dan emulator. Coba juga satu email yang tidak didaftarkan: harus ditolak. Sejak masuk diwajibkan, tanpa login tidak ada layar lain yang boleh terbuka.
+- [x] **Pasang Firebase.** Selesai 24 Desember 2026: proyek `scores-belajar`, database Jakarta, login Google, alamat situs, dan daftar email. Menambah email: `node alat/izin.mjs tambah <email>`. Sejak 26 Desember 2026 kunci web hanya diterima dari alamat SCORES dan jendela login Firebase, dan hanya untuk tiga API; login dari `localhost` ikut ditolak.
+- [ ] **Coba masuk dengan dua akun Google.** Satu akun sudah berhasil masuk di komputer dan HP (26 Desember 2026, setelah kunci web dibatasi). Belum dicoba: akun kedua, latihan dari HP yang muncul di komputer, dan kelompok. Coba juga satu email yang tidak didaftarkan: harus ditolak. Sejak masuk diwajibkan, tanpa login tidak ada layar lain yang boleh terbuka.
 
 ## Berikutnya untuk Claude Code
 
