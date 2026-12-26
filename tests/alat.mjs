@@ -143,8 +143,10 @@ try {
   // pre-commit menolak kunci rahasia
   tulis('js/kunci.js', `export const k = 'sk_live_${randomBytes(24).toString('hex')}';\n`);
   g('add', 'js/kunci.js');
-  const kunci = jalan('git', ['commit', '-q', '-m', 'kunci']);
-  uji('pre-commit menolak kunci rahasia tanpa menampilkannya', kunci.kode !== 0 && /js\/kunci\.js:1/.test(kunci.teks) && !/sk_live_/.test(kunci.teks), kunci.teks);
+  for (const [tempat, actions] of [['komputer', ''], ['GitHub Actions', 'true']]) { // log Actions bisa dibaca siapa saja, jadi lokasinya disembunyikan di sana
+    const k = jalan('git', ['commit', '-q', '-m', 'kunci'], { env: { GITHUB_ACTIONS: actions } });
+    uji(`pre-commit menolak kunci rahasia tanpa menampilkannya: ${tempat}`, k.kode !== 0 && /1 rahasia ditemukan/.test(k.teks) && /js\/kunci\.js:1/.test(k.teks) === !actions && !/sk_live_/.test(k.teks), k.teks);
+  }
   g('reset', '-q', '--hard', 'origin/main');
 
   // rilis biasa
