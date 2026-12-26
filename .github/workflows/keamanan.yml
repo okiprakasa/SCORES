@@ -1,0 +1,12 @@
+# Mencari kunci rahasia di semua berkas dan riwayat git, di semua cabang. Di main, uji.yml juga menjalankannya sebelum menayangkan.
+name: Keamanan
+on: [push, pull_request]
+permissions: { contents: read }
+jobs:
+  rahasia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with: { fetch-depth: 0, persist-credentials: false }
+      - run: node alat/cek-rahasia.mjs

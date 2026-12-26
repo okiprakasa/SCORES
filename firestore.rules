@@ -23,6 +23,7 @@ service cloud.firestore {
         && request.resource.data.keys().hasAll(['j', 'u', 's'])
         && request.resource.data.u is int
         && request.resource.data.s == request.time
+        && request.resource.data.get('h', true) == true
         && (request.resource.data.j == null || (request.resource.data.j is string && request.resource.data.j.size() < 200000));
     }
 

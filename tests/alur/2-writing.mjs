@@ -132,13 +132,15 @@ export default ({ uji, pastikan, siapkan }) => {
     await pg.getByText('Skor akhir 7.0. Target 7.0 tercapai.').waitFor();
   });
   uji('hari yang terlewat tidak menumpuk dan tugas selesai tercentang', async ({ pg, alamat }) => {
-    const h = tanggal();
-    await siapkan(pg, alamat, { tes: 'ibt', lemah: ['writing'], isi: { kerja: [{ id: 'k1', tes: 'ibt', bagian: 'reading', jenis: 'buku', tgl: geser(h, -9), detik: 900 }] } });
-    const tugas = pg.locator('a.butir');
-    const n = await tugas.count();
-    pastikan(n >= 1 && n <= 6, `jumlah tugas janggal: ${n}`);
-    const menit = +(/\d+/.exec(await pg.locator('.baris .angka').first().innerText())[0]);
-    pastikan(menit <= 60, `rencana menumpuk: ${menit} menit`);
+    const h = tanggal(), kini = new Date(`${h}T12:00:00Z`).getUTCDay();
+    // Hari panjang boleh lebih banyak. Keduanya diperiksa setiap kali, supaya hasil uji tidak bergantung pada hari menjalankannya
+    for (const [hariPanjang, maksTugas, maksMenit] of [[(kini + 3) % 7, 6, 35], [kini, 8, 60]]) {
+      await siapkan(pg, alamat, { tes: 'ibt', lemah: ['writing'], setelan: { menit: 30, hariPanjang, menitPanjang: 60 }, isi: { kerja: [{ id: 'k1', tes: 'ibt', bagian: 'reading', jenis: 'buku', tgl: geser(h, -9), detik: 900 }] } });
+      const n = await pg.locator('a.butir').count();
+      pastikan(n >= 1 && n <= maksTugas, `jumlah tugas janggal: ${n} (paling banyak ${maksTugas})`);
+      const menit = +(/\d+/.exec(await pg.locator('.baris .angka').first().innerText())[0]);
+      pastikan(menit <= maksMenit, `rencana menumpuk: ${menit} menit (paling banyak ${maksMenit})`);
+    }
   });
   uji('tulisan dari perangkat lain tidak tertimpa', async ({ pg, alamat }) => {
     const draf = { id: 'dua-hp', tes: 'ielts-ac', bagian: 'writing', jenis: 'task2', paket: 'ielts-w2-004', judul: 'Household Food Waste', tgl: tanggal(), status: 'tulis', langkah: 'penuh', isi: 'Versi lama.', kerangka: {}, detik: 60, versi: [], hasil: [] };

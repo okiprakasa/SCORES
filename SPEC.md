@@ -585,6 +585,7 @@ Aturan Firestore:
 - Isi `privasi.html` harus sama dengan yang dilakukan kode. Setiap perubahan pada data yang disimpan, dikirim, atau dihapus ikut mengubah halaman itu beserta tanggal berlakunya.
 - Sebelum prompt pertama disalin, aplikasi mengingatkan bahwa isinya akan dibaca layanan AI pilihan pengguna, jadi jangan menulis data kantor atau data pribadi di latihan.
 - Tanpa analitik dan pelacak.
+- `alat/cek-rahasia.mjs` mencari kunci rahasia di berkas dan seluruh riwayat Git: sebelum commit, di `tests/uji.mjs`, dan di GitHub Actions. Hasil uji yang gagal menahan penayangan.
 
 ---
 
