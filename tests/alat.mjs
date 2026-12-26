@@ -1,5 +1,6 @@
 // Uji untuk alat kerja: larangan, soal, uji buta, hook, pre-push, dan rilis. Rilis dicoba di repo tiruan di folder sementara.
 import { execFileSync, spawnSync } from 'node:child_process';
+import { randomBytes } from 'node:crypto';
 import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
@@ -137,6 +138,13 @@ try {
   tulis('js/app.js', isi('js/app.js').replace('./teks.js', './tidak-ada.js'));
   g('commit', '-q', '-am', 'rusak');
   uji('pre-push menolak commit yang rusak', jalan('git', ['push', '-q', 'origin', 'main']).kode !== 0);
+  g('reset', '-q', '--hard', 'origin/main');
+
+  // pre-commit menolak kunci rahasia
+  tulis('js/kunci.js', `export const k = 'sk_live_${randomBytes(24).toString('hex')}';\n`);
+  g('add', 'js/kunci.js');
+  const kunci = jalan('git', ['commit', '-q', '-m', 'kunci']);
+  uji('pre-commit menolak kunci rahasia tanpa menampilkannya', kunci.kode !== 0 && /js\/kunci\.js:1/.test(kunci.teks) && !/sk_live_/.test(kunci.teks), kunci.teks);
   g('reset', '-q', '--hard', 'origin/main');
 
   // rilis biasa

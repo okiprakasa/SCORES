@@ -7,3 +7,15 @@ firebase.uji-*.json
 .claude/worktrees/
 .claude/temuan-keamanan.md
 .claude/izin-email.json
+
+# rahasia
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+*adminsdk*.json
+*service-account*.json

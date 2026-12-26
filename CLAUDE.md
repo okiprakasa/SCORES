@@ -75,6 +75,7 @@ Skill: `/lanjut-scores` (sampai di mana, apa lanjutannya, dan mencatat hasil dar
 ```bash
 npm --prefix tests install         # sekali saja
 node tests/cek-larangan.mjs        # Larangan dan Kaidah kode di atas
+node alat/cek-rahasia.mjs          # kunci rahasia di berkas dan riwayat git
 node tests/cek-modul.mjs           # impor, ASSETS, kunci teks ID/EN, versi
 node tests/cek-soal.mjs            # semua paket soal
 node tests/logika.mjs              # rencana, ulang, nilai, konversi, baca-hasil
@@ -86,6 +87,15 @@ python3 -m http.server 8080        # coba di komputer
 - Setiap kesalahan yang diperbaiki mendapat satu uji yang gagal sebelum perbaikan.
 - Rilis hanya lewat `node alat/rilis.mjs` (`/rilis-scores`): menaikkan `APP_VERSION` dan `VERSION`, menulis `js/riwayat.js` dua bahasa, menguji, commit `vX.Y.Z: ringkasan`, push ke `main`, dan memastikan tayang. Hook dan `pre-push` menolak push tanpa uji. Perubahan pada `firestore.rules` tidak ikut tayang lewat push: pasang dengan `node alat/izin.mjs pasang`, jangan disalin ke Console, karena daftar email di repo kosong.
 - Mulai 15 Februari 2027 sampai kedua tes selesai: hanya perbaikan dan tambahan soal. Fitur baru ditunda walaupun kecil.
+
+## Keamanan
+
+- Rahasia hanya di server atau `.env`. Jangan menaruhnya di kode, frontend, log, uji, dokumen, atau commit, dan jangan menampilkannya di chat.
+- SCORES tidak punya server sendiri, dan semua yang tayang terlihat oleh pengunjung. Bila sebuah fitur hanya bisa jalan dengan membuka rahasia di browser, berhenti dan tanya.
+- Koleksi Firestore baru: tutup dulu, baru buka seperlunya, lalu uji sebagai pengguna lain di `tests/aturan.mjs`.
+- Tidak ada data kantor atau data pribadi di repo, termasuk di data contoh.
+- Di awal sesi, pastikan `git config core.hooksPath` berisi `.githooks`. Jangan memakai `--no-verify`.
+- `node alat/cek-rahasia.mjs` ikut dalam `tests/uji.mjs` dan `pre-commit`. Jangan tayang bila ada RAHASIA atau BELUM LENGKAP. TINJAU untuk kunci web Firebase memang wajar.
 
 ## Bahasa di layar
 

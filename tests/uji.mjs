@@ -20,6 +20,7 @@ const LOGIKA = ['rencana', 'ulang', 'nilai', 'konversi', 'prompt', 'baca-hasil']
 
 const UJI = [
   { nama: 'larangan', berkas: 'tests/cek-larangan.mjs', bila: true },
+  { nama: 'rahasia', berkas: 'alat/cek-rahasia.mjs', bila: true },
   { nama: 'modul', berkas: 'tests/cek-modul.mjs', bila: ada('js/app.js'), paket: true },
   { nama: 'soal', berkas: 'tests/cek-soal.mjs', bila: ada('soal') },
   { nama: 'logika', berkas: 'tests/logika.mjs', bila: LOGIKA.some(ada) },

@@ -39,6 +39,7 @@ await boleh('yang izinnya dicabut menghapus datanya', deleteDoc(doc(asing, 'user
 await tolak('rekaman suara tidak punya tempat', setDoc(doc(oki, 'users/oki/rekaman/a'), baris()));
 await tolak('meta selain setelan', setDoc(doc(oki, 'users/oki/meta/lain'), baris()));
 await tolak('kolom tambahan', setDoc(doc(oki, 'users/oki/tulisan/c'), { ...baris(), x: 1 }));
+await tolak('penanda hapus berisi teks', setDoc(doc(oki, 'users/oki/tulisan/c'), { ...baris(), h: 'x'.repeat(300000) }));
 await tolak('waktu server palsu', setDoc(doc(oki, 'users/oki/tulisan/c'), { ...baris(), s: new Date(0) }));
 await tolak('dokumen terlalu besar', setDoc(doc(oki, 'users/oki/tulisan/c'), { ...baris(), j: 'x'.repeat(200001) }));
 
